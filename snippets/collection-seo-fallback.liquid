@@ -162,15 +162,16 @@
   endcase
 
   comment
-    SEO 2026-11-29: family-tops and family-photo-outfits read their own title, meta and intro
-    keys only in the languages translated by hand (es, de, fr, it, cs, ro). English keeps
-    collection-guide-english-terms; every other language keeps the path it had before.
+    SEO 2026-11-29: family-tops, family-photo-outfits and the collections listed below read their
+    own title, meta and intro keys only in the languages translated by hand (es, de, fr, it, cs, ro).
+    English keeps collection-guide-english-terms; every other language keeps the path it had before.
   endcomment
   assign dlm_hub_keys = false
   if seo_lang == 'es' or seo_lang == 'de' or seo_lang == 'fr' or seo_lang == 'it' or seo_lang == 'cs' or seo_lang == 'ro'
-    if collection_handle == 'family-tops' or collection_handle == 'family-photo-outfits'
-      assign dlm_hub_keys = true
-    endif
+    case collection_handle
+      when 'family-tops', 'family-photo-outfits', 'matching-family-christmas-outfits', 'sweaters'
+        assign dlm_hub_keys = true
+    endcase
   endif
   if dlm_hub_keys
     case collection_handle
@@ -178,6 +179,8 @@
         assign effective_display_title_key = 'sections.collection_seo.display_titles.family_tops'
       when 'family-photo-outfits'
         assign effective_display_title_key = 'sections.collection_seo.display_titles.family_photo_outfits'
+      when 'matching-family-christmas-outfits'
+        assign effective_display_title_key = 'sections.collection_seo.display_titles.christmas_outfits'
     endcase
   endif
 
@@ -261,6 +264,10 @@
         assign effective_meta_title_key = 'sections.collection_seo.meta_titles.family_tops'
       when 'family-photo-outfits'
         assign effective_meta_title_key = 'sections.collection_seo.meta_titles.family_photo_outfits'
+      when 'matching-family-christmas-outfits'
+        assign effective_meta_title_key = 'sections.collection_seo.meta_titles.christmas_outfits'
+      when 'sweaters'
+        assign effective_meta_title_key = 'sections.collection_seo.meta_titles.sweaters'
     endcase
   endif
 
@@ -519,6 +526,10 @@
       when 'family-photo-outfits'
         assign meta_description_key = 'sections.collection_seo.meta_descriptions.family_photo_outfits'
         assign body_description_key = 'sections.collection_seo.body.family_photo_outfits_html'
+      when 'matching-family-christmas-outfits'
+        assign meta_description_key = 'sections.collection_seo.meta_descriptions.christmas_outfits'
+      when 'sweaters'
+        assign meta_description_key = 'sections.collection_seo.meta_descriptions.sweaters'
     endcase
   endif
 
