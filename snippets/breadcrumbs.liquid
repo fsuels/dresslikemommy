@@ -109,6 +109,11 @@
     {% assign subcategory_handle = 'maternity' %}
     {% assign subcategory_collection = collections['maternity'] %}
   {% endif %}
+  {% comment %} Mother-daughter dresses also sit in vacation collections; send them back to mother-daughter dresses, not to family sets. {% endcomment %}
+  {% if category1_handle == 'mommy-and-me' and product_collection_handle_tokens contains '|mother-daughter-matching-dresses|' and collections['mother-daughter-matching-dresses'] != blank %}
+    {% assign subcategory_handle = 'mother-daughter-matching-dresses' %}
+    {% assign subcategory_collection = collections['mother-daughter-matching-dresses'] %}
+  {% endif %}
   {% assign back_to_results_url = blank %}
   {% assign back_to_results_label = 'sections.product_navigation.back_to_results' | t %}
   {% assign back_to_results_context = blank %}
