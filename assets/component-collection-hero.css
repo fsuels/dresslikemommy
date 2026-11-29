@@ -384,3 +384,48 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* Mobile intro (2026-11-29): theme-inline-*-static CSS hides every hero child except the
+   title on phones; the intro is shown again as two lines (line-clamp, full text stays in
+   the HTML) with a "Show more / Show less" button (sections/main-collection-banner.liquid). */
+.dlm-intro-toggle {
+  display: none;
+}
+
+@media screen and (max-width: 767px) {
+  #MainContent .collection-hero__text-wrapper > div.collection-hero__description {
+    display: -webkit-box !important;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    margin: 0.6rem auto 0;
+    font-size: 1.35rem;
+    line-height: 1.45;
+    text-align: center;
+  }
+
+  #MainContent .collection-hero__text-wrapper > div.collection-hero__description.is-expanded {
+    display: block !important;
+    -webkit-line-clamp: unset;
+    overflow: visible;
+  }
+
+  #MainContent .collection-hero__text-wrapper > div.collection-hero__description p + p {
+    margin-top: 0.6rem;
+  }
+
+  #MainContent .collection-hero__text-wrapper > button.dlm-intro-toggle:not([hidden]) {
+    display: block !important;
+    margin: 0.2rem auto 0;
+    padding: 0.2rem 0.6rem;
+    border: 0;
+    background: none;
+    color: rgb(var(--color-foreground));
+    font: inherit;
+    font-size: 1.3rem;
+    line-height: 1.4;
+    text-decoration: underline;
+    text-underline-offset: 0.22rem;
+    cursor: pointer;
+  }
+}

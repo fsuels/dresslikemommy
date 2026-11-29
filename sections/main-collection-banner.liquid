@@ -65,7 +65,45 @@
       </h1>
 
       {%- if collection_description_content != blank -%}
-        <div class="collection-hero__description rte">{{ collection_description_content }}</div>
+        <div id="CollectionIntro-{{ section.id }}" class="collection-hero__description rte">{{ collection_description_content }}</div>
+        {%- comment -%}
+          Mobile (<=767px): the intro shows two lines (line-clamp; the full text stays in the HTML)
+          and this button opens or closes it. Hidden on desktop. Rendered visible when the intro is
+          long enough to need it, so there is no late jump; the script below corrects edge cases.
+        {%- endcomment -%}
+        {%- assign intro_chars = collection_description_content | strip_html | strip | size -%}
+        <button
+          type="button"
+          class="dlm-intro-toggle"
+          data-dlm-intro-toggle
+          aria-controls="CollectionIntro-{{ section.id }}"
+          aria-expanded="false"
+          data-more="{{ 'products.facets.show_more' | t | escape }}"
+          data-less="{{ 'products.facets.show_less' | t | escape }}"
+          {% if intro_chars < 80 %}hidden{% endif %}
+        >
+          {{- 'products.facets.show_more' | t -}}
+        </button>
+        <script>
+          (function () {
+            var intro = document.getElementById('CollectionIntro-{{ section.id }}');
+            var toggle = intro && intro.nextElementSibling;
+            if (!toggle || !toggle.hasAttribute('data-dlm-intro-toggle')) return;
+            var mobile = window.matchMedia('(max-width: 767px)');
+            function sync() {
+              if (intro.classList.contains('is-expanded')) return;
+              toggle.hidden = !mobile.matches || intro.scrollHeight <= intro.clientHeight + 2;
+            }
+            toggle.addEventListener('click', function () {
+              var open = intro.classList.toggle('is-expanded');
+              toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+              toggle.textContent = open ? toggle.getAttribute('data-less') : toggle.getAttribute('data-more');
+            });
+            sync();
+            window.addEventListener('load', sync);
+            if (mobile.addEventListener) mobile.addEventListener('change', sync);
+          })();
+        </script>
       {%- endif -%}
 
       {%- comment -%}
