@@ -212,8 +212,30 @@
   # English occasion and set pages for products in these collections. Never on pajamas, and
   # skipped when the description already links the same collection.
   assign extra_links = ''
-  if internal_link_locale == 'en' and in_pajamas == false
-    assign extra_candidates = 'matching-family-christmas-outfits:family Christmas outfits,siblings-matching-outfits:sibling holiday outfits,family-sets:matching family sets' | split: ','
+  assign extra_prefix = blank
+  assign extra_list_source = blank
+  case internal_link_locale
+    when 'en'
+      assign extra_prefix = 'See all '
+      assign extra_list_source = 'matching-family-christmas-outfits:family Christmas outfits,siblings-matching-outfits:sibling holiday outfits,family-sets:matching family sets'
+    when 'es'
+      assign extra_prefix = 'Descubre: '
+      assign extra_list_source = 'siblings-matching-outfits:conjuntos de Navidad a juego para hermanos'
+    when 'sv'
+      assign extra_prefix = 'Se även: '
+      assign extra_list_source = 'siblings-matching-outfits:matchande syskonkläder,mommy-and-me:matchande kläder mamma barn'
+    when 'de'
+      assign extra_prefix = 'Auch ansehen: '
+      assign extra_list_source = 'matching-family-christmas-outfits:Weihnachtsoutfits im Partnerlook für die Familie,matching-outfits:Familien-Outfits im Partnerlook'
+    when 'it'
+      assign extra_prefix = 'Scopri: '
+      assign extra_list_source = 'daddy-me:vestiti uguali padre e figlio'
+    when 'nl'
+      assign extra_prefix = 'Bekijk ook: '
+      assign extra_list_source = 'daddy-me:matching outfits voor vader en dochter of zoon'
+  endcase
+  if extra_list_source != blank and in_pajamas == false
+    assign extra_candidates = extra_list_source | split: ','
     for extra_candidate in extra_candidates
       assign extra_parts = extra_candidate | split: ':'
       assign extra_handle = extra_parts[0]
@@ -277,7 +299,7 @@
       {%- assign extra_parts = extra_candidate | split: ':' -%}
       {%- assign extra_handle = extra_parts[0] -%}
       {%- if collections[extra_handle] != blank -%}
-        <p>See all <a href="{{ collections[extra_handle].url }}">{{ extra_parts[1] }}</a>.</p>
+        <p>{{ extra_prefix }}<a href="{{ collections[extra_handle].url }}">{{ extra_parts[1] }}</a>.</p>
       {%- endif -%}
     {%- endfor -%}
     {%- if show_photo_link and collections['family-photo-outfits'] != blank -%}

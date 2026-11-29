@@ -324,6 +324,9 @@
           <p class="dlm-pc-xmas-links" data-dlm-xmas-links>
             {%- for pc_xmas_handle in pc_xmas_handles -%}
               {%- assign pc_xmas_collection = collections[pc_xmas_handle] -%}
+              {%- comment -%} One link per collection on the page: skip it when the description already links it. {%- endcomment -%}
+              {%- assign pc_xmas_path = 'collections/' | append: pc_xmas_handle -%}
+              {%- if product.description contains pc_xmas_path -%}{%- continue -%}{%- endif -%}
               {%- if pc_xmas_collection.title != blank -%}
                 <a class="dlm-pc-xmas-links__item" href="{{ pc_xmas_collection.url }}">{{ pc_xmas_collection.title | escape }} &rarr;</a>
               {%- endif -%}
