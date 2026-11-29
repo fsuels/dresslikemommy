@@ -85,6 +85,11 @@
     endunless
   endif
 
+  # English family sets with no tops, sweater or sweatshirt hub link the family matching outfits page.
+  if hub_handle == blank and in_pajamas == false and internal_link_locale == 'en' and hub_product_handle contains 'family' and product_collection_handles contains 'matching-outfits'
+    assign hub_handle = 'matching-outfits'
+  endif
+
   assign hub_prefix = blank
   assign hub_suffix = '.'
   case internal_link_locale
@@ -93,14 +98,14 @@
       assign hub_suffix = ' to compare designs and choose a size for each person.'
       assign hub_sweatshirts = 'matching family sweatshirts and hoodies'
       assign hub_sweaters = 'matching family sweaters'
-      assign hub_shirts = 'matching family shirts'
+      assign hub_shirts = 'matching family shirts and T-shirts'
       assign hub_dresses = "matching mommy and me dresses"
       assign hub_mom = "mommy and me outfits"
       assign hub_maternity = "maternity photoshoot dresses and gowns"
       assign hub_single_prefix = "Browse all "
       assign hub_single_suffix = " to compare styles and sizes."
-      assign hub_holiday_prefix = 'Shopping for December photos? See our '
-      assign hub_holiday = 'family holiday sweaters for Christmas'
+      assign hub_holiday_prefix = 'Shopping for family holiday sweaters? See all '
+      assign hub_holiday = 'matching family Christmas sweaters'
     when 'es'
       assign hub_prefix = 'Compara modelos y elige la talla de cada persona: '
       assign hub_sweatshirts = 'sudaderas familiares a juego'
@@ -188,6 +193,8 @@
       assign hub_label = hub_dresses
     when 'mommy-and-me'
       assign hub_label = hub_mom
+    when 'matching-outfits'
+      assign hub_label = 'family matching outfits'
     when 'maternity'
       assign hub_label = hub_maternity
       assign hub_prefix = hub_single_prefix
@@ -196,6 +203,13 @@
 
   assign should_render_internal_links = false
   if hub_handle != blank
+    assign should_render_internal_links = true
+  endif
+
+  # English photo-outfit products link the "outfits for pictures" page. Never on pajamas.
+  assign show_photo_link = false
+  if internal_link_locale == 'en' and in_pajamas == false and product_collection_handles contains 'family-photo-outfits'
+    assign show_photo_link = true
     assign should_render_internal_links = true
   endif
 
@@ -236,6 +250,9 @@
       {%- if hub_holiday_sweaters and collections['christmas-sweaters'] != blank -%}
         <p>{{ hub_holiday_prefix }}<a href="{{ collections['christmas-sweaters'].url }}">{{ hub_holiday }}</a>.</p>
       {%- endif -%}
+    {%- endif -%}
+    {%- if show_photo_link and collections['family-photo-outfits'] != blank -%}
+      <p>Planning family photos? See <a href="{{ collections['family-photo-outfits'].url }}">matching family outfits for pictures</a>.</p>
     {%- endif -%}
     {%- if show_valentine_link and collections['valentines-day-matching-outfits-1'] != blank -%}
       <p>Planning Valentine's photos? See all <a href="{{ collections['valentines-day-matching-outfits-1'].url }}">matching Valentine's Day outfits for the family</a>.</p>

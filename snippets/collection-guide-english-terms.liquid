@@ -25,6 +25,20 @@
   assign cg_delivery = 'Standard shipping is included, and each product page shows its estimated delivery window.'
 -%}
 {%- case handle -%}
+  {%- when 'christmas-sweaters' -%}
+    {%- case field -%}
+      {%- when 'display_title' -%}Matching Family Christmas Sweaters
+      {%- when 'meta_title' -%}Matching Family Christmas Sweaters | Family Holiday Knits
+      {%- when 'meta_description' -%}Family matching Christmas sweaters for mom, dad, kids and baby: holiday sweaters in reindeer, Santa and Nordic designs, with a size for each person.
+      {%- when 'lead' -%}Family matching Christmas sweaters for mom, dad, kids and baby. Compare the holiday designs, then choose each person's size with the chart on the product page.
+    {%- endcase -%}
+  {%- when 'family-photo-outfits' -%}
+    {%- case field -%}
+      {%- when 'display_title' -%}Matching Family Outfits for Pictures
+      {%- when 'meta_title' -%}Matching Family Outfits for Pictures | Family Photo Outfits
+      {%- when 'meta_description' -%}Matching family outfits for pictures: Christmas card sweaters, fall and everyday looks and warm-weather sets, with a size chosen for each person.
+      {%- when 'lead' -%}Matching family outfits for pictures, from Christmas card sweaters to everyday and warm-weather sets. Choose one design or one colour family, then pick each person's size on the product page.
+    {%- endcase -%}
   {%- when 'sweaters' -%}
     {%- case field -%}
       {%- when 'display_title' -%}Mommy and Me Sweaters & Cardigans
@@ -71,7 +85,7 @@
   {%- when 'family-tops' -%}
     {%- case field -%}
       {%- when 'display_title' -%}Matching Family Shirts & Tops
-      {%- when 'meta_title' -%}Matching Family Shirts | Family Matching Tees & Button-Ups
+      {%- when 'meta_title' -%}Matching Family Shirts & T-Shirts | Family Tees and Button-Ups
       {%- when 'meta_description' -%}Matching family shirts for mom, dad and kids: T-shirts, button-up shirts, sweatshirts and sweaters, with a size chosen for each person.
       {%- when 'lead' -%}Matching family shirts are the simplest way to coordinate everyone: pick one family matching T-shirt or button-up design and choose a size for each person.
       {%- when 'heading' -%}Which matching family shirts to choose
