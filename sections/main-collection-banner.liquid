@@ -92,7 +92,18 @@
             var mobile = window.matchMedia('(max-width: 767px)');
             function sync() {
               if (intro.classList.contains('is-expanded')) return;
-              toggle.hidden = !mobile.matches || intro.scrollHeight <= intro.clientHeight + 2;
+              if (!mobile.matches) {
+                intro.classList.remove('is-fit');
+                toggle.hidden = true;
+                return;
+              }
+              // Real overflow: the two-line clamped height against the natural height.
+              intro.classList.remove('is-fit');
+              var clamped = intro.clientHeight;
+              intro.classList.add('is-fit');
+              var fits = intro.scrollHeight <= clamped + 2;
+              if (!fits) intro.classList.remove('is-fit');
+              toggle.hidden = fits;
             }
             toggle.addEventListener('click', function () {
               var open = intro.classList.toggle('is-expanded');
@@ -101,6 +112,15 @@
             });
             sync();
             window.addEventListener('load', sync);
+            if (document.fonts && document.fonts.ready) document.fonts.ready.then(sync);
+            var lastWidth = window.innerWidth;
+            var resizeTimer;
+            window.addEventListener('resize', function () {
+              if (window.innerWidth === lastWidth) return;
+              lastWidth = window.innerWidth;
+              clearTimeout(resizeTimer);
+              resizeTimer = setTimeout(sync, 150);
+            });
             if (mobile.addEventListener) mobile.addEventListener('change', sync);
           })();
         </script>

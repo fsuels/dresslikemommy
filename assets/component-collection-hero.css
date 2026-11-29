@@ -397,16 +397,25 @@
     display: -webkit-box !important;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
+    line-clamp: 2;
     overflow: hidden;
     margin: 0.6rem auto 0;
     font-size: 1.35rem;
     line-height: 1.45;
     text-align: center;
+    /* text-wrap: pretty/balance (desktop) can push the clamp ellipsis past the edge, and
+       centred clamped lines need a little side room or the ellipsis is clipped. */
+    text-wrap: wrap;
+    padding-inline: 0.6rem;
   }
 
-  #MainContent .collection-hero__text-wrapper > div.collection-hero__description.is-expanded {
+  /* is-expanded: opened by the button. is-fit: the whole intro fits in two lines
+     (measured by the script), so no clamp, no ellipsis and no button. */
+  #MainContent .collection-hero__text-wrapper > div.collection-hero__description.is-expanded,
+  #MainContent .collection-hero__text-wrapper > div.collection-hero__description.is-fit {
     display: block !important;
     -webkit-line-clamp: unset;
+    line-clamp: none;
     overflow: visible;
   }
 
