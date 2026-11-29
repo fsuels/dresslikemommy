@@ -66,8 +66,22 @@
           role="group"
           aria-labelledby="{{ id_prefix }}-{{ dlm_sgs_group }}"
         >
+          {%- comment -%}
+            The merchant's "Mother …" filter groups also hold the unisex "Adult …" sizes,
+            so outside Mommy and Me collections the heading names both.
+          {%- endcomment -%}
+          {%- liquid
+            assign dlm_sgs_with_adults = false
+            if dlm_sgs_group == 'mother' and dlm_sgs_markup contains 'FilterSettingGroup'
+              assign dlm_sgs_with_adults = true
+              if collection.handle contains 'mom' or collection.handle contains 'mother'
+                assign dlm_sgs_with_adults = false
+              endif
+            endif
+          -%}
           <p class="dlm-size-group__heading" id="{{ id_prefix }}-{{ dlm_sgs_group }}">
             {{- dlm_sgs_heading_key | t -}}
+            {%- if dlm_sgs_with_adults %} / {{ 'products.facets.size_groups.adult' | t }}{% endif -%}
           </p>
           <ul class="{{ group_list_class }} dlm-size-group__list" role="list">
             {{- dlm_sgs_markup -}}
