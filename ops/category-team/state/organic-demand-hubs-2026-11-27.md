@@ -177,3 +177,65 @@ A and B live (b8c9c1a, export 2a3e94f, 11:50Z). Read live: US sweaters title, H1
 - Live (role main): US desktop, es mobile, AU mobile, NZ desktop. Products: cream heart cardigans, heart-button set, burgundy ruffle cardigans, navy sprig dresses (active, no pajamas).
 - Rollback: git revert 833b49b, sync-theme --apply and upsert the previous index.json (receipts/2026-11-27/home-row/index-live-before.json).
 - Notes (Quality V138): /de and /es sweaters still say family (Admin translations, blocked today). Spanish home title still leads with dresses.
+- Duplicate family link in the English sweaters intro removed (2488238, export 265af44); read live 12:5xZ: one link, page 200, role main. Browser country restored to ES, own tab closed.
+
+## 2026-11-29: early signal and third round (Experto SEO)
+### Early signal for the 20 baseline queries (Search Console, 27-28 Nov, read 11-29; fresh data, not a verdict)
+No query has moved its landing page to the expected one yet. 367 impressions, 3 clicks, position 13.6 across the 20.
+| Query | Impr/day 27-28 (before) | Pos (before) | Top page now |
+| --- | --- | --- | --- |
+| family matching sweaters | 52 (16) | 11.8 (10.7) | Jingle Bells 67, home 40, family-sweaters 9 (1 click) |
+| matching family shirts | 35 (28) | 14.0 (11.8) | heart tee 62, family-tops 4 |
+| mommy and me outfits | 25 (37) | 15.2 (14.6) | home 43, mommy-and-me 7 |
+| mommy and me dresses | 16 (7) | 19.0 (13.9) | home 21, mother-daughter dresses 7 (new, pos 52) |
+| family matching shirts | 16 (17) | 14.8 (10.0) | heart tee 32 |
+| matching family sweaters | 7 (15) | 10.1 (12.3) | home 10 |
+| family holiday sweaters | 7 (5) | 7.6 (7.9) | Jingle Bells 14 |
+| matchande julkläder familj | 5 (7) | 8.7 (8.8) | not checked |
+| matching family sweatshirts | 5 (4) | 11.9 (11.6) | home 8 |
+| pulovere craciun familie | 5 (4) | 18.3 (11.7) | ro christmas-outfits |
+| kleding voor gezin | 4 (3) | 8.5 (10.4) | nl guide 5, nl matching-outfits 3 |
+Other nine: 5 impressions or fewer.
+
+### Third round (28 d, position 8-30, mismatched landing page)
+| Query | Impr | Clicks | Pos | Landing today (impr) | Page that should win |
+| --- | --- | --- | --- | --- | --- |
+| family matching outfits | 2,340 | 12 | 12.0 | home 1,479; summer halter set 741; matching-outfits 116 (pos 56) | /collections/matching-outfits |
+| family christmas sweaters | 1,943 | 4 | 8.0 | sweaters guide 1,889 | /collections/christmas-sweaters |
+| matching family christmas sweaters | 1,169 | 5 | 9.3 | Jingle Bells 993 | /collections/christmas-sweaters |
+| family matching christmas sweaters | 1,100 | 2 | 8.1 | Jingle Bells 987 | /collections/christmas-sweaters |
+| matching christmas sweaters for family | 838 | 2 | 8.6 | Jingle Bells 762 | /collections/christmas-sweaters |
+| matching family outfits for pictures | 277 | 1 | 9.8 | home 268 | /collections/family-photo-outfits |
+| matching shirts for family | 151 | 1 | 10.7 | heart tee 135 | /collections/family-tops |
+| family matching holiday sweaters | 131 | 0 | 13.5 | christmas-outfits 130 | /collections/christmas-sweaters |
+| matching family t shirts | 128 | 0 | 10.4 | heart tee 124 | /collections/family-tops |
+| matching t shirts for family | 116 | 0 | 8.0 | heart tee 116 | /collections/family-tops |
+Left as is: "matching family outfits", "family outfits" (home is the designed English target); "matching sweaters for family", "family sweatshirts" (land on home; no product-page lever); "matching family sweatsuits" (no sweatsuits listed). No query needs a product page as the answer.
+Change: English title/H1/meta/intro for christmas-sweaters and family-photo-outfits (old Christmas meta carried delivery days, removed); family-tops title adds T-Shirts; English product pages link with the new wording (shirts and T-shirts; matching family Christmas sweaters; family sets -> matching-outfits; photo products -> outfits for pictures; never pajamas). Re-measure ~12-11 together with the first 20.
+Live (2b7a60d, export f25423f, 06:08Z): 8 loads, role main: christmas-sweaters title/H1/meta, family-photo-outfits title/H1/meta, family-tops title, links on Jingle Bells, halter set and heart tee pages; country restored to ES. The new intro text is in the page but hidden by the theme on christmas-sweaters (and not visible on family-photo-outfits). Rollback: revert 2b7a60d, sync-theme --apply.
+
+## Fourth round, 2026-11-29 (global, CA, GB, AU, DE; 28 d, position 8-30 unless noted)
+| Query | Impr (scope) | Landing today (impr) | Page that should win |
+| --- | --- | --- | --- |
+| family christmas outfits | AU 57 | home 88 (global) | /collections/matching-family-christmas-outfits |
+| christmas outfits family | ~80 | home 80 | /collections/matching-family-christmas-outfits |
+| sibling holiday outfits | 76 | home 76 | /collections/siblings-matching-outfits (3 sweaters only) |
+| matching sweatshirts for family | 64 | home 34, family-sweaters 25 | /collections/matching-family-sweatshirts |
+| matching clothes for family | CA 15 | home 47, matching-outfits 4 (global) | /collections/matching-outfits |
+| matching family set | ~43 (AU 14) | summer palm set 30, home 11 | /collections/family-sets |
+| maternity outfits for photoshoot | CA 13 | home 12 | /collections/maternity |
+| mummy and me matching outfits | AU 14, GB | home 7, products | /collections/mommy-and-me |
+| familien weihnachtspullover | DE 20 (pos 10.4) | de sibling guide 19 | /de/collections/christmas-sweaters |
+| family set kleidung | DE 28 (pos 27) | /de home 28 | /de/collections/family-sets |
+Not chosen: "family christmas sweatshirts" (only one Christmas sweatshirt listed), "julkläder bebis" (the guide answers; pajamas on hold), "mor datter tøj" (/da home ranks 6.3 and answers).
+Protection: /da home title gets "Mor og datter tøj" back (removed 11-27; it ranks that query, 172 impr, 4 clicks).
+Change: English title/H1/meta/intro for seven collections (maternity edited); English product links to Christmas outfits, sibling outfits and family sets; German heading/meta for christmas-sweaters and family-sets (shared with vacation page meta); one christmas-sweaters link per product page (description link wins). Re-measure ~12-11.
+Live (7c55b15, export a125886, 06:49Z): 8 loads, role main: christmas outfits, siblings, mommy-and-me, family-sets, Jingle Bells, /de christmas-sweaters (H1; search title still the Admin one), /da title, /de family-sets title; country ES. Not read: matching-outfits, sweatshirts, maternity. Jingle Bells: my sentence removed; two older links remain (category arrow and description). Rollback: revert 7c55b15, sync-theme and sync-locales --apply.
+
+## 2026-11-29: ranking terms restored in the sv, no/nb, fi, nl homepage titles
+Search Console, home page only, 10-30 to 11-26. Words dropped by b8c9c1a and restored (family wording kept):
+- sv (399 impr, 19 clicks): dotter, klänningar ("matchande julklänning mamma dotter" 18, "julklänning mamma dotter" 10) -> "Matchande familjekläder | Klänningar för mamma och dotter"
+- no/nb (741, 38): mor og datter ("matchende mor og datter" 10, "mor og datter klær" 8), "mor og barn" kept (38) -> "Matchende familieklær | Mor og datter, mor og barn"
+- fi (448, 21): mekot, tyttären ("samanlaiset mekot äidille ja tyttärelle" 2) -> "Perheen samikset | Äidin ja tyttären mekot"
+- nl (596, 25): dochter, jurk ("moeder dochter collectie" 62, "moeder dochter kerst outfit" 25, "mommy and me jurk" 19) -> "Bijpassende gezinsoutfits | Jurken voor moeder en dochter"
+Published 73d6a8a (export 8bb39b2, 07:01Z, locales in sync); not read on the live pages (no store loads in this unit). Rollback: revert 73d6a8a, sync-locales --apply.
