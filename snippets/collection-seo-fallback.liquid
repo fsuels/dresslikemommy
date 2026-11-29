@@ -169,7 +169,7 @@
   assign dlm_hub_keys = false
   if seo_lang == 'es' or seo_lang == 'de' or seo_lang == 'fr' or seo_lang == 'it' or seo_lang == 'cs' or seo_lang == 'ro'
     case collection_handle
-      when 'family-tops', 'family-photo-outfits', 'matching-family-christmas-outfits', 'sweaters'
+      when 'family-tops', 'family-photo-outfits', 'matching-family-christmas-outfits', 'sweaters', 'christmas-sweaters', 'matching-family-sweatshirts'
         assign dlm_hub_keys = true
     endcase
   endif
@@ -181,6 +181,8 @@
         assign effective_display_title_key = 'sections.collection_seo.display_titles.family_photo_outfits'
       when 'matching-family-christmas-outfits'
         assign effective_display_title_key = 'sections.collection_seo.display_titles.christmas_outfits'
+      when 'matching-family-sweatshirts'
+        assign effective_display_title_key = 'sections.collection_seo.display_titles.family_sweatshirts'
     endcase
   endif
 
@@ -268,6 +270,10 @@
         assign effective_meta_title_key = 'sections.collection_seo.meta_titles.christmas_outfits'
       when 'sweaters'
         assign effective_meta_title_key = 'sections.collection_seo.meta_titles.sweaters'
+      when 'christmas-sweaters'
+        assign effective_meta_title_key = 'sections.collection_seo.meta_titles.christmas_sweaters'
+      when 'matching-family-sweatshirts'
+        assign effective_meta_title_key = 'sections.collection_seo.meta_titles.family_sweatshirts'
     endcase
   endif
 
@@ -530,6 +536,10 @@
         assign meta_description_key = 'sections.collection_seo.meta_descriptions.christmas_outfits'
       when 'sweaters'
         assign meta_description_key = 'sections.collection_seo.meta_descriptions.sweaters'
+      when 'christmas-sweaters'
+        assign meta_description_key = 'sections.collection_seo.meta_descriptions.christmas_sweaters'
+      when 'matching-family-sweatshirts'
+        assign meta_description_key = 'sections.collection_seo.meta_descriptions.family_sweatshirts'
     endcase
   endif
 
