@@ -63,3 +63,12 @@ Browser 1 loaded the property.
 - https://www.dresslikemommy.com/blogs/news/mommy-and-me-pajama-gift-ideas | not on Google (Crawled - currently not indexed) | Indexing requested
 - https://www.dresslikemommy.com/blogs/news/family-photo-color-palettes-by-season | ON GOOGLE (indexed on its own) | no request needed
 - Pending: none (#20, #21 publish later).
+
+## 2026-11-29T05:2xZ (Experto SEO, Chrome profile test; backlog D1)
+- https://www.dresslikemommy.com/de/collections/matching-outfits | Crawled - currently not indexed (last crawl 11-04, self canonical) | Indexing requested
+- https://www.dresslikemommy.com/collections/mother-daughter-matching-dresses | indexed (last crawl 11-25) | Indexing requested
+- https://www.dresslikemommy.com/collections/family-sweaters | indexed (last crawl 11-23) | Indexing requested
+- https://www.dresslikemommy.com/collections/matching-family-sweatshirts | indexed (last crawl 11-26 or earlier) | Indexing requested
+- https://www.dresslikemommy.com/collections/christmas-sweaters | indexed (last crawl 11-26) | Indexing requested
+- https://www.dresslikemommy.com/collections/mommy-and-me | indexed, crawled 11-27 after the changes | no request needed
+- Pending: none. No quota message.
