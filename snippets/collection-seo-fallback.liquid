@@ -161,6 +161,26 @@
       assign effective_display_title_key = 'sections.collection_seo.display_titles.fall_family'
   endcase
 
+  comment
+    SEO 2026-11-29: family-tops and family-photo-outfits read their own title, meta and intro
+    keys only in the languages translated by hand (es, de, fr, it, cs, ro). English keeps
+    collection-guide-english-terms; every other language keeps the path it had before.
+  endcomment
+  assign dlm_hub_keys = false
+  if seo_lang == 'es' or seo_lang == 'de' or seo_lang == 'fr' or seo_lang == 'it' or seo_lang == 'cs' or seo_lang == 'ro'
+    if collection_handle == 'family-tops' or collection_handle == 'family-photo-outfits'
+      assign dlm_hub_keys = true
+    endif
+  endif
+  if dlm_hub_keys
+    case collection_handle
+      when 'family-tops'
+        assign effective_display_title_key = 'sections.collection_seo.display_titles.family_tops'
+      when 'family-photo-outfits'
+        assign effective_display_title_key = 'sections.collection_seo.display_titles.family_photo_outfits'
+    endcase
+  endif
+
   if seo_lang != 'en' and collection_handle == 'pajamas'
     assign effective_display_title_key = 'sections.collection_seo.display_titles.pajamas_mom'
   endif
@@ -233,6 +253,15 @@
   elsif collection_handle == 'thanksgiving-family-outfits'
     assign effective_meta_title = 'Matching Family Fall Outfits – Sweaters & Plaid'
     assign effective_meta_title_key = 'sections.collection_seo.meta_titles.fall_family'
+  endif
+
+  if dlm_hub_keys
+    case collection_handle
+      when 'family-tops'
+        assign effective_meta_title_key = 'sections.collection_seo.meta_titles.family_tops'
+      when 'family-photo-outfits'
+        assign effective_meta_title_key = 'sections.collection_seo.meta_titles.family_photo_outfits'
+    endcase
   endif
 
   if effective_meta_title_key != blank
@@ -314,6 +343,10 @@
   endif
 
   if collection_handle == 'mommy-and-me' or collection_handle == 'swimsuits' or collection_handle == 'family-swimsuits' or collection_handle == 'family-sets' or collection_handle == 'matching-family-vacation-outfits' or collection_handle == 'matching-outfits' or collection_handle == 'family-matching' or collection_handle == 'family-matching-outfits' or collection_handle == 'new-women-outfits' or collection_handle == 'dresses' or collection_handle == 'mother-daughter-matching-dresses' or collection_handle == 'maxi-dresses' or collection_handle == 'daddy-me' or collection_handle == 'daddy-and-me' or collection_handle == 'daddy-me-t-shirts' or collection_handle == 'matching-couples-t-shirts' or collection_handle == 'family-pajamas'
+    assign force_theme_seo = true
+  endif
+
+  if dlm_hub_keys
     assign force_theme_seo = true
   endif
 
@@ -478,6 +511,16 @@
       assign meta_description_key = 'sections.collection_seo.meta_descriptions.fall_family'
       assign body_description_key = 'sections.collection_seo.body.fall_family_html'
   endcase
+
+  if dlm_hub_keys
+    case collection_handle
+      when 'family-tops'
+        assign meta_description_key = 'sections.collection_seo.meta_descriptions.family_tops'
+      when 'family-photo-outfits'
+        assign meta_description_key = 'sections.collection_seo.meta_descriptions.family_photo_outfits'
+        assign body_description_key = 'sections.collection_seo.body.family_photo_outfits_html'
+    endcase
+  endif
 
   comment
     SEO 2026-11-26: real one-line intros instead of the generic "browse X and compare
