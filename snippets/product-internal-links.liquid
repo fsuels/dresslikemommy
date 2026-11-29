@@ -223,7 +223,7 @@
       assign extra_list_source = 'siblings-matching-outfits:conjuntos de Navidad a juego para hermanos'
     when 'sv'
       assign extra_prefix = 'Se även: '
-      assign extra_list_source = 'siblings-matching-outfits:matchande syskonkläder,mommy-and-me:matchande kläder mamma barn'
+      assign extra_list_source = 'siblings-matching-outfits:matchande syskonkläder,mommy-and-me:matchande kläder för mamma och barn'
     when 'de'
       assign extra_prefix = 'Auch ansehen: '
       assign extra_list_source = 'matching-family-christmas-outfits:Weihnachtsoutfits im Partnerlook für die Familie,matching-outfits:Familien-Outfits im Partnerlook'
@@ -232,7 +232,7 @@
       assign extra_list_source = 'daddy-me:vestiti uguali padre e figlio'
     when 'nl'
       assign extra_prefix = 'Bekijk ook: '
-      assign extra_list_source = 'daddy-me:matching outfits voor vader en dochter of zoon'
+      assign extra_list_source = 'daddy-me:matching outfits voor vader en dochter'
   endcase
   if extra_list_source != blank and in_pajamas == false
     assign extra_candidates = extra_list_source | split: ','
