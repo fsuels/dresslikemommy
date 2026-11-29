@@ -103,6 +103,12 @@
       {% assign subcategory_display_label = 'sections.breadcrumbs.label_sets' | t %}
     {% endif %}
   {% endif %}
+  {% comment %} Maternity pieces carry subcategory "Dresses"; send them back to Maternity, not to all dresses. {% endcomment %}
+  {% if has_family_matching_context == false and product_collection_handle_tokens contains '|maternity|' and collections['maternity'] != blank %}
+    {% assign category1_collection = blank %}
+    {% assign subcategory_handle = 'maternity' %}
+    {% assign subcategory_collection = collections['maternity'] %}
+  {% endif %}
   {% assign back_to_results_url = blank %}
   {% assign back_to_results_label = 'sections.product_navigation.back_to_results' | t %}
   {% assign back_to_results_context = blank %}
