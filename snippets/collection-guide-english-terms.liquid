@@ -25,6 +25,48 @@
   assign cg_delivery = 'Standard shipping is included, and each product page shows its estimated delivery window.'
 -%}
 {%- case handle -%}
+  {%- when 'matching-family-christmas-outfits' -%}
+    {%- case field -%}
+      {%- when 'display_title' -%}Matching Family Christmas Outfits
+      {%- when 'meta_title' -%}Matching Family Christmas Outfits | Christmas Outfits for Family
+      {%- when 'meta_description' -%}Family Christmas outfits that match: sweaters, pajamas and sweatshirts for mom, dad, kids and baby, with a size chosen for each person.
+      {%- when 'lead' -%}Christmas outfits for the family in one place: matching sweaters, pajamas and sweatshirts for mom, dad, kids and baby. Pick each person’s size on the product page.
+    {%- endcase -%}
+  {%- when 'siblings-matching-outfits' -%}
+    {%- case field -%}
+      {%- when 'display_title' -%}Sibling Matching Outfits
+      {%- when 'meta_title' -%}Sibling Holiday Outfits | Matching Siblings Christmas Sweaters
+      {%- when 'meta_description' -%}Sibling holiday outfits: matching Christmas sweaters for brothers and sisters, with a size chosen for each child.
+      {%- when 'lead' -%}Sibling holiday outfits for brothers and sisters: matching Christmas sweaters in kids’ sizes. Choose each child’s size with the chart on the product page.
+    {%- endcase -%}
+  {%- when 'matching-family-sweatshirts' -%}
+    {%- case field -%}
+      {%- when 'display_title' -%}Matching Family Sweatshirts & Hoodies
+      {%- when 'meta_title' -%}Matching Sweatshirts for Family | Sweatshirts & Hoodies
+      {%- when 'meta_description' -%}Matching sweatshirts for the family: crewnecks and hoodies for mom, dad and kids in heart, star, sun and animal prints, sized per person.
+      {%- when 'lead' -%}Matching sweatshirts for the family: crewnecks and pullover hoodies in kids’ and adult sizes, so everyone can wear the same print.
+    {%- endcase -%}
+  {%- when 'matching-outfits' -%}
+    {%- case field -%}
+      {%- when 'display_title' -%}Family Matching Outfits
+      {%- when 'meta_title' -%}Family Matching Outfits | Matching Clothes for Family
+      {%- when 'meta_description' -%}Matching clothes for the family: coordinated outfits for mom, dad, kids and baby, including dresses, tees, sets, sweaters and pajamas.
+      {%- when 'lead' -%}Matching clothes for the family: coordinated outfits for mom, dad, kids and baby, from sweaters and tees to dresses and sets. Each person is sized separately.
+    {%- endcase -%}
+  {%- when 'family-sets' -%}
+    {%- case field -%}
+      {%- when 'display_title' -%}Matching Family Sets
+      {%- when 'meta_title' -%}Matching Family Sets | Family Matching Outfit Sets
+      {%- when 'meta_description' -%}Matching family sets: coordinated dresses, shirts and shorts for mom, dad and kids for vacations, beach days and photos, sized per person.
+      {%- when 'lead' -%}Matching family sets that coordinate dresses, shirts and shorts for vacations, beach days and family photos. Choose a size for each person.
+    {%- endcase -%}
+  {%- when 'mommy-and-me' -%}
+    {%- case field -%}
+      {%- when 'display_title' -%}Mommy and Me Outfits
+      {%- when 'meta_title' -%}Mommy and Me Outfits – Matching Sweaters, Dresses & Sets
+      {%- when 'meta_description' -%}Mommy and me (mummy and me) matching outfits: sweaters, cardigans, dresses, swimsuits and sets for mom and child, with a size for each.
+      {%- when 'lead' -%}Mommy and me matching outfits, also called mummy and me outfits: sweaters, cardigans, dresses, swimsuits and sets, with a separate size for mom and child.
+    {%- endcase -%}
   {%- when 'christmas-sweaters' -%}
     {%- case field -%}
       {%- when 'display_title' -%}Matching Family Christmas Sweaters
@@ -133,8 +175,8 @@
     {%- case field -%}
       {%- when 'display_title' -%}Maternity Photoshoot Dresses & Gowns
       {%- when 'meta_title' -%}Maternity Photoshoot Dresses & Gowns | Dress Like Mommy
-      {%- when 'meta_description' -%}Maternity photoshoot dresses and gowns in tulle, ruffle and off-shoulder styles, plus two-piece photo sets. Check sizes on each product page.
-      {%- when 'lead' -%}Maternity photoshoot dresses and gowns for your bump photos: tulle, ruffle, off-shoulder and slit styles, plus two-piece photo sets. Check sizes and the estimated delivery window on each product page.
+      {%- when 'meta_description' -%}Maternity outfits for a photoshoot: tulle, ruffle and off-shoulder dresses and gowns, plus two-piece photo sets. Check sizes on each product page.
+      {%- when 'lead' -%}Maternity outfits for your photoshoot, with dresses and gowns for bump photos: tulle, ruffle, off-shoulder and slit styles, plus two-piece photo sets. Check sizes and the estimated delivery window on each product page.
     {%- endcase -%}
   {%- when 'dresses', 'mother-daughter-matching-dresses' -%}
     {%- case field -%}

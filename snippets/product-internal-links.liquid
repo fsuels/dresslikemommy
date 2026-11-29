@@ -67,8 +67,11 @@
       assign hub_handle = 'matching-family-sweatshirts'
     elsif product_collection_handles contains 'family-sweaters'
       assign hub_handle = 'family-sweaters'
+      # One link only: skip the sentence when the description already links the collection.
       if product_collection_handles contains 'christmas-sweaters'
-        assign hub_holiday_sweaters = true
+        unless product.description contains 'collections/christmas-sweaters'
+          assign hub_holiday_sweaters = true
+        endunless
       endif
     elsif product_collection_handles contains 'family-tops'
       assign hub_handle = 'family-tops'
@@ -96,12 +99,12 @@
     when 'en'
       assign hub_prefix = 'Browse all '
       assign hub_suffix = ' to compare designs and choose a size for each person.'
-      assign hub_sweatshirts = 'matching family sweatshirts and hoodies'
+      assign hub_sweatshirts = 'matching sweatshirts for family, including hoodies'
       assign hub_sweaters = 'matching family sweaters'
       assign hub_shirts = 'matching family shirts and T-shirts'
       assign hub_dresses = "matching mommy and me dresses"
       assign hub_mom = "mommy and me outfits"
-      assign hub_maternity = "maternity photoshoot dresses and gowns"
+      assign hub_maternity = "maternity photoshoot dresses, gowns and outfits"
       assign hub_single_prefix = "Browse all "
       assign hub_single_suffix = " to compare styles and sizes."
       assign hub_holiday_prefix = 'Shopping for family holiday sweaters? See all '
@@ -129,7 +132,7 @@
       assign hub_single_prefix = "Modelle und Größen vergleichen: "
       assign hub_single_suffix = "."
       assign hub_holiday_prefix = 'Für Fotos im Dezember: '
-      assign hub_holiday = 'Weihnachtspullover im Partnerlook für die ganze Familie'
+      assign hub_holiday = 'Familien-Weihnachtspullover im Partnerlook'
     when 'fr'
       assign hub_prefix = 'Comparez les modèles et choisissez une taille pour chaque personne : '
       assign hub_sweatshirts = 'sweats assortis pour la famille'
@@ -206,6 +209,24 @@
     assign should_render_internal_links = true
   endif
 
+  # English occasion and set pages for products in these collections. Never on pajamas, and
+  # skipped when the description already links the same collection.
+  assign extra_links = ''
+  if internal_link_locale == 'en' and in_pajamas == false
+    assign extra_candidates = 'matching-family-christmas-outfits:family Christmas outfits,siblings-matching-outfits:sibling holiday outfits,family-sets:matching family sets' | split: ','
+    for extra_candidate in extra_candidates
+      assign extra_parts = extra_candidate | split: ':'
+      assign extra_handle = extra_parts[0]
+      assign extra_path = 'collections/' | append: extra_handle
+      if product_collection_handles contains extra_handle and hub_handle != extra_handle
+        unless product.description contains extra_path
+          assign extra_links = extra_links | append: extra_candidate | append: ','
+          assign should_render_internal_links = true
+        endunless
+      endif
+    endfor
+  endif
+
   # English photo-outfit products link the "outfits for pictures" page. Never on pajamas.
   assign show_photo_link = false
   if internal_link_locale == 'en' and in_pajamas == false and product_collection_handles contains 'family-photo-outfits'
@@ -251,6 +272,14 @@
         <p>{{ hub_holiday_prefix }}<a href="{{ collections['christmas-sweaters'].url }}">{{ hub_holiday }}</a>.</p>
       {%- endif -%}
     {%- endif -%}
+    {%- assign extra_list = extra_links | split: ',' -%}
+    {%- for extra_candidate in extra_list -%}
+      {%- assign extra_parts = extra_candidate | split: ':' -%}
+      {%- assign extra_handle = extra_parts[0] -%}
+      {%- if collections[extra_handle] != blank -%}
+        <p>See all <a href="{{ collections[extra_handle].url }}">{{ extra_parts[1] }}</a>.</p>
+      {%- endif -%}
+    {%- endfor -%}
     {%- if show_photo_link and collections['family-photo-outfits'] != blank -%}
       <p>Planning family photos? See <a href="{{ collections['family-photo-outfits'].url }}">matching family outfits for pictures</a>.</p>
     {%- endif -%}
