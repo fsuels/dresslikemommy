@@ -37,3 +37,15 @@ matching-family-christmas-outfits has pajamas in its second row (positions 5 and
 - photo outfits 2026: "To see knitwear for these ideas, browse matching family Christmas sweaters and choose a size for each person."
 - one family outfit: "For the Christmas half of the plan, compare family Christmas sweaters before you choose the base look."
 These replace the wording listed above; translate the new sentences. Older links already in those articles were not touched.
+
+## 2026-11-29: ranks 16-60 checked, stop rule reached, nothing changed (Search Console + Admin, read only)
+English article URLs, 28 days: only 15 articles (ranks 16-30) have 50+ impressions.
+| Article | Impr | First-third collection links | Verdict |
+| --- | --- | --- | --- |
+| family-photo-color-palettes-by-season | 138 | family-tops, family-sweaters | qualifies (queries ask colours for family pictures; family-photo-outfits only later) |
+| best-fall-colors-for-family-matching-looks | 81 | none | qualifies (matching family fall outfits). Also says "we've spent years helping families": check that claim |
+| matching-family-holiday-market-parade-outfits | 58 | fall-winter | doubtful: 3 query impressions; family-sweaters only later |
+| ultimate-gift-guide-matching-outfits-for-every-occasion | 101 | mommy-and-me | answers (parent-child gift queries) |
+| matching-family-shirts-for-pictures, matching-couples-sweatshirts-and-hoodies-for-winter, matching-family-cookie-baking-day-outfits, matching-family-winter-wedding-guest-outfits, matching-family-christmas-shirts, babys-first-christmas-matching-family-outfits, matching-family-hawaiian-outfits | 55-119 | answering collection present | none |
+| matching-family-cabin-weekend-pajamas, christmas-morning-matching-family-outfits, matching-family-christmas-pajamas-guide-2026, halloween-family-matching-costume-ideas | 75-137 | pajama topics (Halloween: season over) | excluded: sleepwear |
+At most 3 qualify (under 5): line closed, no article edited, no translation made outdated.

@@ -44,3 +44,6 @@ Found by batches 251-300 (2026-11-27):
 ## 2026-11-27T08:19:41Z — blog (EN, edición de inglés: dueño)
 - Varios artículos dicen «satisfaction guarantee» (en alemán «Zufriedenheitsgarantie»): no hay garantía de satisfacción publicada en la política. Quitar o respaldar.
 - Artículos con precios en USD, rebajas post-Navidad, promesas de durabilidad y lavado genérico: lista en ops/organic/receipts/2026-11-27/de-blog-sie/claims.md (el inglés dice lo mismo).
+
+## 2026-11-29T08:43:30Z — blog (EN, edición de inglés: dueño)
+- best-fall-colors-for-family-matching-looks: «we've spent years helping families»: afirmación de trayectoria sin respaldo (ligada a la decisión pendiente sobre el año de la tienda).

@@ -239,3 +239,35 @@ Search Console, home page only, 10-30 to 11-26. Words dropped by b8c9c1a and res
 - fi (448, 21): mekot, tyttären ("samanlaiset mekot äidille ja tyttärelle" 2) -> "Perheen samikset | Äidin ja tyttären mekot"
 - nl (596, 25): dochter, jurk ("moeder dochter collectie" 62, "moeder dochter kerst outfit" 25, "mommy and me jurk" 19) -> "Bijpassende gezinsoutfits | Jurken voor moeder en dochter"
 Published 73d6a8a (export 8bb39b2, 07:01Z, locales in sync); not read on the live pages (no store loads in this unit). Rollback: revert 73d6a8a, sync-locales --apply.
+
+## Fifth round, local languages, 2026-11-29 (28 d, position 8-30, mismatched landing page, 15+ impressions)
+| Query | Impr / pos | Landing today | Page that should win | Change |
+| --- | --- | --- | --- | --- |
+| conjunto navidad hermanos (es) | 28 / 17.5 | es sibling guide | /es/collections/siblings-matching-outfits | product links |
+| hermanos conjuntados navidad (es) | 24 / 10.0 | es sibling guide | same | product links |
+| familien outfit (de) | 24 / 24.0 | /de home | /de/collections/matching-outfits | meta description + product links |
+| partnerlook weihnachtsoutfit familie (de) | 15 / 10.3 | de baby-first-Christmas guide | /de/collections/matching-family-christmas-outfits | product links |
+| padre e figlio vestiti uguali eleganti (it) | 103 / 9.7 | it daddy guide | /it/collections/daddy-me | search title, meta, links ("eleganti" not claimed) |
+| vanocni svetry pro celou rodinu (cs) | 160 / 8.2 | cs christmas-outfits | /cs/collections/christmas-sweaters | link in the cs outfits intro |
+| vader dochter matching outfit (nl) | 95 / 8.1 | nl daddy guide | /nl/collections/daddy-me | search title, meta, links |
+| matchande syskonkläder (sv) | 138 / 8.2 | sv sibling guide | /sv/collections/siblings-matching-outfits | product links |
+| matchande kläder mamma barn (sv) | 83 / 13.0 | sv newborn guide; collection 12.7 | /sv/collections/mommy-and-me | product links (title already carries it) |
+fr: no unworked query qualified; ro: only variants of worked queries. Swim queries left (off season). Sibling pages have no theme language keys: titles stay Admin translations.
+Minors: no/nb home title no longer repeats "mor"; /de family-sets H1 aligned (key shared with the vacation page); product pages skip the Christmas link row for a collection the description already links.
+Destination queries read first: sv mommy-and-me (kept: matchande kläder mamma barn); cs christmas-sweaters (rodinné vánoční svetry, title untouched); it/nl daddy-me and de matching-outfits showed no queries in 28 d.
+Live (a0a2c31, export 365fc25, 07:25Z): 8 loads incl. the Jingle Bells inspection, role main: fr photo meta complete (140 chars); Jingle Bells one visible christmas-sweaters link; it and nl daddy-me search titles; /de family-sets H1; sv sibling product link; /no title. Country unchanged (ES). Not read: es, cs, de product links. Rollback: revert a0a2c31, sync-theme and sync-locales --apply.
+Quality V146 fix (cc48fa2, export 2abc72e, 07:41Z): cs link now in the first sentence; sv anchor and nl title, meta, H1 and anchor rewritten as natural phrases. Live: cs christmas-outfits desktop, link visible (intro hidden on mobile by the theme). sv and nl not read live. Rollback: revert cc48fa2, sync-theme and sync-locales --apply.
+
+## Sixth round check, 2026-11-29: stop rule reached, nothing changed
+Search Console, 28 d: 74 queries with 100+ impressions; 9 are English, position 8-30, not worked and not sleepwear.
+| Query | Impr / pos | Landing | Verdict |
+| --- | --- | --- | --- |
+| matching sweaters for family | 148 / 10.0 | home (112), family-sweaters | qualifies |
+| family sweatshirts | 115 / 9.0 | home (105) | qualifies |
+| matching family tshirts | 106 / 8.3 | heart tee product (101) | qualifies, but a spelling of the t-shirt queries already worked |
+| mommy and me swimsuits | 146 / 16.4 | swimsuits collection | page answers; off season |
+| family matching | 132 / 14.1 | home | home is the answer |
+| matching family vacation outfits | 163 / 8.3 | vacation collection | page answers |
+| mommy and me sweaters | 121 / 9.4 | sweaters page (worked) | page answers |
+| matching family sweatsuits / family matching sweatsuits | 125 and 105 | home | no sweatsuits listed |
+At most 3 qualify (under 4): this line stops, per the CEO's rule. The first 49 are re-measured about 12-11.
