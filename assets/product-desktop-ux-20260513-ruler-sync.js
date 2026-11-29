@@ -53,6 +53,15 @@ function removeEmptyChartColumns(table) {
   }
 }
 
+// Imported charts name a column "X or -" when only X exists ("Pant/Short or -",
+// in every store language). Show just "X"; units in parentheses are kept.
+function cleanChartHeaderLabel(text) {
+  return String(text || '').replace(
+    /\s+(?:or|o|oder|ou|of|eller|tai|lub|nebo|sau|\u03ae|\u0438\u043b\u0438|\u05d0\u05d5|\u0623\u0648|\u092f\u093e|\ub610\ub294|\u307e\u305f\u306f)\s+[-\u2013\u2014](?=\s*(?:\(|$))/i,
+    ''
+  );
+}
+
 // Adds a cm/in switch to a copied chart whose columns are in cm or kg.
 // Columns with no data are dropped first. A column with any value that is not a
 // plain number/range keeps its metric header and values, so a header never
@@ -61,6 +70,11 @@ function addInchesViewToChart(table, card, scroll) {
   removeEmptyChartColumns(table);
   var rows = Array.from(table.querySelectorAll('tr'));
   if (rows.length < 2) return;
+  Array.from(rows[0].children).forEach(function (headerCell) {
+    var header = headerCell.textContent;
+    var cleaned = cleanChartHeaderLabel(header);
+    if (cleaned !== header) headerCell.textContent = cleaned;
+  });
   var columns = [];
   Array.from(rows[0].children).forEach(function (headerCell, index) {
     var header = headerCell.textContent.trim();
@@ -7222,7 +7236,7 @@ function parseSizeGuideTable(table) {
 }
 
 function parseSizeGuideHeaderText(headerText) {
-  var raw = String(headerText || '').trim();
+  var raw = cleanChartHeaderLabel(String(headerText || '').trim());
   var match = raw.match(/\(([^)]+)\)\s*$/);
   var units = [];
   var label = raw;

@@ -97,3 +97,19 @@ test('age cells such as "6-12 mo" use the storefront language word for months', 
   assert.equal(run('es')('2-3'), '2-3');
   assert.equal(run('es')('9-12.5 kg'), '9-12.5 kg');
 });
+
+test('drops the empty "or -" alternative from column headers in any language', () => {
+  const cases = {
+    'Pant/Short or \u2014 (cm/in)': 'Pant/Short (cm/in)',
+    'Sleeve or - (cm/in)': 'Sleeve (cm/in)',
+    'Pant/Short or \u2014': 'Pant/Short',
+    'Pantal\u00f3n/Short o \u2014 (cm)': 'Pantal\u00f3n/Short (cm)',
+    'Spodnie/szorty lub \u2014 (cm/cale)': 'Spodnie/szorty (cm/cale)',
+    '\u80a9\u5e45 \u307e\u305f\u306f \u2014 (cm)': '\u80a9\u5e45 (cm)',
+    '\u041f\u043b\u0435\u0447\u0438 \u0438\u043b\u0438 \u2014 (cm)': '\u041f\u043b\u0435\u0447\u0438 (cm)',
+  };
+  for (const [input, expected] of Object.entries(cases)) assert.equal(ctx.cleanChartHeaderLabel(input), expected);
+  for (const keep of ['Sleeve or Skirt (cm/in)', 'Chest/Bust (cm/in)', 'Height (cm / in)', '\u2014', 'Hip - Waist']) {
+    assert.equal(ctx.cleanChartHeaderLabel(keep), keep);
+  }
+});
