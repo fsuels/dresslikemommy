@@ -61,14 +61,15 @@
       {% assign subcategory_handle = 'family-sets' %}
       {% assign subcategory_collection = collections[subcategory_handle] %}
       {% assign subcategory_display_label = 'sections.breadcrumbs.label_sets' | t %}
+    {% elsif product_collection_handle_tokens contains '|family-sweaters|' or subcategory_handle == 'sweaters' %}
+      {% comment %}Sweaters come before tops: winter knits and sweatshirts also sit in family-tops, which opens on summer tees.{% endcomment %}
+      {% assign subcategory_handle = 'family-sweaters' %}
+      {% assign subcategory_collection = collections[subcategory_handle] %}
+      {% assign subcategory_display_label = 'sections.breadcrumbs.label_sweaters' | t %}
     {% elsif product_collection_handle_tokens contains '|family-tops|' or subcategory_handle == 'tops' %}
       {% assign subcategory_handle = 'family-tops' %}
       {% assign subcategory_collection = collections[subcategory_handle] %}
       {% assign subcategory_display_label = 'sections.breadcrumbs.label_tops' | t %}
-    {% elsif product_collection_handle_tokens contains '|family-sweaters|' or subcategory_handle == 'sweaters' %}
-      {% assign subcategory_handle = 'family-sweaters' %}
-      {% assign subcategory_collection = collections[subcategory_handle] %}
-      {% assign subcategory_display_label = 'sections.breadcrumbs.label_sweaters' | t %}
     {% elsif product_collection_handle_tokens contains '|family-pajamas|' or subcategory_handle == 'pajamas' %}
       {% assign subcategory_handle = 'family-pajamas' %}
       {% assign subcategory_collection = collections[subcategory_handle] %}
