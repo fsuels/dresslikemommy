@@ -144,7 +144,10 @@
         {%- endif -%}
       {%- endunless -%}
 
-      {%- if collection_handle == 'dresses' or collection_handle == 'mother-daughter-matching-dresses' -%}
+      {%- if collection_handle == 'dresses'
+        or collection_handle == 'mother-daughter-matching-dresses'
+        or collection_handle == 'swimsuits'
+      -%}
         {% render 'collection-winter-sweaters-link' %}
       {%- elsif collection_handle == 'daddy-me-shirts' -%}
         {% render 'collection-winter-sweaters-link', target: 'daddy' %}
