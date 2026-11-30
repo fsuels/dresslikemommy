@@ -896,7 +896,8 @@ document.addEventListener("DOMContentLoaded", function () {
       const measurementData = factorySize[measurementName];
       const units           = measurementData.units;
       const value           = measurementData.value;
-      if (!value || String(value).trim() === "" || String(value).trim() === "—") continue;
+      // Charts mark a missing measurement with a lone dash; show no tile for it.
+      if (!value || /^[\s\-–—\/]*$/.test(String(value))) continue;
 
       const display = getMeasurementForUnitSystem(value, units, selectedUnitSystem);
       if (!display.value) continue;
