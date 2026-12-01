@@ -129,10 +129,11 @@
       margin: 0 !important;
     }
 
+    /* No reserved blank space for the size snapshot: while it is empty it takes no room
+       (owner 2026-12-01: the 243px white gap under the size pills on phones). */
     #MainProduct-{{ section.id }} .matching-size-guide__snapshot--reserved:empty {
-      display: block !important;
-      min-height: 24.3rem;
-      visibility: hidden;
+      display: none !important;
+      min-height: 0;
     }
 
     @media screen and (max-width: 749px) {
