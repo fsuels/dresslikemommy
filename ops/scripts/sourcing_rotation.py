@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""Zero-token gate for the 1688 sourcing rotation (ops/category-team/TEAM.md).
+
+  next                      print BUSY / WAIT / TURN <role> as one JSON line; never changes state
+  sent --role R             record that role R was given its turn now
+  result --role R --found N record the turn's result (N = offers that passed); N=0 is an empty turn
+
+A role with two empty turns in a row rests 24 hours, so the rotation does not
+spend tokens re-searching a category with nothing new.
+"""
+import argparse, json, time
+from pathlib import Path
+
+STATE = Path(__file__).resolve().parents[1] / "category-team" / "state"
+LOCK = STATE / "SOURCING_LOCK"
+FILE = STATE / "sourcing_rotation.json"
+ORDER = ["mommy-and-me", "couples", "family-matching", "maternity", "daddy-and-me", "siblings"]
+LOCK_MAX = 60 * 60       # a lock older than this is stale
+TURN_MAX = 90 * 60       # a sent turn with no result after this is treated as lost
+REST = 24 * 60 * 60      # rest after two empty turns in a row
+
+
+def load():
+    if FILE.exists():
+        return json.loads(FILE.read_text())
+    return {"roles": {r: {"sent": 0, "done": 0, "empty": 0, "found": 0} for r in ORDER}, "last": None, "paused": ""}
+
+
+def save(d):
+    FILE.write_text(json.dumps(d, indent=1) + "\n")
+
+
+def nxt(d, now):
+    if d.get("paused"):
+        return {"state": "WAIT", "why": "paused: " + d["paused"]}
+    if LOCK.exists() and now - LOCK.stat().st_mtime < LOCK_MAX:
+        return {"state": "BUSY", "why": LOCK.read_text().strip()[:80]}
+    for r, v in d["roles"].items():
+        if v["sent"] > v["done"] and now - v["sent"] < TURN_MAX:
+            return {"state": "BUSY", "why": f"{r} has a turn without result"}
+    start = (ORDER.index(d["last"]) + 1) if d.get("last") in ORDER else 0
+    for i in range(len(ORDER)):
+        r = ORDER[(start + i) % len(ORDER)]
+        v = d["roles"][r]
+        if v["empty"] >= 2 and now - v["done"] < REST:
+            continue
+        return {"state": "TURN", "role": r}
+    return {"state": "WAIT", "why": "every role is resting after two empty turns"}
+
+
+def main():
+    p = argparse.ArgumentParser()
+    s = p.add_subparsers(dest="cmd", required=True)
+    s.add_parser("next")
+    a = s.add_parser("sent"); a.add_argument("--role", required=True, choices=ORDER)
+    a = s.add_parser("result"); a.add_argument("--role", required=True, choices=ORDER); a.add_argument("--found", type=int, required=True)
+    a = s.add_parser("pause"); a.add_argument("--why", default="")
+    args = p.parse_args()
+    d, now = load(), int(time.time())
+    if args.cmd == "next":
+        print(json.dumps(nxt(d, now))); return
+    if args.cmd == "pause":
+        d["paused"] = args.why
+    elif args.cmd == "sent":
+        d["roles"][args.role]["sent"] = now; d["last"] = args.role
+    else:
+        v = d["roles"][args.role]; v["done"] = now; v["found"] += args.found
+        v["empty"] = 0 if args.found > 0 else v["empty"] + 1
+    save(d); print(json.dumps(nxt(d, now)))
+
+
+if __name__ == "__main__":
+    main()
