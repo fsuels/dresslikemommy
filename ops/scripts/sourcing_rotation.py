@@ -5,8 +5,10 @@
   sent --role R             record that role R was given its turn now
   result --role R --found N record the turn's result (N = offers that passed); N=0 is an empty turn
 
-A role with two empty turns in a row rests 24 hours, so the rotation does not
-spend tokens re-searching a category with nothing new.
+Daily target (owner, 2026-12-04): 2 new listings per role per day. A role stops
+for the day when it reaches 2, or after one empty turn (nothing new today).
+After 3 empty days in a row it is tried only every third day, so the rotation
+does not spend tokens re-searching a category with nothing new.
 """
 import argparse, json, time
 from pathlib import Path
@@ -17,7 +19,8 @@ FILE = STATE / "sourcing_rotation.json"
 ORDER = ["mommy-and-me", "couples", "family-matching", "maternity", "daddy-and-me", "siblings"]
 LOCK_MAX = 60 * 60       # a lock older than this is stale
 TURN_MAX = 90 * 60       # a sent turn with no result after this is treated as lost
-REST = 24 * 60 * 60      # rest after two empty turns in a row
+DAILY = 2                # new listings per role per day
+LONG_REST = 3 * 24 * 60 * 60  # after 3 empty days in a row
 
 
 def load():
@@ -42,10 +45,13 @@ def nxt(d, now):
     for i in range(len(ORDER)):
         r = ORDER[(start + i) % len(ORDER)]
         v = d["roles"][r]
-        if v["empty"] >= 2 and now - v["done"] < REST:
+        today = time.strftime("%Y-%m-%d", time.localtime(now))
+        if v.get("day") == today and (v.get("today", 0) >= DAILY or v.get("empty_today")):
+            continue
+        if v["empty"] >= 3 and now - v["done"] < LONG_REST:
             continue
         return {"state": "TURN", "role": r}
-    return {"state": "WAIT", "why": "every role is resting after two empty turns"}
+    return {"state": "WAIT", "why": "every role reached its 2 for today or found nothing new"}
 
 
 def main():
@@ -65,7 +71,14 @@ def main():
         d["roles"][args.role]["sent"] = now; d["last"] = args.role
     else:
         v = d["roles"][args.role]; v["done"] = now; v["found"] += args.found
-        v["empty"] = 0 if args.found > 0 else v["empty"] + 1
+        today = time.strftime("%Y-%m-%d", time.localtime(now))
+        if v.get("day") != today:
+            v["day"], v["today"], v["empty_today"] = today, 0, False
+        v["today"] += args.found
+        if args.found > 0:
+            v["empty"] = 0
+        else:
+            v["empty_today"] = True; v["empty"] += 1
     save(d); print(json.dumps(nxt(d, now)))
 
 
