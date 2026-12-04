@@ -6,7 +6,7 @@ This file is the team's operating rule for Claude and Codex. Business rules for 
 
 ## The team
 
-Six visible sessions or threads, same titles and order in both apps. In Claude: sidebar group "Equipo Dress Like Mommy". In Codex: the Dress Like Mommy project folder.
+Ten visible sessions or threads, same titles and order in both apps (owner, 2026-12-04: "cada categoria debe tener su experto"). In Claude: sidebar group "Equipo Dress Like Mommy". In Codex: the Dress Like Mommy project folder.
 
 | # | Title | Role id | Owns |
 |---|---|---|---|
@@ -16,8 +16,12 @@ Six visible sessions or threads, same titles and order in both apps. In Claude: 
 | 4 | Experto SEO | `organic` | Website SEO, Search Console, traffic and sales numbers |
 | 5 | Experto Google Merchant | `merchant` | Merchant Center free listings, product data, Microsoft and Pinterest feeds |
 | 6 | Experto Calidad | `quality` | Independent review before anything new goes live |
+| 7 | Experto Maternity | `maternity` | Maternity photoshoot gowns and dresses (Western style) |
+| 8 | Experto Daddy & Me | `daddy-and-me` | Father and child matching |
+| 9 | Experto Couples | `couples` | Couples matching, Valentine |
+| 10 | Experto Siblings | `siblings` | Brother and sister matching |
 
-On-demand roles, no standing session: `maternity`, `daddy-and-me`, `couples`, `siblings`. Their knowledge lives in `state/<role id>.md`. The CEO opens a session titled "Experto <Name>" only for a concrete unit (for example Couples for Valentine's sourcing) and archives it when the unit is done. A role becomes permanent when its category earns it with sales.
+Every product category has its own standing expert, and each expert builds the listings of its own category (owner, 2026-12-04); the CEO does strategy and sales, not single listings. Token rule 1 still holds: a standing session costs nothing while it waits, and is woken only with a unit.
 
 Role briefs: `roles/<role id>.md`.
 
@@ -49,7 +53,7 @@ Role briefs: `roles/<role id>.md`.
 Frank opens the other app in this project and writes **"CEO, retoma"**. The CEO there:
 
 1. Reads this file, `state/_OWNER.md` and `state/ceo.md`.
-2. Opens the same six titles in the same order (reusing existing ones), each with: "Read `ops/category-team/TEAM.md`, `ops/category-team/roles/<role id>.md` and `ops/category-team/state/<role id>.md`, then wait for a unit."
+2. Opens the same ten titles in the same order (reusing existing ones), each with: "Read `ops/category-team/TEAM.md`, `ops/category-team/roles/<role id>.md` and `ops/category-team/state/<role id>.md`, then wait for a unit."
 3. Assigns units as above.
 
 One app works a role at a time. At the start of a work burst a role writes `<app>: <UTC time>` as the first line of its `## State`. If the line shows the other app less than 90 minutes ago, stop and tell the CEO. Read back the live target before repeating any write the other app may have started.
