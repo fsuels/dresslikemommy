@@ -29,3 +29,11 @@ Each category expert maps these shops to its category in its own "Vendors to wat
 ## Which makers earn (read before choosing what to qualify)
 
 `ops/category-team/state/vendor-scorecard-2026-12-05.md`: sales, refunds, hours to fulfilment and margin per maker from real orders (2026-10-06 to 2026-12-04). Start with its "Always watch" list. The best seller, 东莞市森大服饰 (senda: Nordic Yoke and the father-and-child sweaters), is not among the 20 followed shops; it is the first follow to ask the owner for. 58% of recent revenue comes from 56 products whose maker is not recorded in the repo: each category expert records the maker of its own sellers (shop name only) the next time it touches them.
+
+## Open searches: filter before reading (added 2026-12-05)
+
+Ten turns on 2026-12-04/05 read hundreds of offers and passed none; almost every fail was a supplier gate (48 h pickup under 95%, fulfilment under 97%, shop under 3 years, dispatch promise of 3 to 15 days), not the product. So do not read unfiltered results:
+- On the results page switch on 1688's own filters first: dispatch within 48 hours (48小时发货), and where offered the trusted-factory or years-open filters (实力商家 / 深度验厂 / 诚信通 years); try the Guangdong location filter first and remove it only if fewer than 10 results remain.
+- Sort by sales or by repeat-buyer rate, read the first screen only, and open at most 3 shops per search. Check the shop's gates before the product details.
+- The app browser pane has no Copilot extension; the pre-screen there is these filters plus the shop's own score panel.
+- Candidates seen but not opened go in the private notes and are opened first on the next turn, before any new search.
