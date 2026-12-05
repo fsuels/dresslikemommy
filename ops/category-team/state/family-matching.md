@@ -1,4 +1,4 @@
-claude: 2026-12-05T18:40Z (tropical family sets added as top lead per CEO; growth queue 5b645f4)
+claude: 2026-12-05T19:30Z (5 full-length heroes uploaded as extra photos, waiting for Calidad; type list sent to CEO)
 
 # Experto Family Matching (Claude) — role id `family-matching`
 

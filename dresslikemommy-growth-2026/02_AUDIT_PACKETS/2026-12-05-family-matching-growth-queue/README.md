@@ -47,3 +47,28 @@ Not promoted: the children's loose sleepwear hold stands. The pajama changes onl
 - **Mixed product types:** "Sets", "Sweaters", "Tops" and "Family Matching" are mixed with "Matching Family *". Smart collections (best-sellers, matching-outfits, new-arrivals, couples, family-pajamas) select by product type, so a type change moves products between collections. It needs a CEO decision; it was not changed.
 - **Valentine's Day:** every family heart design is already in `valentines-day-matching-outfits-1`. Nothing to add.
 - **Translations:** see `translation_audit.md`. The Christmas bodies are being refreshed by the helper; 3 summer bodies and 3 meta descriptions are outdated, and 40 "missing" slots are untranslatable feed values.
+
+## Full-length first photos (CEO order, 2026-12-05 evening)
+
+New photos were made with the ChatGPT-app Codex from each listing's own photos and checked against the product photos.
+- Each was uploaded as the **last** photo; the live first photo is unchanged.
+- Each was sent to Calidad for a photo-truth check. It moves to first position only on PASS.
+- `hero_before.json` keeps the media order before the upload; rollback = delete the new media id.
+
+| Product | New media | Status |
+|---|---|---|
+| together-heart (7672336646241) | 41780953186401: family of four facing the camera, parents red, kids white, small chest heart | uploaded, waiting for Calidad |
+| nordic-reindeer (9473153630305) | 41780953940065: family of three, head to shoes | uploaded, waiting for Calidad |
+| christmas-stocking (9473153269857) | 41780986249313 | uploaded, waiting for Calidad |
+| candy-cane-reindeer (9473153728609) | 41780987101281 | uploaded, waiting for Calidad |
+| santa-hat-reindeer (9473193148513) | 41780987658337 | uploaded, waiting for Calidad |
+
+## Product types: decision list for the CEO (nothing changed)
+
+`typediff.json` lists the 37 active family listings with old product types, with the proposed type and the smart collections each would join or leave (computed from the live rules).
+- "Family Matching" (19) and "Tops" (3) would leave `best-sellers`, whose rules are bare-type EQUALS, not sales.
+- The other 15 move nothing.
+- Recommendation sent to the CEO:
+  - change the 15 that move nothing;
+  - hold the 22 until `best-sellers` is rebuilt on real sellers;
+  - tell the Merchant expert first.
