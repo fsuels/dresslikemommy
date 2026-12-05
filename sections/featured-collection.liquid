@@ -94,8 +94,11 @@
           {{ section.settings.title }}
         </h2>
       {%- elsif mom_daughter_row -%}
+        {%- comment -%} English reads "Mommy and Me Outfits"; other languages keep the translated shared label. Both link the collection. {%- endcomment -%}
+        {%- assign row_heading = 'sections.home_category_copy.mommy_me' | t -%}
+        {%- if request.locale.iso_code == 'en' -%}{%- assign row_heading = 'Mommy and Me Outfits' -%}{%- endif -%}
         <h2 class="title {{ section.settings.heading_size }}">
-          {{ 'sections.home_category_copy.mommy_me' | t }}
+          <a href="{{ section.settings.collection.url }}" class="full-unstyled-link">{{ row_heading }}</a>
         </h2>
       {%- endif -%}
       {%- if section.settings.description != blank or section.settings.show_description and section.settings.collection.description != empty -%}
