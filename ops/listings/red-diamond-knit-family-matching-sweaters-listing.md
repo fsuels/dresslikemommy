@@ -1,7 +1,7 @@
 # Red Diamond Knit Family Matching Sweaters — Matching Knits
 
 ## Status and links
-- Status: DRAFT (built by Experto Family Matching 2026-12-05 at the CEO's request). Calidad 2026-12-05: FAIL on the first photo only (family too distant); hero re-shot and swapped, sent back to Calidad.
+- Status: ACTIVE since 2026-12-05T21:59Z, after Calidad PASS 11/11 (receipt fingerprint a32894bb…). The first photo was re-shot after Calidad's first FAIL.
 - Translations: 20 languages, hand-written family copy seeded with `ops/scripts/seed-rdkf-translations.py` (web engine returned nothing for new strings); localization closeout PASS 2026-12-05T21:50Z, evidence `red-diamond-knit-family-matching-sweaters-localization-closeout.json`.
 - Product GID: gid://shopify/Product/9609734684769
 - Handle: red-diamond-knit-family-matching-sweaters
