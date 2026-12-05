@@ -53,6 +53,10 @@ Owner: every category expert does its own 1688 search, always looking for new th
 - **It is a routine and it runs by itself (owner, 2026-12-04: "tienen que tener siempre ese trabajo como rutina", "que funcione automaticamente, sin perder tokens").** `python3 ops/scripts/sourcing_rotation.py next` answers in one line and costs no tokens: `BUSY` (someone is on 1688), `WAIT` (paused, or every role is resting) or `TURN <role>`. On every 10-minute tick the CEO runs it; only on `TURN` does it wake that expert (at most 10 lines) and run `sent --role`. The expert ends its turn with `result --role <id> --found <offers that passed>` and deletes the lock. The script leaves 30 quiet minutes after every turn (six turns in one hour on 2026-12-05 brought the slider back). Daily target (owner, 2026-12-04): 2 new listings per category per day. A role stops for the day when it has its 2, or after one turn that finds nothing; after 3 empty days in a row it is tried only every third day. Inside a turn the cheap steps come first (vendor watch list, then the Copilot pre-screen); full qualification, photos and the listing build are spent only on an offer that already passed the pre-screen, and a turn ends at once when the pre-screen shows nothing new. A login or slider on 1688: `pause --why ...` plus one line in `state/_OWNER.md`; `pause` with no reason resumes.
 - **A turn that finds nothing is a valid result**: one dated line in the state file with what was searched, so the next turn searches something else.
 
+## Model floor (owner, 2026-12-05)
+
+Owner: "No quiero que nunca se trabaje con algo menor en inteligencia a opus 5.5". Every expert session, subagent, workflow agent and scheduled routine of this project runs on Opus 5.5 or higher. Never Sonnet or Haiku. Pass `model: "opus"` on every subagent call; the CEO checks each session's model before assigning work.
+
 ## Daily organic growth units (owner, 2026-12-04)
 
 Owner: Experto SEO and Experto Google Merchant always look for improvements that raise organic traffic; the goal is always more sales.
