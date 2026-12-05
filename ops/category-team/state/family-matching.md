@@ -1,4 +1,4 @@
-claude: 2026-12-05T17:40Z (growth queue: 228 variants given a photo on 11 listings, cardigan hero fixed; 5 leads in Next)
+claude: 2026-12-05T18:40Z (tropical family sets added as top lead per CEO; growth queue 5b645f4)
 
 # Experto Family Matching (Claude) — role id `family-matching`
 
@@ -12,12 +12,12 @@ claude: 2026-12-05T17:40Z (growth queue: 228 variants given a photo on 11 listin
 - HOLD kept: US children's loose-fitting sleepwear (16 CFR 1615/1616, sizes 9M–14) unresolved with owner (OWNER_MORNING_PACKET #14). Flag every loose kids' pajama; do not activate until resolved.
 
 ## Next
-Next 1688 turn: 5 leads (2026-12-05, from 30-day sales and sessions; open in this order):
+Next 1688 turn: leads (2026-12-05, from sales and sessions; open in this order):
+0. TOP (CEO 2026-12-05): 2 to 3 new tropical/Hawaiian family sets, same print on men's shirt, women's dress and child sizes, for winter cruises and sun trips. Why: vacation sets took 695 sessions in 90 days, tropical floral and tropical palm convert, swimsuits get no carts; collection retitled for family vacation/cruise, searches rise in January. Start from the makers of our tropical floral/palm sets (record shop name only), then AlphaShop (e.g. 亲子装 夏威夷 印花) and the 48 h filter. Not duplicates of our floral/palm prints.
 1. Nordic fair-isle yoke crewneck in a second colourway (navy/cream or burgundy/cream), child to Adult 3XL. Why: Nordic Yoke = #1 (7 orders, $1,078). Open senda's new list first (GOOD; ask nothing, check the 48 h promise), then xinshengsheng.
 2. Red or navy jacquard reindeer knit, whole-family sizes, non-Christmas-text design that sells into January. Why: Christmas Reindeer #2 and Nordic Heart Reindeer #3. Open xinshengsheng (UNPROVEN at 95.4% pickup; qualify fresh), then tianming.
 3. Valentine red heart cable-knit or heart-yoke family sweater, red/cream, child to adult. Why: hearts are the next season; we have heart sweatshirts but only 3 heart knits. Open Henan Mingdi Yizu (GOOD), then 四喜.
-4. Plain colour-block raglan in another colour pair (grey/red or green/cream) from the 四喜 navy raglan series, kids and adult. Why: the raglan is the only plain all-year family top that passed every gate; the series lowers sourcing risk. Open 四喜 (GOOD).
-5. Family fair-isle half-zip pullover (navy or green), child to adult. Why: Nordic Half-Zip sold 1 with 19 sessions; half-zips suit dads. Open tianming, then xinshengsheng.
+4. Plain colour-block raglan in another colour pair (grey/red or green/cream) from the 四喜 navy raglan series, kids and adult. Why: the raglan is the only plain all-year family top that passed every gate; the series lowers sourcing risk. Open 四喜 (GOOD). 5. Family fair-isle half-zip pullover (navy or green), child to adult. Why: Nordic Half-Zip sold 1 with 19 sessions; half-zips suit dads. Open tianming, then xinshengsheng.
 Photo work waiting (Codex app, no 1688): new full-length heroes for nordic-reindeer, christmas-stocking, candy-cane-reindeer, santa-hat-reindeer, together-heart; per-colour photos for happy-faces (needs maker refs) and per-style photos for the Christmas knit hats. Details: packet 2026-12-05-family-matching-growth-queue.
 Standing priorities (older detail removed 2026-12-05): widen whole-family fall/winter sweater designs and sizes; merchandising of existing sweaters; Christmas pajamas only in non-risk lines.
 
