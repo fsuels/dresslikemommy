@@ -18,6 +18,7 @@ Usage (run from the repo root):
 from __future__ import annotations
 
 import json
+import os
 import math
 import re
 import shutil
@@ -31,11 +32,20 @@ ROOT = Path(__file__).resolve().parents[2]
 T = ROOT / "dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-09-26-christmas-pajama-line/tools"
 STATE = ROOT / "ops/sourcing/state"
 PY = "/usr/bin/python3"
-CODEX = "/Applications/ChatGPT.app/Contents/Resources/codex"
+CODEX = "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex"
 WORK = Path("/tmp/autosource")
 CODEX_WORK = Path("/tmp/dlm-codex/gown_colors")
 sys.path.insert(0, str(T / "ai_images"))
 import attach_images as A  # noqa: E402
+
+PRIV = Path.home() / ".config/dresslikemommy/sourcing-private/gown-offers"  # gown_save_offer.py writes here; ids/photos stay out of the repo
+
+
+def vimg(oid: str, rel: str) -> Path:
+    """Vendor photo of an offer: the private folder first, then the older in-repo vendor-images folder."""
+    p = PRIV / oid / rel
+    return p if p.exists() else ROOT / f"ops/sourcing/vendor-images/{oid}/{rel}"
+
 
 BLOCKED_WORDS = ("1688", "alibaba", "taobao", "supplier", "vendor", "season")
 GID = lambda n: f"gid://shopify/Metaobject/{n}"
@@ -55,7 +65,8 @@ def recipe(handle: str) -> dict:
 
 
 def body(rc: dict) -> str:
-    cols = [("Size", "label"), ("Bust (cm)", "bust"), ("Waist (cm)", "waist"), ("Hips (cm)", "hips"), ("Hollow to Floor (cm)", "hollow")]
+    cols = [("Size", "label"), ("Bust (cm)", "bust"), ("Waist (cm)", "waist"), ("Hips (cm)", "hips"), ("Hollow to Floor (cm)", "hollow"),
+            ("Garment Length (cm)", "length"), ("Sleeve (cm)", "sleeve")]
     cols = [(h, k) for h, k in cols if any(str(s.get(k, "")).strip() for s in rc["sizes"])]
     head = "".join(f"<th>{h}</th>" for h, _ in cols)
     rows = "".join("<tr>" + "".join(f"<td>{s.get(k, '-')}</td>" for _, k in cols) + "</tr>" for s in rc["sizes"])
@@ -70,12 +81,13 @@ def body(rc: dict) -> str:
 def cmd_create(recipe_path: str) -> None:
     rc = json.loads(Path(recipe_path).read_text(encoding="utf-8"))
     oid, h = rc["offer_id"], rc["handle"]
-    sk = json.loads((STATE / "skus" / f"{oid}.json").read_text(encoding="utf-8"))
+    sk_p = PRIV / oid / "skus.json"
+    sk = json.loads((sk_p if sk_p.exists() else STATE / "skus" / f"{oid}.json").read_text(encoding="utf-8"))
     colors = rc["colors"]
     if rc["hero_color"] not in [c["token"] for c in colors]:
         raise SystemExit("hero_color must be one of the colour tokens")
     for c in colors:  # rule 13: a vendor photo of every colour must exist to build its own photo from
-        if not (ROOT / f"ops/sourcing/vendor-images/{oid}/{c['ref']}").exists():
+        if not vimg(oid, c["ref"]).exists():
             raise SystemExit(f"no vendor colour reference for {c['name']}: {c['ref']}")
     cost_of = {}  # per option-1 value: the highest SKU cost of that colour/style (sizes share a price per colour)
     for c in colors:
@@ -88,7 +100,10 @@ def cmd_create(recipe_path: str) -> None:
     if len(colors) * len(rc["sizes"]) > 100:
         raise SystemExit("more than 100 variants")
     grams = rc["grams"]
-    land = lambda k: (k + 3 + 45.4 + 8.2 * grams / 100) / 7.11  # same freight model as autosource standalone
+    if "freight_cny" in rc:  # a current freight quote and rate read for this listing (rule 5: shortcuts are not quotes)
+        land = lambda k: (k + 3 + rc["freight_cny"] + rc.get("services_cny", 13.5)) / rc["fx"]
+    else:
+        land = lambda k: (k + 3 + 45.4 + 8.2 * grams / 100) / 7.11  # same freight model as autosource standalone
     sell = lambda k: math.ceil(2.06 * land(k) - 0.99) + 0.99
     landed, pr = land(cost), sell(cost)
     html = body(rc)
@@ -104,7 +119,7 @@ def cmd_create(recipe_path: str) -> None:
     variants = [{"optionValues": [{"optionName": o1, "name": c["name"]}, {"optionName": "Size", "name": s["label"]}],
                  "price": f"{sell(cost_of[c['token']]):.2f}", "compareAtPrice": f"{sell(cost_of[c['token']]) + 10:.2f}",
                  "sku": f"DLM-{rc['code']}-{c['token']}-{s['suffix']}", "inventoryPolicy": "DENY", "taxable": True,
-                 "inventoryItem": {"cost": f"{land(cost_of[c['token']]):.2f}", "tracked": True, "requiresShipping": True}}
+                 "inventoryItem": {"cost": f"{(sell(cost_of[c['token']]) / 2 if 'freight_cny' in rc else land(cost_of[c['token']])):.2f}", "tracked": True, "requiresShipping": True}}
                 for c in colors for s in rc["sizes"]]
     text, refs = "single_line_text_field", "list.metaobject_reference"
     mfs = [("custom", "category1", text, "Maternity"), ("custom", "subcategory", text, "Dresses"),
@@ -137,9 +152,9 @@ def cmd_create(recipe_path: str) -> None:
     ai = ROOT / "uploads" / h / "ai"
     ai.mkdir(parents=True, exist_ok=True)
     for i, f in enumerate(rc["ai_refs"][:3], 1):
-        shutil.copy(ROOT / f"ops/sourcing/vendor-images/{oid}/{f}", ai / f"ref{i}.jpg")
+        shutil.copy(vimg(oid, f), ai / f"ref{i}.jpg")
     for c in colors:
-        shutil.copy(ROOT / f"ops/sourcing/vendor-images/{oid}/{c['ref']}", ai / f"vendor_{c['token']}.jpg")
+        shutil.copy(vimg(oid, c["ref"]), ai / f"vendor_{c['token']}.jpg")
     (ai / "prompt.txt").write_text(rc["image_prompt"], encoding="utf-8")
     (STATE / "recipes").mkdir(parents=True, exist_ok=True)
     shutil.copy(recipe_path, STATE / "recipes" / f"{h}.json")
@@ -253,18 +268,8 @@ def activate(h: str) -> str:
     need = 4 + len(recipe(h)["colors"]) - 1
     if p["mediaCount"]["count"] != need or p["totalInventory"] <= 0:
         return f"{h} SKIP not ready (media={p['mediaCount']['count']}/{need} inv={p['totalInventory']})"
-    real = AL.activate.__globals__
-    orig = real["gql"]
-    def patched(q, v=None):  # reuse activate_listing.activate with its 4-media precondition widened to 4 + colour photos
-        out = orig(q, v)
-        if "mediaCount" in q and out.get("productByHandle"):
-            out["productByHandle"]["mediaCount"]["count"] = 4
-        return out
-    real["gql"] = patched
-    try:
-        return AL.activate(h)
-    finally:
-        real["gql"] = orig
+    # activate_listing accepts 4 or more media; faking the count here broke the QA fingerprint for multi-colour gowns (2026-12-01)
+    return AL.activate(h)
 
 
 def cmd_finish(h: str) -> None:
@@ -315,6 +320,9 @@ def cmd_finish(h: str) -> None:
         print(sh([PY, str(ts), h, "register"], cwd=T / "accessories").strip().splitlines()[-1])
     if not ok:
         raise SystemExit(f"CLOSEOUT FAILED {h} — left DRAFT. Evidence: ops/listings/{h}-localization-closeout.json")
+    if os.environ.get("GOWN_NO_ACTIVATE"):  # builder stops here; Experto Calidad signs, the CEO activates
+        print(f"CLOSEOUT OK {h}: left DRAFT (GOWN_NO_ACTIVATE)")
+        return
     act = activate(h)
     print(act)
     if " ACTIVE OK" not in act:
