@@ -4,6 +4,9 @@
   next                      print BUSY / WAIT / TURN <role> as one JSON line; never changes state
   sent --role R             record that role R was given its turn now
   result --role R --found N record the turn's result (N = offers that passed); N=0 is an empty turn
+  pause --why TEXT          stop giving turns (login or slider); pause with no --why resumes
+  growth                    print which of organic/merchant has not received its daily growth unit today
+  growth-sent --role R      record that R (organic or merchant) received today's growth unit
 
 Daily target (owner, 2026-12-04): 2 new listings per role per day. A role stops
 for the day when it reaches 2, or after one empty turn (nothing new today).
@@ -65,10 +68,18 @@ def main():
     a = s.add_parser("sent"); a.add_argument("--role", required=True, choices=ORDER)
     a = s.add_parser("result"); a.add_argument("--role", required=True, choices=ORDER); a.add_argument("--found", type=int, required=True)
     a = s.add_parser("pause"); a.add_argument("--why", default="")
+    s.add_parser("growth")
+    a = s.add_parser("growth-sent"); a.add_argument("--role", required=True, choices=["organic", "merchant"])
     args = p.parse_args()
     d, now = load(), int(time.time())
     if args.cmd == "next":
         print(json.dumps(nxt(d, now))); return
+    today = time.strftime("%Y-%m-%d", time.localtime(now))
+    g = d.setdefault("growth", {"organic": "", "merchant": ""})
+    if args.cmd == "growth":
+        print(json.dumps({"send": [r for r in ("organic", "merchant") if g.get(r) != today]})); return
+    if args.cmd == "growth-sent":
+        g[args.role] = today; save(d); print(json.dumps({"growth": g})); return
     if args.cmd == "pause":
         d["paused"] = args.why
     elif args.cmd == "sent":
