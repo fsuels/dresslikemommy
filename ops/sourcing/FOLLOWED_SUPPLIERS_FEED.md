@@ -24,3 +24,7 @@ With new models in the last 30 days: Guangzhou saimeiren garment (2), Shishi yub
 Nothing new: Huizhou tiansui clothing, Foshan malala clothing, Foshan chenyang clothing, Foshan hongsheng clothing, Shenzhen hanyisu e-commerce, Lianjiang chengbei yiman clothing store, Foshan huihui jiazhu clothing, Huzhou toma top clothing factory (no products now).
 
 Each category expert maps these shops to its category in its own "Vendors to watch" on its first read. The 33 "Bought" shops are not listed here yet.
+
+## Which makers earn (read before choosing what to qualify)
+
+`ops/category-team/state/vendor-scorecard-2026-12-05.md`: sales, refunds, hours to fulfilment and margin per maker from real orders (2026-10-06 to 2026-12-04). Start with its "Always watch" list. The best seller, 东莞市森大服饰 (senda: Nordic Yoke and the father-and-child sweaters), is not among the 20 followed shops; it is the first follow to ask the owner for. 58% of recent revenue comes from 56 products whose maker is not recorded in the repo: each category expert records the maker of its own sellers (shop name only) the next time it touches them.
