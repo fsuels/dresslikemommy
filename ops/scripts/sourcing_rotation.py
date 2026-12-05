@@ -26,7 +26,7 @@ LOCK_MAX = 60 * 60       # a lock older than this is stale
 TURN_MAX = 90 * 60       # a sent turn with no result after this is treated as lost
 GAP = 30 * 60            # quiet time after any turn, so 1688 does not ask for the slider
 DAILY = 2                # new listings per role per day
-TURNS_PER_DAY = 2        # owner 2026-12-05: one empty turn no longer ends the day
+TURNS_PER_DAY = 3        # owner 2026-12-05: more ambition; one empty turn no longer ends the day
 LONG_REST = 3 * 24 * 60 * 60  # after 3 empty days in a row
 
 
@@ -62,7 +62,7 @@ def nxt(d, now):
         if v["empty"] >= 6 and now - v["done"] < LONG_REST:
             continue
         return {"state": "TURN", "role": r}
-    return {"state": "WAIT", "why": "every role reached its 2 listings or its 2 turns for today"}
+    return {"state": "WAIT", "why": "every role reached its 2 listings or its turns for today"}
 
 
 def main():
