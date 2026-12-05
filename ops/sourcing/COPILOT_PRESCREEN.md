@@ -54,3 +54,9 @@ Steps (worked on 2026-12-05, about 50 seconds per answer): alphashop.cn > Sourci
 Use it to choose which 2 or 3 merchants deserve a shop visit: service score 4.0 or more, 5+ years, Guangdong first, low return rate. Fulfilment and 48-hour collection often show "-": read those on the shop's own page. Its "fully meets your needs" mark is not a gate. At most 3 requests per turn. Never press Inquiry or "Initiate an Enquiry". Never pay.
 
 First live answer (couples Valentine heart sweatshirts): mostly cross-border print sweatshirts from shops with service scores 3.1 to 4.5 and 2-piece minimum; rows with service under 4.0 are skipped without opening.
+
+Owner, 2026-12-05: use the page `alphashop.cn/sourcing` directly (it opens in Sourcing mode; reuse the open tab in the Chrome test profile instead of opening new ones), let this AI do the work it does well, and make it part of the process wherever possible:
+- finding merchants for a product type with their vetting numbers (always);
+- finding the same product at another maker when a listing's source is gone ("Upload product images" in the same box) for the old-listings check;
+- comparing two or three makers for one product before qualifying.
+What it cannot replace: the shop's own page for 48-hour collection and fulfilment, the offer's release year and size chart, the brand look-alike check and the economics.
