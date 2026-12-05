@@ -37,6 +37,7 @@ Units/orders/hours = live window 2026-10-07 to 12-05 unless marked H (BuckyDrop 
 | 广州千程 | spring dresses | not checked | 32 H | 16 H | 0 | 7 returned (22%) | n/r | n/a (p90 15.7 d) | return rate 22% | BLOCKED (rule 3b) |
 | 广州市艾莉雅服饰 | family pajamas | 0 | 0 | 0 | 0 | 0 | n/r | n/a | failed 48 h pickup (87%); owner first approved then refused the exception 2026-09-28 | BLOCKED |
 | 东莞市四喜服饰有限公司 (sixi) | family sweatshirts, knits | 0 | 0 | 0 | 0 | 0 | n/r | n/a | none yet; shop page read 2026-12-05: 12 years, 48 h pickup 100%, 48 h fulfilment 100%, service 4.5, 1,024 orders/30 d, quality returns 0.10%, disputes 0.00%, repeat buyers 87.9%; its 2026 family sweatshirt offers show MOQ 1, 50-100 stock per size; no order of ours yet | UNPROVEN |
+| 东莞市牧绒服饰有限公司 (murong) | kids cable knits | 0 | 0 | 0 | 0 | 0 | n/r | n/a | none yet; shop read 2026-12-05 (siblings): 14 years on 1688 (company re-registered 2025-08), 48 h pickup 97.98%, 48 h fulfilment 98.68%, service 4.5 (product experience 3.3, after-sales 3.3), 25,587 orders/30 d, quality returns 0.04%, disputes 0.00%; winter 2026 cable knit MOQ 1, 500/size; no order of ours yet | UNPROVEN |
 n/r = not readable (ACCESS_DENIED). Products with no known maker (56 sold products) are in section 4. Counts: GOOD 8, WATCH 7, BLOCKED 5, UNPROVEN 6 (26 makers).
 
 ## 2. Proposed status rules (apply in this order: BLOCKED, WATCH, UNPROVEN, GOOD)

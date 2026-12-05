@@ -221,7 +221,7 @@ release:g('Year and season of (?:release|launch)|上市年份/?季节'),publishe
 fabric:g('Fabric name|面料名称'),main:g('Main fabric composition|主面料成分'),
 pct:(t.match(/(?:Main fabric component content|Content of main fabric[a-z ]*|主面料成分含量|主面料成分的含量)\s*[：:(（%]*\s*(\d{1,3}(?:\.\d+)?)/i)||[])[1]||'',
 dl:(h.match(/"deliveryLimit":(\d+)/)||[])[1]||'',dlt:(h.match(/"deliveryLimitText":"([^"]+)"/)||[])[1]||'',
-moq:(t.match(/(\d+)\s*件起批/)||[])[1]||'',img:imgs[0]||'',
+moq:(t.match(/(\d+)\s*件起批/)||t.match(/Minimum order is\s*(\d+)\s*piece/i)||[])[1]||'',img:imgs[0]||'',
 created:(h.match(/"createDate"\s*:\s*"?(\d{13})/)||[])[1]||'',listedText:(t.match(/上架时间\s*(20\d\d-\d\d-\d\d)/)||[])[1]||''})})()"""
 
 
@@ -328,7 +328,9 @@ def credit(tab: Tab, host: str) -> dict:
     g = lambda p: (re.search(p, b) or [None, ""])[1]
     d = {
         "company": g(r"^([一-龥（）()]{4,30}?(?:有限公司|厂|商行|店|经营部|工商户）))"),
-        "years": g(r"入驻(\d+)年") or g(r"(\d+)\s*years? on 1688"),
+        # English UI renders 入驻N年 (years on 1688, page field tpYear) as "Established for N years"; the company
+        # founding date is a separate "Established in YYYY.MM" field (seen 2026-12-05: 14 years on 1688 vs company founded 2025.08).
+        "years": g(r"入驻(\d+)年") or g(r"(\d+)\s*years? on 1688") or g(r"Established for\s*(\d+)\s*years?"),
         "established": g(r"(\d{4}\.\d{2})成立") or g(r"Established in\s*([A-Za-z]+ \d{4})"),
         "pickup48": g(r"48[Hh]揽收率\s*([\d.]+)%") or g(r"48h collection rate[^%]{0,40}?([\d.]+)%"),
         "fulfill48": g(r"48[Hh]履约率\s*([\d.]+)%") or g(r"48h fulfillment rate[^%]{0,40}?([\d.]+)%"),

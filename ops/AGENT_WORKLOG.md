@@ -57715,3 +57715,10 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - `autosource.py recent 26` returned no products; `recent 72` also returned none, so the hourly job has listed nothing new for at least 3 days. `recent 400` confirms the command works (33 earlier products listed; red-runner-raglan-family-matching-sweatshirts still DRAFT from an earlier run).
 - Products audited: 0. Passed: 0. Unpublished: 0. No action taken.
 - Flag for CEO session: 72h+ with zero new autosource listings. Check whether the hourly `autosource` task is running (scheduler starvation, lock left held, 1688 CAPTCHA/BLOCKED, or every candidate failing the gates); the latest autosource worklog anchors should say which.
+
+## 2026-12-05T15:20Z - Siblings sourcing turn: two DRAFTs for Calidad (siblings expert)
+- DRAFT `cable-knit-siblings-matching-sweaters` (9609329836129, maker 东莞市牧绒服饰: 14 y on 1688, pickup 97.98%, fulfilment 98.68%, service 4.5, Winter 2026, MOQ 1, 48 h): Ivory/Camel/Pink/Red/Mocha x Child 1-2 to 13-14 Years, 37.99/47.99, 100 stock each, 8 photos, every colour variant linked.
+- DRAFT `navy-raglan-siblings-matching-sweatshirts` (9609338847329, maker 东莞市四喜服饰: 12 y, pickup/fulfilment 100%, Fall 2026, MOQ 1, 48 h): plain cream/navy raglan, red collar, 7 kids sizes, 35.99/45.99, 4 photos.
+- Freight: BuckyDrop public calculator 14:40Z, USA 300 g YunExpress clothing CNY 60.51; landed 48.2% / 48.4%, net 44.4% / 44.2%; packets `ops/listings/<handle>-activation-packet.json`; localization closeout PASS both. Update: both ACTIVE after independent Calidad PASS 11/11 (CEO activation, live readback on mobile).
+- `ops/sourcing/autosource.py`: English-UI parsing for 1688 tenure ("Established for N years" = 入驻N年, page tpYear) and MOQ ("Minimum order is N piece"). `VENDOR_TRACK_RECORD.md`: 牧绒 added as UNPROVEN.
+- Rollback: drafts can be archived; revert the two regex additions.
