@@ -57738,3 +57738,20 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Open for CEO: the 5 older listings use 2T / 3-4 Years labels (convention: Child N Years; needs a size-chart remap). navy-raglan is outside new-arrivals because that shared rule matches TYPE contains Sweaters/Tops/... and not Sweatshirts.
 - Next 1688 leads: 1 kids-only Nordic Fair Isle yoke (senda first); 2 winter snowflake jacquard without Christmas motif (牧绒); 3 Valentine knit with a row of small hearts (四喜); 4 sky-blue stripe kids sweatshirt (四喜); 5 big-sibling cable sweater plus baby knit romper (牧绒).
 - 2026-12-05T20:30Z meta-title search words (Opus, Mommy & Me, CEO finding): the 224 meta titles rewritten this afternoon (179 template wording + 45 name alignments, 32 products) were compared with their morning text; all 224 had dropped a search word ("matching" in its local form, and the Christmas word on Jolly Crew, Let It Snow, Joyful Merry Blessed, Fair Isle, We Are Family). Restored via Codex within the length cap; where it did not fit the brand suffix was dropped first (145), no design name was shortened. Admin 224/224, 0 outdated on the 48, titles and English unchanged; live es/it/ko Jolly Crew and nl Double Heart OK (theme still appends "– Dress Like Mommy" to the page title). Rollback: ops/organic/receipts/2026-12-05/meta-search-words/.
+
+## 2026-12-05T18:15Z - Family Matching growth queue: numbers, photo links, 5 leads (family-matching expert, Opus)
+- Numbers (ShopifyQL via connector, 30 d, landing-page sessions/carts/checkouts, top 1000 paths):
+  - 152 active family listings: 2,368 / 243 / 20; winter subset: 1,578 / 198 / 16.
+  - Orders by listing: Nordic Yoke 7, Christmas Reindeer 5, Nordic Heart Reindeer 4, Santa and Friends 3, Jingle Bells 3.
+  - Most sessions without an order: red-plaid tops 46, nordic-reindeer 44, let-it-snow pajamas 43 (11 carts), buffalo-plaid-tree 38, santa-tree-topper 36, classic-red-plaid 34 (10 carts).
+- Fixed (Admin readback; before-state and rollback in the packet 2026-12-05-family-matching-growth-queue):
+  - 228 variants that had no photo now link to the first photo, on 10 single-colour Christmas pajamas and navy-raglan family;
+  - striped heart cardigans: first photo is now the family of three (was a woman alone); 21 variants relinked from a shop-rail photo; generic alt rewritten.
+  - No tags, collections, copy, prices or titles changed. Kids' sleepwear not promoted.
+- Not changed:
+  - mm-google-shopping gender, age_group and condition gaps on 9 summer family sets and tees: the Merchant expert's surface today;
+  - product types: smart collections select by type, so this is a CEO call;
+  - 5 cropped first photos, happy-faces colour photos and hats style photos: need a Codex photo run;
+  - outdated translations: the translation helper is the active writer (see translation_audit.md).
+  - Valentine: every family heart design is already in the collection.
+- Next 1688 leads are in state/family-matching.md.

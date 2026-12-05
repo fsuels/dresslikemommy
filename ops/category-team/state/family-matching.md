@@ -1,4 +1,4 @@
-claude: 2026-12-05T16:20Z (1 DRAFT navy-raglan-family for Calidad, not active)
+claude: 2026-12-05T17:40Z (growth queue: 228 variants given a photo on 11 listings, cardigan hero fixed; 5 leads in Next)
 
 # Experto Family Matching (Claude) — role id `family-matching`
 
@@ -12,9 +12,13 @@ claude: 2026-12-05T16:20Z (1 DRAFT navy-raglan-family for Calidad, not active)
 - HOLD kept: US children's loose-fitting sleepwear (16 CFR 1615/1616, sizes 9M–14) unresolved with owner (OWNER_MORNING_PACKET #14). Flag every loose kids' pajama; do not activate until resolved.
 
 ## Next
-When Shopify writes are allowed: defects 1 and 2/8 in family-matching-shopper-qa.md; verify 6-7 against source. Then QA the next family listings.
-2026-11-23 update: Part B (family-sweaters manual order) BLOCKED by the permission classifier on the first write; plan + ids in the packet. Red Runner: fabric contradiction (80/20 vs 54/46), no per-variant landed cost, supplier metrics 58 days old: not sent to Calidad. Colour-photo gaps listed per colour in the packet (10 listings checked).
-Done 2026-11-23: unit 1 audit and Christmas packet (see family-matching-christmas-packet.md). Waiting for CEO to apply/decline order; then: Calidad check on 7-colour sweatshirt photos, kids' sleepwear decision, one new family sweater design via permitted source route.
+Next 1688 turn: 5 leads (2026-12-05, from 30-day sales and sessions; open in this order):
+1. Nordic fair-isle yoke crewneck in a second colourway (navy/cream or burgundy/cream), child to Adult 3XL. Why: Nordic Yoke = #1 (7 orders, $1,078). Open senda's new list first (GOOD; ask nothing, check the 48 h promise), then xinshengsheng.
+2. Red or navy jacquard reindeer knit, whole-family sizes, non-Christmas-text design that sells into January. Why: Christmas Reindeer #2 and Nordic Heart Reindeer #3. Open xinshengsheng (UNPROVEN at 95.4% pickup; qualify fresh), then tianming.
+3. Valentine red heart cable-knit or heart-yoke family sweater, red/cream, child to adult. Why: hearts are the next season; we have heart sweatshirts but only 3 heart knits. Open Henan Mingdi Yizu (GOOD), then 四喜.
+4. Plain colour-block raglan in another colour pair (grey/red or green/cream) from the 四喜 navy raglan series, kids and adult. Why: the raglan is the only plain all-year family top that passed every gate; the series lowers sourcing risk. Open 四喜 (GOOD).
+5. Family fair-isle half-zip pullover (navy or green), child to adult. Why: Nordic Half-Zip sold 1 with 19 sessions; half-zips suit dads. Open tianming, then xinshengsheng.
+Photo work waiting (Codex app, no 1688): new full-length heroes for nordic-reindeer, christmas-stocking, candy-cane-reindeer, santa-hat-reindeer, together-heart; per-colour photos for happy-faces (needs maker refs) and per-style photos for the Christmas knit hats. Details: packet 2026-12-05-family-matching-growth-queue.
 Standing priorities (older detail removed 2026-12-05): widen whole-family fall/winter sweater designs and sizes; merchandising of existing sweaters; Christmas pajamas only in non-risk lines.
 
 ## Requests
@@ -33,6 +37,7 @@ Standing priorities (older detail removed 2026-12-05): widen whole-family fall/w
 - Source: vendor-scorecard-2026-12-05.md (window 2026-10-06 to 2026-12-04). Gap note: 48 of 53 active family sweaters/sweatshirts have no freight quote.
 
 ## Log
+- 2026-12-05T17:40Z growth queue (no 1688): 30-day numbers for 152 family listings (2,368 landing sessions, 243 cart, 20 checkouts); linked the first photo to 228 photo-less variants (10 Christmas pajamas, 215; navy raglan family, 13); striped heart cardigans hero -> family of three, variants relinked, generic alt fixed. Readback OK. Not changed: Merchant attrs (Merchant expert's surface), product types (smart collections), cropped heroes (need Codex). Packet 2026-12-05-family-matching-growth-queue.
 - 2026-12-05T07:20Z 四喜 puppy family sweatshirt (from Daddy&Me): supplier + offer gates re-read OK (12y, 48h ship, Autumn 2026, MOQ 1, 50/size, 150 g, 65/35), but the chest embroidery is a navy running dog with a red-white-blue scarf on a navy/cream/red-neck raglan = look-alike of the Thom Browne Hector dog icon. STOPPED at the brand gate; nothing built, lock deleted.
 - 2026-12-05T06:50Z (3rd 1688 turn, AlphaShop, found 0): 3 AI requests (Valentine heart hoodies, winter family knit sweaters, red heart family sweaters); shops read: 格莱美 (7y, 48h, MOQ 1, Fall 2026) new list -> its graffiti-heart raglan (¥39 child/¥53 adult, 330 g) is the same design as our live scribble-heart (maker 野狼魅力 ¥22/¥28), so duplicate and dearer; its other new items are Year-of-the-Sheep prints. 森大 red heart sweaters (¥40) again fail (no 48h promise, cost). 洁旺 (Foshan 13y, 4.2) only girls fleece. Rest MOQ 2, 2025/2024 tags or <5y/<4.0 service. AI vs shop pages: years, service score and pickup matched the shop panel; its "fully meets" marks did not (MOQ 2, 2024-25 designs).
 - 2026-12-05T04:35Z (2nd 1688 turn, found 0): read new lists of stiqi, saimeiren, hongwang bokai, xinshengsheng, senda; 2 open searches; every offer failed a gate (dispatch 10-15 days or none, MOQ 50, 2027 season tag, cost over 50% landed, duplicate of live design). Slider on the third search: stopped, lock deleted, owner line written.
@@ -130,15 +135,11 @@ Standing priorities (older detail removed 2026-12-05): widen whole-family fall/w
 - 2026-11-30T00:33Z autopilot 435: Sunshine Daisy set, 12 of 13 Dress sizes linked to the dress flat lay 32687213510753 (before: all 26 on 32687213543521); live .js ok; rollback ops/organic/receipts/2026-11-29/daisy-variant-photo-435/before.md.
 - 2026-11-30T03:53Z (CEO autopilot 449): Sky Blue Stripe sweatshirts 24th -> 6th in matching-outfits (Admin readback); rollback receipts/2026-11-30/sky-blue-order-449/before.md.
 - 2026-11-30T04:10Z autopilot 450: striped fleece hoodies (archived 03:05Z) now redirect to /collections/matching-family-sweatshirts; live ok; rollback delete UrlRedirect 421368496225.
-- 2026-11-30T06:23Z autopilot 464: red-stripe tops 7537372463201 el/nl/pl/ru missing bullets added; live ok; rollback ops/organic/receipts/2026-11-30/redstripe-228/before.json.
+- 2026-11-30T06:23-07:08Z autopilot 464/466/467: red-stripe tops 7537372463201 el/nl/pl/ru bullets added and pocket claim removed (EN+20); red-plaid tops 7537367384161 lost the '80-150' bullet and supplier sentences (EN+20); Admin + live ok; rollbacks ops/organic/receipts/2026-11-30/.
 - 2026-11-30T06:43Z (CEO autopilot 465a/b): lavender-hydrangea set text now matches photos, EN + 20 languages; live en+es ok; rollback ops/organic/receipts/2026-11-30/lavender-228/before-465a.json.
-- 2026-11-30T07:02Z autopilot 466: red-stripe tops 7537372463201 pocket claim removed (title, bullet, alt; EN+20); Admin 20/20, live en/es/cs/de; rollback: ops/organic/receipts/2026-11-30/redstripe-464a/before.json (productUpdate title+descriptionHtml `en`, fileUpdate alt `alt`, then translationsRegister `tr` title/body_html and `alt_tr` per locale).
-- 2026-11-30T07:08Z autopilot 467: red-plaid tops 7537367384161 (EN+20) lost the '80-150' bullet and supplier sentences, fr title/type; red-stripe tops 7537372463201 EN+ko pale-blue line; Admin and live readback ok; rollback: productUpdate descriptionHtml/seo from `en`, then translationsRegister per locale from ops/organic/receipts/2026-11-30/plaid-stripe-467/before.json.
 - 2026-11-30T11:55Z (autopilot 495): 36 family-matching EN Google titles add "Matching"; before = same title without it, descriptions unchanged; Admin 36/36 + 3 live; rollback ops/organic/receipts/2026-11-30/family-en-titles-495/receipt.md.
 - 2026-11-30T12:46Z autopilot 501: red cable family knit 7241105670241 translations (20) now explain Pullover without buttons vs Cardigan with heart buttons, two image alts fixed; independent Sonnet review fixes applied; Admin 20/20, live cs+es; before: ops/organic/receipts/2026-11-30/redcable-228/before.json (re-register to roll back).
-- 2026-11-30T13:32Z autopilot 506: willow-wildflower 7537979359329 EN body + Google description now match photos (sleeveless maxi / ruffle sundress, ivory); Admin + live ok; rollback ops/organic/receipts/2026-11-30/willow-truth-505a/before.json; translations pending (505d).
-- 2026-11-30T13:43Z autopilot 507: willow-wildflower 7537979359329 cs+es description + meta match photos; Admin 4/4, live 200; rollback ops/organic/receipts/2026-11-30/willow-truth-505a/before.json (`tr`).
-- 2026-11-30T13:53Z autopilot 508: willow-wildflower 7537979359329 de+it description + meta match photos; Admin 4/4, live 200; rollback ops/organic/receipts/2026-11-30/willow-truth-505a/before.json (`tr`).
+- 2026-11-30T13:32-13:53Z autopilot 506-508: willow-wildflower 7537979359329 EN body + Google description, then cs/es/de/it description + meta, match the photos (sleeveless maxi / ruffle sundress, ivory); Admin + live 200; rollbacks ops/organic/receipts/2026-11-30/.
 - 2026-11-30T14:04Z autopilot 509: sunlit-floral + dinosaur tee EN descriptions fixed, live verified; rollback ops/organic/receipts/2026-11-30/sunlit-dino-505b/receipt.md.
 - 2026-12-01T00:05Z autopilot 542: matching-outfits, Nordic Heart Reindeer 11th->7th, Scribble Heart 13th->8th, Together Heart 98th->10th; live 200. Rollback: ops/organic/receipts/2026-12-01/matching-outfits-order-542/receipt.md.
 - 2026-12-05T00:30Z brush-heart (9607550926945) DRAFT: closeout PASS, fabric 54/46->65/35 in EN+20 langs (rollback ops/organic/receipts/2026-12-04/brush-heart-fabric/receipt.txt), 6 colour photos attached 84/84, freight read 2026-12-05 (child 320 g CNY 62.55, adult 450 g CNY 75.79), activation packet ops/listings/brush-heart-love-family-matching-sweatshirts-activation-packet.json 84/84 pass; Calidad receipt requested, NOT activated.
