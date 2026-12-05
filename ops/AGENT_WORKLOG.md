@@ -57777,3 +57777,8 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - New `ops/scripts/refresh_best_sellers.py`: the CEO rule (90-day units, 5+ or 4 with 2+ orders, sleepwear excluded, 12-24, tag `dlm-best-seller-90d`); dry run prints the diff; `--apply` moves the tag, saves before-state under `ops/category-team/state/best-sellers-refresh/` and refuses below 12.
 - The Admin token has read_orders without read_all_orders (60 days only): older days come from `ops/category-team/state/best_sellers_daily.json` (seeded from ShopifyQL, rewritten by each --apply run); `--units-file` accepts an exact connector export.
 - Dry run 2026-12-05: 23 qualify, tag diff +0 -0, units identical to the ShopifyQL pull. Weekly Monday line added to `ops/category-team/CEO_TICK.md`.
+
+## 2026-12-05T21:55Z - Family Matching: red-diamond-knit-family-matching-sweaters built as DRAFT for Calidad (family-matching expert, Opus)
+- CEO request: family version of the Red Diamond Knit sweater from the saved Mommy & Me and Couples source data, no 1688 browsing. Duplicate check: no family listing with this design (vintage argyle is a different design).
+- DRAFT gid://shopify/Product/9609734684769: 15 sizes (Child 1-2 to 11-12 Years, Mother S-2XL, Father M-XL = maker XL-3XL, stated in the body), prices 39.99 child / 49.99 adult as on the sister listings, stock 100 each, 4 photos (3 new ChatGPT-app Codex family photos, hero shows everyone head to shoes, plus the sister flat lay), every variant linked to a photo.
+- 20 languages: hand-seeded (`ops/scripts/seed-rdkf-translations.py`); localization closeout PASS. Record: `ops/listings/red-diamond-knit-family-matching-sweaters-listing.md`. Not active: waiting for Calidad.
