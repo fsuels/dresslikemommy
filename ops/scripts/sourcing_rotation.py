@@ -79,7 +79,8 @@ def main():
     today = time.strftime("%Y-%m-%d", time.localtime(now))
     g = d.setdefault("growth", {"organic": "", "merchant": ""})
     if args.cmd == "growth":
-        print(json.dumps({"send": [r for r in ("organic", "merchant", "vendors") if g.get(r) != today]})); return
+        due = time.localtime(now).tm_hour >= 9  # daily units start at 09:00 local, never right after midnight
+        print(json.dumps({"send": [r for r in ("organic", "merchant", "vendors") if due and g.get(r) != today]})); return
     if args.cmd == "growth-sent":
         g[args.role] = today; save(d); print(json.dumps({"growth": g})); return
     if args.cmd == "pause":

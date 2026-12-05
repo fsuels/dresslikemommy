@@ -2,11 +2,11 @@
 
 Rule: `ops/category-team/TEAM.md`, section "Continuous 1688 sourcing". Machine state: `sourcing_rotation.json`, read and written only by `ops/scripts/sourcing_rotation.py`.
 
-Order and focus (the CEO updates the focus when the season changes). Owner, 2026-12-04: couples and siblings have almost no products; they go first and search wide, anything that makes sense for us to sell, not only Valentine.
+Owner, 2026-12-05: every expert searches NEW merchandise of winter 2026 or Valentine's 2027. Release attribute must read autumn/winter 2026 or spring 2027 (a 2027 label is current, not a fail); nothing from 2025 or older. Couples and siblings go first because they have almost no products of their own.
 
-1. couples: his-and-hers sets all year: matching hoodies and sweatshirts, pajamas, knit sweaters, tees, Valentine and anniversary prints (no brand look-alikes)
-2. siblings: brother-and-sister sets: big brother / little sister tops, matching sibling pajamas, sweaters and outfits in boy and girl cuts, birthday and holiday sets
-3. family-matching: winter sweaters and sweatshirts; new releases of makers that already sold
-4. mommy-and-me: spring mother-daughter dresses and tulle (Mother's Day), winter knits already covered
-5. daddy-and-me: father and child winter and Valentine pieces
-6. maternity: Western-style photoshoot gowns; new releases of the watched gown shop
+1. couples: Valentine's 2027 his-and-hers sets (hearts, love prints, red and pink knits, pajamas, sweatshirts, tees) and winter 2026 couple sweaters and hoodies; no brand look-alikes
+2. siblings: winter 2026 brother-and-sister sweaters, sweatshirts and sets; Valentine's 2027 heart tops for brother and sister; big brother / little sister tops
+3. family-matching: winter 2026 family sweaters and sweatshirts; Valentine's 2027 family heart and love sets
+4. mommy-and-me: Valentine's 2027 mother-daughter dresses, heart knits and cardigans; winter 2026 knit dresses and sets (not sleepwear)
+5. daddy-and-me: winter 2026 father-and-child sweaters and sweatshirts; Valentine's 2027 heart pieces for dad and child
+6. maternity: Western-style gowns for winter 2026 photoshoots and Valentine's 2027 (red, pink, burgundy); new releases of the watched gown shop
