@@ -914,6 +914,18 @@
     endif
   endif
 
+  comment
+    SEO 2026-12-05: January landing. After Christmas, the English family-sweaters search snippet drops
+    "Christmas & the Holidays" and names winter knits; active 26 Dec to 28 Feb. Other languages unchanged.
+  endcomment
+  assign winter_md = 'now' | date: '%m%d' | plus: 0
+  if collection_handle == 'family-sweaters' and seo_lang == 'en' and request.page_type == 'collection'
+    if winter_md >= 1226 or winter_md <= 228
+      assign effective_meta_title = 'Matching Family Sweaters: Winter Knits for Mom, Dad & Kids'
+      assign generated_meta_description = 'Matching family sweaters for mom, dad and kids: cable knits, Fair Isle, Nordic and heart designs and cardigans, sized per person.'
+    endif
+  endif
+
   case field
     when 'display_title'
       echo effective_display_title | strip
