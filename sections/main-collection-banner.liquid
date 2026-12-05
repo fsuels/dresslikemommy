@@ -63,6 +63,13 @@
       <h1 class="collection-hero__title">
         {{- collection_display_title | escape -}}
       </h1>
+      {%- if collection.handle == 'best-sellers' -%}
+        {%- comment -%}
+          Basis for the title: ops/scripts/refresh_best_sellers.py re-tags this collection every Monday
+          from units ordered in the last 90 days (CEO tick). Remove this line if that refresh stops.
+        {%- endcomment -%}
+        <p class="collection-hero__basis">{{ 'sections.collection_seo.best_sellers_basis' | t }}</p>
+      {%- endif -%}
 
       {%- if collection_description_content != blank -%}
         <div id="CollectionIntro-{{ section.id }}" class="collection-hero__description rte">{{ collection_description_content }}</div>
