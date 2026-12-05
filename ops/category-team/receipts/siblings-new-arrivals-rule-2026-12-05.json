@@ -1,0 +1,75 @@
+{
+ "captured": "2026-12-05T18:11:45.093165Z",
+ "collection": "new-arrivals",
+ "before": {
+  "count": 906,
+  "ruleSet": {
+   "appliedDisjunctively": true,
+   "rules": [
+    {
+     "column": "TYPE",
+     "relation": "CONTAINS",
+     "condition": "Dresses"
+    },
+    {
+     "column": "TYPE",
+     "relation": "CONTAINS",
+     "condition": "Family Matching"
+    },
+    {
+     "column": "TYPE",
+     "relation": "CONTAINS",
+     "condition": "Tops"
+    },
+    {
+     "column": "TYPE",
+     "relation": "CONTAINS",
+     "condition": "Pajamas"
+    },
+    {
+     "column": "TYPE",
+     "relation": "CONTAINS",
+     "condition": "Swimsuits"
+    },
+    {
+     "column": "TYPE",
+     "relation": "CONTAINS",
+     "condition": "Bottoms"
+    },
+    {
+     "column": "TYPE",
+     "relation": "CONTAINS",
+     "condition": "Sweaters"
+    },
+    {
+     "column": "TYPE",
+     "relation": "CONTAINS",
+     "condition": "Sets"
+    },
+    {
+     "column": "TYPE",
+     "relation": "CONTAINS",
+     "condition": "Swimwear"
+    },
+    {
+     "column": "TYPE",
+     "relation": "CONTAINS",
+     "condition": "Outerwear"
+    },
+    {
+     "column": "TYPE",
+     "relation": "CONTAINS",
+     "condition": "Skirts"
+    }
+   ]
+  }
+ },
+ "change": "added TYPE CONTAINS 'Sweatshirts' (OR rule)",
+ "errors": [],
+ "after": {
+  "count": 909,
+  "rules": 12,
+  "navy_raglan_in": true
+ },
+ "rollback": "collectionUpdate ruleSet back to before.ruleSet"
+}
