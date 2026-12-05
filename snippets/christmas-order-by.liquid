@@ -15,7 +15,17 @@
 {%- endcomment -%}
 {%- liquid
   assign cob_mmdd = 'now' | date: '%m%d' | plus: 0
-  if is_christmas and cob_mmdd >= 1101 and cob_mmdd <= 1207 and localization.country.iso_code != 'US'
+  comment
+    When the estimate for this country ends after 24 December, the honest after-Christmas line
+    (snippets/christmas-after-note.liquid) replaces both lines below.
+  endcomment
+  capture cob_after
+    render 'christmas-after-note', is_christmas: is_christmas, extra_days: extra_days
+  endcapture
+  assign cob_after = cob_after | strip
+  if cob_after != blank
+    echo cob_after
+  elsif is_christmas and cob_mmdd >= 1101 and cob_mmdd <= 1207 and localization.country.iso_code != 'US'
     comment
       The dated estimate is backed by carrier transit evidence for the United States only.
       Every other country gets one neutral line: no date and no arrival promise.

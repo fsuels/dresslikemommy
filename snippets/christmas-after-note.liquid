@@ -1,0 +1,108 @@
+{%- comment -%}
+  "Expected to arrive after Christmas" line for Christmas designs.
+  Shown only when the visible delivery estimate for the shopper's country
+  (snippets/delivery-estimate-copy.liquid: carrier transit maximum + 5 days, plus made-to-order days)
+  ends after 24 December for an order placed today, between 1 November and 25 December.
+  It states an estimate, never a date promise, and links to winter sweatshirts that are not
+  Christmas-themed. A country without carrier evidence in snippets/dlm-transit-map.liquid gets nothing,
+  because its pages show no dated estimate either.
+  The end date rolls a Sunday to Monday, like assets/dlm-delivery-dates.js.
+  Needs: `is_christmas` (true/false). Optional: `extra_days` (made-to-order days).
+{%- endcomment -%}
+{%- liquid
+  assign can_show = false
+  assign can_mmdd = 'now' | date: '%m%d' | plus: 0
+  if is_christmas == true and can_mmdd >= 1101 and can_mmdd <= 1225
+    capture can_transit
+      render 'dlm-transit-map', country: localization.country.iso_code
+    endcapture
+    assign can_transit = can_transit | strip
+    if can_transit != blank
+      assign can_max = can_transit | split: '-' | last | plus: 5 | plus: extra_days
+      assign can_now = 'now' | date: '%s' | plus: 0
+      assign can_year = 'now' | date: '%Y' | plus: 0
+      assign can_end = can_max | times: 86400 | plus: can_now
+      assign can_dow = can_end | date: '%w' | plus: 0
+      if can_dow == 0
+        assign can_end = can_end | plus: 86400
+      endif
+      assign can_end_md = can_end | date: '%m%d' | plus: 0
+      assign can_end_year = can_end | date: '%Y' | plus: 0
+      if can_end_year > can_year or can_end_md > 1224
+        assign can_show = true
+      endif
+    endif
+  endif
+
+  case request.locale.iso_code
+    when 'ro'
+      assign can_text = 'Dacă comandați azi, se estimează că va ajunge după Crăciun.'
+      assign can_link = 'Vedeți bluze de iarnă fără temă de Crăciun'
+    when 'pl'
+      assign can_text = 'Zamówione dziś prawdopodobnie dotrze po Bożym Narodzeniu.'
+      assign can_link = 'Zobacz zimowe bluzy bez motywu świątecznego'
+    when 'sv'
+      assign can_text = 'Beställer du i dag väntas leveransen komma efter jul.'
+      assign can_link = 'Se vintertröjor utan julmotiv'
+    when 'de'
+      assign can_text = 'Bei Bestellung heute kommt die Lieferung voraussichtlich erst nach Weihnachten an.'
+      assign can_link = 'Winter-Sweatshirts ohne Weihnachtsmotiv ansehen'
+    when 'fr'
+      assign can_text = 'Commandé aujourd’hui, l’article devrait arriver après Noël.'
+      assign can_link = 'Voir les sweat-shirts d’hiver sans motif de Noël'
+    when 'es'
+      assign can_text = 'Si lo pides hoy, se espera que llegue después de Navidad.'
+      assign can_link = 'Ver sudaderas de invierno sin motivo navideño'
+    when 'it'
+      assign can_text = 'Ordinando oggi, la consegna è prevista dopo Natale.'
+      assign can_link = 'Scopri le felpe invernali senza tema natalizio'
+    when 'nl'
+      assign can_text = 'Vandaag besteld wordt dit naar verwachting pas na Kerstmis bezorgd.'
+      assign can_link = 'Bekijk wintersweaters zonder kerstthema'
+    when 'cs'
+      assign can_text = 'Při objednávce dnes se doručení očekává až po Vánocích.'
+      assign can_link = 'Zobrazit zimní mikiny bez vánočního motivu'
+    when 'da'
+      assign can_text = 'Bestiller du i dag, forventes leveringen først efter jul.'
+      assign can_link = 'Se vintersweatshirts uden julemotiv'
+    when 'nb', 'no'
+      assign can_text = 'Bestiller du i dag, ventes leveringen etter jul.'
+      assign can_link = 'Se vintergensere uten julemotiv'
+    when 'fi'
+      assign can_text = 'Tänään tilattuna toimituksen arvioidaan saapuvan joulun jälkeen.'
+      assign can_link = 'Katso talvicollegepaidat ilman jouluaihetta'
+    when 'el'
+      assign can_text = 'Αν παραγγείλετε σήμερα, η παράδοση αναμένεται μετά τα Χριστούγεννα.'
+      assign can_link = 'Δείτε χειμερινά φούτερ χωρίς χριστουγεννιάτικο θέμα'
+    when 'pt-BR', 'pt-PT', 'pt'
+      assign can_text = 'Se fizer o pedido hoje, a entrega deve chegar depois do Natal.'
+      assign can_link = 'Ver moletons de inverno sem tema de Natal'
+    when 'ja'
+      assign can_text = '本日ご注文の場合、お届けはクリスマス以降になる見込みです。'
+      assign can_link = 'クリスマス柄ではない冬のスウェットを見る'
+    when 'ko'
+      assign can_text = '오늘 주문하시면 크리스마스 이후에 도착할 것으로 예상됩니다.'
+      assign can_link = '크리스마스 테마가 아닌 겨울 맨투맨 보기'
+    when 'ru'
+      assign can_text = 'При заказе сегодня доставка ожидается после 25 декабря.'
+      assign can_link = 'Посмотреть зимние свитшоты без рождественской темы'
+    when 'ar'
+      assign can_text = 'عند الطلب اليوم، يُتوقع أن يصل الطلب بعد عيد الميلاد.'
+      assign can_link = 'تصفح سويتشيرتات شتوية بدون طابع عيد الميلاد'
+    when 'he'
+      assign can_text = 'בהזמנה היום, המשלוח צפוי להגיע אחרי חג המולד.'
+      assign can_link = 'לסווטשירטים חורפיים ללא נושא חג המולד'
+    when 'hi'
+      assign can_text = 'आज ऑर्डर करने पर डिलीवरी क्रिसमस के बाद पहुँचने की उम्मीद है।'
+      assign can_link = 'बिना क्रिसमस थीम वाली सर्दियों की स्वेटशर्ट देखें'
+    else
+      assign can_text = 'Ordered today, this is expected to arrive after Christmas.'
+      assign can_link = 'See winter sweatshirts with no Christmas theme'
+  endcase
+  assign can_url = routes.collections_url | append: '/matching-family-sweatshirts'
+-%}
+{%- if can_show -%}
+<p class="dlm-christmas-after" data-dlm-christmas-after>
+  {{- can_text | escape }} <a href="{{ can_url }}" class="dlm-christmas-after__link">{{ can_link | escape }}</a>
+</p>
+{%- endif -%}

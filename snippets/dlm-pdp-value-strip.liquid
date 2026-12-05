@@ -135,6 +135,8 @@
   }
   .dlm-value-strip__cob:not([data-dlm-cob-ready]) { visibility: hidden; }
   .dlm-value-strip__cob[hidden] { display: none; }
+  .dlm-value-strip .dlm-christmas-after { margin: 0; font-size: inherit; font-weight: 600; line-height: inherit; color: inherit; }
+  .dlm-christmas-after__link { font-weight: 400; text-decoration: underline; text-underline-offset: 0.2em; }
   .dlm-value-strip .dlm-christmas-order-by {
     margin: 0;
     font-size: inherit;
@@ -148,6 +150,7 @@
     .dlm-value-strip__cob { min-height: 2.9em; }
   }
 </style>
+{%- assign vs_cob_extra_all = product.metafields.custom.made_to_order_days.value | default: 0 -%}
 <div class="dlm-value-strip" data-dlm-value-strip>
   <p class="dlm-value-strip__item">
     <svg class="dlm-value-strip__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
@@ -161,6 +164,14 @@
         {%- render 'christmas-order-by', is_christmas: true, extra_days: vs_cob_extra -%}
       </span>
     </div>
+  {%- else -%}
+    {%- capture vs_after -%}{%- render 'christmas-after-note', is_christmas: vs_christmas, extra_days: vs_cob_extra_all -%}{%- endcapture -%}
+    {%- if vs_after != blank -%}
+      <div class="dlm-value-strip__item dlm-value-strip__after">
+        <svg class="dlm-value-strip__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>
+        <span class="dlm-value-strip__text">{{ vs_after }}</span>
+      </div>
+    {%- endif -%}
   {%- endif -%}
   <div class="dlm-value-strip__pair">
     <p class="dlm-value-strip__item">
