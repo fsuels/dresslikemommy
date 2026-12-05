@@ -191,7 +191,11 @@
   endif
 
   if effective_display_title_key != blank
-    assign effective_display_title = effective_display_title_key | t | replace: '&#39;', "'"
+    comment
+      The t filter returns the string HTML-escaped ("Papa &amp; Kind"); every caller escapes again (H1, body copy)
+      or JSON-encodes it (schema), which showed "&amp;" to shoppers. Decode once here so each caller escapes once.
+    endcomment
+    assign effective_display_title = effective_display_title_key | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&amp;', '&'
   endif
 
   if seo_lang == 'en'
