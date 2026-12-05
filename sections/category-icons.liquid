@@ -49,6 +49,11 @@
   if today_month_day >= 901 and today_month_day <= 1031
     assign halloween_season = true
   endif
+  # A Valentine's Day occasion tile shows only from Dec 1 to Feb 14.
+  assign valentines_season = false
+  if today_month_day >= 1201 or today_month_day <= 214
+    assign valentines_season = true
+  endif
   assign homepage_collection_candidate_limit = 8
   assign category_heading_url = section.settings.category_heading_link
   assign occasion_heading_url = section.settings.occasion_heading_link
@@ -87,6 +92,9 @@
         if block.settings.browse_path == 'occasion'
           assign occasion_off_season = false
           if halloween_season == false and block.settings.collection.handle contains 'halloween'
+            assign occasion_off_season = true
+          endif
+          if valentines_season == false and block.settings.collection.handle contains 'valentines'
             assign occasion_off_season = true
           endif
           if collection_product_count >= occasion_min_products and occasion_off_season == false
@@ -577,6 +585,9 @@
                     continue
                   endif
                   if halloween_season == false and block.settings.collection.handle contains 'halloween'
+                    continue
+                  endif
+                  if valentines_season == false and block.settings.collection.handle contains 'valentines'
                     continue
                   endif
 
