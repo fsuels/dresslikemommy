@@ -57767,3 +57767,8 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 ## 2026-12-05T19:30Z - Family Matching: 5 full-length hero photos uploaded for Calidad check; product-type decision list (family-matching expert, Opus)
 - New Codex photos uploaded as the LAST photo on together-heart, nordic-reindeer, christmas-stocking, candy-cane-reindeer and santa-hat-reindeer; first photos unchanged until Calidad PASS. Receipts: packet `2026-12-05-family-matching-growth-queue` (README, hero_before.json).
 - Product-type list (typediff.json) sent to the CEO: 22 would leave best-sellers, 15 move nothing; no type changed.
+
+## 2026-12-05T20:10Z - Family Matching: heroes live, types normalised, best-sellers rebuilt on sales (family-matching expert, Opus)
+- 5 full-length first photos moved to position 1 after Calidad PASS (together-heart, nordic-reindeer, christmas-stocking, candy-cane-reindeer, santa-hat-reindeer); Admin and live-page readback.
+- productType normalised on 37 family listings to "Matching Family *" (CEO decision; Merchant notified before each write); no smart-collection membership change.
+- best-sellers smart collection: rule changed from bare-type OR rules (521 members) to TAG EQUALS dlm-best-seller-90d; 23 active non-sleepwear products with real 90-day sales tagged; live page shows 23 products. Receipts and rollback: packet 2026-12-05-family-matching-growth-queue.

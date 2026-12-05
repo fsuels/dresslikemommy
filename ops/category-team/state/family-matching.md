@@ -1,4 +1,4 @@
-claude: 2026-12-05T19:30Z (5 full-length heroes uploaded as extra photos, waiting for Calidad; type list sent to CEO)
+claude: 2026-12-05T20:10Z (5 heroes live after Calidad PASS; 37 product types normalised; best-sellers rebuilt on 90-day sales, 23 products)
 
 # Experto Family Matching (Claude) — role id `family-matching`
 

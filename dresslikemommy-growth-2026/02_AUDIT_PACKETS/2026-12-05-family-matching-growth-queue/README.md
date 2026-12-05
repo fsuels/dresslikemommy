@@ -51,17 +51,17 @@ Not promoted: the children's loose sleepwear hold stands. The pajama changes onl
 ## Full-length first photos (CEO order, 2026-12-05 evening)
 
 New photos were made with the ChatGPT-app Codex from each listing's own photos and checked against the product photos.
-- Each was uploaded as the **last** photo; the live first photo is unchanged.
+- Each was uploaded as the **last** photo first, then moved to first position after Calidad PASS (report `ops/category-team/state/quality-first-photo-truth-2026-12-05.md`). Admin readback: featuredMedia = new photo on all 5; the live page for nordic-reindeer serves the new image.
 - Each was sent to Calidad for a photo-truth check. It moves to first position only on PASS.
 - `hero_before.json` keeps the media order before the upload; rollback = delete the new media id.
 
 | Product | New media | Status |
 |---|---|---|
-| together-heart (7672336646241) | 41780953186401: family of four facing the camera, parents red, kids white, small chest heart | uploaded, waiting for Calidad |
-| nordic-reindeer (9473153630305) | 41780953940065: family of three, head to shoes | uploaded, waiting for Calidad |
-| christmas-stocking (9473153269857) | 41780986249313 | uploaded, waiting for Calidad |
-| candy-cane-reindeer (9473153728609) | 41780987101281 | uploaded, waiting for Calidad |
-| santa-hat-reindeer (9473193148513) | 41780987658337 | uploaded, waiting for Calidad |
+| together-heart (7672336646241) | 41780953186401: family of four facing the camera, parents red, kids white, small chest heart | Calidad PASS; moved to first; live |
+| nordic-reindeer (9473153630305) | 41780953940065: family of three, head to shoes | Calidad PASS; moved to first; live |
+| christmas-stocking (9473153269857) | 41780986249313 | Calidad PASS; moved to first; live |
+| candy-cane-reindeer (9473153728609) | 41780987101281 | Calidad PASS; moved to first; live |
+| santa-hat-reindeer (9473193148513) | 41780987658337 | Calidad PASS; moved to first; live |
 
 ## Product types: decision list for the CEO (nothing changed)
 
@@ -72,3 +72,32 @@ New photos were made with the ChatGPT-app Codex from each listing's own photos a
   - change the 15 that move nothing;
   - hold the 22 until `best-sellers` is rebuilt on real sellers;
   - tell the Merchant expert first.
+
+## Product types changed (CEO decisions, 2026-12-05)
+
+The Merchant expert was told before each write. Only `productType` changed. Readback OK on all 37, and no smart collection changed membership.
+- C, 15 listings (`typeC_before.json`):
+  - "Family Matching Sweaters" and "Sweaters" → "Matching Family Sweaters";
+  - "Sets" → "Matching Family Sets".
+- A and B, 22 listings (`typeAB_before.json`), done after the best-sellers rebuild:
+  - "Family Matching" → "Matching Family Tops" or "Matching Family Sets";
+  - "Tops" → "Matching Family Tops".
+- Rollback: set each product back to its `before` value.
+
+## best-sellers rebuilt on real sales
+
+- Before (`bestsellers_before.json`):
+  - rule: OR of TYPE EQUALS Dresses / Bottoms / Pajamas / Tops / Swimsuits / Family Matching;
+  - 521 members, 70 of them active;
+  - not built from sales.
+- Data: ShopifyQL `FROM sales SHOW net_items_sold, orders GROUP BY product_id SINCE -90d`.
+- Rule: active products, not sleepwear, with 5 or more units, or 4 units and 2 or more orders. That gives 23 products (max 24, min 12).
+  - The 6 pajama lines with 4 to 9 units were left out: the owner's hold on children's loose sleepwear means no promotion.
+- Change:
+  - tag `dlm-best-seller-90d` added to the 23 (`bs_pick.json`);
+  - best-sellers rule set to TAG EQUALS `dlm-best-seller-90d` only;
+  - sort order unchanged (BEST_SELLING).
+- Readback: productsCount 23, members match the pick exactly. The live page `/collections/best-sellers` shows "23 products" with Nordic Yoke first. The collection is in no menu; the theme gives it the heading "Matching Outfit Picks".
+- Rollback: restore the before rule from `bestsellers_before.json` and remove the tag.
+- Refresh: re-run the 90-day pull and move the tag. The tag is reserved for this use only.
+- Theme copy, not changed (theme files are not mine): the intro says "dresses, pajamas, swimwear, and coordinated sets", but the collection now holds mostly sweaters and summer sets. That intro is for the SEO or Web owner.
