@@ -158,3 +158,4 @@ Keep merchants with service 4.0+, 5+ years, Guangdong, low return rate; then rea
 - 2026-12-05T18:10Z knit title fix: 5 of 6 active mom-and-me knits had glued translated titles (46 strings, 9 languages), fixed + Admin 46/46 + live 8 pages; templates now separate {P} in 20 languages and seed_cache blocks glued titles. Receipts ops/organic/receipts/2026-12-05/knm-title-fix/.
 - 2026-12-05T18:45Z all-lane template titles: 322 glued strings on 48 active products fixed with separator, Admin 322/322, live 9 pages; receipts ops/organic/receipts/2026-12-05/template-title-separator/.
 - 2026-12-05T19:40Z meta-title pass: 487 meta titles re-registered on the 48 (0 outdated), 45 English names aligned with titles, 26 listed for CEO; receipts ops/organic/receipts/2026-12-05/meta-title-outdated/.
+- 2026-12-05T20:30Z meta search words: 224 meta titles on 32 products got their dropped search word back (matching/Christmas), 145 lost the suffix to fit; Admin 224/224, 0 outdated.
