@@ -36,7 +36,8 @@ Units/orders/hours = live window 2026-10-07 to 12-05 unless marked H (BuckyDrop 
 | 东莞市虎门昱宝贝服饰店 | Ivory Meadow dresses | not checked | 8 H | 4 H | 0 | 6 returned (75%) | n/r | n/a | return rate 75% (reason not stated) | BLOCKED (rule 3b) |
 | 广州千程 | spring dresses | not checked | 32 H | 16 H | 0 | 7 returned (22%) | n/r | n/a (p90 15.7 d) | return rate 22% | BLOCKED (rule 3b) |
 | 广州市艾莉雅服饰 | family pajamas | 0 | 0 | 0 | 0 | 0 | n/r | n/a | failed 48 h pickup (87%); owner first approved then refused the exception 2026-09-28 | BLOCKED |
-n/r = not readable (ACCESS_DENIED). Products with no known maker (56 sold products) are in section 4. Counts: GOOD 8, WATCH 7, BLOCKED 5, UNPROVEN 5 (25 makers).
+| 东莞市四喜服饰有限公司 (sixi) | family sweatshirts, knits | 0 | 0 | 0 | 0 | 0 | n/r | n/a | none yet; shop page read 2026-12-05: 12 years, 48 h pickup 100%, 48 h fulfilment 100%, service 4.5, 1,024 orders/30 d, quality returns 0.10%, disputes 0.00%, repeat buyers 87.9%; its 2026 family sweatshirt offers show MOQ 1, 50-100 stock per size; no order of ours yet | UNPROVEN |
+n/r = not readable (ACCESS_DENIED). Products with no known maker (56 sold products) are in section 4. Counts: GOOD 8, WATCH 7, BLOCKED 5, UNPROVEN 6 (26 makers).
 
 ## 2. Proposed status rules (apply in this order: BLOCKED, WATCH, UNPROVEN, GOOD)
 1. BLOCKED = any chargeback tied to product quality or non-delivery; or 2+ cancellations caused by the maker (out of stock, delisted, could not ship); or a quality failure confirmed by a customer; or a failed supplier gate the owner refused to waive.
@@ -89,3 +90,25 @@ Orders 1-7 took 12 to 503 h to cancel, so most were open waiting for a supplier 
 
 ## Next
 1. Owner yes/no on rule 3b and on the do-not-source list. 2. Identify the 13 unknown-maker events (start with Flag Maxi Dress, Color-Block swimsuit, Flamingo). 3. Ask for the Shopify scope to read disputes, then re-run section 1. 4. Record the maker shop name in every new listing note.
+
+## Update 2026-12-05 14:10Z (daily maker check, read-only)
+Read: Shopify Admin orders, same 130 orders (2026-10-07 to 2026-12-05; no new order since 02:35Z today). Changes counted since the scorecard data cut (2026-12-05 ~00:07Z) and since this file was written (11:13Z). Ages are hours from order creation to 14:10Z. Disputes still not readable.
+What changed:
+- No new cancellation and no new refund for any maker (none since 2026-12-04).
+- New fulfilments since the cut: senda 2 (Nordic Yoke 60 h, Red Cable Crew 67 h); unknown maker 1 (Christmas Reindeer). senda now 16 of 17 orders fulfilled, median still 64 h.
+- Attribution correction: Together Heart is 红旺博凯 (TRUSTED-SUPPLIERS.md) but was missing from the scorecard. With it 红旺博凯 = 5 orders, 19 units, 4 fulfilled, median 139 h (was 149 h). Still WATCH (median over 120 h).
+Paid orders still unfulfilled today (over 72 h / over 5 days = 120 h):
+| Maker | Over 72 h | Over 5 d | Ages (h) | Note |
+|---|---|---|---|---|
+| 东莞市鑫盛盛服饰 | 3 | 2 | 219, 212, 112 (+1 at 53) | all Nordic Heart Reindeer; same maker as the 2 Ho Ho Santa "inventory" cancels after 11 and 19 days |
+| 六安凡客新娘服饰 (Fanke) | 2 | 1 | 144, 75 | inside the owner's 15-day allowance |
+| 北京红旺博凯商贸 | 1 | 1 | 121 | Smiley Heart |
+| 深圳市诗茹梦制衣 | 1 | 0 | 110 (+1 at 19) | Rainbow Hearts |
+| 东莞市森大服饰 (senda) | 1 | 0 | 86 | Nordic Yoke |
+| maker unknown | 9 | 8 | 896 (partly fulfilled), 681, 316, 311, 299, 239, 192, 121, 103 | swimsuits/trunks, Watercolor Stripe maxi, Reindeer Row x2, Christmas Reindeer, Cream Heart x2 |
+| Total | 17 | 12 | | 12 h order in progress not counted |
+Status: no maker changes status by rule today (none changed in this file).
+Decisions for CEO:
+1. 鑫盛盛: 3 Nordic Heart Reindeer orders open 112-219 h. Read their BuckyDrop/1688 order state now; if the shop reports a stock-out, rule 1 makes 鑫盛盛 BLOCKED (2+ maker-caused cancels) and its 3 active products (Nordic Heart Reindeer, Jingle Bells Santa, one more) need a pause decision.
+2. Unknown-maker orders at 896 h and 681 h (about 37 and 28 days) are the oldest open; identify their makers and supply state first.
+3. BLOCKED makers with active products: 玺召 and 艾莉雅 have 0; the three rule-3b makers are still "not checked" (no handle-to-maker map for legacy products), so not readable today.
