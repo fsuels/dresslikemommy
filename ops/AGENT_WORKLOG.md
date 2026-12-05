@@ -57722,3 +57722,9 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Freight: BuckyDrop public calculator 14:40Z, USA 300 g YunExpress clothing CNY 60.51; landed 48.2% / 48.4%, net 44.4% / 44.2%; packets `ops/listings/<handle>-activation-packet.json`; localization closeout PASS both. Update: both ACTIVE after independent Calidad PASS 11/11 (CEO activation, live readback on mobile).
 - `ops/sourcing/autosource.py`: English-UI parsing for 1688 tenure ("Established for N years" = 入驻N年, page tpYear) and MOQ ("Minimum order is N piece"). `VENDOR_TRACK_RECORD.md`: 牧绒 added as UNPROVEN.
 - Rollback: drafts can be archived; revert the two regex additions.
+
+## 2026-12-05T16:25Z family-matching sourcing turn (Claude Opus, CEO long unit)
+- DRAFT `navy-raglan-family-matching-sweatshirts` (product 9609409757281, maker 东莞市四喜服饰, the same plain cream/navy raglan offer as the active siblings listing, now in kids 90-150 and adult S-3XL): 13 sizes Child 1-2 Years to Adult 3XL, 35.99 / 44.99 (compare +10), 100 stock each, 4 photos (hero: family of four, head to shoes), 65% cotton / 35% polyester as on the maker's fabric card. Not activated: waits for the Calidad receipt.
+- Economics: kids freight 300 g CNY 60.51 (14:40Z), adult 450 g CNY 75.79 (BuckyDrop public calculator 16:05Z, YunExpress clothing); landed max 48.4%, net min 44%. Packet `ops/listings/navy-raglan-family-matching-sweatshirts-activation-packet.json`; 20-language closeout PASS `ops/listings/navy-raglan-family-matching-sweatshirts-localization-closeout.json`.
+- Rejected: 牧绒 (no 2026 adult cable knit; adult cables listed 2025-11); Senda's new Nov 2026 plain red/burgundy family knits all promise 7-day shipping (48 h rule). Notes in `ops/sourcing/VENDOR_TRACK_RECORD.md`.
+- Rollback: archive the DRAFT.
