@@ -6,7 +6,8 @@
   result --role R --found N record the turn's result (N = offers that passed); N=0 is an empty turn
   pause --why TEXT          stop giving turns (login or slider); pause with no --why resumes
   growth                    print which of organic/merchant has not received its daily growth unit today
-  growth-sent --role R      record that R (organic or merchant) received today's growth unit
+  growth-sent --role R      record that R (organic, merchant or vendors) had today's unit;
+                            "vendors" = the daily update of ops/sourcing/VENDOR_TRACK_RECORD.md
 
 Daily target (owner, 2026-12-04): 2 new listings per role per day. A role stops
 for the day when it reaches 2, or after one empty turn (nothing new today).
@@ -19,7 +20,8 @@ from pathlib import Path
 STATE = Path(__file__).resolve().parents[1] / "category-team" / "state"
 LOCK = STATE / "SOURCING_LOCK"
 FILE = STATE / "sourcing_rotation.json"
-ORDER = ["mommy-and-me", "couples", "family-matching", "maternity", "daddy-and-me", "siblings"]
+# Owner, 2026-12-04: couples and siblings have almost no products, so they go first.
+ORDER = ["couples", "siblings", "family-matching", "mommy-and-me", "daddy-and-me", "maternity"]
 LOCK_MAX = 60 * 60       # a lock older than this is stale
 TURN_MAX = 90 * 60       # a sent turn with no result after this is treated as lost
 GAP = 30 * 60            # quiet time after any turn, so 1688 does not ask for the slider
@@ -69,7 +71,7 @@ def main():
     a = s.add_parser("result"); a.add_argument("--role", required=True, choices=ORDER); a.add_argument("--found", type=int, required=True)
     a = s.add_parser("pause"); a.add_argument("--why", default="")
     s.add_parser("growth")
-    a = s.add_parser("growth-sent"); a.add_argument("--role", required=True, choices=["organic", "merchant"])
+    a = s.add_parser("growth-sent"); a.add_argument("--role", required=True, choices=["organic", "merchant", "vendors"])
     args = p.parse_args()
     d, now = load(), int(time.time())
     if args.cmd == "next":
@@ -77,7 +79,7 @@ def main():
     today = time.strftime("%Y-%m-%d", time.localtime(now))
     g = d.setdefault("growth", {"organic": "", "merchant": ""})
     if args.cmd == "growth":
-        print(json.dumps({"send": [r for r in ("organic", "merchant") if g.get(r) != today]})); return
+        print(json.dumps({"send": [r for r in ("organic", "merchant", "vendors") if g.get(r) != today]})); return
     if args.cmd == "growth-sent":
         g[args.role] = today; save(d); print(json.dumps({"growth": g})); return
     if args.cmd == "pause":

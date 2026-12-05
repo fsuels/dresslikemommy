@@ -1,0 +1,14 @@
+# CEO tick (every 30 minutes)
+
+Owner goal: sell more, organically; no tokens on work that does not help sell. Run first, in the repo root:
+`python3 ops/scripts/sourcing_rotation.py next` and `python3 ops/scripts/sourcing_rotation.py growth`. Read the rest of this file only if one of them asks for action or an expert or subagent report is new.
+
+1. `next` = WAIT paused for slider or login: load ONE 1688 search page in the app browser pane and check by script that offer cards exist and the address is not a verification page. Loads: `pause` with no reason, continue with 2. Still blocked: one line, nothing else; tell the owner only after 2 hours blocked.
+2. `next` = TURN <role>: send that expert its 1688 turn in at most 10 lines: focus from `state/SOURCING_ROTATION.md`; write `state/SOURCING_LOCK`; look the maker up in `ops/sourcing/VENDOR_TRACK_RECORD.md` (BLOCKED = stop); first the new-products lists of the GOOD makers of that category (aim: carry every new release that fits and passes), then the followed-suppliers feed per `ops/sourcing/FOLLOWED_SUPPLIERS_FEED.md` with rule 2b; then at most 2 open searches through `ops/sourcing/COPILOT_PRESCREEN.md`, slowly; brand look-alike check before calling an offer good; at most two offers, built as drafts; record the maker's shop name; end with `result --role <role> --found N` and delete the lock. Then run `sent --role <role>`.
+3. `growth` lists `organic` or `merchant`: send the daily growth unit per TEAM.md "Daily organic growth units", then `growth-sent --role`.
+4. `growth` lists `vendors`: launch one read-only Sonnet subagent to update `ops/sourcing/VENDOR_TRACK_RECORD.md` from orders since its last update (cancellations, refunds, chargebacks, unfulfilled after 72 h and 5 days, dispatch time per maker; shop names only, no order or customer data), then `growth-sent --role vendors`. Status changes and BLOCKED makers with active products come back as a CEO decision.
+5. New expert report: verify on the live store, send finished drafts to Experto Calidad, activate with the gated activator only after Calidad PASS, one line in `state/ceo.md` and, if a shopper can see the change, in `state/RESUMEN_FRANK.md`.
+
+Nothing from 1 to 5: answer in one line and launch nothing. Experts build listings; the CEO does not. One session at a time on 1688. Limits of TEAM.md.
+
+Session ids: mommy-and-me local_49325c7a-261c-48b7-ae4f-ecdc3a4ad341; couples local_20b41e48-398e-4de1-bf4b-0982fd6bfb93; family-matching local_c2d3dbbc-3de8-49e1-b708-ceeecc008fe3; maternity local_b5e4a3a2-0da6-4193-87c2-0d9cffe121a5; daddy-and-me local_176b5165-1ad2-48cc-a6ec-b9bb393abe72; siblings local_53d7bddf-f06b-412a-bb92-cc31ecc94d0c; organic (Experto SEO) local_e77c4cfb-1b1e-4606-a1ce-89cd9d215468; merchant local_7e55521e-148f-44bb-ba00-c418aeb349dd; quality (Experto Calidad) local_7ce506d3-4350-4616-b1fa-faa11a1041ec.
