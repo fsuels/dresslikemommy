@@ -497,7 +497,7 @@
     assign product_examples_short = 'easy one-piece looks for play, travel, and photos'
   elsif collection_handle == 'new-arrivals' or collection_handle contains 'new-'
     assign product_examples_short = 'the latest dresses, sets, swimwear, and seasonal styles'
-  elsif collection_handle == 'best-sellers' or collection_handle contains 'popular'
+  elsif collection_handle contains 'popular'
     assign product_examples_short = 'dresses, pajamas, swimwear, and coordinated sets'
   endif
 
