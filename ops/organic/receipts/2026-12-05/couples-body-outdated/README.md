@@ -4,3 +4,6 @@ Fix: in 336 translations the all-"-" columns were removed and the translation re
 Readback: 336/336 Admin value equals the fixed text and outdated=false (readback.json). Live page check BLOCKED: storefront answered 429 to the shell fetch.
 Not changed (95, list in not-applied.json): the number check could not prove a match (mostly Japanese/Arabic numbers written as words, and tropical-floral metafield translations missing). They need a reviewer or translation pass.
 Before-state: before.json (full previous translation per product and locale). Rollback: translationsRegister with the "before" value and the same digest (it will show outdated again).
+
+## Second pass (same day): the 95
+Read block by block against English. Every difference was a number written as a word (Arabic "two years", Japanese/Korean counts, Polish/Portuguese/Russian/Swedish digits for "nine/six"), a translated size label, or "7.5 kg"/"7.5kg" spacing. Meaning matched in all 95; empty columns removed and re-registered against the current digest. Readback 95/95 (readback-95.json); before-state before-95.json. Re-audit of the 24 top listings afterwards: 0 outdated descriptions.
