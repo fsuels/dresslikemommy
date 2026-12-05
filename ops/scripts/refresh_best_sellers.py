@@ -4,6 +4,8 @@
 Rule (set 2026-12-05, CEO): active products, net units sold in the last 90 days,
 qualify with 5+ units, or 4 units and 2+ orders; children's/any sleepwear excluded
 (owner hold on kids' loose sleepwear); at most 24, ranked by units then orders.
+Public copy depends on this rule: the page says "Ranked by units ordered in the last 90 days" (Experto SEO,
+commit 522e540). If the rule, the window or the weekly run changes, tell Experto SEO first.
 The collection `best-sellers` is a smart collection with the single rule
 TAG EQUALS `dlm-best-seller-90d`; this script only moves that tag.
 
