@@ -1,4 +1,4 @@
-claude: 2026-12-05T20:10Z (5 heroes live after Calidad PASS; 37 product types normalised; best-sellers rebuilt on 90-day sales, 23 products)
+claude: 2026-12-05T20:50Z (refresh_best_sellers.py written; dry run reproduces the 23; weekly Monday line in CEO_TICK)
 
 # Experto Family Matching (Claude) — role id `family-matching`
 

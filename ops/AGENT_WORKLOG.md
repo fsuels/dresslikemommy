@@ -57772,3 +57772,8 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 5 full-length first photos moved to position 1 after Calidad PASS (together-heart, nordic-reindeer, christmas-stocking, candy-cane-reindeer, santa-hat-reindeer); Admin and live-page readback.
 - productType normalised on 37 family listings to "Matching Family *" (CEO decision; Merchant notified before each write); no smart-collection membership change.
 - best-sellers smart collection: rule changed from bare-type OR rules (521 members) to TAG EQUALS dlm-best-seller-90d; 23 active non-sleepwear products with real 90-day sales tagged; live page shows 23 products. Receipts and rollback: packet 2026-12-05-family-matching-growth-queue.
+
+## 2026-12-05T20:50Z - Family Matching: refresh_best_sellers.py (weekly best-sellers from sales) (family-matching expert, Opus)
+- New `ops/scripts/refresh_best_sellers.py`: the CEO rule (90-day units, 5+ or 4 with 2+ orders, sleepwear excluded, 12-24, tag `dlm-best-seller-90d`); dry run prints the diff; `--apply` moves the tag, saves before-state under `ops/category-team/state/best-sellers-refresh/` and refuses below 12.
+- The Admin token has read_orders without read_all_orders (60 days only): older days come from `ops/category-team/state/best_sellers_daily.json` (seeded from ShopifyQL, rewritten by each --apply run); `--units-file` accepts an exact connector export.
+- Dry run 2026-12-05: 23 qualify, tag diff +0 -0, units identical to the ShopifyQL pull. Weekly Monday line added to `ops/category-team/CEO_TICK.md`.

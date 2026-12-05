@@ -9,6 +9,9 @@ Owner goal: sell more, organically; no tokens on work that does not help sell. R
 4. `growth` lists `vendors`: launch one read-only subagent (model opus; owner 2026-12-05: nothing below Opus 5.5) to update `ops/sourcing/VENDOR_TRACK_RECORD.md` from orders since its last update (cancellations, refunds, chargebacks, unfulfilled after 72 h and 5 days, dispatch time per maker; shop names only, no order or customer data), then `growth-sent --role vendors`. Status changes and BLOCKED makers with active products come back as a CEO decision.
 5. New expert report: verify on the live store, send finished drafts to Experto Calidad, activate with the gated activator only after Calidad PASS, one line in `state/ceo.md` and, if a shopper can see the change, in `state/RESUMEN_FRANK.md`.
 
-Nothing from 1 to 5: answer in one line and launch nothing. Experts build listings; the CEO does not. One session at a time on 1688. Limits of TEAM.md.
+Weekly items:
+- Every Monday: send family-matching "run `python3 ops/scripts/refresh_best_sellers.py` (dry run), then `--apply` if the diff is sane; commit the before-state and ledger". It keeps best-sellers = most-ordered in 90 days. It refuses below 12 products.
+
+Nothing from 1 to 5 and no weekly item due: answer in one line and launch nothing. Experts build listings; the CEO does not. One session at a time on 1688. Limits of TEAM.md.
 
 Session ids: mommy-and-me local_49325c7a-261c-48b7-ae4f-ecdc3a4ad341; couples local_20b41e48-398e-4de1-bf4b-0982fd6bfb93; family-matching local_c2d3dbbc-3de8-49e1-b708-ceeecc008fe3; maternity local_b5e4a3a2-0da6-4193-87c2-0d9cffe121a5; daddy-and-me local_176b5165-1ad2-48cc-a6ec-b9bb393abe72; siblings local_53d7bddf-f06b-412a-bb92-cc31ecc94d0c; organic (Experto SEO) local_e77c4cfb-1b1e-4606-a1ce-89cd9d215468; merchant local_7e55521e-148f-44bb-ba00-c418aeb349dd; quality (Experto Calidad) local_7ce506d3-4350-4616-b1fa-faa11a1041ec.
