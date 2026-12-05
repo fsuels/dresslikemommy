@@ -1,7 +1,7 @@
 # Red Diamond Knit Family Matching Sweaters — Matching Knits
 
 ## Status and links
-- Status: DRAFT (built by Experto Family Matching 2026-12-05 at the CEO's request; waiting for Calidad)
+- Status: DRAFT (built by Experto Family Matching 2026-12-05 at the CEO's request). Calidad 2026-12-05: FAIL on the first photo only (family too distant); hero re-shot and swapped, sent back to Calidad.
 - Translations: 20 languages, hand-written family copy seeded with `ops/scripts/seed-rdkf-translations.py` (web engine returned nothing for new strings); localization closeout PASS 2026-12-05T21:50Z, evidence `red-diamond-knit-family-matching-sweaters-localization-closeout.json`.
 - Product GID: gid://shopify/Product/9609734684769
 - Handle: red-diamond-knit-family-matching-sweaters
@@ -53,7 +53,7 @@
 - Tags: Family Matching, Matching Family Sweaters, Matching Family Outfits, Family Sweaters, Family Photos, Child/Mother/Father Sweater, Sweaters, Knit Sweater, Crewneck, Diamond Pattern, Long Sleeve Top, Tops, Fall, Winter, Red, Red Diamond Knit, Valentine's Day, plus the 15 size labels.
 
 ## Images
-- 1 hero: the whole family head to shoes;
+- 1 hero: the whole family head to shoes, grouped with the kids in front of the parents, filling about 90% of the frame height (re-shot after the Calidad FAIL; `ops/scripts/swap-rdkf-hero.py` removed the distant hero and linked the new one to all 15 variants);
 - 3 walk by the sea;
 - 6 sofa at home;
 - 5 product-only flat lay: the same file as image 5 of the mommy-and-me listing (same garment, Calidad PASS).
@@ -62,3 +62,5 @@
 
 ## Manual follow-ups
 - Maker UNPROVEN in our track record: watch first-order pickup.
+- Activation packet: `red-diamond-knit-family-matching-sweaters-activation-packet.json` (child 47.4% landed at a 300 g quote, adult 48.2% at a 450 g quote, as Calidad worked them out).
+- hi meta title fixed: it no longer ends with "– परिवार".

@@ -57782,3 +57782,8 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - CEO request: family version of the Red Diamond Knit sweater from the saved Mommy & Me and Couples source data, no 1688 browsing. Duplicate check: no family listing with this design (vintage argyle is a different design).
 - DRAFT gid://shopify/Product/9609734684769: 15 sizes (Child 1-2 to 11-12 Years, Mother S-2XL, Father M-XL = maker XL-3XL, stated in the body), prices 39.99 child / 49.99 adult as on the sister listings, stock 100 each, 4 photos (3 new ChatGPT-app Codex family photos, hero shows everyone head to shoes, plus the sister flat lay), every variant linked to a photo.
 - 20 languages: hand-seeded (`ops/scripts/seed-rdkf-translations.py`); localization closeout PASS. Record: `ops/listings/red-diamond-knit-family-matching-sweaters-listing.md`. Not active: waiting for Calidad.
+
+## 2026-12-05T22:10Z - Family Matching: red-diamond family hero re-shot after Calidad FAIL (family-matching expert, Opus)
+- Calidad failed only the first photo of DRAFT red-diamond-knit-family-matching-sweaters: the family filled about 59% of the frame height.
+- New ChatGPT-app Codex hero, the same family grouped with the kids in front, head to shoes, filling about 90% of the height, band checked. `ops/scripts/swap-rdkf-hero.py` removed the distant hero, put the new one first and linked it to all 15 variants. Readback: 4 photos, hero first, 15/15 variants on it.
+- hi meta title fixed. Activation packet written (`ops/listings/red-diamond-knit-family-matching-sweaters-activation-packet.json`). Localization closeout rerun: PASS. Sent back to Calidad; still a DRAFT.

@@ -44,7 +44,8 @@ def seed_cache() -> int:
     for loc, pairs in SEED.items():
         bucket = cache.setdefault(loc, {})
         for src, val in pairs.items():
-            if not bucket.get(src):
+            # These strings are unique to this listing, so the seed is authoritative (lets a fix replace an old value).
+            if bucket.get(src) != val:
                 bucket[src] = val
                 added += 1
     fd, tmp = tempfile.mkstemp(dir=str(CACHE.parent), suffix=".tmp")
