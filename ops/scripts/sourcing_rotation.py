@@ -26,6 +26,7 @@ LOCK_MAX = 60 * 60       # a lock older than this is stale
 TURN_MAX = 90 * 60       # a sent turn with no result after this is treated as lost
 GAP = 30 * 60            # quiet time after any turn, so 1688 does not ask for the slider
 DAILY = 2                # new listings per role per day
+TURNS_PER_DAY = 2        # owner 2026-12-05: one empty turn no longer ends the day
 LONG_REST = 3 * 24 * 60 * 60  # after 3 empty days in a row
 
 
@@ -55,12 +56,13 @@ def nxt(d, now):
         r = ORDER[(start + i) % len(ORDER)]
         v = d["roles"][r]
         today = time.strftime("%Y-%m-%d", time.localtime(now))
-        if v.get("day") == today and (v.get("today", 0) >= DAILY or v.get("empty_today")):
+        turns = v.get("turns_today", 1 if v.get("empty_today") else 0)
+        if v.get("day") == today and (v.get("today", 0) >= DAILY or turns >= TURNS_PER_DAY):
             continue
-        if v["empty"] >= 3 and now - v["done"] < LONG_REST:
+        if v["empty"] >= 6 and now - v["done"] < LONG_REST:
             continue
         return {"state": "TURN", "role": r}
-    return {"state": "WAIT", "why": "every role reached its 2 for today or found nothing new"}
+    return {"state": "WAIT", "why": "every role reached its 2 listings or its 2 turns for today"}
 
 
 def main():
@@ -91,7 +93,8 @@ def main():
         v = d["roles"][args.role]; v["done"] = now; v["found"] += args.found
         today = time.strftime("%Y-%m-%d", time.localtime(now))
         if v.get("day") != today:
-            v["day"], v["today"], v["empty_today"] = today, 0, False
+            v["day"], v["today"], v["empty_today"], v["turns_today"] = today, 0, False, 0
+        v["turns_today"] = v.get("turns_today", 1 if v.get("empty_today") else 0) + 1
         v["today"] += args.found
         if args.found > 0:
             v["empty"] = 0
