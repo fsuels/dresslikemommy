@@ -14,6 +14,7 @@ Counts on 2026-12-05: All 53, Follow 20, Bought 33.
 
 1. Open the new-arrivals feed once. Read with `get_page_text`, not screenshots. Keep only cards of the role's category whose shop is on the role's "Vendors to watch" list or the followed list below.
 2. If the feed shows nothing for the category since the role's last turn, open My suppliers only to confirm badges, then go to the open search (Copilot pre-screen). If it shows something, qualify that first: a followed shop already passed the supplier checks once, so only the offer checks remain (release-year attribute, dispatch, economics, photo per colour).
+2b. A badge on a shop that is on the scorecard's "Always watch" list or on the role's "Vendors to watch" is never skipped: open that shop's own new-products list (the badge links to it) and read the new titles, even when the feed shows no titles for it. Other shops with a badge: open at most two per turn.
 3. Write in the role's state file: date read, shops with new models, what was qualified. That date is the "since" of the next turn.
 4. A good new maker found in open search: add it to "Vendors to watch" and put one line in `state/_OWNER.md` asking the owner to follow it (or approve the CEO following it). Never follow, unfollow, group or mark shops without that yes.
 

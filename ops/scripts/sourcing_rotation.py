@@ -19,6 +19,7 @@ FILE = STATE / "sourcing_rotation.json"
 ORDER = ["mommy-and-me", "couples", "family-matching", "maternity", "daddy-and-me", "siblings"]
 LOCK_MAX = 60 * 60       # a lock older than this is stale
 TURN_MAX = 90 * 60       # a sent turn with no result after this is treated as lost
+GAP = 30 * 60            # quiet time after any turn, so 1688 does not ask for the slider
 DAILY = 2                # new listings per role per day
 LONG_REST = 3 * 24 * 60 * 60  # after 3 empty days in a row
 
@@ -41,6 +42,9 @@ def nxt(d, now):
     for r, v in d["roles"].items():
         if v["sent"] > v["done"] and now - v["sent"] < TURN_MAX:
             return {"state": "BUSY", "why": f"{r} has a turn without result"}
+    last_done = max(v["done"] for v in d["roles"].values())
+    if now - last_done < GAP:
+        return {"state": "WAIT", "why": "quiet gap after the last turn"}
     start = (ORDER.index(d["last"]) + 1) if d.get("last") in ORDER else 0
     for i in range(len(ORDER)):
         r = ORDER[(start + i) % len(ORDER)]
