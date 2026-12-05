@@ -423,7 +423,13 @@
     assign product_examples_short = 'festive pajamas, sweaters, tops, and holiday-ready sets'
   elsif collection_handle contains 'valentines'
     assign product_examples_short = 'festive tops, dresses, pajamas, and coordinated sets'
-  elsif collection_handle contains 'mommy' or collection_handle == 'best-sellers' or collection_handle == 'popular-mommy-me-1' or collection_handle == 'new-matching-outfits'
+  elsif collection_handle == 'best-sellers'
+    comment
+      2026-12-05: best-sellers is now built from real 90-day orders (tag dlm-best-seller-90d): family sweaters and
+      sweatshirts, mommy and me dresses and cardigans, tropical shirt-and-dress sets and swim trunks; no pajamas.
+    endcomment
+    assign product_examples_short = 'family sweaters and sweatshirts, mommy and me dresses and cardigans, tropical shirt-and-dress sets, and swim trunks'
+  elsif collection_handle contains 'mommy' or collection_handle == 'popular-mommy-me-1' or collection_handle == 'new-matching-outfits'
     assign product_examples_short = 'dresses, swimwear, pajamas, and photo-ready sets'
   elsif collection_handle contains 'daddy'
     assign product_examples_short = 'tees, shirts, swimwear, and coordinated sets'
