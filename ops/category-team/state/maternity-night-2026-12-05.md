@@ -792,3 +792,34 @@ So 3 of the top 5 sold: tiered-ruffle 1, dotted 2, ivory-pleated 1. Only **ruffl
   - The drawer also shows "+ Add another family member's size" on a maternity gown.
 - **Checkout first screen:** total $140.99 and express buttons. Shipping reads "Enter your shipping address to view available shipping methods". No date and no warning.
 - **Reading:** the buyer gets two different dates, and a cart message saying the gown will miss Christmas. That fits the cart-to-checkout drop. It is a theme (cart) issue, so it is Frank's call through the CEO. Not touched.
+
+### H. Cart delivery-date issue: how many maternity listings it affects (read only, 2026-12-06)
+**ACTIVE maternity listings by make time:**
+
+| Make time | Listings | Page wording |
+|---|---|---|
+| 5 days | 2 | "Made to order: about N days to make before it ships…" |
+| 7 days | 12 | same sentence |
+| 10 days | 4 | same sentence |
+| 15 days | 8 | "…ready to ship in about 15 days, so please allow about 27-31 days…" |
+| None, in stock | 5 | no make-time sentence: the 5 one-size sets |
+
+**Handles by make time:**
+- **5 days:** sheer-tulle-ruffle-collar-maternity-gown, ruffle-tulle-v-neck-tie-waist-maternity-gown
+- **7 days:** tiered-ruffle-tulle-off-shoulder-maternity-gown, deep-v-tiered-ruffle-tulle-maternity-gown, ruffle-slit-off-shoulder-maternity-gown, ruffled-tulle-off-shoulder-maternity-gown, floral-tulle-cape-slit-maternity-gown, ruffle-trim-v-neck-tiered-train-maternity-gown, off-shoulder-sheer-tiered-ruffle-maternity-robe-gown, pleated-ruffle-tulle-v-neck-maternity-gown, strapless-ruffle-tulle-mermaid-maternity-gown, cloud-sleeve-ruffle-tulle-slit-maternity-gown, tiered-tulle-sweetheart-sheer-waist-maternity-gown, bloom-puff-sleeve-fishtail-maternity-gown
+- **10 days:** dotted-tulle-off-shoulder-maternity-gown, organza-puff-sleeve-off-shoulder-maternity-gown, feather-trim-deep-v-maternity-robe-gown, lavender-halter-mesh-maternity-gown
+- **15 days:** puff-sleeve-ruffle-cloud-high-slit-maternity-gown, rose-hem-tulle-off-shoulder-maternity-gown, one-shoulder-rosette-cape-chiffon-maternity-gown, champagne-tulle-puff-sleeve-bow-maternity-gown, ruffle-collar-organza-off-shoulder-maternity-gown, satin-statement-puff-sleeve-ruffle-train-maternity-gown, ruffle-cloud-3d-bodice-tulle-maternity-gown, boho-lace-off-shoulder-2-piece-maternity-photoshoot-set
+- **0 days:** ivory-floral-lace-top-tiered-ruffle-skirt-maternity-photoshoot-set, chocolate-bandeau-draped-skirt-maternity-photoshoot-set, ivory-pleated-off-shoulder-rosette-maternity-photoshoot-dress, white-lace-halter-crop-top-flowing-skirt-maternity-photoshoot-set, cream-sheer-top-bustier-skirt-maternity-photoshoot-set
+
+**Two more mobile cart checks**, same method as ruffled; cart emptied after each, 0 items:
+
+| Listing | Make time | Product page | Cart drawer |
+|---|---|---|---|
+| off-shoulder sheer robe | 7 days | "Fri, Dec 25, 2026 – Fri, Jan 1, 2027" | "Fri, Dec 18 – Fri, Dec 25" + "Ordered today, this is expected to arrive after Christmas." |
+| ivory-pleated | in stock | "Fri, Dec 18 – Fri, Dec 25" | "Fri, Dec 18 – Fri, Dec 25" + "It may arrive after Christmas." |
+
+**Reading:**
+- The cart date leaves out the make time on every made-to-order listing: 26 of 31 ACTIVE maternity listings. It is correct on the in-stock ones.
+- On the 15-day gowns the gap should be bigger still. Not added to a cart; the method was limited to the CEO's 2 extra checks.
+- The drawer shows "+ Add another family member's size" on all three maternity items.
+- Theme issue: SEO has a patch ready, waiting for Frank.
