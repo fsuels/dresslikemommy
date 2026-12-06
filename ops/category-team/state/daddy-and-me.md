@@ -344,3 +344,14 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
   - Optional (22): nl «shirt» for button-up 16, cs «plavky» 6.
   - 0 translated slogans, 0 stock wording.
   - Exact swaps are prepared in alt-scan.json; I write after the CEO approves the list. Receipt ops/organic/receipts/2026-12-06/daddy-alt-scan.
+- 2026-12-06T19:52Z native read ru/el/ar/hi/he/ja/ko on the 5 sweaters and 19 cotton shirts (Merchant told first, since el is in the feed). 361 text-only fixes: ru 23, el 46, ar 49, he 43, hi 51, ja 73, ko 76.
+  - The "top length" calque is fixed on the sweaters in all 7 languages.
+  - "Holidays" was mistranslated in both directions. On the sweaters it means the festive season, and ja «祝日» / ko «명절» (public and traditional holidays) were wrong. On the summer shirts it means vacation: ru «праздники», ar «الأعياد», he «לחגים».
+  - Greek wrong words: «χιτώνια» (tunics) for shirts, «Ευκαιρίες» (deals) for occasions, and «μαργαριταρένιο» (pearly) for daisy.
+  - Hindi «आकस्मिक» (accidental) for casual is fixed in 4 places plus 1 more found in the live check.
+  - Japanese «セットアップ» for a single shirt is fixed.
+  - "Sizes available" wording is reworded so it can't read as a stock claim.
+  - I dropped the ja size-table heading change.
+  - Every write read back equal, tables byte-identical; live checks in ru, ja, ko and hi.
+  - The before-copy of one hi shirt was overwritten by the second run, so the original was rebuilt by reversing the first batch (receipt *-original.json).
+  - Receipt ops/organic/receipts/2026-12-06/daddy-native-ru-el-ar-hi-he-ja-ko.
