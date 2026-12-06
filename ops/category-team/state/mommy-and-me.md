@@ -369,3 +369,11 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
   - Pilot of 3 (watercolor-stripe, cream-heart, blue-paisley) passed a live Arabic check: the size helper card matches English (garment length 107, bust 45 for Child 3-4).
   - Method: tables were paired by position and the English «Garment Length» was treated as length. The dd07836 function misses both: some Arabic tables are written `id = "size-chart"` with spaces, and it only matches headers starting with "Length". This is a follow-up for the pipeline owner.
   - Merchant told before and after. Receipts: ops/organic/receipts/2026-12-06/mm-ar-headers/.
+- 2026-12-06 21:35:03Z–21:35:16Z, CEO yes on Maternity's flags (b)–(e) and on (a) for pages not in a title measure: 23 truth fixes in translated product titles and search fields. Readback is clean and the English is untouched.
+  - fi: «Yhteensopivat» → «Samanlaiset» in the product titles of 10 listings, plus red-cable/navy-pearl descriptions and the coral-blossom search pair.
+  - coral-blossom sv/da/no/fi: off-shoulder → shoulder cut-outs.
+  - burgundy-ruffle sv/da/no search titles: no longer read as a lace cardigan.
+  - cs charcoal/navy-pearl: «set» → svetr/kardigan.
+  - no navy-pearl: «rutor» → «ruter».
+  - Parked: cream-heart fi search description (in the 2027-01-06 pair measure); navy-gingham-bow (no source).
+  - To Frank: three English colour mismatches. cream-chiffon says cream but the option is White; navy-gingham-bow says navy but the option is Blue; floral-smocked's print list doesn't match its options. Receipts: ops/organic/receipts/2026-12-06/mm-nordic-title-truth/.
