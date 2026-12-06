@@ -58271,3 +58271,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 - 2026-12-06T17:16Z family-matching part 53: sold-out nordic-heart-reindeer out of the automatic Christmas collections (3 tags removed, kept for restock); top-knits listing check; 1688 gap brief re-ordered from SEO demand ranking. Rollback: nhr_christmas_tags_part53.json (tagsAdd).
 - 2026-12-06T17:18Z family-matching part 54: next-10 es/de/fr search pairs + 2 body fixes (rainbow de Latzhose, together-heart fr stature) on 9 listings, readback clean; sold-out restock record (NHR returns, pom-pom-star and red-plaid tops need replacements). Rollback: next10_translations_part54.json (before values).
+
+- 2026-12-06T17:25Z CEO: store health check now reads the first 12 storefront cards of automatic collections for unsellable listings (patch by Calidad; fixtures PASS, live run OK). Reason: a sold-out listing sat 3rd in the automatic Christmas collection, which the manual-collection rule did not see.

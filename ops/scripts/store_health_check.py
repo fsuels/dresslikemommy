@@ -7,7 +7,10 @@ category expert. No writes, no model calls, so it costs no tokens to run.
   1 variant_without_photo      ACTIVE product with a variant that has no photo
   2 fully_unavailable          ACTIVE product whose every variant is unavailable (+ first-24 positions in manual collections);
                                FAIL only when a shopper meets it above an available product in the first 24 of a
-                               manual collection (ACTIVE products only); otherwise NOTE
+                               manual collection or the first 12 cards of an automatic (smart-sorted) collection
+                               (ACTIVE products only); otherwise NOTE. Automatic collections are read in the order
+                               the storefront shows them (public /collections/<handle>/products.json), because the
+                               Admin API's BEST_SELLING order differs from the live page.
   3 maker_size_label           Size values that look like maker codes: number+T, number+cm, bare numbers, parenthesised
                                maker notes (FAIL); "Adult" and lowercase "years" are cosmetic (NOTE); a maker code
                                on a paused size (every variant with it unavailable) is a NOTE
@@ -73,6 +76,8 @@ DESIGN_REPEAT_ALLOWLIST = (
 )
 MIN_FIRST_PHOTO_WIDTH = 500
 FIRST_N_AVAILABLE = 24
+FIRST_N_AUTOMATIC = 12
+STOREFRONT = "https://www.dresslikemommy.com"
 FIRST_N_SLEEPWEAR = 16
 
 
@@ -141,16 +146,18 @@ def run_checks(data: dict) -> list[dict]:
     # Sold-out products a shopper meets above an available product inside the first 24 of a manual collection.
     blocking: dict[str, list[str]] = defaultdict(list)
     for col in data.get("collections", []):
-        if not col.get("manual"):
-            continue
+        manual = bool(col.get("manual"))
+        limit = FIRST_N_AVAILABLE if manual else FIRST_N_AUTOMATIC
         order = [by_id.get(pid) for pid in col["active_order"]]
         last_available = max((i for i, prod in enumerate(order) if prod and not fully_unavailable(prod)), default=-1)
         for pos, pid in enumerate(col["active_order"], start=1):
             product = by_id.get(pid)
             if not product:
                 continue
-            if pos <= FIRST_N_AVAILABLE and pos - 1 < last_available and fully_unavailable(product):
-                blocking[pid].append(f"{col['handle']}#{pos}")
+            if pos <= limit and pos - 1 < last_available and fully_unavailable(product):
+                blocking[pid].append(f"{col['handle']}#{pos}" + ("" if manual else " (automatic)"))
+            if not manual:
+                continue
             if pos <= FIRST_N_AVAILABLE:
                 positions[pid].append(f"{col['handle']}#{pos}")
             # Pajama collections are where sleepwear belongs; only flag it elsewhere.
@@ -164,7 +171,7 @@ def run_checks(data: dict) -> list[dict]:
             add("variant_without_photo", p, f"{len(no_photo)} of {len(p['variants'])} variants, e.g. {no_photo[0]}")
         if fully_unavailable(p):
             if blocking.get(p["id"]):
-                add("fully_unavailable", p, "above available products in first 24: " + ", ".join(blocking[p["id"]]))
+                add("fully_unavailable", p, "above available products (first 24 manual / 12 automatic): " + ", ".join(blocking[p["id"]]))
             else:
                 where = ", ".join(positions.get(p["id"], [])) or "none"
                 add("fully_unavailable", p, f"at the tail of the active cards or below 24 (first 24: {where})", "NOTE")
@@ -300,6 +307,23 @@ COLLECTIONS_Q = """query($c:String){collections(first:100,after:$c){pageInfo{has
 COLLECTION_PRODUCTS_Q = """query($id:ID!){collection(id:$id){products(first:250,sortKey:COLLECTION_DEFAULT){nodes{id status}}}}"""
 
 
+def storefront_first_cards(handle: str, limit: int) -> list[str]:
+    """Handles of the first cards a shopper sees in a collection (public storefront JSON; no token)."""
+    url = f"{STOREFRONT}/collections/{handle}/products.json?limit={limit}"
+    request = urllib.request.Request(url, headers={"User-Agent": "dlm-store-health-check"})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return [p["handle"] for p in json.load(response).get("products", [])][:limit]
+        except urllib.error.HTTPError as exc:
+            if exc.code == 404:
+                return []  # collection not published to the online store
+            if exc.code != 429 or attempt == 2:
+                raise
+            time.sleep(5 * (attempt + 1))
+    return []
+
+
 def fetch_store(admin: Admin) -> dict:
     products, cursor = [], None
     while True:
@@ -322,11 +346,16 @@ def fetch_store(admin: Admin) -> dict:
         if not page["pageInfo"]["hasNextPage"]:
             break
         cursor = page["pageInfo"]["endCursor"]
+    by_handle = {p["handle"]: p["id"] for p in products}
     collections, cursor = [], None
     while True:
         page = admin.gql(COLLECTIONS_Q, {"c": cursor})["collections"]
         for c in page["nodes"]:
             if c["sortOrder"] != "MANUAL":
+                handles = storefront_first_cards(c["handle"], FIRST_N_AUTOMATIC)
+                if handles:
+                    collections.append({"handle": c["handle"], "manual": False,
+                                        "active_order": [by_handle[h] for h in handles if h in by_handle]})
                 continue
             nodes = admin.gql(COLLECTION_PRODUCTS_Q, {"id": c["id"]})["collection"]["products"]["nodes"]
             collections.append({"handle": c["handle"], "manual": True,

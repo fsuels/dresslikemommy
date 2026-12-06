@@ -107,6 +107,22 @@ def main() -> None:
         {"handle": "daddy-me", "manual": True, "active_order": ["P11"]}]})]
     assert notes_only and all(f["level"] == "NOTE" for f in notes_only), notes_only
     assert run_checks({"products": [clean, ok2], "collections": []}) == []
+    # Automatic collections (Calidad 2026-12-06: sold-out nordic-heart was card 3 of a BEST_SELLING collection).
+    auto_sold = product("P40", "nordic-heart-reindeer-family-matching-sweaters",
+                        variants=[{"title": "Child 2 Years", "availableForSale": False, "hasMedia": True}])
+    auto_late = product("P41", "pom-pom-star-family-matching-sweaters",
+                        variants=[{"title": "Child 2 Years", "availableForSale": False, "hasMedia": True}])
+    auto_fill = [product(f"A{i}", f"auto-{i}-daddy-and-me-sweaters", tags=["dlm-design-repeat"]) for i in range(14)]
+    auto_col = {"handle": "matching-family-christmas-outfits", "manual": False,
+                "active_order": ["A0", "A1", "P40"] + [f"A{i}" for i in range(2, 12)] + ["P41", "A12"]}
+    auto = {(f["handle"], f["level"]): f["detail"] for f in run_checks(
+        {"products": [auto_sold, auto_late] + auto_fill, "collections": [auto_col]}) if f["check"] == "fully_unavailable"}
+    assert set(auto) == {("nordic-heart-reindeer-family-matching-sweaters", "FAIL"),
+                         ("pom-pom-star-family-matching-sweaters", "NOTE")}, auto
+    assert "matching-family-christmas-outfits#3 (automatic)" in auto[("nordic-heart-reindeer-family-matching-sweaters", "FAIL")]
+    sleepy = product("P42", "plaid-tree-family-matching-pajamas", productType="Matching Family Pajamas")
+    assert not [f for f in run_checks({"products": [sleepy], "collections": [
+        {"handle": "auto", "manual": False, "active_order": ["P42"]}]}) if f["check"] == "sleepwear_in_first16"]
     print("store health check fixtures: PASS")
 
 
