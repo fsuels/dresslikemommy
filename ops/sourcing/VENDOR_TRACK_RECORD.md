@@ -113,3 +113,13 @@ Decisions for CEO:
 1. 鑫盛盛: 3 Nordic Heart Reindeer orders open 112-219 h. Read their BuckyDrop/1688 order state now; if the shop reports a stock-out, rule 1 makes 鑫盛盛 BLOCKED (2+ maker-caused cancels) and its 3 active products (Nordic Heart Reindeer, Jingle Bells Santa, one more) need a pause decision.
 2. Unknown-maker orders at 896 h and 681 h (about 37 and 28 days) are the oldest open; identify their makers and supply state first.
 3. BLOCKED makers with active products: 玺召 and 艾莉雅 have 0; the three rule-3b makers are still "not checked" (no handle-to-maker map for legacy products), so not readable today.
+
+## Update 2026-12-06 (Experto Couples, 1688 re-reads in the pane; shop names only)
+Offer pages re-read 2026-12-05/06. Prices are the adult maximum per piece shown on the page.
+| Maker | Design (our listing) | Dispatch promise | Adult CNY max | Release | Note |
+|---|---|---|---|---|---|
+| 东莞市森大服饰 (senda) | Nordic Yoke (family + couples) | 48 h | 69 | Fall 2026 | shop 9 y, pickup 99.6% |
+| 东莞市森大服饰 (senda) | Burgundy ruffle (mommy-and-me) | 48 h | 69 | Fall 2026 | unchanged |
+| 东莞市森大服饰 (senda) | Navy cable / navy pearl gingham | 48 h | 75 | Fall 2026 | unchanged |
+| 东莞市森大服饰 (senda) | Pom-pom star (family ACTIVE, couples DRAFT) | DELISTED | - | - | see incident below |
+Incident 2026-12-06, senda, pom-pom star: the maker's offer page returns 404 on two loads; the whole senda catalog (4 pages, 39 red designs viewed) has no relisted star design. Cause: supplier delisted the design (not a cancellation, no customer order affected as of the read). Action taken: CEO set pom-pom-star-family-matching-sweaters to 0 stock; the couples draft stays DRAFT. Counts as a supply-continuity incident, not maker-caused under rule 5 (no order failed). senda stays GOOD. Rule for experts: re-read every senda source offer before a seasonal push; senda removes designs.
