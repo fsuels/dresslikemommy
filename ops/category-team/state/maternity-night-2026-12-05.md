@@ -1,5 +1,34 @@
 # Maternity night queue — 2026-12-05
 
+## 1688 TURN PLAN (updated 2026-12-06; start only when the CEO writes TURN)
+**Where:** side browser on 1688. Open each offer by its own page; do not use the search box unless step 6 says so.
+
+**Rules:**
+- Do not message makers.
+- Stop at any login or CAPTCHA.
+- No offer ids or links in repo files.
+
+**Order:**
+1. **Feather robe colour photos (first).**
+   - Read the full-size photo of every colour we sell: Black, Burgundy, Forest Green, Champagne Gold, Blush Pink and White.
+   - Check it is the same satin feather robe. Our photos show one wide cuff band plus feather down the whole front edge.
+   - Make per-colour photos that match the maker's, and send them to Calidad.
+   - After Calidad's PASS, restore stock from `receipts/maternity-2026-12-06/feather-robe-pause-before.json`.
+   - Then move the robe back up in /collections/maternity, and release Pin 34 from HOLD.
+2. **Sharp source photos for the missing #3 close-ups.** Read the offer-page detail images (larger than our saved 741–1600 px refs) for:
+   - ivory-floral-lace set;
+   - floral-tulle-cape (a photo without the watermark);
+   - sheer-tulle-ruffle-collar (Fuchsia Pink);
+   - ruffle-tulle-v-neck-tie-waist (Light Blue);
+   - one-shoulder-rosette (Dusty Rose).
+   Save only the files. Crops go to Calidad first.
+3. **Back photo and closure on our live Fanke gowns.** Read lining (里料/内衬), stretch (弹力), closure and any back photo for the 6 top sellers. This unblocks back views and the description gaps.
+4. **Extra maker colours** for the single-colour gowns: ruffled tulle, strapless mermaid, tiered sweetheart, bloom fishtail, cloud-sleeve. Only if the maker photographs each colour.
+5. **New listings:** the "Next 1688 turn list" below, steps 1–5. Order: followed-suppliers feed, Fanke newest (red or burgundy long-sleeve tulle or satin), 东莞泳顺制衣, then AlphaShop nursing maxi.
+6. **Open search,** only if steps 1–5 of that list give nothing.
+
+**Gate for any new offer:** released in 2026, pickup ≥ 95%, store ≥ 5 years, dispatch ≤ 48 h, landed ≤ 50%, net ≥ 35%, and a maker photo for every colour.
+
 Owner: Experto Maternity. Source data: 30-day ShopifyQL sessions by landing page (read 2026-12-05), Admin product readback of the 31 active listings, saved maker data in `ops/sourcing/state/recipes/` and `ops/sourcing/state/skus/`. No 1688 browsing.
 
 ## Unit 1 — raise the listings (photos and descriptions)
@@ -259,3 +288,17 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
 - **Option values:** all translated in de/fr/es/it/nl.
 - **Photo alts:** 78 maternity alts had no translation. I wrote 388 translations by hand and applied them with 0 errors and 0 readback mismatches. Live, 0 English alts remain on 5 pages, one per language.
 - Receipt: `ops/category-team/receipts/maternity-2026-12-06/guide-links-and-alt-translations.json`.
+
+## Second CEO batch (2026-12-06): 15 more languages, Valentine facts, plus size, close-ups for 11-25
+- **Photo alts in 15 more languages** (ar, cs, da, el, fi, he, hi, ja, ko, no, pl, pt-BR, ro, ru, sv):
+  - Three Opus translator subagents wrote the 78 alts per language; no machine translation. I validated keys, length, script and leftover English.
+  - Applied: 1,168 written, 0 errors, 0 readback mismatches.
+  - Every maternity alt is now translated in all 20 languages. Live, 0 English on 6 pages; pt-BR is served at /pt.
+- **Valentine facts for SEO:** 12 red, pink and burgundy gowns, each in stock in every size, with sizes, price and the page's make-time line. Sent to SEO (shared note `maternity-valentine-and-plus-size-facts-2026-12-06.md`).
+- **Plus size:**
+  - 23 gowns go to US 26W, with the hero colour in stock at 26W on all 23.
+  - The plus-size guide has 11 links; one-shoulder-rosette stops at 20W, and the guide says so.
+  - Proposed to SEO: swap it for rose-hem. The guide is SEO's; I made no write.
+- **Close-ups at #3 for 11-25:** 4 new crops sent to Calidad and not applied (ruffle-cloud, organza, sheer robe, one-shoulder borderline). Five listings have no clean crop possible.
+- **1688 turn plan:** written at the top of this file.
+- Receipt: `ops/category-team/receipts/maternity-2026-12-06/alts-15-locales-valentine-plus-closeups.json`.
