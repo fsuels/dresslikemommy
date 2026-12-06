@@ -117,7 +117,15 @@ Columns: date | search sessions | google | bing+ddg+yahoo | carts from search | 
 | 2026-11-24 | 226 | 220 | 6 | 21 | 2 | 1 / 4 | 220.6 | +23% | ORGÁNICO REAL (sin gad_/gclid/gbraid/wbraid/msclkid/cpc); compras en sesión 1; anuncios aparte: 12 sesiones, 0 carritos |
 | 2026-11-25 | 174 | 166 | 8 | 17 | 2 | 0 / 2 | 214.6 | +14% | ORGÁNICO REAL (sin gad_/gclid/gbraid/wbraid/msclkid/cpc); compras en sesión 0; anuncios aparte: 8 sesiones, 1 carritos |
 | 2026-11-26 | 129 | 124 | 5 | 9 | 0 | 0 / 4 |  |  | ORGÁNICO REAL (sin gad_/gclid/gbraid/wbraid/msclkid/cpc); compras en sesión 0; anuncios aparte: 13 sesiones, 0 carritos; DÍA PARCIAL hasta ~19:30 hora de la tienda, sin media 7d; primer día de los cambios del 26-nov |
-| 2026-12-05 | 270 | | | 20 | 4 | 1 / n/a | 285.6 | +52% | HUMAN ONLY (human_or_bot_session = human; no gad_/gclid/gbraid/wbraid/msclkid/cpc); week 11-29 → 12-05 = 1,999 sessions / 164 carts / 28 reached checkout / 11 completed vs 11-22 → 11-28 = 1,316 / 115 / 15 / 5; google/other split and all-source orders not pulled; added by Experto Merchant 2026-12-06 |
+| 2026-11-27 | 193 | 186 | 7 | 18 | 2 | 0 / n/a | 181.1 | +8% | HUMAN ONLY (human_or_bot_session = human; no gad_/gclid/gbraid/wbraid/msclkid/cpc); backfilled 2026-12-06 by Experto Merchant; all-source orders not pulled |
+| 2026-11-28 | 220 | 213 | 7 | 20 | 5 | 2 / n/a | 188.0 | +11% | HUMAN ONLY (human_or_bot_session = human; no gad_/gclid/gbraid/wbraid/msclkid/cpc); backfilled 2026-12-06 by Experto Merchant; all-source orders not pulled |
+| 2026-11-29 | 288 | 276 | 12 | 28 | 4 | 2 / n/a | 198.9 | +16% | HUMAN ONLY (human_or_bot_session = human; no gad_/gclid/gbraid/wbraid/msclkid/cpc); backfilled 2026-12-06 by Experto Merchant; all-source orders not pulled |
+| 2026-11-30 | 236 | 228 | 8 | 23 | 6 | 1 / n/a | 206.4 | +18% | HUMAN ONLY (human_or_bot_session = human; no gad_/gclid/gbraid/wbraid/msclkid/cpc); backfilled 2026-12-06 by Experto Merchant; all-source orders not pulled |
+| 2026-12-01 | 294 | 285 | 9 | 34 | 3 | 1 / n/a | 220.0 | +25% | HUMAN ONLY (human_or_bot_session = human; no gad_/gclid/gbraid/wbraid/msclkid/cpc); backfilled 2026-12-06 by Experto Merchant; all-source orders not pulled |
+| 2026-12-02 | 299 | 288 | 11 | 18 | 2 | 2 / n/a | 239.9 | +37% | HUMAN ONLY (human_or_bot_session = human; no gad_/gclid/gbraid/wbraid/msclkid/cpc); backfilled 2026-12-06 by Experto Merchant; all-source orders not pulled |
+| 2026-12-03 | 309 | 302 | 7 | 15 | 3 | 2 / n/a | 262.7 | +49% | HUMAN ONLY (human_or_bot_session = human; no gad_/gclid/gbraid/wbraid/msclkid/cpc); backfilled 2026-12-06 by Experto Merchant; all-source orders not pulled |
+| 2026-12-04 | 303 | 292 | 11 | 26 | 6 | 2 / n/a | 278.4 | +54% | HUMAN ONLY (human_or_bot_session = human; no gad_/gclid/gbraid/wbraid/msclkid/cpc); backfilled 2026-12-06 by Experto Merchant; all-source orders not pulled |
+| 2026-12-05 | 270 | 259 | 12 | 20 | 4 | 1 / n/a | 285.6 | +52% | HUMAN ONLY (human_or_bot_session = human; no gad_/gclid/gbraid/wbraid/msclkid/cpc); week 11-29 → 12-05 = 1,999 sessions / 164 carts / 28 reached checkout / 11 completed vs 11-22 → 11-28 = 1,316 / 115 / 15 / 5; engine split sums to 271 (one session counted under two engines); all-source orders not pulled; added by Experto Merchant 2026-12-06 |
 
 ## Weekly Search Console rows (Mondays)
 
