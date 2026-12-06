@@ -187,6 +187,14 @@ def _pad_tokens(protected, replacements):
     return TOKEN_BEFORE_RE.sub(before, TOKEN_AFTER_RE.sub(after, protected))
 
 
+def _normalize_child_entries(cache):
+    try:
+        from ops.scripts.child_role_cache import normalize_child_entries
+    except ImportError:
+        from child_role_cache import normalize_child_entries
+    return normalize_child_entries(cache)
+
+
 class TranslationBackend:
     def __init__(
         self,
@@ -207,6 +215,9 @@ class TranslationBackend:
             self.cache = json.loads(self.cache_path.read_text(encoding="utf-8"))
         else:
             self.cache = {}
+        # Plain "Child <size>" keys stay neutral; girl/boy wording only under role keys (child_role_cache.py).
+        if _normalize_child_entries(self.cache):
+            self._save_cache()
         self.glossary = load_glossary(glossary_path)
         self.cleanup_rules = load_cleanup_rules(cleanup_rules_path)
         self.batch_size = batch_size
@@ -218,6 +229,7 @@ class TranslationBackend:
         self.single_request_workers = single_request_workers
 
     def _save_cache(self):
+        _normalize_child_entries(self.cache)
         self.cache_path.write_text(json.dumps(self.cache, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     def _target_code(self, locale):
