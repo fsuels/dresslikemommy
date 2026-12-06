@@ -37,7 +37,7 @@ CONFIGS = {
         "title": "Nordic Yoke Daddy and Me Sweaters — Matching Knits",
         "seo_title": "Nordic Yoke Daddy & Me Sweaters | Dress Like Mommy",
         "seo_description": "Nordic Yoke: matching knit sweaters for dad and child, cream or gray with a black and white "
-                           "patterned yoke. Child 6-12 Months to 13-14 Years, Father S–L.",
+                           "patterned yoke. Child 6-12 Months to 13-14 Years, Father S–XL.",
         "colors": ["Cream", "Gray"], "color_codes": {"Cream": "CRM", "Gray": "GRY"},
         # Child 41.99 keeps landed under 50% at the 300 g child quote (CNY 52 + 8 + 13.5 + 60.51 = USD 20.16 = 48.0%);
         # Father 54.99 as on the couples listing (46.9% landed, net 46.0%).
@@ -55,7 +55,7 @@ CONFIGS = {
         "title": "Nordic Half-Zip Daddy and Me Sweaters — Matching Knits",
         "seo_title": "Nordic Half-Zip Daddy & Me Sweaters | Dress Like Mommy",
         "seo_description": "Nordic Half-Zip: matching dark red polo-collar knit sweaters for dad and child with a cream "
-                           "Nordic band. Child 6-12 Months to 13-14 Years, Father S–L.",
+                           "Nordic band. Child 6-12 Months to 13-14 Years, Father S–XL.",
         "colors": ["Dark Red"], "color_codes": {"Dark Red": "DRD"},
         # Prices as on the family (child 43.99, 47.6% landed) and couples (men 53.99, 49.7% landed) listings.
         "child_price": "43.99", "father_price": "53.99",
@@ -99,20 +99,27 @@ def family_sentence(family_body: str, label: str) -> str:
     return html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
 
 
+FATHER_FROM_MAKER = {"Adult L": ("Father S", "S"), "Adult XL": ("Father M", "M"), "Adult 2XL": ("Father L", "L"),
+                     "Adult 3XL": ("Father XL", "XL")}  # Calidad 2026-12-06: no gap at 75-85 kg
+CHILD_RELABEL = {"Child 6-7 Years": ("Child 7-8 Years", "KID78Y")}  # 120-130 cm is 7-8 by the age bands (Calidad)
+
+
 def rows_for(cfg: dict) -> list[dict]:
+    """Child rows and Father S-XL rows, all from the family listing's saved chart of the same maker offer."""
     fam = json.loads((ROOT / "ops/listings" / f"size-chart-{cfg['family']}.json").read_text())
-    cpl = json.loads((ROOT / "ops/listings" / f"size-chart-{cfg['couples']}.json").read_text())
     rows = []
     for r in fam:
         if r.get("audience") == "child":
-            rows.append({"label": r["picker_label"], "role": "KID", "suffix": r["sku_suffix"], "maker": r["vendor_label"],
+            label, suffix = CHILD_RELABEL.get(r["picker_label"], (r["picker_label"], r["sku_suffix"]))
+            rows.append({"label": label, "role": "KID", "suffix": suffix, "maker": r["vendor_label"],
                          "age": r["age"], "height": r["height"], "weight": r["weight"], "chest": r["chest_cm"],
                          "sleeve": r.get("sleeve_cm", "-"), "length": r["length_cm"], "price": cfg["child_price"]})
-    for r in cpl:
-        if r.get("audience") == "man":
-            rows.append({"label": r["picker_label"].replace("Man ", "Father "), "role": "DAD", "suffix": r["sku_suffix"],
-                         "maker": r["vendor_label"], "age": "-", "height": "-", "weight": r["weight"], "chest": r["chest_cm"],
-                         "sleeve": r.get("sleeve_cm", "-"), "length": r["length_cm"], "price": cfg["father_price"]})
+    for r in fam:
+        if r.get("audience") == "adult" and r["vendor_label"] in FATHER_FROM_MAKER:
+            label, suffix = FATHER_FROM_MAKER[r["vendor_label"]]
+            rows.append({"label": label, "role": "DAD", "suffix": suffix, "maker": r["vendor_label"], "age": "-",
+                         "height": "-", "weight": r["weight"], "chest": r["chest_cm"], "sleeve": r.get("sleeve_cm", "-"),
+                         "length": r["length_cm"], "price": cfg["father_price"]})
     return rows
 
 
@@ -131,7 +138,7 @@ def build_body(cfg: dict, rows: list[dict], family_body: str) -> str:
              ("Design details:", family_sentence(family_body, "Design details:")),
              ("Care:", family_sentence(family_body, "Care:")),
              ("Size range:", f"{rows[0]['label']} through {[r for r in rows if r['role'] == 'KID'][-1]['label']}, "
-                             "and Father S through Father L.")]
+                             "and Father S through Father XL.")]
     th = ["Size", "Age", "Height (cm)", "Weight (kg)", "Chest/Bust (cm)", "Sleeve (cm)", "Garment Length (cm)"]
     trs = []
     for r in rows:
@@ -145,7 +152,7 @@ def build_body(cfg: dict, rows: list[dict], family_body: str) -> str:
         "<thead><tr>\n" + "\n".join(f"<th>{esc(h)}</th>" for h in th) + "\n</tr></thead>\n",
         "<tbody>\n" + "\n".join(trs) + "\n</tbody>\n</table>",
         f"<p>{fam_note[0].strip()}</p>",
-        "<p>Men's sizes run S to L only, and each size has its own row in the chart.</p>",
+        "<p>Men's sizes run S to XL, and each size has its own row in the chart.</p>",
         "<p>Pick a size for dad and one for your child for a cozy matching look.</p>",
     ])
 
