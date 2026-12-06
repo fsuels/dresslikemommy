@@ -222,3 +222,14 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
   - 5 Halloween pajama pages are still active.
   - No sold-out colour shows first on any page.
 - Receipt: `ops/category-team/receipts/summer-related-products-cross-category-2026-12-06.json`.
+
+## Top-10 Google pages, Valentine cards, baby shower list (CEO, 2026-12-06)
+- **Top 10, and how they were ranked:** Search Console is not reachable from this session, so the 10 were ranked by Google sessions per landing page from Shopify (90 days). Photo per colour, sold-out colours and alts were clean on all 10.
+- **Fix: colour picked by default.** On 6 Valentine-first-photo gowns the default colour did not match the red/pink/burgundy first photo. Reordered the colour values so the photo colour is first. Readback 6/6; live now selects Red on dotted tulle.
+- **Related lists:** 7 lists topped up from 3 to 5 (readback 7/7).
+- **Alts:** 2 alts capitalised.
+- **Size chart:** at 375 px the Hollow to Floor column needs a sideways swipe (theme; SEO owns it).
+- **Valentine cards:** 13/13 have a red, pink or burgundy first photo, and that colour is the default selection and in stock.
+- **Baby shower:** sent SEO the 8 pieces.
+- **Proposals for Frank:** `ops/category-team/state/maternity-top10-proposals-for-frank-2026-12-06.md` (Red missing from 2 colour lists; one-cell size chart on 2 one-size sets).
+- Receipt: `ops/category-team/receipts/maternity-2026-12-06/top10-google-valentine-cards.json`.
