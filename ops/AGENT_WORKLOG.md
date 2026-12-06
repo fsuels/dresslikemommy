@@ -58243,3 +58243,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T16:00Z family-matching part 43: 15 Pin drafts (not posted) + read-only thick/warm claim list for 146 active Family listings (10 claims lack maker data, 3 fr-only drifts); no live writes.
 
 - 2026-12-06T16:04Z family-matching part 44: colour/pattern metafields on 5 summer sets (+ sunset-ombre Google colour) and 4 fr/es warmth wording fixes; admin 9/9, live 4/4; Merchant notified before/after. Rollback: summer_color_and_warmth_text_part44.json.
+
+- 2026-12-06T16:08Z family-matching part 45: nordic-half-zip search title+description (EN + 20 locales, live checked; re-measure 2027-01-03); sunset-ombre Google colour translations fixed in 20 locales; es/de/fr mobile collection check 0 defects. Rollback: halfzip_seo_and_sunset_color_tr_part45.json.
