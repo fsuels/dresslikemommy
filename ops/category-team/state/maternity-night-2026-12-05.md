@@ -569,3 +569,20 @@ Source: `ops/sourcing/state/skus/` and the recipes. The maker charges the same p
 3. Then the existing order below (old-source re-reads).
 
 Offer ids are in the private list only.
+
+## 1688 TURN 2 result (2026-12-06, about 05:50–06:05 EST): 1 passes, recommended HOLD
+**Setup:** 4 offer pages, one at a time, about 30 s apart. Read only, no downloads, no slider. Ids are in the private list.
+- **8-year store, halter chiffon gown:** FAIL. Summer 2026 tag and a 45-day promise.
+- **Fuenna, 7 years** (maker of our organza-puff-sleeve and lavender-halter), pink organza off-shoulder ruffled robe with train: **passes rule 15.**
+  - Fall 2026 tag, 10-day dispatch, service 4.5, 30-day refund rate 0.00%, 800 g, minimum order 1.
+  - **Weak points:**
+    - Its silhouette is close to our sheer tiered-ruffle robe.
+    - The cost (CNY 358) gives a price of about $216, above our top gown ($161.99).
+    - It is one size with no measurement range shown.
+    - Pink is the only colour.
+    - It has fewer than 10 sales a year.
+  - **Economics:** landed cost about 32% of the price.
+- **4-year store, Asian studio sets:** FAIL. Wrong style, Spring 2026, and fewer than 10 sales a month against the 500+ needed.
+- **4-year store, halter chiffon:** FAIL. 30-day dispatch and Summer 2026 tag.
+
+**My pick:** do not spend Frank's photo-download yes on the Fuenna robe; keep it as a fallback. The next turn should go to AlphaShop's merchant table and the followed-suppliers feed.
