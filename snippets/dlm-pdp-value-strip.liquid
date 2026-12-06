@@ -14,7 +14,7 @@
   CLS: the strip is server-rendered. The date <strong> reserves its final
   width (min-width) so the JS swap from "12-16 days" to a date range does not
   rewrap. The holiday order-by slot (filled by assets/dlm-holiday-order-by.js)
-  is reserved only for Christmas/Halloween-tagged products inside that
+  is reserved only for Halloween/Valentine-tagged products inside that
   script's lead window; LEAD mirrors its HOLIDAYS[*].lead (Christmas 14,
   Halloween 60). The script hides the slot when no line applies.
 {%- endcomment -%}
@@ -41,6 +41,7 @@
   assign vs_word_chars = 'abcdefghijklmnopqrstuvwxyz0123456789_'
   assign vs_christmas = false
   assign vs_halloween = false
+  assign vs_valentine = false
   for vs_tag in product.tags
     assign vs_t = vs_tag | downcase | strip
     assign vs_head = vs_t | slice: 0, 7
@@ -57,6 +58,11 @@
       assign vs_christmas = true
     elsif vs_boundary and vs_word == 'halloween'
       assign vs_halloween = true
+    endif
+    # Mirrors /^valentine/ in the JS ("Valentine's Day" tag).
+    assign vs_v = vs_tag | downcase | strip | slice: 0, 9
+    if vs_v == 'valentine'
+      assign vs_valentine = true
     endif
   endfor
 
@@ -81,6 +87,31 @@
       assign vs_days = vs_target | minus: vs_now | divided_by: 86400
       assign vs_open_until = vs_window_max | plus: 60
       if vs_days >= vs_window_max and vs_days <= vs_open_until
+        assign vs_holiday_slot = true
+      endif
+    endif
+  endif
+  # Valentine (target Feb 13): the window is the country's own dated estimate
+  # (transit + 5 handling + made-to-order days, as in delivery-estimate-copy);
+  # the JS cutoff is that maximum + 5 policy days, shown for 14 days before it.
+  if vs_valentine
+    capture vs_vt
+      render 'dlm-transit-map', country: localization.country.iso_code
+    endcapture
+    assign vs_vt = vs_vt | strip
+    if vs_vt != blank
+      assign vs_vmax = vs_vt | split: '-' | last | plus: 5
+      assign vs_vmto = product.metafields.custom.made_to_order_days.value | default: 0
+      assign vs_vmax = vs_vmax | plus: vs_vmto | plus: 5
+      assign vs_now = 'now' | date: '%s' | plus: 0
+      assign vs_year = 'now' | date: '%Y' | plus: 0
+      assign vs_target = vs_year | append: '-02-13' | date: '%s' | plus: 0
+      if vs_target < vs_now
+        assign vs_target = vs_year | plus: 1 | append: '-02-13' | date: '%s' | plus: 0
+      endif
+      assign vs_days = vs_target | minus: vs_now | divided_by: 86400
+      assign vs_open_until = vs_vmax | plus: 14
+      if vs_days >= vs_vmax and vs_days <= vs_open_until
         assign vs_holiday_slot = true
       endif
     endif

@@ -136,7 +136,7 @@ test('every language says estimated and keeps the date slot; unknown falls back 
   for (const lang of [...published, 'hu', 'tr', 'zh', 'zh-hant']) {
     const copy = api.copy[lang];
     assert.ok(copy, lang);
-    for (const key of ['halloween', 'christmas']) {
+    for (const key of ['halloween', 'christmas', 'valentine']) {
       assert.equal(copy[key].split('{date}').length, 2, `${lang} ${key}`);
       assert.doesNotMatch(copy[key], /guarant/i, `${lang} ${key}`);
     }
@@ -441,4 +441,23 @@ test('one date block: no short Christmas line is added when the value strip carr
   };
   assert.equal(run(true), 0, 'the full line in the strip replaces the short line');
   assert.equal(run(false), 1, 'without the full line the short line is still added');
+});
+
+test('Valentine 2027 (CEO approved 2026-12-06): cutoff = Feb 13 minus window max minus 5, shown 14 days, every dated country', () => {
+  const api = load();
+  const tags = ["Valentine's Day", 'Family Matching'];
+  assert.deepEqual([...api.detectHolidays(tags)], ['valentine']);
+  // US sweater 12-19 days -> Wed Jan 20; opens Jan 6, gone Jan 21.
+  assert.equal(api.pickOrderBy(tags, '12-19 days', new Date(2027, 0, 5)), null);
+  assert.deepEqual(ymd(api.pickOrderBy(tags, '12-19 days', new Date(2027, 0, 6)).cutoff), [2027, 1, 20, 3]);
+  assert.deepEqual(ymd(api.pickOrderBy(tags, '12-19 days', new Date(2027, 0, 20)).cutoff), [2027, 1, 20, 3]);
+  assert.equal(api.pickOrderBy(tags, '12-19 days', new Date(2027, 0, 21)), null);
+  // DE sweater 19-26 days -> Wed Jan 13; 15-day gown in the US (27-34 days) -> Tue Jan 5.
+  assert.deepEqual(ymd(api.pickOrderBy(tags, '19-26 days', new Date(2027, 0, 1)).cutoff), [2027, 1, 13, 3]);
+  assert.deepEqual(ymd(api.pickOrderBy(tags, '27-34 days', new Date(2027, 0, 5)).cutoff), [2027, 1, 5, 2]);
+  assert.equal(api.pickOrderBy(tags, '27-34 days', new Date(2027, 0, 6)), null);
+  assert.ok(latestArrival(new Date(2027, 0, 20), 24) <= new Date(2027, 1, 13));
+  assert.equal(api.message('valentine', new Date(2027, 0, 20), 'en'), 'Order by Wed, Jan 20 for estimated Valentine’s Day arrival');
+  assert.equal(api.pickOrderBy(['Valentine Gift Ideas'], '12-19 days', new Date(2027, 0, 10)).holiday, 'valentine');
+  assert.equal(api.pickOrderBy(['Winter'], '12-19 days', new Date(2027, 0, 10)), null);
 });

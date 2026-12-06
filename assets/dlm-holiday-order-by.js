@@ -2,7 +2,7 @@
  * Holiday order-by line for the PDP value strip under the price
  * (snippets/dlm-pdp-value-strip.liquid) and the purchase-confidence card.
  *
- * On a Halloween or Christmas product (detected from the product's own tags
+ * On a Halloween, Christmas or Valentine's Day product (detected from the product's own tags
  * via one same-origin /products/<handle>.js request) this adds one line under
  * the delivery estimate, e.g. "Order by Thu, Oct 15 for estimated Halloween
  * arrival" The cutoff comes from the upper bound of the same localized window
@@ -42,111 +42,141 @@
   // snippets/dlm-pdp-value-strip.liquid mirrors these dates to reserve space.
   var HOLIDAYS = {
     halloween: { month: 9, day: 31, lead: 60, tag: /^(family )?halloween\b/ },
-    christmas: { month: 11, day: 23, lead: 14, tag: /^(family )?christmas\b/ }
+    christmas: { month: 11, day: 23, lead: 14, tag: /^(family )?christmas\b/ },
+    // Valentine: arrival by Feb 13 for products tagged "Valentine's Day". The
+    // window already includes transit for the shopper's country plus any
+    // made-to-order days, so a gown whose make time passes the cutoff never
+    // shows it. Shown in every country with a dated estimate (CEO, 2026-12-06).
+    valentine: { month: 1, day: 13, lead: 14, tag: /^valentine/ }
   };
-  var ORDER = ['halloween', 'christmas'];
+  var ORDER = ['halloween', 'christmas', 'valentine'];
 
   // {date} is replaced with the locale-formatted cutoff date.
   var COPY = {
     en: {
       halloween: 'Order by {date} for estimated Halloween arrival',
-      christmas: 'Order by {date} for estimated Christmas arrival'
+      christmas: 'Order by {date} for estimated Christmas arrival',
+      valentine: 'Order by {date} for estimated Valentine’s Day arrival'
     },
     es: {
       halloween: 'Pide a más tardar el {date} para una llegada estimada antes de Halloween',
-      christmas: 'Pide a más tardar el {date} para una llegada estimada antes de Navidad'
+      christmas: 'Pide a más tardar el {date} para una llegada estimada antes de Navidad',
+      valentine: 'Pide a más tardar el {date} para una llegada estimada antes de San Valentín'
     },
     fr: {
       halloween: 'Commandez d’ici le {date} pour une livraison estimée avant Halloween',
-      christmas: 'Commandez d’ici le {date} pour une livraison estimée avant Noël'
+      christmas: 'Commandez d’ici le {date} pour une livraison estimée avant Noël',
+      valentine: 'Commandez d’ici le {date} pour une livraison estimée avant la Saint-Valentin'
     },
     de: {
       halloween: 'Bis {date} bestellen für die voraussichtliche Lieferung vor Halloween',
-      christmas: 'Bis {date} bestellen für die voraussichtliche Lieferung vor Weihnachten'
+      christmas: 'Bis {date} bestellen für die voraussichtliche Lieferung vor Weihnachten',
+      valentine: 'Bis {date} bestellen für die voraussichtliche Lieferung vor dem Valentinstag'
     },
     it: {
       halloween: 'Ordina entro {date} per l’arrivo stimato prima di Halloween',
-      christmas: 'Ordina entro {date} per l’arrivo stimato prima di Natale'
+      christmas: 'Ordina entro {date} per l’arrivo stimato prima di Natale',
+      valentine: 'Ordina entro {date} per l’arrivo stimato prima di San Valentino'
     },
     nl: {
       halloween: 'Bestel uiterlijk {date} voor geschatte levering vóór Halloween',
-      christmas: 'Bestel uiterlijk {date} voor geschatte levering vóór Kerstmis'
+      christmas: 'Bestel uiterlijk {date} voor geschatte levering vóór Kerstmis',
+      valentine: 'Bestel uiterlijk {date} voor geschatte levering vóór Valentijnsdag'
     },
     pt: {
       halloween: 'Peça até {date} para a entrega estimada antes do Halloween',
-      christmas: 'Peça até {date} para a entrega estimada antes do Natal'
+      christmas: 'Peça até {date} para a entrega estimada antes do Natal',
+      valentine: 'Peça até {date} para a entrega estimada antes do Dia de São Valentim'
     },
     da: {
       halloween: 'Bestil senest {date} for anslået levering før halloween',
-      christmas: 'Bestil senest {date} for anslået levering før jul'
+      christmas: 'Bestil senest {date} for anslået levering før jul',
+      valentine: 'Bestil senest {date} for anslået levering før valentinsdag'
     },
     sv: {
       halloween: 'Beställ senast {date} för beräknad leverans före halloween',
-      christmas: 'Beställ senast {date} för beräknad leverans före jul'
+      christmas: 'Beställ senast {date} för beräknad leverans före jul',
+      valentine: 'Beställ senast {date} för beräknad leverans före alla hjärtans dag'
     },
     no: {
       halloween: 'Bestill innen {date} for estimert levering før halloween',
-      christmas: 'Bestill innen {date} for estimert levering før jul'
+      christmas: 'Bestill innen {date} for estimert levering før jul',
+      valentine: 'Bestill innen {date} for estimert levering før valentinsdagen'
     },
     pl: {
       halloween: 'Zamów do {date}, aby otrzymać szacowaną dostawę przed Halloween',
-      christmas: 'Zamów do {date}, aby otrzymać szacowaną dostawę przed Bożym Narodzeniem'
+      christmas: 'Zamów do {date}, aby otrzymać szacowaną dostawę przed Bożym Narodzeniem',
+      valentine: 'Zamów do {date}, aby otrzymać szacowaną dostawę przed Walentynkami'
     },
     cs: {
       halloween: 'Objednejte do {date} pro odhadované doručení před Halloweenem',
-      christmas: 'Objednejte do {date} pro odhadované doručení před Vánoci'
+      christmas: 'Objednejte do {date} pro odhadované doručení před Vánoci',
+      valentine: 'Objednejte do {date} pro odhadované doručení před Valentýnem'
     },
     fi: {
       halloween: 'Tilaa viimeistään {date}, niin arvioitu toimitus on ennen halloweenia',
-      christmas: 'Tilaa viimeistään {date}, niin arvioitu toimitus on ennen joulua'
+      christmas: 'Tilaa viimeistään {date}, niin arvioitu toimitus on ennen joulua',
+      valentine: 'Tilaa viimeistään {date}, niin arvioitu toimitus on ennen ystävänpäivää'
     },
     ro: {
       halloween: 'Comandați până pe {date} pentru livrarea estimată înainte de Halloween',
-      christmas: 'Comandați până pe {date} pentru livrarea estimată înainte de Crăciun'
+      christmas: 'Comandați până pe {date} pentru livrarea estimată înainte de Crăciun',
+      valentine: 'Comandați până pe {date} pentru livrarea estimată înainte de Ziua Îndrăgostiților'
     },
     el: {
       halloween: 'Παραγγείλτε έως {date} για εκτιμώμενη παράδοση πριν από το Halloween',
-      christmas: 'Παραγγείλτε έως {date} για εκτιμώμενη παράδοση πριν από τα Χριστούγεννα'
+      christmas: 'Παραγγείλτε έως {date} για εκτιμώμενη παράδοση πριν από τα Χριστούγεννα',
+      valentine: 'Παραγγείλτε έως {date} για εκτιμώμενη παράδοση πριν από την ημέρα του Αγίου Βαλεντίνου'
     },
     hu: {
       halloween: 'Rendeljen legkésőbb {date} a becsült Halloween előtti kézbesítéshez',
-      christmas: 'Rendeljen legkésőbb {date} a becsült karácsony előtti kézbesítéshez'
+      christmas: 'Rendeljen legkésőbb {date} a becsült karácsony előtti kézbesítéshez',
+      valentine: 'Rendeljen legkésőbb {date} a becsült Valentin-nap előtti kézbesítéshez'
     },
     tr: {
       halloween: 'Cadılar Bayramı’ndan önce tahmini teslimat için en geç {date} sipariş verin',
-      christmas: 'Noel’den önce tahmini teslimat için en geç {date} sipariş verin'
+      christmas: 'Noel’den önce tahmini teslimat için en geç {date} sipariş verin',
+      valentine: 'Sevgililer Günü’nden önce tahmini teslimat için en geç {date} sipariş verin'
     },
     ru: {
       halloween: 'Закажите не позднее {date} — ориентировочная доставка до Хэллоуина',
-      christmas: 'Закажите не позднее {date} — ориентировочная доставка до Рождества'
+      christmas: 'Закажите не позднее {date} — ориентировочная доставка до Рождества',
+      valentine: 'Закажите не позднее {date} — ориентировочная доставка до Дня святого Валентина'
     },
     ar: {
       halloween: 'اطلب بحلول {date} للتوصيل المتوقع قبل الهالوين',
-      christmas: 'اطلب بحلول {date} للتوصيل المتوقع قبل عيد الميلاد'
+      christmas: 'اطلب بحلول {date} للتوصيل المتوقع قبل عيد الميلاد',
+      valentine: 'اطلب بحلول {date} للتوصيل المتوقع قبل عيد الحب'
     },
     he: {
       halloween: 'הזמינו עד {date} להגעה משוערת לפני האלווין',
-      christmas: 'הזמינו עד {date} להגעה משוערת לפני חג המולד'
+      christmas: 'הזמינו עד {date} להגעה משוערת לפני חג המולד',
+      valentine: 'הזמינו עד {date} להגעה משוערת לפני יום האהבה'
     },
     hi: {
       halloween: 'हैलोवीन से पहले अनुमानित डिलीवरी के लिए {date} तक ऑर्डर करें',
-      christmas: 'क्रिसमस से पहले अनुमानित डिलीवरी के लिए {date} तक ऑर्डर करें'
+      christmas: 'क्रिसमस से पहले अनुमानित डिलीवरी के लिए {date} तक ऑर्डर करें',
+      valentine: 'वैलेंटाइन डे से पहले अनुमानित डिलीवरी के लिए {date} तक ऑर्डर करें'
     },
     ja: {
       halloween: '{date}までのご注文で、ハロウィンまでのお届け目安',
-      christmas: '{date}までのご注文で、クリスマスまでのお届け目安'
+      christmas: '{date}までのご注文で、クリスマスまでのお届け目安',
+      valentine: '{date}までのご注文で、バレンタインデーまでのお届け目安'
     },
     ko: {
       halloween: '{date}까지 주문 시 할로윈 전 도착 예상',
-      christmas: '{date}까지 주문 시 크리스마스 전 도착 예상'
+      christmas: '{date}까지 주문 시 크리스마스 전 도착 예상',
+      valentine: '{date}까지 주문 시 밸런타인데이 전 도착 예상'
     },
     zh: {
       halloween: '{date}前下单，预计万圣节前送达',
-      christmas: '{date}前下单，预计圣诞节前送达'
+      christmas: '{date}前下单，预计圣诞节前送达',
+      valentine: '{date}前下单，预计情人节前送达'
     },
     'zh-hant': {
       halloween: '{date}前下單，預計萬聖節前送達',
-      christmas: '{date}前下單，預計聖誕節前送達'
+      christmas: '{date}前下單，預計聖誕節前送達',
+      valentine: '{date}前下單，預計情人節前送達'
     }
   };
 
