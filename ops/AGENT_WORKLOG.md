@@ -58241,3 +58241,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T17:00Z maternity (Experto Maternity, Opus): read-only source/SKU risk check for the 31 active maternity listings (CEO ask). 31/31 have a source in the private index, 0 shared SKUs, 8 units in 90 days over 7 listings, make days Admin = recorded offer = page text on 31/31. Private index maker column filled for 28 (backup in private rollback). Flagged: 27 maternity recipes name a maker shop id in committed evidence lines. File: ops/category-team/state/maternity-source-risk-2026-12-06.md. No Shopify change.
 
 - 2026-12-06T16:00Z family-matching part 43: 15 Pin drafts (not posted) + read-only thick/warm claim list for 146 active Family listings (10 claims lack maker data, 3 fr-only drifts); no live writes.
+
+- 2026-12-06T16:04Z family-matching part 44: colour/pattern metafields on 5 summer sets (+ sunset-ombre Google colour) and 4 fr/es warmth wording fixes; admin 9/9, live 4/4; Merchant notified before/after. Rollback: summer_color_and_warmth_text_part44.json.
