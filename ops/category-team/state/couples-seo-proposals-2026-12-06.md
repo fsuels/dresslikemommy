@@ -1,4 +1,4 @@
-# Couples listings: search title and description proposals (Experto Couples, 2026-12-06, NOT applied)
+# Couples listings: search title and description proposals (Experto Couples, 2026-12-06; APPLIED as written on CEO yes)
 
 Evidence: Google autocomplete read 2026-12-06 (en-US, es-ES, de-DE, fr-FR), no volumes. Top phrases: en "matching couples sweaters", "his and hers sweaters", "couple valentine sweaters", "couples matching valentines sweaters", "matching couples sweatshirts"; es "suéteres para parejas", "sudaderas para parejas", "suéter de parejas" ("jerséis de pareja" returns nothing); de "partner pullover", "pärchen pullover", "partnerlook pullover", "partner pullover valentinstag" ("Troyer" not seen); fr "pull couple", "pull couple assorti", "sweat couple", "pull saint valentin couple". GSC has no couples-product query rows (8 listings are 0-6 days old).
 English today: no search title is set, so Google gets the product title + store name; English product titles are NOT touched (proposal sets only the search title). "keep" = current value already uses the searched phrase. Length: title ≤60 without the store name the theme adds, description ≤160. No stock, shipping or review claims.
@@ -146,3 +146,11 @@ English today: no search title is set, so Google gets the product title + store 
   - proposed: keep
   - description now: Losanges vintage : pulls en maille assortis pour lui et elle à motif jacquard losanges marron, moutarde et crème. Femme S–3XL, homme S–XL.
   - proposed (123 chars): Pull couple assorti esprit vintage : maille à losanges marron, moutarde et crème pour lui et elle. Femme S–3XL, homme S–XL.
+
+## Applied 2026-12-06 (CEO yes, all 8, en/es/de/fr as written)
+- Order: 4 red, then 4 winter. Before-state (English search title/description, title_tag/description_tag metafields, meta_title/meta_description in all 20 locales): receipts-couples/seo-8-couples-before-2026-12-06.json.
+- English: title and description sent together in one productUpdate (seo), read back equal on all 8.
+- Translations: es/de/fr set to the proposed (or kept) values; the other 17 locales re-registered with their existing values against the new English digests. Admin readback: 0 outdated meta_title/meta_description in 20 locales on all 8.
+- Live (main theme, cache-busted): <title> and meta description on /products, /es, /de, /fr for all 8 = 32 pages equal the approved text. The theme adds "– Dress Like Mommy" after English titles (unchanged theme behaviour).
+- Re-measure in Search Console on 2027-01-03 (28 days): impressions, clicks and position for the 8 URLs and the phrases above, per country (US, ES/MX, DE, FR). Kill rule: if all 8 still show 0 impressions, the phrases need on-page support (guide links already exist) rather than more title edits.
+- Rollback: restore the receipt values (productUpdate seo + translationsRegister).
