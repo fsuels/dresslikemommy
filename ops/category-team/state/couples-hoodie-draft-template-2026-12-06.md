@@ -76,3 +76,42 @@ Rules kept: same section order as the 8 live couples listings; no stock, shippin
 **Variants:** Size = Woman S … Woman [max], Man S … Man [max] (× Color = [colours] if more than one); one photo per colour.
 
 **Not allowed in this text:** "in stock", "ships in", "arrives by", "best seller", star ratings, review counts, "limited", gift-deadline lines.
+
+## Cost sheet — 400 g and 600 g parcel (prepared 2026-12-06, for the first anman offer)
+
+Inputs (same as ops/scripts/price_floor_check.py): domestic CNY 8, services CNY 13.5, FX 6.6459, card fee 2.9% + $0.30, refunds 3.7%. Pass = landed ≤ 50% of price AND net ≥ 35%. Freight is BuckyDrop YunExpress US clothing, interpolated between the 200/500/1000 g quotes:
+- 400 g: freight CNY 71.60
+- 600 g: freight CNY 89.59
+- 1000 g: freight CNY 124.45
+
+Re-run `price_floor_check.py` with the day's freight quote and FX before building; this table is the one-read screen.
+
+### A. Highest unit cost (CNY, largest adult size) that still passes at each price
+
+| Price | 400 g | 600 g | 1000 g |
+|---|---|---|---|
+| 44.99 | 56.4 | 38.4 | 3.5 |
+| 49.99 | 73.0 | 55.0 | 20.1 |
+| 54.99 | 89.6 | 71.6 | 36.7 |
+| 59.99 | 106.3 | 88.2 | 53.3 |
+| 64.99 | 122.9 | 104.9 | 70.0 |
+
+### B. Lowest passing price (.99) for a given unit cost
+
+| Unit CNY | 400 g | 600 g | 1000 g | Store formula sale price |
+|---|---|---|---|---|
+| 40 | 40.99 | 45.99 | 55.99 | 28.99 |
+| 50 | 43.99 | 48.99 | 58.99 | 34.99 |
+| 60 | 46.99 | 51.99 | 61.99 | 40.99 |
+| 70 | 49.99 | 54.99 | 64.99 | 46.99 |
+| 80 | 52.99 | 57.99 | 68.99 | 51.99 |
+| 90 | 55.99 | 60.99 | 71.99 | 57.99 |
+
+Note: at every cost the store formula gives a lower price than the lowest passing price, so the formula alone never clears the floor. The live couples listings are already priced in the 44.99–54.99 band, above their formula prices, and this sheet uses that band.
+
+How to read it in one pass:
+1. Take the offer's cost for its largest adult size and its stated gross weight. If no weight is stated, use the 600 g column; fleece-lined hoodies sit near it.
+2. In table A, find the price the hoodie would sell at. The live couples band is 49.99–54.99. The offer passes if its cost is at or below that cell. For example, at 54.99 and 600 g a cost up to CNY 71.6 passes.
+3. If the cost is above that cell, table B gives the lowest price that would pass. Any price above 54.99 is a CEO decision; this sheet sets no price.
+
+Unit costs and the offer itself stay in the private round notes; the repo records only the pass/fail result and percentages.
