@@ -6,7 +6,7 @@ Status: ACTIVE. CEO assignment. Experto Maternity is sole writer of the translat
 
 ## Couples body second native read in pt-BR/da/no/fi/cs (Experto Couples) — 2026-12-06
 
-Status: DONE for the bodies (21 fixes: cs 8 9a38c09, fi 11 e19d80f, pt-BR 1 ca243ae, da 1 37c7683, no 0; readback 21/21, live checked). Double Heart DRAFT search pairs set in en + 20 locales. Navy-raglan pairs still wait on Experto SEO (ready in receipts-couples/search-pairs-16-couples-sweatshirts-2026-12-06.json plus the en/es/de/fr proposal); this claim stays open for that one write only. CEO assignment. Experto Couples is sole writer of the translated product body (body_html, text outside the size tables) of its own 8 ACTIVE couples listings in pt-BR, da, no, fi, cs only (Maternity covered pl/ro/it/nl/sv). Also writes the search pairs (meta_title/meta_description, all locales) of its DRAFT double-heart-couples-sweatshirts; navy-raglan search pairs wait on Experto SEO's answer. Truth first. Guards: tables byte-identical, digits unchanged outside tables, no stock/shipping/review/bestseller words, fail-closed if the value changed since fetch, readback, live storefront check, Merchant told before the first write, one language per commit, samples to Calidad. Size buttons and size-chart row labels frozen. Yields at once on the CEO's «TURN de 1688».
+Status: DONE (bodies: 21 fixes, cs 9a38c09, fi e19d80f, pt-BR ca243ae, da 37c7683, no 0; Double Heart DRAFT search pairs en + 20 locales 2306122; navy-raglan search pairs en + 20 locales written 2026-12-06 ~22:45Z after Experto SEO confirmed no measurement, readback 20/20, live checked; receipts in ops/category-team/state/receipts-couples/).
 
 ## Couples es/de/fr body native read (Experto Couples) — 2026-12-06
 

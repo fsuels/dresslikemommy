@@ -245,3 +245,4 @@ Family knit body native read (ru el ar hi he ja ko, 30 Family knits/sweatshirts)
 2026-12-06 22:30Z fi body second read, 8 couples listings: 11 fixes on 8 listings, readback ok, live ok.
 2026-12-06 22:30Z pt-BR body second read, 8 couples listings: 1 fixes on 1 listings, readback ok, live ok.
 2026-12-06 22:30Z da body second read, 8 couples listings: 1 fixes on 1 listings, readback ok, live ok.
+2026-12-06 22:45Z navy-raglan search pairs en + 20 locales («Matching Couple Sweatshirts – Navy Raglan | Dress Like Mommy»), SEO confirmed no 12-20 measurement; readback 20/20, live en/es/de/fr/ja/pl titles ok; Merchant told before/after. Claim closed.
