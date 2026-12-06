@@ -35,6 +35,7 @@ claude: 2026-12-06T23:45Z (part 140: TURN order refreshed: seaside, tropical-pal
 > Header (State, Next, Requests, Vendors to watch) restored 2026-12-06T13:40Z from the version before commit 35fa46d (part 10), which had cut the file to log lines only. State/Next date from 2026-12-06 ~04:50Z; the log below is current.
 
 ## Log
+- 2026-12-06T23:46Z Family part 141: 7 length-held fi/ro guide search fields written after SEO clear; readback OK.
 - 2026-12-06T23:45Z Family part 140: Next item 2 (1688 TURN order) refreshed per CEO: seaside source read, tropical-palm-floral maker, ivory-linen shorts, 洋泰 red/cream raglan read; raglan floors re-run (unchanged).
 - 2026-12-06T23:43Z Family: 5 ar rows (nordic-half-zip title; together-heart title; pure-joy-heart title/meta_title/meta_description) - design names kept in English, كنزات for sweaters. Readback OK.
 - 2026-12-06T23:42Z Family: santa-and-friends fi title -> joulucollegepaidat; 4 fi guides' link text/alt to the new live title; family-christmas-photo-outfits-2026 fi/nl meta_title trimmed to base <=46. Readback OK; Merchant AFTER sent.

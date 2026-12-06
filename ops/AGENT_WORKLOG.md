@@ -58715,3 +58715,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T23:43Z Family: 5 ar rows (nordic-half-zip title; together-heart title; pure-joy-heart title/meta_title/meta_description) - design names kept in English, كنزات for sweaters. Readback OK.
 
 - 2026-12-06T23:47Z CEO: ops/scripts/price_floor_check.py added to git (was only in the shared checkout). It is the price GATE used by every expert: --freight-cny/--fx/--item; no behaviour change.
+
+- 2026-12-06T23:46Z Family part 141: 7 length-held fi/ro guide search fields written after SEO clear; readback OK.
