@@ -217,3 +217,4 @@ Unbranded only (skip AMI/CDG/Kith).
 - 2026-12-06 Couples own-listing el body read: 5 bodies, 6 fixes («εύκολο» look → «απλό», «γλυκό» → «χαριτωμένο»); live /el 2/2 at 20:15Z.
 - 2026-12-06 Couples own-listing no body read: 4 bodies, 4 fixes (% spacing, red-striped-cuff «nederkanten»); live /no 2/2 at 20:20Z.
 - 2026-12-06 Couples own-listing da body read: 7 bodies, 10 fixes (% spacing, «søm» → «nederkant», «nemt» → «enkelt matchende look», red-striped-cuff cuffs/hem); live /da 2/2 at 20:20Z.
+- 2026-12-06 Couples own-listing fi body read: 6 bodies, 8 fixes (% spacing, «helppo» → «yksinkertainen yhteensopiva tyyli»); live /fi 2/2 at 20:21Z.
