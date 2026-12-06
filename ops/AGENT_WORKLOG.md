@@ -58275,3 +58275,4 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 - 2026-12-06T17:25Z CEO: store health check now reads the first 12 storefront cards of automatic collections for unsellable listings (patch by Calidad; fixtures PASS, live run OK). Reason: a sold-out listing sat 3rd in the automatic Christmas collection, which the manual-collection rule did not see.
 - 2026-12-06T17:24Z family-matching part 55: 536 unmatched size-chart labels on 26 family sets fixed (es/it/he girl label in the dress table, cs Tatínek row); audit 0/0/0 on 28 sets in 20 languages. Rollback private before-bodies.
+- 2026-12-06T17:28Z family-matching part 56: 16 es/de/fr meta_titles restored to house form ≤65 rendered (Calidad WATCH on 6403f39); vibrant-rainbow de option value Latzhose (CEO yes). Rollback: before values in title_suffix_and_latzhose_part56.json.
