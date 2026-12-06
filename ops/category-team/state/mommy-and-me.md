@@ -339,3 +339,8 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
   - Calidad extras: sv «AVärlig» → «Luftig vävd känsla» on ivory-ruffle, ivory-dot and ivory-tiered-ruffle; de ruffle-hem «Überlage» → «Tüllschicht».
   - Merchant told before and after. Receipts: ops/organic/receipts/2026-12-06/mm-ipnp-next20/.
   - Proposal only (nothing written): en/es/de/fr search pairs for 8 knits, in the notes folder (mommy-knit-search-pairs-proposal-2026-12-06.md). Pick of the first 4: heart-button, cream-heart, navy-gingham-bow, argyle.
+- 2026-12-06 21:14:35Z–21:15:14Z, CEO-approved knit search pairs (readback clean, none outdated). **Re-measure: 2027-01-06.**
+  - New English search title and description plus all 20 translated meta pairs on heart-button, cream-heart and argyle-wool. Titles ≤65 with the brand, descriptions ≤155.
+  - navy-gingham-bow: «cable» and «brooch» removed from the search description in en and 20 languages. Titles and everything else unchanged.
+  - Calidad §47 nits: pl floral-smocked strap phrase fixed; de ruffle-hem «Tüllüberlage» → «Tülllage» (3 places). Tables and digits unchanged.
+  - The other 4 knits wait for the 01-06 read. Merchant told before and after. Receipts: ops/organic/receipts/2026-12-06/mm-knit-pairs/.
