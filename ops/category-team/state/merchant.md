@@ -250,3 +250,12 @@ Then classify each issue: fixable in Shopify product data vs feed/Worker vs Merc
 - 2026-12-06 19:20Z batch 39: Google colour rule (14 samples): >=2 product colour refs or none -> variant's own colour; exactly 1 ref -> that colour on every variant. Pattern found on 2 of 357: embroidered-heart cable (Gray; Family fixed ref 19:15:49Z, readback due) and happy-faces (Beige for Cream/Brown; open, Family). Partial-ref listings (Family 3, Maternity 4, Siblings 3) show correct colours. Also corrected batch 32-38 clock stamps (were estimates later than the real clock). File merchant-batch39-colour-reference-vs-option-2026-12-06.md.
 - 2026-12-06 19:19Z readback: embroidered-heart cable Child 1 Year / Red (shopify_US_7241063825505_41929912189025) now Color Red (en-US) / Rojo (es-US), Approved, 0 issues, updated 1 min before read. Family colour-ref write 19:15:49Z confirmed; batch 39 rule (single ref paints all variants) confirmed by the fix.
 - 2026-12-06 19:45Z batch 40: 36 listings published since 11-06, all Approved; first impression day 1-2. Nov 26 knits 1,567+/18 (1.15%), Dec 1 gowns 1,401+/8 (0.57%), Dec 1 pajamas/prints 524+/0; Dec 5-6 too new (Merchant data ends Dec 5). 8 new listings send child sizes as Adult (all in the staged age-group fix). Corrected batch 34 red-diamond Mommy 2 clicks (mismatch). Readback 19:18Z (not 19:19Z) for embroidered-heart. File merchant-batch40-new-listings-30-days-2026-12-06.md.
+- 2026-12-06 19:45Z batch 41: sv «i lager» readback, 6 offers.
+  - Daddy burgundy-trim, Family palm, blue-striped and monstera are Approved with 0 issues.
+  - Maternity tiered and deep-v (written 19:29Z, commit b4cbb0b) show text updated. They are Limited, but only by ads-only items: SEK CSS capacity, which is account-wide and also on unedited happy-faces, and the personal-hardships flag.
+  - Confirmed: the sv offer title and description are the sv meta_title and meta_description, not the product title or body.
+  - The tiered gown's custom label still says «volanger i lager» (ads-only).
+  - ru has no feed offers.
+  - happy-faces: Brown and Cream now correct in en-US, Approved; the child variants are still Adult, already in the staged fix.
+  - Files: merchant-batch41-sv-stock-wording-readback-2026-12-06.md, plus merchant-day1-checklist-proposal-2026-12-06.md (proposal only, for the weekly review).
+  - Schedule: 2026-12-07 03:30Z suffix-test read, with the nordic+polar recommendation first; Family es/de/fr/pl/ro/it spot-check rides along. Dec 9-10: re-read the Dec 5-6 cohort (20 listings) and Couples.
