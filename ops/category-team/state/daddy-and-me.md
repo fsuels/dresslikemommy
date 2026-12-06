@@ -286,3 +286,4 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
 - 2026-12-06 SEO length it: 30 title+description pairs rewritten together (title ≤65 incl. brand, search phrase first; description 110–155); readback OK; receipt ops/organic/receipts/2026-12-06/daddy-seo-length/it.
 - 2026-12-06 SEO length pt-BR: 40 title+description pairs rewritten together (title ≤65 incl. brand, search phrase first; description 110–155); readback OK; receipt ops/organic/receipts/2026-12-06/daddy-seo-length/pt-BR.
 - 2026-12-06 SEO length nl: 27 title+description pairs rewritten together (title ≤65 incl. brand, search phrase first; description 110–155); readback OK; receipt ops/organic/receipts/2026-12-06/daddy-seo-length/nl.
+- 2026-12-06 SEO length sv: 22 title+description pairs rewritten together (title ≤65 incl. brand, search phrase first; description 110–155); readback OK; receipt ops/organic/receipts/2026-12-06/daddy-seo-length/sv.
