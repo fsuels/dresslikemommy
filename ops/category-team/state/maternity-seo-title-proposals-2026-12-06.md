@@ -171,3 +171,66 @@ Measure each change 21 days later, against the same 28-day impressions, clicks a
 - de D: "Umstands-Fotoshootingkleid aus Tüll mit Plisseevolants und V-Ausschnitt. 5 Farben, US 2 bis 26W, auf Bestellung gefertigt."
 - fr T: "Robe de grossesse à volants plissés et décolleté en V | Dress Like Mommy"
 - fr D: "Robe de grossesse en tulle à volants plissés et décolleté en V pour séance photo. 5 coloris, du US 2 au 26W, confectionnée sur commande."
+
+## Batch 2: PROPOSAL ONLY (nothing written), from Experto SEO's Search Console top 8 (web, 28 days, read 2026-12-06)
+**Check of batch 1 against SEO's ranking:**
+- Batch 1 matches four of the top five by impressions:
+  - tiered-ruffle: 409
+  - white-lace: 399
+  - dotted: 299
+  - ivory-pleated: 239
+- #5 is **tiered-sweetheart** with 234. Pleated-ruffle (about 147) is not in the top 8; its change is applied and is measured like the rest.
+- The rest of the 8:
+
+| # | Listing | Impressions |
+|---|---|---|
+| 6 | feather robe | 200 |
+| 7 | ruffle-trim | 154 |
+| 8 | ivory-floral set | 153 |
+
+- **Phrases SEO sees:** "maternity photoshoot dress", "tulle maternity (photoshoot) dress", "vestido (blanco) para embarazada" and "sesión de fotos embarazada". Over half of the impressions come from non-English pages; German is almost zero.
+
+**Same rules as batch 1.** Title and description go together. Any English change ships with all 20 languages, written by Claude. `seo.title` and `seo.description` are always sent in one call.
+
+### 6. tiered-tulle-sweetheart-sheer-waist-maternity-gown (234: en 73, es 44, pt 49, ru 30, ja 19; ja query "マタニティフォト ドレス チュール" at position 8.2)
+**English**
+- Title: "Tiered Tulle Sheer-Waist Maternity Gown | Dress Like Mommy" → "Tiered Tulle Maternity Photoshoot Gown, Sheer Waist | Dress Like Mommy"
+- Description: "Maternity photoshoot gown in sky blue tulle with a sweetheart bodice, sheer waist, puff sleeves, high slit and tiers. US 2 to 26W, made to order." → "Tulle maternity dress for photoshoots in sky blue: sweetheart bodice, sheer waist, puff sleeves, high slit and a tiered skirt. US 2 to 26W, made to order."
+
+**Spanish**
+- Title: "Vestido premamá de tul en capas con cintura transparente | Dress Like Mommy" → "Vestido de tul celeste para sesión de fotos embarazada | Dress Like Mommy"
+- Description: "Vestido de tul celeste para sesión de fotos de embarazada: escote corazón, cintura transparente, mangas abullonadas, abertura alta y falda en capas. US 2 a 26W, confeccionado por encargo."
+
+**Japanese**
+- Title: "透け感ウエストのティアードチュールマタニティドレス | Dress Like Mommy" → "マタニティフォト用チュールドレス スカイブルー | Dress Like Mommy"
+
+**Brazilian Portuguese**
+- Title: "Vestido para gestante de tule em camadas com cintura transparente | Dress Like Mommy" → "Vestido de tule para ensaio gestante, cintura transparente | Dress Like Mommy"
+
+**German, French and the other 15:** rewritten to match the new English only; no new phrase targeted, since impressions are near zero.
+
+### 8. ivory-floral-lace-top-tiered-ruffle-skirt-maternity-photoshoot-set (153; queries "maternity shoot outfits" at position 1.8 and "maternity set for photoshoot")
+**Defect:** the English search title has no "maternity" at all.
+
+**English**
+- Title: "Ivory Lace Top & Tiered Skirt Set | Dress Like Mommy" → "Ivory Lace Maternity Photoshoot Set, Tiered Skirt | Dress Like Mommy"
+- Description: "Maternity photoshoot set in ivory: sleeveless V-neck floral lace crop top and low-rise tiered ruffle skirt with an uneven hem. One size, top and skirt." → "Maternity shoot outfit in ivory: sleeveless V-neck floral lace crop top and a low-rise tiered ruffle skirt with an uneven hem. One size, top and skirt."
+
+**Spanish**
+- Title: "Conjunto de top de encaje y falda en capas en marfil | Dress Like Mommy" → "Conjunto marfil para sesión de fotos de embarazo | Dress Like Mommy"
+- Description: → "Conjunto marfil para sesión de fotos de embarazo: top corto de encaje floral con escote en V y falda de volantes en capas. Talla única, top y falda."
+
+**German**
+- Title: "Spitzentop und Stufenrock in Elfenbein | Dress Like Mommy" → "Umstandsset fürs Fotoshooting: Spitzentop und Stufenrock | Dress Like Mommy"
+- Description: same meaning, re-registered.
+
+**French**
+- Title: "Ensemble haut en dentelle et jupe à étages ivoire | Dress Like Mommy" → "Ensemble de grossesse ivoire pour séance photo | Dress Like Mommy"
+- Description: same meaning, re-registered.
+
+### Not proposed now
+- **Feather robe (#6, 200):** 4 of its 6 colours are paused until the 1688 photo fix. Wait until then; the queries are "feather maternity dress" and a Spanish white gender-reveal search.
+- **Ruffle-trim (#7, 154):** no usable query in the data.
+
+### My pick
+**ivory-floral first:** its English title is missing the category word, and it already sits at position 1.8 for "maternity shoot outfits". Then tiered-sweetheart.
