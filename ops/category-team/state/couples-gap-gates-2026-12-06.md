@@ -77,3 +77,8 @@ Read from Admin translations on 2026-12-06: 24 pages, 0 outdated. Nothing was ch
 | red-diamond-knit | fr | … bords-côtes à l'encolure, aux poignets et à la base. | … bords-côtes à l'encolure, aux poignets et au bas. |
 
 If approved: description translations only, registered against the current digests, then read back (0 outdated) and a live /es /de /fr check. The English text, titles and search fields stay as they are.
+
+## APPLIED 2026-12-06 (CEO yes, with one change: German uses «Sie», the store-wide form)
+- 16 description translations re-registered on the current English: 7 es pages (ustedes throughout, including the weight hint and care line; red-diamond's «jersey» became «suéter»), all 8 de pages (every ihr/du form changed to Sie; «Ihr cremefarbener … Pullover», meaning her pullover, left as is) and 1 fr page (red-diamond: «au bas»). vintage-argyle es already used ustedes. Titles, English, search fields and every other locale are unchanged.
+- Readback: Admin 16/16 equal, 0 outdated keys across all 24 es/de/fr pages. Live (cache-busted, product description block): 24/24 pages 200, new forms present, 0 old forms left.
+- Receipts: receipts-couples/tr-address-form-before-2026-12-06.json (previous text, used for rollback) and -after-.
