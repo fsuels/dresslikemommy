@@ -207,3 +207,4 @@ Unbranded only (skip AMI/CDG/Kith).
 - 2026-12-06 Mommy & Me knit no body read: 6 bodies, 20 fixes (verb-second sentences, calques, cardigansett/vichyrutet, decimal comma and % spacing, navy-gingham split paragraph rejoined); live /no 4/4 at 20:06Z.
 - 2026-12-06 Mommy & Me knit fi body read: 6 bodies, 20 fixes (cardigan loanwords → neuletakki, English sentence structure, calques, koissa → kokoina, decimal comma and % spacing, navy-gingham split paragraph rejoined); live /fi 4/4 at 20:07Z.
 - 2026-12-06 Mommy & Me knit pt-BR body read: 4 bodies, 11 fixes (cardigã, calques «apresentando/possui», agreement, decimal comma, azul-marinho, navy-gingham split paragraph rejoined); live /pt 4/4 at 20:08Z. Note: cream-heart image alt still says «Cardigans de tricô» (alt text, not body; untouched).
+- 2026-12-06 Mommy & Me knit cs body read: 6 bodies, 6 fixes (decimal comma and % spacing, «se svetrem», «naplocho»); bodies already native; live /cs 3/3 at 20:08Z.

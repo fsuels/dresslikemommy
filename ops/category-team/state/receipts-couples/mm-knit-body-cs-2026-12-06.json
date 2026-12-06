@@ -1,0 +1,86 @@
+{
+ "locale": "cs",
+ "date": "2026-12-06",
+ "writer": "Experto Couples (CEO claim: body native read, Mommy & Me 14 knits)",
+ "field": "body_html (outside tables)",
+ "bodies": 6,
+ "fixes": 6,
+ "guards": "tables byte-identical, digits identical, banned words absent; checked before write",
+ "readback_ok": 6,
+ "live_check": "live /cs 3/3",
+ "before_copies": "private, not in repo",
+ "items": [
+  {
+   "handle": "cream-heart-mommy-and-me-cardigans",
+   "fixes": [
+    {
+     "old": "změřená na plocho",
+     "new": "změřená naplocho",
+     "why": "spelling",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "black-and-white-stripe-mommy-and-me-sweaters",
+   "fixes": [
+    {
+     "old": "změřená na plocho",
+     "new": "změřená naplocho",
+     "why": "spelling",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "burgundy-heart-knit-mommy-and-me-sweaters",
+   "fixes": [
+    {
+     "old": "polyesteru (33.7%), akrylu (23.4%), viskózy (23%) a nylonu (19.9%)",
+     "new": "polyesteru (33,7 %), akrylu (23,4 %), viskózy (23 %) a nylonu (19,9 %)",
+     "why": "Czech decimal comma and % spacing; same digits",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "charcoal-cream-collar-mommy-and-me-sweaters",
+   "fixes": [
+    {
+     "old": "porovnejte s svetrem",
+     "new": "porovnejte se svetrem",
+     "why": "preposition se before s-",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "red-diamond-knit-mommy-and-me-sweaters",
+   "fixes": [
+    {
+     "old": "viskózy (50%), polyesteru (28%) a nylonu (22%)",
+     "new": "viskózy (50 %), polyesteru (28 %) a nylonu (22 %)",
+     "why": "Czech % spacing",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "red-lace-bow-mommy-and-me-sweaters",
+   "fixes": [
+    {
+     "old": "porovnejte s svetrem",
+     "new": "porovnejte se svetrem",
+     "why": "preposition se before s-",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  }
+ ]
+}
