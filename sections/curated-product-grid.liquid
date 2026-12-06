@@ -51,6 +51,9 @@
       assign curated_winter_sweatshirts_url = routes.collections_url | append: '/matching-family-sweatshirts'
       assign curated_winter_valentine_url = routes.collections_url | append: '/valentines-day-matching-outfits-1'
       assign curated_winter_paragraph = 'sections.home_category_copy.footer_winter_html' | t: sweaters_url: curated_winter_sweaters_url, sweatshirts_url: curated_winter_sweatshirts_url, valentine_url: curated_winter_valentine_url
+      assign curated_winter_siblings_url = routes.collections_url | append: '/siblings-matching-outfits'
+      assign curated_winter_siblings = 'sections.home_category_copy.footer_winter_siblings_html' | t: siblings_url: curated_winter_siblings_url
+      assign curated_winter_paragraph = curated_winter_paragraph | append: ' ' | append: curated_winter_siblings
       assign curated_footer_body = curated_footer_body | replace_first: curated_first_paragraph, curated_winter_paragraph
     endif
   endif

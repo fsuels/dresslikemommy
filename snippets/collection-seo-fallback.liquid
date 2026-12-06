@@ -951,6 +951,14 @@
     endif
   endif
 
+  # SEO 2026-12-06: sweaters hero links the siblings collection and the mommy and me sweaters guide (all languages).
+  if collection_handle == 'sweaters'
+    assign csf_siblings_url = routes.collections_url | append: '/siblings-matching-outfits'
+    assign csf_guide_url = routes.root_url | append: '/blogs/news/mommy-and-me-sweaters-guide' | replace: '//', '/'
+    assign csf_links = 'sections.collection_seo.body.sweaters_links_html' | t: siblings_url: csf_siblings_url, guide_url: csf_guide_url
+    assign generated_hero_summary = generated_hero_summary | append: csf_links
+  endif
+
   comment
     SEO 2026-12-05: January landing. After Christmas, the English family-sweaters search snippet drops
     "Christmas & the Holidays" and names winter knits; active 26 Dec to 28 Feb. Other languages unchanged.

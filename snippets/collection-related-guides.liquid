@@ -19,7 +19,7 @@
   assign crg_handles = ''
   case collection.handle
     when 'valentines-day-matching-outfits-1'
-      assign crg_handles = 'family-heart-sweaters-and-sweatshirts-guide,couples-matching-sweaters-valentines-guide,matching-family-valentines-day-photo-outfits'
+      assign crg_handles = 'matching-family-valentines-day-photo-outfits,couples-matching-sweaters-valentines-guide,valentines-day-maternity-photoshoot-gowns,family-heart-sweaters-and-sweatshirts-guide'
     when 'christmas-pajamas'
       assign crg_handles = 'matching-family-christmas-pajamas-guide-2026,matching-family-pajamas-sizing-newborn-to-adult,family-christmas-card-photo-ideas'
     when 'christmas-sweaters'
@@ -33,9 +33,16 @@
     when 'sweaters'
       assign crg_handles = 'mommy-and-me-sweaters-guide,mommy-and-me-christmas-outfits-guide,mommy-and-me-winter-sweatshirts-and-loungewear'
     when 'siblings-matching-outfits'
-      assign crg_handles = 'sibling-christmas-sweaters-guide,sibling-matching-christmas-outfits'
+      # Up to Christmas the Christmas guides lead; from Dec 26 to Feb 14 the Valentine guide.
+      if crg_mmdd >= 1101 and crg_mmdd <= 1225
+        assign crg_handles = 'sibling-christmas-sweaters-guide,sibling-valentines-day-outfits,siblings-matching-outfits-by-age'
+      elsif crg_mmdd >= 1226 or crg_mmdd <= 214
+        assign crg_handles = 'sibling-valentines-day-outfits,siblings-matching-outfits-by-age,sibling-christmas-sweaters-guide'
+      else
+        assign crg_handles = 'siblings-matching-outfits-by-age,sibling-christmas-sweaters-guide,sibling-matching-christmas-outfits'
+      endif
     when 'maternity'
-      assign crg_handles = 'maternity-photoshoot-gown-guide,maternity-christmas-family-photo-outfits'
+      assign crg_handles = 'maternity-photoshoot-gown-guide,maternity-gown-with-train,maternity-baby-shower-dresses'
     when 'matching-family-sweatshirts'
       assign crg_handles = 'matching-family-christmas-sweatshirts-guide,matching-family-christmas-shirts,matching-family-shirts-for-pictures'
     when 'family-tops'
