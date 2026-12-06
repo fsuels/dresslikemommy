@@ -198,3 +198,4 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
   - Feather robe left out as a target until its colour check clears.
   - Live mobile read on dotted and pleated: list first and in order. Receipt: `receipts/maternity-2026-12-06/related-products.json`.
 - Shade notes (CEO): rename nothing. If Calidad finds a wrong photo, replace the photo only.
+- Cross-category unit (CEO): related products written on 17 ACTIVE Valentine products that had no list: 16 family, 1 Mommy & Me, 0 Daddy & Me (none without a list). Admin readback 17/17. Live mobile check on red-heart-family and heart-button Mommy & Me: list first and in order. Receipt: `receipts/valentine-related-products-cross-category-2026-12-06.json`. Family Matching, Mommy & Me and Daddy & Me were told; the tail of each list stays theirs.
