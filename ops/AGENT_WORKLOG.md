@@ -58208,3 +58208,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Owner (chat): "Pick a size for each person. Priced per piece." is duplicated on the product page.
 - Changed: `snippets/dlm-pdp-piece-note.liquid` no longer prints that line under the price on builder listings; the builder header keeps it. The "What you get" line for multi-piece set listings is unchanged.
 - Rollback: restore the `elsif matching_context` branch of the snippet.
+
+## 2026-12-06T13:25Z - Family Matching part 33: 1688 turn, found 0 (family-matching expert, Opus)
+- CEO TURN. Followed list + 1 sweatsuit search; 4 offer pages; no login or slider; lock written and removed; rotation result recorded (found 0).
+- Fails: 意雅贝贝 shop pickup 90%; 诺言 tracksuit 15-day dispatch; 汐小逗 shop 1 year; 洋泰 set is a 2025 design. New maker to watch: 东莞洋泰服饰 (13 y, 100% pickup, 48 h).
