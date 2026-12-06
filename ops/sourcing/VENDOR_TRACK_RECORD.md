@@ -139,3 +139,4 @@ Incident 2026-12-06, senda, pom-pom star: the maker's offer page returns 404 on 
 - 广州衣林服饰实力工厂: not findable by company search on 2026-12-06; the search returns only 衣林商贸(广州) (Avoid list, a different company). Treat as unavailable until its shop page is found another way.
 - 绍兴市越城区涟可服装厂: newest list read; 2026 dad shirt + heart shirt + romper set promises 15 days (fails 48 h). No change of status.
 - New lead, never used: 合肥 wild wolf charm garment (Hefei, Anhui): 13 years, five-star, 48 h shipping, 24 h/48 h pickup 100%, quality 99.9%. UNPROVEN (2026-12-06). Not built: waits for Frank's yes on maker photos. Fits Daddy & Me, Family and Couples.
+- Correction 2026-12-06 (CEO, from Siblings): the line above is wrong on "never used". 合肥野狼魅力 is the same maker as the 合肥野狼魅力制衣 row in section 1: 1 order, 4 units, median 83 h against a 48 h promise. Status UNPROVEN with a slow first order; no build planned (CEO 2026-12-06).
