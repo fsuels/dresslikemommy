@@ -24,3 +24,18 @@ CEO night queue (owner: keep working): (1) the 30 family listings with most cart
 - **Translations:** 24 listings, 454 body_html/meta_description translations updated by ChatGPT-app Codex. Every one passed the offline check (same HTML tags and attributes, same numbers as the English). The 21 that first kept a stale size-count sentence were redone and passed. All are registered, and the shared cache is seeded (281 new keys). Readback on the 30 listings: 0 outdated body_html or meta_description; 220 outdated meta_title remain, by design (translated meta titles are frozen on live listings).
 - **product_type:** the 2026-12-05 type cleanup had left product_type outdated on 36 family listings (Siblings expert flagged nordic-yoke). 720 translations were re-registered: Sweaters reuse the store's current translation; Tops and Sets use `product_type_translations_tops_sets.json`.
 - **Not done:** floral dresses-and-shorts close-ups (Codex could not reproduce the exact tee print); happy-faces per-colour photos (need maker colour references).
+
+## Part 3 (2026-12-06 UTC)
+- **Calidad PASS applied** (reports quality-ceo-batch-sweep and quality-family-tropical-photos, 2026-12-06). 7 first photos moved to position 1: palm-tree beach, dinosaur, rainbow overalls, love balloon, cartoon sun/cloud, red-cable cardigan (existing family photo), blue-tropical.
+  - blue-tropical: 21/21 variants now link to the new first photo, per Calidad's condition.
+  - The other listings: no variant pointed at the old first photo, so each colour or piece keeps its own photo.
+  - Readback: the new photo is first on all 7, and 0 variants have no photo.
+  - Before-state, including each variant's earlier link: `media_changes_part3.json`.
+- **Held:** minimalist heart. Its white head-to-shoes photo passed photo-truth, but Calidad wants a red or pink first photo for the Valentine collection.
+- **Appended for Calidad batch 3** (ChatGPT-app Codex, checked by eye against each listing's flat lay before upload):
+  - red first-photo candidates for scribble-heart and minimalist heart;
+  - a grouped head-to-shoes family photo for midnight-palm-blossom (Calidad side finding: the live first photo is cropped at the knees);
+  - one children photo and one parents photo each for red-plaid, sky-blue, playful-graphic and original-remix.
+  - The first original-remix try printed the wrong words and was discarded. The redo copies the exact tee text.
+- **Checked, no change:** vibrant-rainbow's Color option is really a piece type. T-shirt and Short link to a family photo, Overall to the overalls photo, and the flat lay shows all three pieces.
+- **Rollback:** move `old_first` back to position 1 (`productReorderMedia`) and re-link `before_links` (`productVariantDetachMedia` + `productVariantAppendMedia`). New photos: `productDeleteMedia`.

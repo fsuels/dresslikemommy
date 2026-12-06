@@ -57886,3 +57886,8 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - Skipped, owned by Family Matching: nordic-yoke, christmas-reindeer, nordic-heart-reindeer.
   - Receipt: `ops/category-team/receipts/siblings-photo-depth-2026-12-06.json`.
   - Rollback: delete the new media by alt and restore the before order from the receipt.
+
+## 2026-12-06T01:56Z - Family Matching night queue, part 3: Calidad-passed first photos live; batch 3 sent (family-matching expert, Opus)
+- 7 first photos moved after Calidad PASS (palm, dino, rainbow, balloon, cartoon, red-cable cardigan, blue-tropical with 21/21 variants linked). Readback: each new photo is first; 0 variants photoless; colour links kept.
+- Appended for Calidad: red Valentine first-photo candidates (scribble-heart, minimalist heart), midnight-palm grouped head-to-shoes candidate, and kids and parents photos on red-plaid, sky-blue, playful-graphic and original-remix.
+- Evidence: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/README.md` (Part 3) and `media_changes_part3.json`.
