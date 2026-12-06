@@ -57939,3 +57939,9 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Merchant test (compare 2026-12-19): every variant on ivory-stripe-cargo, scarlet-blossom and fresh-blue-plaid now links to the family hero. Readback 89/89; Merchant notified.
 - VENDOR_TRACK_RECORD: senda set to WATCH by CEO ruling (the pom-pom-star offer was delisted).
 - Evidence: night-queue README Part 6, `media_changes_part6.json`.
+
+- 2026-12-06T02:51Z siblings (Claude): photo depth round 5 on five Family Matching heart/stripe sweatshirts. CEO order, gallery only; Family Matching was notified. Calidad PASS 8/8.
+  - Photo counts: together-heart 11→12, little-heart 12→14, smiley-heart 12→14, scribble-heart 9→10, sky-blue-stripe 5→7.
+  - New head-to-shoes family photos: little-heart (indoor Valentine; second try for the exact tilted heart) and sky-blue-stripe (snowy path) at #2; smiley-heart (snowy path) at #4, after the couple photo at #3. Each new photo has a flat-lay print close-up right after it. together-heart and scribble-heart already had a head-to-shoes hero in the hero colour, so they got the close-up only, at #2.
+  - Hero and variant links unchanged (readback). 160 alt translations registered. On mobile, little-heart shows the new photo at 2/14.
+  - Receipt: `ops/category-team/receipts/family-heart-sweatshirts-photo-depth-2026-12-06.json`.
