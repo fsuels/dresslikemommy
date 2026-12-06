@@ -113,3 +113,26 @@ The other 24 listings sell every colour their maker data shows. Most of these ma
 ## Fanke recognition list for the next 1688 turn (2026-12-06)
 - **Prepared:** a list of our 24 Fanke listings, each with its offer id, the colours we sell and the visual trait to recognise it. It is in the private sourcing folder only, because it holds ids.
 - **Method:** the shop list page exposes every card's offer id through the page data, so matching is by exact id. The trait is the fallback for relisted offers.
+
+## Calidad batch 21: custom.style / custom.pattern translations, plus the same errors in titles (2026-12-06)
+These two metafields render in JSON-LD, meta tags and the dataLayer.
+
+**Metafield values: 63 fixed, readback 63/63 OK.**
+- **Robe gown,** style and pattern: the housecoat/bathrobe word was replaced with cape/robe-gown wording in 12 locales each: fr, it, nl, cs, da, el, he, no, pl, ro, ru and sv. Examples: fr "Robe-cape", sv "Kappklänning", nl "Capejurk", ru "Платье-накидка". Kept as acceptable: es "bata", de "Robe" and fi "kaapu" (Calidad NOTE).
+- **White-lace set,** pattern ("Lace Halter"): 19 locales said high neck plus bare or off shoulders. Now halter in every one. ko was already right.
+- **Bloom gown,** pattern ("Bloom Fishtail"): all 20 said floral or blooming. Now ruffle/fishtail wording in each.
+
+**Same errors in product titles of the other locales: 39 fixed, readback 39/39 OK.**
+- Robe gown: 10 locales.
+- White-lace set: 13 locales.
+- Bloom gown: 16 locales.
+- es/de/fr/it/nl/pt-BR titles were already fixed earlier.
+
+**Live checks:** fr robe pattern, es lace pattern, de bloom pattern and the sv robe title are live, and the old words are gone from those pages.
+
+**Receipts:** receipts/maternity-2026-12-06/metafield-style-pattern-translation-fixes.json and titles-robe-halter-bloom-other-locales.json.
+
+**Still open: the robe gown's page text and photo alt texts** still use the housecoat word.
+- Page text: it, nl, cs, da, el, he, no, pl, ru and sv.
+- Alt texts: it, cs, el, he, pl, ro, ru and sv.
+- This is the next batch, with the size tables kept byte-identical.
