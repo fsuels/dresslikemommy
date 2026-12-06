@@ -58409,6 +58409,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T22:42Z maternity (Experto Maternity, Opus): Family gap-13 no body native read applied on Family's go: 39 13 1 fixes on  bodies (incl.  Siblings rows), 22:42-22:42Z; readback /, live checked, tables/digits/alts unchanged.
 - 2026-12-06T22:43Z maternity (Experto Maternity, Opus): Family gap-13 fi body native read applied on Family's go: 43 13 1 fixes on  bodies (incl.  Siblings rows), 22:42-22:43Z; readback /, live checked, tables/digits/alts unchanged.
 - 2026-12-06T22:43Z maternity (Experto Maternity, Opus): Family gap-13 cs body native read applied on Family's go: 5 4 0 fixes on  bodies (incl.  Siblings rows), 22:43-22:43Z; readback /, live checked, tables/digits/alts unchanged.
+- 2026-12-06T22:44Z maternity (Experto Maternity, Opus): closed claim «Family gap-13 body native read in sv/da/no/fi/cs» (DONE, 190 fixes on 13 listings).
   - Mommy & Me search descriptions: the 7 flagged plus 3 more in my claim (green-botanical, pink-blue-tulle, french-halter). pastel-watercolor was rewritten to 149 characters.
   - Maternity: titles on 2 listings, search pairs on 3, bodies on 4 (tables identical). Merchant was told first.
   - 19/19 admin readback; 5 pages checked live, no bare «i lager» left in the visible text.
