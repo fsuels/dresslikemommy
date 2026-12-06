@@ -58265,3 +58265,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T17:10Z family-matching part 49: green-palm-safari chart comment removed in 10 locales (both size charts live); es/de/fr search pairs on next 5 by sessions; dec26 batch fixed so sold-out listings stay last; winter/Valentine 1688 gap brief. Rollback: greenpalm_next5_dec26check_part49.json (+ private before-bodies).
 
 - 2026-12-06T17:15Z family-matching parts 50-51: es/de/fr search pairs on next 5 by sessions; size-chart labels fixed on 3 summer sets (audit 187 -> 0); offer-reuse list (fleece-lined, colours, 5XL with landed %). Rollback: next5_and_chart_labels_part50_51.json (+ private before-bodies).
+
+- 2026-12-06T17:10Z family-matching part 52: sky-blue-stripe sv search description trimmed to 127 characters (Calidad batch 19). Rollback: sv_description_trim_part52.json.
