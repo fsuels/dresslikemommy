@@ -363,3 +363,10 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
   - Fabric: 29/32 tee and shirt pages agree on cotton (field, English, 20 languages). The field and the English disagree on bestie-heart, ctrl-c-ctrl-v and pizza-slice (English "cotton blend", field Cotton only); listed for the CEO, not written.
   - Parity: 960/960 pairs match in paragraphs, bullets, tables and rows. Only 48 pairs drop inline bold, which is cosmetic.
   - Receipt ops/organic/receipts/2026-12-06/daddy-fabric-and-parity-check.
+- 2026-12-06 20:43–20:44:11Z (CEO order 3): truth-only native read of all 48 Daddy listings in ja/ko/ar/he: 13 description fixes on 9 listings.
+  - ja: ボタンダウン → ボタンアップ on 4 shirts whose English says "button-up" (button-down collar not stated).
+  - ko: trunks "swimsuit set" → "swim trunks set".
+  - ar: bestie "warm" → "snug".
+  - he: big-trouble onesie "overalls" → bodysuit (4); cream-green leaf shirt "palm leaves" → leaves (2); navy leaf shirt collar wording (1).
+  - Readback equal, tables byte-identical; live 5/5. The method-prose detector found 0 on my 51. Maternity's pl/ro/it/nl/sv claim on the 7 sweaters was not touched.
+  - Receipt ops/organic/receipts/2026-12-06/daddy-truth-ja-ko-ar-he.
