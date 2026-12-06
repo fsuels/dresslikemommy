@@ -1,0 +1,98 @@
+{
+ "locale": "da",
+ "date": "2026-12-06",
+ "writer": "Experto Couples (CEO claim: body native read, Mommy & Me 14 knits)",
+ "field": "body_html (outside tables)",
+ "bodies": 5,
+ "fixes": 9,
+ "guards": "tables byte-identical, digits identical, banned words absent; checked before write",
+ "readback_ok": 5,
+ "live_check": "da 4/4: new strings present, old absent on navy-gingham and black-and-white-stripe",
+ "before_copies": "private, not in repo",
+ "items": [
+  {
+   "handle": "cream-heart-mommy-and-me-cardigans",
+   "fixes": [
+    {
+     "old": "Fås i både voksen- og børnestørrelser, er disse matchende cardigans en charmerende og hyggelig måde at vise jeres bånd på med stil!",
+     "new": "De matchende cardigans fås i både voksen- og børnestørrelser og er en charmerende og hyggelig måde at vise jeres bånd på!",
+     "why": "English sentence structure",
+     "n": 1
+    },
+    {
+     "old": "Let, åndbar strikstof",
+     "new": "Let, åndbart strikstof",
+     "why": "gender",
+     "n": 1
+    },
+    {
+     "old": "kremfarvede",
+     "new": "cremefarvede",
+     "why": "Norwegian spelling",
+     "n": 1
+    },
+    {
+     "old": "Kremfarvet",
+     "new": "Cremefarvet",
+     "why": "Norwegian spelling",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "black-and-white-stripe-mommy-and-me-sweaters",
+   "fixes": [
+    {
+     "old": "Modige sorte og hvide vandrette striber",
+     "new": "Markante sorte og hvide vandrette striber",
+     "why": "\"modig\" means brave",
+     "n": 1
+    },
+    {
+     "old": "manchet detaljer",
+     "new": "manchetdetaljer",
+     "why": "compound written apart",
+     "n": 2
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "burgundy-heart-knit-mommy-and-me-sweaters",
+   "fixes": [
+    {
+     "old": "33.7% polyester, 23.4% akryl, 23% viskose og 19.9% nylon",
+     "new": "33,7 % polyester, 23,4 % akryl, 23 % viskose og 19,9 % nylon",
+     "why": "Danish decimal comma; same digits",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "navy-gingham-bow-mommy-and-me-cardigans",
+   "fixes": [
+    {
+     "old": "Uanset om det matches med nederdele, kjoler,</p>\n<p>eller bukser, dette sæt får dig og din lille til at føle jer elegant koordinerede og ubesværet stilfulde.",
+     "new": "Uanset om det kombineres med nederdele, kjoler eller bukser, får sættet dig og din lille til at føle jer elegant koordinerede og ubesværet stilfulde.",
+     "why": "one sentence split into two paragraphs; word order",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "navy-sprig-mommy-and-me-dresses",
+   "fixes": [
+    {
+     "old": "den isyede etiket",
+     "new": "den indsyede etiket",
+     "why": "spelling",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  }
+ ]
+}
