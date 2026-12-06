@@ -557,7 +557,11 @@ Source: `ops/sourcing/state/skus/` and the recipes. The maker charges the same p
    - **The two 4-year stores from search A:** CONTINUOUS-EXPANSION-WORKFLOW.md rule 3 and table line 97 (owner 2026-09-28). Pass only with all of: 48 h pickup ≥97%, fulfilment ≥97%, quality returns ≤1%, disputes ≈0, service ≥4.0, 500+ orders in 30 days, and a 24/48 h promise on the offer. This is not the 12-04 refusal, which was a 95% store.
    - **Three gown offers from 7–8-year stores that I wrongly dropped on 48 h data:** workflow rule 15 (owner 2026-10-02) says made-to-order Western photoshoot gowns skip the 48 h stats. They may promise up to 10 days and set custom.made_to_order_days. They still need ≥5 years, service ≥4.0, returns ≤1% and disputes ≈0. All three were listed in July 2026, so each passes only with a Fall/Winter 2026 tag.
    - **Order:** strongest first.
-   - **Build:** ONE DRAFT of the best that passes, with a photo per colour.
+   - **NO DOWNLOADS this turn** (CEO, 2026-12-06): maker photo downloads wait for Frank's yes, which the CEO is asking for.
+     - In the turn: read the page only. Pick and verify the best offer: numbers, sizes, colours, weight, dispatch promise, season tag.
+     - Record everything in the private list.
+     - Prepare everything that needs no photos: size chart, cost, price, proposed title.
+   - **Build:** after Frank's yes, download that one offer only (gown_save_offer.py), then build ONE DRAFT with a photo per colour.
    - **Rule 15 has no 3–4-year option.** Made-to-order gown stores need 5 years or more.
 2. **Makers, not keywords.**
    - AlphaShop merchant table: "孕妇礼服 欧美", short requests, one filter at a time.
