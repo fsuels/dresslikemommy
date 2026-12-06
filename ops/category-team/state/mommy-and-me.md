@@ -180,3 +180,4 @@ Keep merchants with service 4.0+, 5+ years, Guangdong, low return rate; then rea
   - First photo moved to an existing better photo on 6 listings (swirl-print gets a flat lay as a stopgap; it needs a Codex hero).
   - Supplier notes removed from the translations of fluttering-butterflies, meow-star and white-crochet (60 bodies, 60/60 current).
   - Fabric evidence to collect on the next 1688 turn (32 listings with no stated fabric; see ops/category-team/state/merchant-fabric-gap-2026-12-06.tsv, rows marked "maker evidence needed").
+- 2026-12-06T01:30Z translation sweep: every outdated body, meta title and meta description on my 112 actives (43 fields on 34 listings, 799 strings) re-registered; Admin 799/799 current. Receipt ops/organic/receipts/2026-12-06/mm-sweep-outdated-translations/.
