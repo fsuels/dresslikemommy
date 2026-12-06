@@ -1,0 +1,96 @@
+{%- comment -%}
+  Buyer guide for /collections/valentines-day-matching-outfits-1 in sv, da, no and fi (Experto SEO,
+  2026-12-06, CEO order; native readers' findings maternity-collection-pages-nordic-cs 2026-12-06).
+  Faithful to the English guide in collection-guide-english-terms: same garment list (no dresses),
+  couples / mommy and me / daddy and me, the "by who you are matching" block and the two FAQs
+  "Can couples shop" and "When should I order" (no day count or date promise). The shared size/mix
+  FAQ from collection-guide-christmas-hubs is still appended by collection-seo-content.
+  English, cs (collection-guide-eu-winter) and every other language render blank and keep their path.
+  Fields: lead (plain text, above the grid), heading (plain text), guide (HTML, below the grid).
+  Truth rules: linked product ACTIVE; gown colours = option translations of the tiered ruffle gown
+  (Red, Burgundy, Blush Pink). du/du/du/sinä; nb is read as no. No stock, review or bestseller claims.
+  Usage: {% render 'collection-guide-valentines', field: 'guide' %}
+{%- endcomment -%}
+{%- liquid
+  assign cg_lang = request.locale.iso_code | default: localization.language.iso_code | default: 'en' | downcase | split: '-' | first
+  if cg_lang == 'nb'
+    assign cg_lang = 'no'
+  endif
+  assign cg_p = routes.root_url | append: '/products/' | replace: '//', '/'
+  assign cg_b = routes.root_url | append: '/blogs/news/' | replace: '//', '/'
+  assign cg_couples = routes.collections_url | append: '/couples'
+-%}
+{%- case cg_lang -%}
+  {%- when 'sv' -%}
+    {%- case field -%}
+      {%- when 'lead' -%}Matchande familjekläder till alla hjärtans dag på ett ställe: tröjor, collegetröjor och t-shirts med hjärtan för mamma, pappa och barn, hjärtkoftor för mamma och barn och röda stickade tröjor för pappa och barn. Par kan välja två vuxenstorlekar i familjetröjorna och familjecollegetröjorna. Varje person beställs för sig, så välj varje storlek med storlekstabellen på produktsidan.
+      {%- when 'heading' -%}Kläder till alla hjärtans dag, efter vem som ska matcha
+      {%- when 'guide' -%}
+        <p>Börja med vem som ska vara med på bilden och välj sedan en modell som finns i alla storlekar ni behöver. Varje person är ett eget storleksval.</p>
+        <ul>
+          <li><strong>Par:</strong> stickade tröjor med rött hjärta och röda romber i dam- och herrstorlekar i <a href="{{ cg_couples }}">parkollektionen</a>, plus familjemodeller med hjärtan i två vuxenstorlekar. Idéer: <a href="{{ cg_b }}couples-matching-sweaters-valentines-guide">matchande tröjor för par</a>.</li>
+          <li><strong>Mamma och barn:</strong> våra <a href="{{ cg_p }}cream-heart-mommy-and-me-cardigans">gräddvita hjärtkoftor för mamma och barn</a> och röda stickade tröjor för mamma och dotter. Idéer: <a href="{{ cg_b }}mommy-and-me-valentines-day-outfits">alla hjärtans dag-kläder för mamma och barn</a>.</li>
+          <li><strong>Hela familjen:</strong> collegetröjor, stickat och t-shirts med hjärtan för mamma, pappa och barn. Idéer: <a href="{{ cg_b }}matching-family-valentines-day-photo-outfits">matchande familjekläder till alla hjärtans dag</a>.</li>
+          <li><strong>Gravidfotografering:</strong> tyllklänningar i röd, vinröd och puderrosa för en gravidfotografering på alla hjärtans dag. Idéer: <a href="{{ cg_b }}valentines-day-maternity-photoshoot-gowns">gravidklänningar för fotografering på alla hjärtans dag</a>.</li>
+        </ul>
+        <p>Standardfrakt ingår, och varje produktsida visar beräknad leveranstid.</p>
+        <h3>Kan par handla i den här kollektionen?</h3>
+        <p>Ja. Många familjemodeller finns i två vuxenstorlekar, och parkollektionen har tröjor i dam- och herrstorlekar.</p>
+        <h3>När ska jag beställa till alla hjärtans dag?</h3>
+        <p>Kontrollera den beräknade leveranstiden för ditt land på varje produktsida och beställ med den i åtanke.</p>
+    {%- endcase -%}
+  {%- when 'da' -%}
+    {%- case field -%}
+      {%- when 'lead' -%}Matchende valentinstøj til hele familien samlet ét sted: trøjer, sweatshirts og T-shirts med hjerter til mor, far og børn, hjertecardigans til mor og barn og røde striktrøjer til far og barn. Par kan vælge to voksenstørrelser i familietrøjerne og familiesweatshirtsene. Hver person bestilles for sig, så vælg hver størrelse med størrelsestabellen på produktsiden.
+      {%- when 'heading' -%}Valentinstøj efter, hvem der skal matche
+      {%- when 'guide' -%}
+        <p>Start med, hvem der skal med på billedet, og vælg derefter et design, der fås i alle de størrelser, I skal bruge. Hver person er et separat størrelsesvalg.</p>
+        <ul>
+          <li><strong>Par:</strong> striktrøjer med rødt hjerte og røde ruder i dame- og herrestørrelser i <a href="{{ cg_couples }}">parkollektionen</a> samt familiedesigns med hjerter i to voksenstørrelser. Idéer: <a href="{{ cg_b }}couples-matching-sweaters-valentines-guide">matchende trøjer til par</a>.</li>
+          <li><strong>Mor og barn:</strong> vores <a href="{{ cg_p }}cream-heart-mommy-and-me-cardigans">cremefarvede hjertecardigans til mor og barn</a> og røde striktrøjer til mor og datter. Idéer: <a href="{{ cg_b }}mommy-and-me-valentines-day-outfits">valentinstøj til mor og barn</a>.</li>
+          <li><strong>Hele familien:</strong> sweatshirts, strik og T-shirts med hjerter til mor, far og børn. Idéer: <a href="{{ cg_b }}matching-family-valentines-day-photo-outfits">matchende valentinstøj til hele familien</a>.</li>
+          <li><strong>Gravidfotografering:</strong> tylkjoler i rød, bordeaux og sart rosa til en gravidfotografering på valentinsdag. Idéer: <a href="{{ cg_b }}valentines-day-maternity-photoshoot-gowns">ventekjoler til gravidfotografering på valentinsdag</a>.</li>
+        </ul>
+        <p>Standardfragt er inkluderet, og hver produktside viser den forventede leveringsperiode.</p>
+        <h3>Kan par handle i denne kollektion?</h3>
+        <p>Ja. Mange familiedesigns fås i to voksenstørrelser, og parkollektionen har trøjer i dame- og herrestørrelser.</p>
+        <h3>Hvornår skal jeg bestille til valentinsdag?</h3>
+        <p>Tjek den forventede leveringsperiode for dit land på hver produktside, og bestil med den i baghovedet.</p>
+    {%- endcase -%}
+  {%- when 'no' -%}
+    {%- case field -%}
+      {%- when 'lead' -%}Matchende valentinsantrekk til familien samlet på ett sted: gensere, collegegensere og T-skjorter med hjerter til mamma, pappa og barn, hjertecardigans til mamma og barn og røde strikkegensere til pappa og barn. Par kan velge to voksenstørrelser i familiegenserne og collegegenserne. Hver person bestilles for seg, så velg hver størrelse med størrelsestabellen på produktsiden.
+      {%- when 'heading' -%}Valentinsantrekk etter hvem som skal matche
+      {%- when 'guide' -%}
+        <p>Start med hvem som skal være med på bildet, og velg deretter en modell som finnes i alle størrelsene dere trenger. Hver person er et eget størrelsesvalg.</p>
+        <ul>
+          <li><strong>Par:</strong> strikkegensere med rødt hjerte og røde ruter i dame- og herrestørrelser i <a href="{{ cg_couples }}">parkolleksjonen</a>, pluss familiemodeller med hjerter i to voksenstørrelser. Ideer: <a href="{{ cg_b }}couples-matching-sweaters-valentines-guide">matchende gensere for par</a>.</li>
+          <li><strong>Mamma og barn:</strong> våre <a href="{{ cg_p }}cream-heart-mommy-and-me-cardigans">kremhvite hjertecardigans til mamma og barn</a> og røde strikkegensere til mor og datter. Ideer: <a href="{{ cg_b }}mommy-and-me-valentines-day-outfits">valentinsantrekk til mamma og barn</a>.</li>
+          <li><strong>Hele familien:</strong> collegegensere, strikk og T-skjorter med hjerter til mamma, pappa og barn. Ideer: <a href="{{ cg_b }}matching-family-valentines-day-photo-outfits">matchende valentinsantrekk for familien</a>.</li>
+          <li><strong>Gravidfotografering:</strong> tyllkjoler i rød, burgunder og dus rosa til en gravidfotografering på valentinsdagen. Ideer: <a href="{{ cg_b }}valentines-day-maternity-photoshoot-gowns">mammakjoler til gravidfotografering på valentinsdagen</a>.</li>
+        </ul>
+        <p>Standardfrakt er inkludert, og hver produktside viser forventet leveringstid.</p>
+        <h3>Kan par handle i denne kolleksjonen?</h3>
+        <p>Ja. Mange familiemodeller finnes i to voksenstørrelser, og parkolleksjonen har gensere i dame- og herrestørrelser.</p>
+        <h3>Når bør jeg bestille til valentinsdagen?</h3>
+        <p>Sjekk forventet leveringstid for ditt land på hver produktside, og bestill med den i bakhodet.</p>
+    {%- endcase -%}
+  {%- when 'fi' -%}
+    {%- case field -%}
+      {%- when 'lead' -%}Koko perheen samanlaiset ystävänpäiväasut yhdestä paikasta: sydänkuvioiset neuleet, collegepaidat ja T-paidat äidille, isälle ja lapsille, äidin ja lapsen sydänneuletakit sekä isän ja lapsen punaiset neuleet. Pariskunnat voivat valita kaksi aikuisten kokoa perheen neuleista ja collegepaidoista. Jokainen tilataan erikseen, joten valitse jokainen koko tuotesivun kokotaulukosta.
+      {%- when 'heading' -%}Ystävänpäiväasut sen mukaan, kenen kanssa pukeudutte samoin
+      {%- when 'guide' -%}
+        <p>Aloita siitä, kuka on kuvassa, ja valitse sitten malli, jota on kaikissa tarvitsemissasi koissa. Jokaisen koko valitaan erikseen.</p>
+        <ul>
+          <li><strong>Pariskunnat:</strong> punaiset sydänneuleet ja punaiset vinoruutuneuleet naisten ja miesten koissa <a href="{{ cg_couples }}">pariskuntien kokoelmassa</a> sekä perheen sydänmallit kahdessa aikuisten koossa. Ideoita: <a href="{{ cg_b }}couples-matching-sweaters-valentines-guide">pariskuntien samanlaiset neuleet</a>.</li>
+          <li><strong>Äiti ja lapsi:</strong> <a href="{{ cg_p }}cream-heart-mommy-and-me-cardigans">kermanväriset sydänneuletakit äidille ja lapselle</a> sekä punaiset neuleet äidille ja tyttärelle. Ideoita: <a href="{{ cg_b }}mommy-and-me-valentines-day-outfits">äidin ja lapsen ystävänpäiväasut</a>.</li>
+          <li><strong>Koko perhe:</strong> sydänkuvioiset collegepaidat, neuleet ja T-paidat äidille, isälle ja lapsille. Ideoita: <a href="{{ cg_b }}matching-family-valentines-day-photo-outfits">koko perheen samanlaiset ystävänpäiväasut</a>.</li>
+          <li><strong>Raskauskuvaus:</strong> tyllimekot väreissä punainen, viininpunainen ja hento vaaleanpunainen ystävänpäivän raskauskuvaukseen. Ideoita: <a href="{{ cg_b }}valentines-day-maternity-photoshoot-gowns">äitiysmekot ystävänpäivän raskauskuvaukseen</a>.</li>
+        </ul>
+        <p>Vakiotoimitus sisältyy hintaan, ja jokainen tuotesivu näyttää arvioidun toimitusajan.</p>
+        <h3>Voivatko pariskunnat ostaa tästä kokoelmasta?</h3>
+        <p>Kyllä. Monia perheen malleja on kahdessa aikuisten koossa, ja pariskuntien kokoelmassa on neuleita naisten ja miesten koissa.</p>
+        <h3>Milloin minun kannattaa tilata ystävänpäiväksi?</h3>
+        <p>Tarkista maasi arvioitu toimitusaika kunkin tuotteen sivulta ja tilaa sen mukaan.</p>
+    {%- endcase -%}
+{%- endcase -%}

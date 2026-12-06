@@ -8,12 +8,23 @@
   size ranges are live option values (Admin read 2026-12-06). No pajama listing linked
   (sleepwear hold); Christmas via the published guide. Store word: suéter (never jersey).
   No stock, delivery-date, shipping, review or bestseller claims. Spanish tú.
+  sv/da/no/fi/cs added 2026-12-06 (Experto SEO, CEO order): faithful to the CURRENT English guide in
+  collection-guide-english-terms (same products, blog guides and collections, links localized; the
+  English delivery line is kept; Christmas clause in the lead only 1 Nov - 25 Dec as in English).
+  Colours = live option translations. du/du/du/sinä/vy; nb is read as no. No pajama mention or link.
   Usage: {% render 'collection-guide-siblings', field: 'guide' %}
 {%- endcomment -%}
 {%- liquid
   assign cg_lang = request.locale.iso_code | default: localization.language.iso_code | default: 'en' | downcase | split: '-' | first
   assign cg_p = routes.root_url | append: '/products/' | replace: '//', '/'
+  if cg_lang == 'nb'
+    assign cg_lang = 'no'
+  endif
   assign cg_guide_url = routes.root_url | append: '/blogs/news/sibling-christmas-sweaters-guide' | replace: '//', '/'
+  assign cg_val_url = routes.root_url | append: '/blogs/news/sibling-valentines-day-outfits' | replace: '//', '/'
+  assign cg_age_url = routes.root_url | append: '/blogs/news/siblings-matching-outfits-by-age' | replace: '//', '/'
+  assign cg_c = routes.collections_url
+  assign cg_md = 'now' | date: '%m%d' | plus: 0
 -%}
 {%- case cg_lang -%}
   {%- when 'es' -%}
@@ -24,5 +35,105 @@
         <p><strong>Elige el estilo:</strong> si buscas suéteres a juego para hermano y hermana con un toque de San Valentín, los <a href="{{ cg_p }}burgundy-heart-knit-siblings-matching-sweaters">suéteres burdeos de punto con corazón</a> llevan un pequeño corazón en el pecho, y los <a href="{{ cg_p }}red-diamond-knit-siblings-matching-sweaters">suéteres rojos de punto con rombos</a>, una franja de rombos en el pecho. Para el colegio y las fotos en familia, los <a href="{{ cg_p }}cable-knit-siblings-matching-sweaters">suéteres de punto de ochos</a> vienen en marfil, camel, rosa, rojo y moca, así que tus hijos pueden llevar el mismo color o uno cada uno. Las <a href="{{ cg_p }}navy-raglan-siblings-matching-sweatshirts">sudaderas con mangas raglán azul marino</a> combinan el cuerpo color crema con mangas azul marino y no llevan estampado. Para las fotos de otoño, los <a href="{{ cg_p }}pumpkin-patch-siblings-matching-sweaters">suéteres de punto con calabaza</a> vienen en naranja, crema, burdeos y gris.</p>
         <p><strong>Elige las tallas:</strong> cada prenda se vende por separado, así que elige una talla para cada niño. La mayoría de los modelos van de 1-2 a 11-12 años; el suéter de ochos llega hasta 13-14 años, y el de calabaza va de 2 a 7-8 años. Compara la tabla de cada página de producto con una prenda que le quede bien ahora a tu peque.</p>
         <p><strong>Para las fiestas:</strong> consulta nuestra guía de <a href="{{ cg_guide_url }}">suéteres navideños para hermanos</a>.</p>
+    {%- endcase -%}
+  {%- when 'sv' -%}
+    {%- case field -%}
+      {%- when 'lead' -%}Matchande kläder för bröder och systrar: enkla flätstickade tröjor och collegetröjor i färgblock för vintern och stickade tröjor med hjärtan till alla hjärtans dag{% if cg_md >= 1101 and cg_md <= 1225 %}, plus jultröjor till julbilderna{% endif %}. Välj storlek för varje barn med storlekstabellen på produktsidan.
+      {%- when 'heading' -%}Så matchar du bröder och systrar
+      {%- when 'guide' -%}
+        <p>Välj en modell som finns i alla barnens storlekar och välj sedan storlek för varje barn för sig. Vissa syskonplagg börjar på 1–2 år och går upp till 11–12 eller 13–14 år, så att en bebis och ett större barn kan bära samma look.</p>
+        <ul>
+          <li><strong>Vinter och alla hjärtans dag:</strong> <a href="{{ cg_p }}cable-knit-siblings-matching-sweaters">enkla flätstickade tröjor</a> i fem färger, <a href="{{ cg_p }}navy-raglan-siblings-matching-sweatshirts">collegetröjor i färgblock</a> utan tryck och <a href="{{ cg_p }}burgundy-heart-knit-siblings-matching-sweaters">vinröda stickade tröjor med hjärta</a> eller <a href="{{ cg_p }}red-diamond-knit-siblings-matching-sweaters">röda stickade tröjor med rombmönster</a> till alla hjärtans dag; se våra <a href="{{ cg_val_url }}">alla hjärtans dag-kläder för syskon</a>.</li>
+          <li><strong>Höstbilder:</strong> <a href="{{ cg_p }}pumpkin-patch-siblings-matching-sweaters">stickade tröjor med pumpa</a> i färgerna orangefärgad, gräddvit, vinröd och grå, i storlekarna 2 till 7–8 år.</li>
+          <li><strong>Julkläder för syskon:</strong> Fair Isle-stickat med renar, lastbilar eller nallebjörnar till julbilderna; se vår <a href="{{ cg_guide_url }}">guide till jultröjor för syskon</a>.</li>
+          <li><strong>Hela familjen:</strong> många modeller finns även i vuxenstorlekar bland <a href="{{ cg_c }}/family-sweaters">familjetröjorna</a> och <a href="{{ cg_c }}/matching-family-sweatshirts">de matchande familjecollegetröjorna</a>.</li>
+        </ul>
+        <p>Idéer ålder för ålder finns i vår guide till <a href="{{ cg_age_url }}">matchande syskonkläder efter ålder</a>. Standardfrakt ingår, och varje produktsida visar beräknad leveranstid.</p>
+        <h3>Kan syskon i olika åldrar bära samma modell?</h3>
+        <p>Ja, om modellen finns i båda storlekarna. Kontrollera storlekslistan på produktsidan; storleken väljs för varje barn för sig.</p>
+        <h3>Vad gör jag om ett äldre barn inte vill matcha?</h3>
+        <p>Välj en enkel stickad tröja eller collegetröja, eller låt barnet välja en annan färg i samma modell.</p>
+        <h3>Hur väljer jag storlek för varje barn?</h3>
+        <p>Mät en tröja som passar ditt barn i dag och jämför bröstvidd och längd med tabellen på produktsidan. Ligger barnet mellan två storlekar, välj den större.</p>
+    {%- endcase -%}
+  {%- when 'da' -%}
+    {%- case field -%}
+      {%- when 'lead' -%}Matchende tøj til brødre og søstre: enkle kabelstrikkede trøjer og sweatbluser i farveblokke til vinteren og striktrøjer med hjerter til valentinsdag{% if cg_md >= 1101 and cg_md <= 1225 %} samt julesweatre til julebillederne{% endif %}. Vælg størrelse til hvert barn med størrelsestabellen på produktsiden.
+      {%- when 'heading' -%}Sådan matcher du brødre og søstre
+      {%- when 'guide' -%}
+        <p>Vælg ét design, der fås i alle børnenes størrelser, og vælg så størrelse til hvert barn for sig. Nogle søskendemodeller starter ved 1–2 år og går op til 11–12 eller 13–14 år, så en baby og et større barn kan have samme look på.</p>
+        <ul>
+          <li><strong>Vinter og valentinsdag:</strong> <a href="{{ cg_p }}cable-knit-siblings-matching-sweaters">enkle kabelstrikkede trøjer</a> i fem farver, <a href="{{ cg_p }}navy-raglan-siblings-matching-sweatshirts">sweatbluser i farveblokke</a> uden tryk og <a href="{{ cg_p }}burgundy-heart-knit-siblings-matching-sweaters">bordeauxrøde striktrøjer med hjerte</a> eller <a href="{{ cg_p }}red-diamond-knit-siblings-matching-sweaters">røde striktrøjer med rudemønster</a> til valentinsdag; se vores <a href="{{ cg_val_url }}">valentinstøj til søskende</a>.</li>
+          <li><strong>Efterårsbilleder:</strong> <a href="{{ cg_p }}pumpkin-patch-siblings-matching-sweaters">striktrøjer med græskar</a> i farverne orangefarvet, creme, bordeaux og grå, i størrelse 2 til 7–8 år.</li>
+          <li><strong>Juletøj til søskende:</strong> Fair Isle-strik med rensdyr, lastbiler eller bamser til julebillederne; se vores <a href="{{ cg_guide_url }}">guide til julesweatre til søskende</a>.</li>
+          <li><strong>Hele familien:</strong> mange designs fås også i voksenstørrelser blandt <a href="{{ cg_c }}/family-sweaters">familietrøjerne</a> og <a href="{{ cg_c }}/matching-family-sweatshirts">de matchende familiesweatshirts</a>.</li>
+        </ul>
+        <p>Idéer alder for alder finder du i vores guide til <a href="{{ cg_age_url }}">matchende søskendetøj efter alder</a>. Standardfragt er inkluderet, og hver produktside viser den forventede leveringsperiode.</p>
+        <h3>Kan søskende i forskellige aldre bruge samme design?</h3>
+        <p>Ja, hvis designet fås i begge størrelser. Se størrelseslisten på produktsiden; hvert barn vælges for sig.</p>
+        <h3>Hvad hvis et ældre barn ikke vil matche?</h3>
+        <p>Vælg en enkel striktrøje eller sweatbluse, eller lad barnet vælge en anden farve i samme design.</p>
+        <h3>Hvordan vælger jeg størrelse til hvert barn?</h3>
+        <p>Mål en trøje, der passer dit barn i dag, og sammenlign brystmål og længde med tabellen på produktsiden. Ligger barnet mellem to størrelser, så vælg den største.</p>
+    {%- endcase -%}
+  {%- when 'no' -%}
+    {%- case field -%}
+      {%- when 'lead' -%}Matchende klær til brødre og søstre: enkle gensere i flettestrikk og collegegensere i fargeblokker til vinteren og strikkegensere med hjerter til valentinsdagen{% if cg_md >= 1101 and cg_md <= 1225 %}, pluss julegensere til julebildene{% endif %}. Velg størrelse til hvert barn med størrelsestabellen på produktsiden.
+      {%- when 'heading' -%}Slik matcher du brødre og søstre
+      {%- when 'guide' -%}
+        <p>Velg én modell som finnes i alle barnas størrelser, og velg deretter størrelse til hvert barn for seg. Noen søskenplagg starter på 1–2 år og går opp til 11–12 eller 13–14 år, så en baby og et større barn kan ha samme look.</p>
+        <ul>
+          <li><strong>Vinter og valentinsdag:</strong> <a href="{{ cg_p }}cable-knit-siblings-matching-sweaters">enkle gensere i flettestrikk</a> i fem farger, <a href="{{ cg_p }}navy-raglan-siblings-matching-sweatshirts">collegegensere i fargeblokker</a> uten trykk og <a href="{{ cg_p }}burgundy-heart-knit-siblings-matching-sweaters">burgunderrøde strikkegensere med hjerte</a> eller <a href="{{ cg_p }}red-diamond-knit-siblings-matching-sweaters">røde strikkegensere med rombemønster</a> til valentinsdagen; se våre <a href="{{ cg_val_url }}">valentinsantrekk til søsken</a>.</li>
+          <li><strong>Høstbilder:</strong> <a href="{{ cg_p }}pumpkin-patch-siblings-matching-sweaters">strikkegensere med gresskar</a> i fargene oransje, krem, burgunder og grå, i størrelse 2 til 7–8 år.</li>
+          <li><strong>Juleantrekk til søsken:</strong> Fair Isle-strikk med reinsdyr, lastebiler eller bamser til julebildene; se vår <a href="{{ cg_guide_url }}">guide til julegensere for søsken</a>.</li>
+          <li><strong>Hele familien:</strong> mange modeller finnes også i voksenstørrelser blant <a href="{{ cg_c }}/family-sweaters">familiegenserne</a> og <a href="{{ cg_c }}/matching-family-sweatshirts">de matchende collegegenserne for familien</a>.</li>
+        </ul>
+        <p>Ideer alder for alder finner du i guiden vår til <a href="{{ cg_age_url }}">matchende søskenantrekk etter alder</a>. Standardfrakt er inkludert, og hver produktside viser forventet leveringstid.</p>
+        <h3>Kan søsken i ulik alder bruke samme modell?</h3>
+        <p>Ja, hvis modellen finnes i begge størrelsene. Sjekk størrelseslisten på produktsiden; hvert barn velges for seg.</p>
+        <h3>Hva om et eldre barn ikke vil matche?</h3>
+        <p>Velg en enkel strikkegenser eller collegegenser, eller la barnet velge en annen farge i samme modell.</p>
+        <h3>Hvordan velger jeg størrelse til hvert barn?</h3>
+        <p>Mål en genser som passer barnet i dag, og sammenlign brystmål og lengde med tabellen på produktsiden. Er barnet mellom to størrelser, velger du den største.</p>
+    {%- endcase -%}
+  {%- when 'fi' -%}
+    {%- case field -%}
+      {%- when 'lead' -%}Sisarusten samanlaiset asut veljille ja siskoille: yksiväriset palmikkoneuleet ja värilohkoiset collegepaidat talveen ja sydänneuleet ystävänpäivään{% if cg_md >= 1101 and cg_md <= 1225 %} sekä jouluneuleet joulukuviin{% endif %}. Valitse jokaiselle lapselle koko tuotesivun kokotaulukosta.
+      {%- when 'heading' -%}Näin puet veljet ja siskot samaan tyyliin
+      {%- when 'guide' -%}
+        <p>Valitse malli, jota on jokaisen lapsen koossa, ja valitse sitten jokaiselle lapselle oma koko. Osa sisarusasuista alkaa koosta 1–2 vuotta ja ulottuu kokoon 11–12 tai 13–14 vuotta, joten vauva ja isompi lapsi voivat pukeutua samaan asuun.</p>
+        <ul>
+          <li><strong>Talvi ja ystävänpäivä:</strong> <a href="{{ cg_p }}cable-knit-siblings-matching-sweaters">yksiväriset palmikkoneuleet</a> viidessä värissä, <a href="{{ cg_p }}navy-raglan-siblings-matching-sweatshirts">värilohkoiset collegepaidat</a> ilman painokuvaa sekä <a href="{{ cg_p }}burgundy-heart-knit-siblings-matching-sweaters">viininpunaiset sydänneuleet</a> tai <a href="{{ cg_p }}red-diamond-knit-siblings-matching-sweaters">punaiset vinoruutuneuleet</a> ystävänpäivään; katso <a href="{{ cg_val_url }}">sisarusten ystävänpäiväasut</a>.</li>
+          <li><strong>Syyskuvat:</strong> <a href="{{ cg_p }}pumpkin-patch-siblings-matching-sweaters">neulepaidat kurpitsakuviolla</a> väreissä oranssi, kermanvärinen, viininpunainen ja harmaa, koot 2 vuotta – 7–8 vuotta.</li>
+          <li><strong>Sisarusten jouluasut:</strong> Fair Isle -neuleet poro-, kuorma-auto- tai nallekuviolla joulukuviin; katso <a href="{{ cg_guide_url }}">opas sisarusten jouluneuleisiin</a>.</li>
+          <li><strong>Koko perhe:</strong> monia malleja on myös aikuisten koissa <a href="{{ cg_c }}/family-sweaters">perheen samanlaisissa neuleissa</a> ja <a href="{{ cg_c }}/matching-family-sweatshirts">perheen samanlaisissa collegepaidoissa</a>.</li>
+        </ul>
+        <p>Ikäkohtaisia ideoita löydät oppaastamme: <a href="{{ cg_age_url }}">sisarusten samanlaiset asut iän mukaan</a>. Vakiotoimitus sisältyy hintaan, ja jokainen tuotesivu näyttää arvioidun toimitusajan.</p>
+        <h3>Voivatko eri-ikäiset sisarukset pukeutua samaan malliin?</h3>
+        <p>Kyllä, jos mallia on molempien koossa. Tarkista kokolista tuotesivulta; koko valitaan jokaiselle lapselle erikseen.</p>
+        <h3>Entä jos vanhempi lapsi ei halua pukeutua samoin?</h3>
+        <p>Valitse yksivärinen neule tai collegepaita, tai anna lapsen valita saman mallin toinen väri.</p>
+        <h3>Miten valitsen koon jokaiselle lapselle?</h3>
+        <p>Mittaa paita, joka sopii lapsellesi nyt, ja vertaa rinnanympärystä ja pituutta tuotesivun kokotaulukkoon. Jos lapsi on kahden koon välissä, valitse isompi.</p>
+    {%- endcase -%}
+  {%- when 'cs' -%}
+    {%- case field -%}
+      {%- when 'lead' -%}Sladěné oblečení pro bratry a sestry: na zimu jednobarevné svetry s copánkovým vzorem a mikiny s barevnými bloky, na Valentýna pletené svetry se srdíčky{% if cg_md >= 1101 and cg_md <= 1225 %} a k tomu vánoční svetry na sváteční fotky{% endif %}. Velikost pro každé dítě vyberte podle tabulky na stránce produktu.
+      {%- when 'heading' -%}Jak sladit bratry a sestry
+      {%- when 'guide' -%}
+        <p>Vyberte jeden model, který je ve velikosti pro každé dítě, a pak každému dítěti vyberte velikost zvlášť. Některé kousky pro sourozence začínají na 1–2 letech a končí na 11–12 nebo 13–14 letech, takže stejný outfit může mít miminko i starší dítě.</p>
+        <ul>
+          <li><strong>Zima a Valentýn:</strong> <a href="{{ cg_p }}cable-knit-siblings-matching-sweaters">jednobarevné svetry s copánkovým vzorem</a> v pěti barvách, <a href="{{ cg_p }}navy-raglan-siblings-matching-sweatshirts">mikiny s barevnými bloky</a> bez potisku a na Valentýna <a href="{{ cg_p }}burgundy-heart-knit-siblings-matching-sweaters">vínové svetry se srdíčkem</a> nebo <a href="{{ cg_p }}red-diamond-knit-siblings-matching-sweaters">červené svetry s kosočtverci</a>; podívejte se na naše <a href="{{ cg_val_url }}">valentýnské oblečení pro sourozence</a>.</li>
+          <li><strong>Podzimní focení:</strong> <a href="{{ cg_p }}pumpkin-patch-siblings-matching-sweaters">pletené svetry s dýní</a> v barvách oranžová, krémová, vínová a šedá, ve velikostech 2 až 7–8 let.</li>
+          <li><strong>Vánoční oblečení pro sourozence:</strong> svetry s norským vzorem se soby, náklaďáky nebo medvídky na sváteční fotky; podívejte se na našeho <a href="{{ cg_guide_url }}">průvodce vánočními svetry pro sourozence</a>.</li>
+          <li><strong>Celá rodina:</strong> mnoho modelů je také ve velikostech pro dospělé mezi <a href="{{ cg_c }}/family-sweaters">rodinnými svetry</a> a <a href="{{ cg_c }}/matching-family-sweatshirts">sladěnými rodinnými mikinami</a>.</li>
+        </ul>
+        <p>Nápady podle věku najdete v našem průvodci <a href="{{ cg_age_url }}">sladěným oblečením pro sourozence podle věku</a>. Standardní doprava je v ceně a stránka každého produktu uvádí odhadovaný termín doručení.</p>
+        <h3>Mohou sourozenci různého věku nosit stejný model?</h3>
+        <p>Ano, pokud se model vyrábí v obou velikostech. Podívejte se na seznam velikostí na stránce produktu; velikost se vybírá pro každé dítě zvlášť.</p>
+        <h3>Co když starší dítě nechce mít stejné oblečení?</h3>
+        <p>Zvolte jednobarevný svetr nebo mikinu, nebo ať si dítě vybere jinou barvu stejného modelu.</p>
+        <h3>Jak vybrat velikost pro každé dítě?</h3>
+        <p>Změřte svetr nebo mikinu, které dítěti teď dobře sedí, a porovnejte obvod hrudníku a délku s tabulkou na stránce produktu. Pokud je dítě mezi dvěma velikostmi, zvolte větší.</p>
     {%- endcase -%}
 {%- endcase -%}

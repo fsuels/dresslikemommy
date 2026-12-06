@@ -175,7 +175,7 @@
           echo '</div>'
         when 'maternity'
           comment
-            en/es/de/fr (SEO 2026-12-06); other languages get blank here and keep the generic block.
+            en/es/de/fr/it/pl/ro/sv/da/no/fi/cs (SEO 2026-12-06); other languages get blank here and keep the generic block.
           endcomment
           capture mat_guide
             render 'collection-guide-maternity', field: 'guide'
@@ -203,7 +203,7 @@
           endif
         when 'siblings-matching-outfits'
           comment
-            Spanish buyer guide (SEO 2026-12-06); English renders collection-guide-english-terms below; other languages keep their block.
+            es/sv/da/no/fi/cs buyer guide (SEO 2026-12-06); English renders collection-guide-english-terms below; other languages keep their block.
           endcomment
           capture sib_guide
             render 'collection-guide-siblings', field: 'guide'
@@ -213,6 +213,21 @@
             render 'collection-guide-siblings', field: 'heading'
             echo '</h2></div><div class="collection-seo-rich__copy">'
             echo sib_guide
+            echo '</div>'
+          endif
+        when 'valentines-day-matching-outfits-1'
+          comment
+            sv/da/no/fi buyer guide + couples/order-timing FAQ (SEO 2026-12-06); blank elsewhere. The shared
+            size/mix FAQ (collection-guide-christmas-hubs) is still appended below via seo_faq_handles.
+          endcomment
+          capture val_guide
+            render 'collection-guide-valentines', field: 'guide'
+          endcapture
+          if val_guide != blank
+            echo '<div class="collection-seo-rich__intro"><h2>'
+            render 'collection-guide-valentines', field: 'heading'
+            echo '</h2></div><div class="collection-seo-rich__copy">'
+            echo val_guide
             echo '</div>'
           endif
       endcase
