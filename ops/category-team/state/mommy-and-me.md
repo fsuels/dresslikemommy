@@ -416,3 +416,5 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
 - 2026-12-06 22:32Z Daddy ar/he/hi/ja/ko ranks 21-60: 255 of 257 findings applied as 260 replacements in 62 writes, all readback ok; dropped 2, adjusted 2 (he address form). Receipt mm-body-daddy-ar-he-hi-ja-ko-21-60/.
 
 - 2026-12-06 22:38Z CEO size-line rule: 20 size-range body lines (sv5 da5 fi3 pl3 pt-BR4) rewritten with button role words, letters/digits identical. el title package: 21 meta_title pairs + 3 visible titles (45 fields), SEO-cleared. Siblings sv/da/no/fi rank 61+: 187 applied (182 + 5 fi Tulosta all). Couples ar/he/hi/ja/ko rank 61+: 224 applied, 3 dropped. All readback ok.
+
+- 2026-12-06 22:40Z Daddy sv/da/no/fi ranks 21-60: 80 of 81 applied (30 writes, readback ok), 1 dropped. 12 Couples aside rows applied in 6cb29e6 sent to Calidad for a one-by-one check (CEO). Price floors (reused quote 500 g CNY 80.88, FX 6.6459): panda CNY 159 floor $76.99-78.99 vs quick $68.99-69.99; only candidate with a recorded cost.
