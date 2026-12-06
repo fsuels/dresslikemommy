@@ -57817,3 +57817,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Closeout rerun: passed. Translations: 0 missing, 0 outdated.
 - Calidad then passed it 11/11 (receipt ops/category-team/receipts/red-diamond-knit-siblings-matching-sweaters-qa.json). The CEO activated it; channels 8/8.
 - The CEO ruled that the release attribute (Fall 2026) defines a new design, not the upload date, so the small-hearts siblings knit qualifies. Build in progress.
+
+## 2026-12-06T01:40Z - Siblings: collection manual order; small-hearts knit fails supplier gate (siblings expert, Opus)
+- siblings-matching-outfits changed from CREATED_DESC to MANUAL. Order: Nordic Yoke, Red Diamond, Navy Raglan, Teddy Bear, Cozy Fleece, Christmas Reindeer, Cable Knit, ... Red Diamond now sits away from the red cable knit. Before-state and rollback: ops/category-team/receipts/siblings-collection-order-2026-12-06.json.
+- Small-hearts knit (Guangdong, 6 y): the release attribute passes per the CEO ruling. The store credit page shows 48h fulfillment of 95.71% against the rule's 97% minimum (pickup 95.64%, service 4.5, 0% returns and disputes). Gate FAIL, so it was not built; it needs an owner exception.
