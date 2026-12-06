@@ -68,3 +68,4 @@
 - Plus-size maternity guide cover swap (2026-12-06, receipts/2026-12-06/plus-size-guide-cover-swap.json): re-measure 2026-12-27 GSC clicks/CTR on /blogs/news/plus-size-maternity-photoshoot-dresses and image-search impressions.
 - Valentine internal links (2026-12-06): baseline 7 views in 14 days on /collections/valentines-day-matching-outfits-1 (CEO figure); re-measure 2026-12-27 views and GSC impressions for the collection.
 - Valentine page work (2026-12-06): re-measure 2027-01-10 (CEO date) GSC US: "valentine s day family matching kids adults" (blog pos 23.6), couples queries (258 impr pos 33; /collections/couples pos 38), Valentine collection English impressions (none ranking today; /de pos 45).
+- Valentine blog dad section (2026-12-06): re-measure 2027-01-10 with the other Valentine units: blog clicks/impressions for dad + Valentine queries, sessions from the blog to the 7 daddy-and-me product pages.
