@@ -370,3 +370,12 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
   - he: big-trouble onesie "overalls" → bodysuit (4); cream-green leaf shirt "palm leaves" → leaves (2); navy leaf shirt collar wording (1).
   - Readback equal, tables byte-identical; live 5/5. The method-prose detector found 0 on my 51. Maternity's pl/ro/it/nl/sv claim on the 7 sweaters was not touched.
   - Receipt ops/organic/receipts/2026-12-06/daddy-truth-ja-ko-ar-he.
+- 2026-12-06 20:45–20:47:55Z (CEO yes; Maternity second read 60 body changes on my 7 sweaters, claim closed f9b05bb):
+  - navy-raglan: ro «Hanorace» (hoodies; it has no hood) → «Bluze sport» in title, search title, search description and product_type.
+  - navy-raglan: sv title and search title «pappa och barn-tröjor» → «tröjor för pappa och barn»; it «bimbi» → «bimbo». Neither was in SEO's 12-20 set.
+  - red-diamond-knit: pt-BR body loses «Dia dos Namorados» (couples-only in Brazil); nl body «lengte» → «lichaamslengte» where it means height.
+  - sv «kabelstickade» kept (CEO).
+  - All read back equal, 0 outdated, live verified.
+  - Open, not mine: the ro translation of the shared custom.subcategory «Hanorace» still shows in structured data (also on Siblings/Couples sweatshirts).
+  - Receipt ops/organic/receipts/2026-12-06/daddy-raglan-ro-sv-it-pt-nl.
+- 2026-12-06 PROPOSAL ONLY: father-son search pairs en/es/de/fr for 31 listings (23 shirts, 8 trunks) in the notes folder (daddy-father-son-seo-proposals-2026-12-06.md); waiting on the CEO.
