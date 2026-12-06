@@ -41,3 +41,4 @@ Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/wint
 - 2026-12-06: collection reordered children-first (receipt siblings-collection-order-2026-12-06d).
 - 2026-12-06: 1688 turn (2 searches, 7 pages): 1 offer passes the numeric gates (heart fleece sweatsuit set) pending a brand check; teddy-bear has no 9-12 years.
 - 2026-12-06: love-you-heart sweatsuit DRAFT built; pumpkin-patch moved to #19 (receipt 06e, phone readback); 6 winter/Valentine Pins 48-53; 6 Valentine guide picks sent to SEO; Valentine tag was already on red-diamond and burgundy-heart.
+- 2026-12-06: sweatsuit DRAFT close-up added at #3, Calidad photos PASS 7/7. Photo depth on the 8 kids-only listings: all have a head-to-shoes #2 and a close-up #3, no gaps. de/fr/es/it/nl scan of alts and option names/values: 0 missing, 0 outdated, 0 left in English (es "Color" is correct). On a phone, the age guide and collection intro link no pajamas and no sold-out piece.

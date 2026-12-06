@@ -57999,3 +57999,9 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Valentine tag: already present on red-diamond and burgundy-heart; no write.
 - PIN_QUEUE: Pins 48-53 (collection x2, siblings-by-age guide x2, cable-knit Pink, navy-raglan), READY_FOR_OWNER; destinations 200, images viewed.
 - SEO: six sibling Valentine guide picks sent (burgundy-heart, red-diamond, cable-knit, little-heart, together-heart, scribble-heart); pajamas excluded (sleepwear hold).
+
+## 2026-12-06T04:40Z - Siblings: sweatsuit DRAFT photos PASS, depth and locale audit clean, guide links clean (siblings expert, Opus)
+- DRAFT love-you-heart-siblings-matching-sweatsuits: added a close-up cropped from the flat lay at #3 (nothing generated). Calidad PASS 7/7 with an Admin readback (DRAFT, colour links intact). Packet updated.
+- Photo depth on the 8 kids-only siblings listings: every one has #2 brother and sister head to shoes and #3 a close-up. Visual check; nothing to generate.
+- Locale scan de/fr/es/it/nl (Admin translatableResourcesByIds: media alts, option names, option values): 0 missing, 0 outdated, 0 left in English. es "Color" is the correct Spanish word. No writes.
+- Phone read (375 px) of /blogs/news/siblings-matching-outfits-by-age and the siblings collection intro and guide block, plus the two linked Christmas guides: no pajama links, every linked product is available. No fix needed.
