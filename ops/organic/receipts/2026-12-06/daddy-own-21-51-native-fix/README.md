@@ -35,3 +35,10 @@ The CEO approved these as truth fixes only. The exclusion still covers everythin
 - cow-print trunks, ko: the subjectless opening sentence was rewritten to match the English "Dive into fun…".
 
 All 4 were written only after the digest guard matched. Each read back as identical, the tables stayed byte-identical, and there were no userErrors. Live, all 4 pages show the new text and 0 copies of the old. Merchant was told before and after, and Calidad got the 2 top-dad items as a sample.
+
+## Addendum 2: Greek search titles (Calidad §86), 2 written
+Two el meta_title values started with the English "Daddy and Me", copied from the English source. Only those two el meta_title values were changed:
+- classic-paisley trunks: «Μαγιό για μπαμπά και γιο - Μπλε Κίτρινο | Dress Like Mommy» (58 characters)
+- tropical-flair trunks: «Μαγιό για μπαμπά και γιο - Τροπικό Σχέδιο | Dress Like Mommy» (60 characters)
+
+Both were written only after the digest guard matched. Both read back correctly, with no userErrors, and both show live as the page <title>. Merchant was told before and after, SEO got an FYI, and Calidad was told.

@@ -397,3 +397,4 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
 
 - 2026-12-06 evening: native read of own ranks 21–51 in ar/he/hi/ja/ko found 13 findings. 7 fixed live on 6 listings (receipt daddy-own-21-51-native-fix). 4 on excluded top-dad and cow-print went to the CEO; 2 were dropped.
 - 2026-12-06 evening: CEO-ordered truth fixes, 4 written live: top-dad (ar, ja) and cow-print (hi, ko), body text only. The exclusion stays for everything else on those listings.
+- 2026-12-06 night: 2 Greek search titles on classic-paisley and tropical-flair trunks fixed (English "Daddy and Me" prefix removed; Calidad §86). Both live.
