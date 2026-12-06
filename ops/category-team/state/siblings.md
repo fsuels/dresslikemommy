@@ -244,6 +244,20 @@ Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/wint
     4. "Pink cable knit for spring photos": existing cable-knit Pink colour photo. Destination: the cable-knit listing. Only if a Pin with that photo does not already exist (check PIN_QUEUE before drafting).
     5. "Easter photo ideas for siblings": a guide-style Pin. Destination: a future Easter sibling guide article (SEO decides). Idea only.
     Rules for when they are drafted: sizes equal live variants, no stock/shipping/review/delivery-by-Easter wording, existing photos by position, append after the last queued Pin.
+- 2026-12-06 PM35 BEFORE-EVIDENCE for Frank's answer on the 84 prepared edits (CEO, read-only; live pages read ~19:30Z in the pane, product pages at 375 px mobile width, each size button clicked).
+  - Collection cards, es/de/fr/pl, all 6 listings:
+    - Siblings collection positions: burgundy-heart 1, red-diamond 2, cable 3, navy 4, pumpkin 18, cozy 19.
+    - Valentine collection positions: red-diamond 31, burgundy-heart 32, cable 33.
+    - Card title = the live translated title in each language.
+    - Price in the server HTML is USD in every language (sale / compare-at): burgundy 52.99/62.99, red-diamond 39.99/49.99, cable 37.99/47.99, navy 35.99/45.99, pumpkin from 40.99/50.99, cozy from 43.99/53.99. The geo-currency script converts after load; this read does not cover that.
+    - First photo is the same file in every language (burgundy, red-diamond, cable, pumpkin, cozy = their image1; navy = depth_winter).
+  - Size hint on the product page (tooltip shown? smallest / largest size; 'all' = every size shows it):
+    - es: burgundy, red-diamond, navy, pumpkin, cozy all. Cable: NO on 1-2 and 2-3; yes on 13-14.
+    - de: burgundy, red-diamond, pumpkin, cozy all. Cable and navy: NO on 1-2 and 2-3; yes on 11-12/13-14. (These are part of the 52 de/fi/cs cells.)
+    - fr: burgundy, red-diamond, navy, pumpkin, cozy all. Cable: NO on 1-2 and 2-3; yes on 13-14.
+    - pl: burgundy, red-diamond, cable, navy: NO on 1-2 and 2-3; yes on 11-12/13-14. Pumpkin and cozy: smallest (2 lata) yes, NO on 3-4, largest yes. (These are the 10 pl cells.)
+    - The add-to-cart button was enabled on all 24 pages.
+  - NEW finding (not in the 84): es and fr cable-knit table labels carry a comma ('Infantil, 1-2 años', 'Enfant, 1-2 ans'). The comma is what breaks 1-2/2-3; dropping it restored the hint in Italian on 2026-12-06. Prepared plan, no write: drop the comma in the first cell, 8 cells es + 8 cells fr. Tables are otherwise byte-identical (script check). Total for Frank: 84 + 16 = 100 cells.
 
 ## Assortment gaps for January-February (CEO, 2026-12-06; Google autocomplete read 2026-12-06)
 Rules for all three: kids 90/100-140 cm or wider in a unisex or boy+girl cut of the same design, no sleepwear wording or 家居服/睡衣 cut, no brand, licensed character, logo or big lettering, release 2026, 48 h, MOQ 1, photo per colour. Skip if the same design is already a Family or Siblings listing.
