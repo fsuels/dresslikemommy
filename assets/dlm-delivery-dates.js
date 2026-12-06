@@ -139,6 +139,13 @@
       node.hidden = !state;
       var row = typeof node.closest === 'function' ? node.closest('.dlm-value-strip__after') : null;
       if (row) row.hidden = !state;
+      // In the value strip's reserved Christmas slot the note replaces the dated line, so it alone
+      // decides whether the slot shows (ready) or collapses; otherwise the slot stays an empty gap.
+      var slot = typeof node.closest === 'function' ? node.closest('[data-dlm-cob-slot]') : null;
+      if (slot) {
+        if (state) slot.setAttribute('data-dlm-cob-ready', '');
+        slot.hidden = !state;
+      }
     });
   }
 
