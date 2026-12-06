@@ -114,6 +114,22 @@ Use only if a TURN finds an offer that passes every gate. Canonical flow: ops/pr
 - Body: same block order as navy-raglan (intro, Matching look, Fabric, Style incl. waistband and cuffed ankles, Sizes, Care, size chart with top AND pants rows from the maker's own chart, closing line). No stock, shipping-speed, review or bestseller claims; no sleepwear words.
 - SEO pair together: title 65 or less including " | Dress Like Mommy", description 155 or less; 20 languages via the standard ChatGPT-app Codex translation, then check_size_chart_tables + variant mapping audit at 0.
 
+### English draft text for the sweatsuit set (CEO 2026-12-06 PM23; nothing created in the store)
+Fill every {placeholder} from the offer's own page and size chart; delete any line the offer does not support. No stock, delivery-time, review, bestseller or sleepwear wording.
+- Title: {Design} Siblings Matching Sweatsuits - Brother and Sister Sets
+- Search title (65 or less with the suffix; check the length after filling): Brother and Sister Matching {Design} Sweatsuits | Dress Like Mommy
+- Search description (155 or less): Matching sibling sweatsuits: {design short} sweatshirt and jogger set for boys and girls. {N colours} colours, sizes {Child first} to {Child last}.
+- Body (same block order as navy-raglan):
+  - Intro: A matching sweatshirt and jogger set that brothers and sisters can wear together. {One sentence on the print or colour blocks, as seen in the maker's photos.} An easy matching look for school days, weekend outings and family photos.
+  - Matching look: One unisex design for boys and girls: {top description: crew neck or hood with no drawstring, print position, ribbed cuffs and hem}; joggers with {elastic waist, ribbed cuffs at the ankles, pockets if shown}.
+  - Colors: {Colour 1}, {Colour 2}{, ...}. Each colour has its own photo.
+  - Fabric: {Fabric name}: {fibre 1 %}, {fibre 2 %}{, ...} (full blend exactly as the offer's 材质成分).
+  - Sizes: {N} kids' sizes from Child {first} to Child {last}; each size is one two-piece set (sweatshirt and joggers). Compare the chart below with a set that fits your child today.
+  - Care: Follow the care label sewn into each garment.
+  - Size Chart - Sweatsuit Set: table with columns Size | Age | Height (cm) | Top length (cm) | Chest (cm) | Sleeve (cm) | Pant length (cm) | Waist (cm), rows Child {first} ... Child {last}, numbers only from the maker's chart.
+  - Chart note: Garment measurements in cm, taken laid flat; chest is the full chest around the sweatshirt. Height is the maker's recommended range for each size. Allow 1-3 cm difference.
+  - Closing line: Pair the sets with white sneakers for an easy matching look, or let each child pick a different colour.
+
 ## Next: 1688 TURN (start only when the CEO sends the word TURN)
 Sharpened 2026-12-06 on the CEO's order: the 3 searches go only to what can activate. Offer ids and makers stay in the private notes.
 
@@ -197,6 +213,7 @@ Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/wint
 - 2026-12-06 PM20 (CEO batch): (1) search pairs 6 listings x 20 languages: 21 rows fixed (13 cozy-fleece: '2T' + long titles/descriptions; 8 es/de/fr knit pairs over 65/155), Admin 21/21, re-audit 0, live 6/6; receipts/siblings-search-pairs-20lang-2026-12-06.json. (2) es/de/fr bodies: 0 register hits, tables byte-identical, chart audit 0 -> 0 changes. (3) frozen trio read-only: siblings-trio-fixes-after-1220.md (52 search rows, 5 chart cells, 7 body sentence types); nothing written.
 - 2026-12-06 PM21 (CEO batch): (1) native body read pl/ro/it, 6 non-frozen listings: 9 fields fixed in pl/ro (8 bodies + 1 title; decimal comma in pumpkin, cozy-fleece, cable, burgundy x pl/ro; ro pumpkin title out of English; ro pumpkin "la bază" -> "la tiv"; ro cable dropped "cu dungi înguste", which the English does not say), it 0 changes; Admin readback 18/18, tables byte-identical 18/18, chart audit 0 findings, variant mapping 0 unmatched, live /ro and /pl 3/3; receipts/siblings-translation-polish-pl-ro-it-2026-12-06.json. (2) SEO demand gaps added to the 1688 TURN block (sweatsuits page 2, hoodies without cord pages 1-2); order unchanged; 2 searches left for the next turn.
 - 2026-12-06 PM22 (CEO batch): (1) native body read of the 13 remaining languages (nl sv da nb fi cs el ru ja ko ar he hi) on the 6 non-frozen listings: 78 pairs read, 34 fields fixed (27 bodies + 7 titles), 68 edits: decimal comma in nb/fi/cs/el/ru x 4 listings (20 bodies); pumpkin title still in English ("Pumpkin Patch") in el/ru/ja/ko/ar/he/hi (7 titles); "2T" size code in ja/ko pumpkin+cozy and he pumpkin (5); fi cozy "toddler size" wording; ko navy particle error; he cable fibre name. nl/sv/da 0 changes. Admin readback 78/78, tables byte-identical 78/78, chart audit 0 findings, variant mapping 0 unmatched, live ja/ru/he/ko 4/4 (2T left only in SKUs). Receipt receipts/siblings-translation-polish-13lang-2026-12-06.json. (2) Source risk: index 9/9; 2 makers not tracked (cozy-fleece 梦婕, pumpkin 亦晗); 3 inferred (nordic-hearts, red-truck, red-diamond). (3) Sweatsuit draft template written above the TURN brief.
+- 2026-12-06 PM23 (CEO): (1) Christmas trio with no struck-through price, read only: same data as burgundy-heart and navy-raglan (compare-at on every variant, 27.99 < 37.99, default template, no template suffix). The one difference is membership of the matching-family-christmas-outfits collection. In the theme (sections/main-product.liquid), a handle containing "matching-family" sets has_matching_set_context, which turns off the PDP struck-through price. So it is the theme, not the data; frozen, not touched. (2) English sweatsuit draft text written under the template (placeholders only; nothing created in the store).
 
 ## Assortment gaps for January-February (CEO, 2026-12-06; Google autocomplete read 2026-12-06)
 Rules for all three: kids 90/100-140 cm or wider in a unisex or boy+girl cut of the same design, no sleepwear wording or 家居服/睡衣 cut, no brand, licensed character, logo or big lettering, release 2026, 48 h, MOQ 1, photo per colour. Skip if the same design is already a Family or Siblings listing.
