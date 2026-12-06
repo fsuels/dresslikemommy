@@ -1,4 +1,4 @@
-# English search fields over the limit (Frank decides; not changed)
+# English search fields over the limit (CLOSED: CEO no change; not sent to Frank)
 
 - cream-heart-mommy-and-me-cardigans: "Matching Mommy and Me Cardigans - Cream Black Heart Print | Dress Like Mommy" (76)
 - heart-button-mommy-and-me-cardigan-dress-sets: "Heart Button Matching Mommy & Me Cardigan & Dress | Dress Like Mommy" (68)
@@ -14,3 +14,7 @@
 - red-botanical-mommy-and-me-swimsuits: "Mommy and Me One-Piece Swimsuits - Tropical Print | Dress Like Mommy" (68)
 - rainbow-trim-mommy-and-me-swimsuits: "Rainbow Trim Mommy and Me Blue One-Shoulder Swimsuits | Dress Like Mommy" (72)
 - navy-orange-floral-mommy-and-me-dresses: "DESC Matching mom and daughter tiered tie-strap dresses with an orange flower print on navy. Girls 2 to 9 years and Mother S to 2XL, each size chosen separately." (156)
+
+## Decision (CEO, 2026-12-06)
+
+CEO: no change; re-look at the 3 swimsuit titles at 72–74 in March with Search Console data. Most are 1–4 characters over, the knit and cardigan pages earn the clicks now, and an English change outdates 20 translations.
