@@ -1,5 +1,9 @@
 # Agent Coordination Registry
 
+## Maternity strapless mermaid: search title with «Mermaid», en + 18 locales (Experto Maternity) — 2026-12-06
+
+Status: ACTIVE. CEO decision (a) 2026-12-06; OK SEO strapless. strapless-ruffle-tulle-mermaid-maternity-gown: English seo title «Strapless Mermaid Ruffle Tulle Maternity Gown | Dress Like Mommy» (64) written together with the unchanged seo description; meta_title re-registered in 18 locales (15 gain the locale's mermaid word: ar cs da de el fi he hi ja ko nl no pt-BR ru sv; es/fr/it identical re-save). pl/ro NOT written (pl/ro search-pairs measure until 12-20; re-register after the 12-20 read). Guards: ≤65 chars, digits unchanged, no body/alts/media, readback outdated=false, Merchant before and after (feed titles), receipt to Calidad. Receipt: ops/category-team/receipts/maternity-2026-12-06/sm19-meta-title.json.
+
 ## Blog article maternity-christmas-family-photo-outfits: picks captions sv/da/no/fi/cs (Experto Maternity) — 2026-12-06
 
 Status: DONE for sv/da/no/fi (12 captions, 23:29:41-23:29:53Z, readback 4/4, live 12/12, Calidad PASS §109). cs DEFERRED to 2027-01-06: Experto SEO cs/el native-read measure; captions text ready in maternity-guides-nordic-cs-audit-2026-12-06.md; el untouched too. (waiting Experto SEO free/measured answer). CEO assignment (2026-12-06). **Scope:** only article maternity-christmas-family-photo-outfits (blog news), only body_html in sv, da, no, fi, cs: insert the 3 missing caption spans under the product picks, as in the English. Nothing else; img tags, alts, links, English and other locales untouched. **Guards:** only insertion after each pick img; body otherwise byte-identical; write only if value still matches the read; readback; live check; before/after receipt to Experto Calidad. Receipts: ops/category-team/receipts/maternity-2026-12-06/mgcap5-<locale>.json. Audit of the other 5 maternity guides: clean in these 5 locales.
