@@ -281,3 +281,4 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
   - sweaters ("Coats & Sweaters") is ordered by Family and the CEO autopilot (family-matching.md 11-26/11-27).
   - Both listings are family listings; this went back to the CEO.
 - The CEO's private BuckyDrop match list for the 11 sellers without a source is in ~/.config/dresslikemommy/ (md + html with photos, variants and SKUs). Not in the repo.
+- 2026-12-06 evening: chart-loss audit 0 on my 5 two-chart listings; red-gingham Pants heading translated (14); round 5 SEO pairs done. Open: unmatched size rows on 4 two-chart listings (see mommy-next5-seo-alts).

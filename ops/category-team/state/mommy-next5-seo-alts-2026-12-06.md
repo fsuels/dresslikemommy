@@ -115,3 +115,32 @@
 - **Live ja (rendered):** both tables show, the set chart and the pants chart.
 - **Left for later (cosmetic):** the second heading still reads "サイズ表 - Pants", with "Pants" in English.
 - Receipt: `mm-size-chart-row-order/red-gingham-comment-fix.json`.
+
+## Chart checks (CEO, 2026-12-06 evening)
+- **New chart-loss audit (89082ba):** run on all 5 of my ACTIVE listings with 2+ charts: red-gingham, sunset-ombre, sky-blue, sunshine-daisy and navy-sprig.
+  - Result: chart_loss 0, row_order 0.
+  - Receipt: `mm-size-chart-row-order/chart-loss-audit.json`.
+- **Open finding (not fixed, sent to the CEO):** the same audit reports unmatched size rows on 4 of them: red-gingham 24, sunset-ombre 24, sky-blue 142, sunshine-daisy 21. navy-sprig has 0.
+  - Mostly es/it/he/da/de/ar rows the matcher can't tie to the variant name.
+  - Likely the same "Niño/a" / gender-label issue as the 12-06 es/it sweep, which left these listings out.
+  - sky-blue's Father shirt rows also fail in ar/da/de.
+  - Needs a read before any fix.
+- **English heading leftover:** red-gingham "Size Chart - Pants" was untranslated in 14 languages. Now Bukser / Παντελόνι / Housut / מכנסיים / पैंट / パンツ / 팬츠 / Broek / Spodnie / Calça / Брюки / Byxor / البنطلون.
+  - Readback 14/14, 0 outdated, 2 tables intact. Live ja/sv/pl OK.
+  - The other 2-chart listings have no English heading word left. es/it/ro "Top" and nl "Shirt" are normal local usage.
+
+## Round 5 (length-checked before applying)
+
+| Listing | Impressions 28d | Clicks |
+|---|---|---|
+| pink-tropical swimsuits | 13 | 2 |
+| sunset-ombre set | 13 | 4 |
+| navy-sprig dress & cardigan | 13 (es 7) | 5 |
+| coral-blossom | 9 | 2 |
+| blue-watercolor | 8 | 5 |
+
+- **Pre-check:** caught 3 titles at 66 before writing.
+- **Search pairs:** 15/15 in admin, 0 outdated; live 5/5.
+- **Fixed:** es "Mamá y Bebé" on blue-watercolor (83 characters); fr "Maman et Moi" (74); es descriptions "Niños" → "Niñas" on three girls' dress listings.
+- **Alts:** all 5 already describe their photos, so no alt changes.
+- **12-26 list:** + pink-tropical #1 cover has a pastel Easter backdrop.
