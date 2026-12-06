@@ -58567,3 +58567,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - READ-ONLY for owners (nothing written on their listings): Family third set hi/es/ja/ko 206 findings sent to Family; Maternity 31 active gowns hi/ja/ko/ar/he 2 fixes plus 3 colour-line-vs-variant conflicts sent to Maternity. Files in the CEO notes folder.
 
 - 2026-12-06 22:20Z Family part 115: applied 342 wrong-word fixes in 132 translated body_html (29 listings, 17 locales) after CEO go; slogans kept English, hi markup attributes restored to EN, ru ivory-stripe-cargo fabric nit (Calidad §77); 5 held stay held; parity bad 0; readback clean; rollback in ~/.config/dresslikemommy/rollback.
+
+- 2026-12-06 22:22Z Family part 116: applied 57 of Experto Siblings' 79 remainder findings (pt-BR/nl/da, 23 bodies) under CEO standing go; dropped 22 (15 da table column headers, 3 summer-plaid Hoodie headings that follow the English, 4 size-label tokens); pilot 3 first; parity bad 0; readback clean.
