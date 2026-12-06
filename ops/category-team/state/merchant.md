@@ -319,33 +319,33 @@ Then classify each issue: fixable in Shopify product data vs feed/Worker vs Merc
   - File: merchant-batch43-mexico-australia-knit-offers-2026-12-06.md.
 - 2026-12-06 20:13Z Couples BEFORE: bodies on its 8 couples knits in 17 languages, one commit per language. Body only; no feed effect. red-striped-cuff-couples is not the suffix-test handle (that one is red-striped-cuff-daddy). No hold.
 - 2026-12-06 20:06:12–20:06:42Z Maternity AFTER: bodies in fi (5), cs (7), el (8), ru (4), ja (7), ko (14). Body only; the ja/ko material lines changed punctuation only.
-- 2026-12-06 ~20:30Z Batch 44, no writes:
+- 2026-12-06 ~20:12Z Batch 44, no writes:
   - Age-group dry run against today's catalogue: 365 variants on 21 listings (Family 14/317, Mommy 5/34, Daddy 2/14). Identical to the staged plan; no new listing needs it. Batch 42's "419" corrected to 365.
   - Proposals for the 12-26 list:
     - (c) Siblings toddler: 61 variants on 10 listings, kids→toddler, needs a one-off script.
     - (d) Pattern test: add Striped 130283765857 to matching-family-striped-cardigans.
   - 03:30Z checklist: added the maternity cs/fi titles (ko/ru storefront only) and SEO collection copy (no feed effect).
   - File: merchant-batch44-age-group-dryrun-proposals-2026-12-06.md.
-- 2026-12-06 ~20:35Z Maternity BEFORE: search title and description pairs on 8 listings (fi 3, ko 3, cs 1, ru 1), with the CEO's yes. No hold. cs and fi reach the feed (fi offer still to be located); ko and ru are storefront only. Read at 03:30Z.
+- 2026-12-06 ~20:13Z Maternity BEFORE: search title and description pairs on 8 listings (fi 3, ko 3, cs 1, ru 1), with the CEO's yes. No hold. cs and fi reach the feed (fi offer still to be located); ko and ru are storefront only. Read at 03:30Z.
 - 2026-12-06 20:14:54Z / 20:15:04Z Family AFTER: shopify.fabric set to Cotton + Polyester on doodle-christmas-tree and sky-blue-stripe sweatshirts (from body blends 61/39 and 54/46). Read the en-US Material at 03:30Z. The other 6 Family material listings wait for Family's 1688 composition read.
-- 2026-12-06 ~20:40Z BEFORE notices, body only, no feed effect, no hold:
+- 2026-12-06 ~20:15Z BEFORE notices, body only, no feed effect, no hold:
   - Family: 15 tees, 11 languages, 133 inserts.
   - Maternity: ar/hi/he native read, ko champagne, and fi/ru/ja table headings.
 - 2026-12-06 Maternity AFTER (times from receipts):
   - Search pairs, 8 listings (fea658e): fi pleated-ruffle 20:14:18Z; the other 7 at 20:14:39–43Z (fi cloud-sleeve and puff-sleeve-ruffle-cloud; ko tiered, strapless, cloud-sleeve; cs cream; ru ruffle-cloud-3d). Read cs and fi in Merchant at 03:30Z; ko and ru on the storefront.
   - Body only: fi/ru/ja and ko champagne 20:15:58–20:16:03Z (d5ca9fd); ar 20:16:09–22Z (913f85c); hi 20:16:26–34Z (c07cff0); he 20:16:36–41Z (5f5b76b). No feed effect.
-- 2026-12-06 ~20:45Z Mommy BEFORE:
+- 2026-12-06 ~20:15Z Mommy BEFORE:
   - shopify.fabric = Wool (100%) on argyle-wool cardigans (source page says Wool 100%). Read the en-US Material at 03:30Z. cream-heart and navy-gingham-bow stay blank until the 1688 check.
   - Body rebuilds on red-gingham, black-bow, ruffle-hem and golden-daisy (9–14 languages) and a navy-gingham sentence rejoin: no feed effect. No hold.
-- 2026-12-06 ~20:50Z Maternity BEFORE, with the CEO's yes: hi bodies on 26 listings drop «gender reveal» (India PCPNDT); 13 title and search pairs in ar (3), hi (6) and he (4). No feed offers in ar/hi/he, so storefront only. No hold.
+- 2026-12-06 ~20:20Z Maternity BEFORE, with the CEO's yes: hi bodies on 26 listings drop «gender reveal» (India PCPNDT); 13 title and search pairs in ar (3), hi (6) and he (4). No feed offers in ar/hi/he, so storefront only. No hold.
 - 2026-12-06 20:16–20:19Z Family AFTER: 11-language tee body restore, 172 inserts plus 1 hi fix (a0fcb6a). Body only, no feed effect. Family has no writes pending.
-- 2026-12-06 ~21:30Z Batch 45, no writes:
+- 2026-12-06 ~20:36Z Batch 45, no writes:
   - (1) Leaks: 0 in any feed-facing field across 357 listings × 14 feed languages. 0 left in bodies in 20 languages. Google's description = search description (re-read on sv and en playful-graphic).
   - (2) US low-click top 20 (non-Christmas, under 0.5%): 12 summer sets (season; leave), 5 maternity gowns at $114–151 (price plus pale thumbnails), embroidered-heart sweaters, and 2 Mommy pajamas with low-contrast thumbnails. Spanish offers are also served in the US.
   - (3) The 15 weakest thumbnails are all maternity studio gowns.
   - Merchant Reports API: 403, insufficient scopes. Not re-authorised.
   - File: merchant-batch45-feed-leaks-us-lowclick-contrast-2026-12-06.md.
-- 2026-12-06 ~21:35Z Family BEFORE: 14 body wording fixes on 13 listings (sv, fr, ru, fi, pl). Body only, no feed effect, no hold. Pajamas held.
+- 2026-12-06 ~20:22Z Family BEFORE: 14 body wording fixes on 13 listings (sv, fr, ru, fi, pl). Body only, no feed effect, no hold. Pajamas held.
 - 2026-12-06 20:11–20:36Z peer AFTER notices, body only unless noted:
   - Family 468d9b6 (14 fixes, 20:23:10Z).
   - Couples: 8 couples knits, 17 languages, 20:11–20:23Z. hi red-striped-cuff search description at 20:31Z (no hi feed). Then Family's 30 knits in ru/el/ar/hi/he/ja/ko.
@@ -359,8 +359,18 @@ Then classify each issue: fixable in Shopify product data vs feed/Worker vs Merc
     - Body rebuilds 20:21–20:34Z (8fa3982).
     - **sv search title on red-gingham at 20:30:31Z (SEK feed). Read at 03:30Z.**
   - Family BEFORE: 62 replacements of internal notes and stale paragraphs, then about 100 anchor inserts. Body only.
-- 2026-12-06 ~22:10Z Batch 46, no writes:
+- 2026-12-06 ~20:43Z Batch 46, no writes:
   - Proposed en search pairs for 4 low-click knits: embroidered-heart 615/2, pom-pom-star 485/2, burgundy-ruffle 303/0, red-lace-bow 283/2. None is a top-5 page.
   - Fabric: embroidered-heart is blank (Family to source the full blend). The other 3 say Viscose; owners to confirm it's the whole blend.
   - Spanish in the US: Christmas es 26.7K impressions at 0.16% vs en 0.45%. Pick: «Jerséis»→«Suéteres» on 8 es search titles only.
   - File: merchant-batch46-knit-search-pairs-us-spanish-2026-12-06.md.
+- 2026-12-06 ~20:37Z Mommy BEFORE: he (73) and ar (63) title and search pairs remove the «Mommy and Me» calque; ru powder-blue «ребёнка»→daughter in 3 fields. No he/ar/ru feed offers, so storefront only. No hold. Pastel-bloom polyester added to bodies in 7 languages at 20:37:11–15Z.
+- 2026-12-06 20:38–20:43Z peer notices:
+  - Mommy AFTER (c75a6f4): ar 63 / he 71 title and search pairs; ru powder-blue. No feed.
+  - Maternity: Daddy knit bodies in sv/nl/ro/it/pl at 20:40:20–54Z (2f6d9f6…6903ecb). Body only, no feed effect.
+  - Maternity BEFORE: es product_type on 30 active maternity listings («Vestidos de embarazada»). product_type goes to the es feed as an ads/reporting attribute, not shopper text. No hold. Read 1 es offer's product type at 03:30Z.
+  - Daddy BEFORE: 13 description fixes in ja/ko/ar/he. No feed.
+- 2026-12-06 20:43–20:55Z notices:
+  - Maternity es product_type on 30 listings, 20:43:47–20:44:09Z (6b02206). Read at 03:30Z.
+  - Mommy late notice: he meta_title on red-gingham, white-crochet and blue-daisy-skirted at 20:43:26–27Z. No he feed, so no effect. Accepted.
+- 2026-12-06 ~20:55Z Batch 47 (a): 94 of 357 active listings have Material blank (shopify.fabric empty; no Google-app material field either): Family 46, Mommy 38, Daddy 10, Maternity/Siblings/Couples 0. In-season first: 6 Family knits and 2 Mommy cardigans. (b) at 03:30Z; (c) waits for owner write times. File: merchant-batch47-material-blank-by-owner-2026-12-06.md.

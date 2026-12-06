@@ -1,4 +1,4 @@
-# Merchant batch 44 (2026-12-06, ~20:30Z): age-group dry run refreshed, proposals (c) and (d), 03:30Z checklist
+# Merchant batch 44 (2026-12-06, ~20:12Z): age-group dry run refreshed, proposals (c) and (d), 03:30Z checklist
 
 No writes. The dry run is read-only (`fix_variant_age_group.py` without `--apply`, Shopify Admin API reads). No Chrome this batch.
 
@@ -101,6 +101,7 @@ The existing list stays:
 | Family fabric on doodle-christmas-tree and sky-blue-stripe (20:14–20:15Z); Mommy fabric Wool 100% on argyle-wool | en-US US offers | Material = cotton/polyester (Family 2) or wool (argyle-wool); Approved; no new issue |
 | Maternity es search pairs on feather (20:35:30Z) and ruffle-trim (20:35:42Z), bb7310d | USD_544866401 offers | new es title on the offer; Approved; no new issue |
 | Mommy sv search title on red-gingham (20:30:31Z) | SEK_544800865 offer | new sv title on the offer; Approved |
+| Maternity es product_type on 30 listings (after ~20:45Z) | 1 USD_544866401 offer | Product type shows «Vestidos de embarazada»; Approved; no new issue |
 | SEO's collection-copy changes | **no feed effect**: collection H1, intro and guide come from theme snippets, not product data | spot-check 1 changed collection page live (cache-busted) for the new copy; no Merchant read |
 
 Order: the suffix test first (pick: whether the nordic+polar test is worth running this season), then the translated offers, then the storefront-only checks.

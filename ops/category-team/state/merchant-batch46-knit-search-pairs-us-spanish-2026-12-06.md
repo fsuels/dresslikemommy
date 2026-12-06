@@ -1,4 +1,4 @@
-# Merchant batch 46 (2026-12-06, ~21:40–22:10Z): search-title proposals for 4 low-click knits, Spanish offers in the US
+# Merchant batch 46 (2026-12-06, ~20:37–20:43Z): search-title proposals for 4 low-click knits, Spanish offers in the US
 
 No writes. Proposals only.
 - **Merchant:** Analytics and item pages in the Chrome test profile, while the rotation said WAIT. One tab, closed afterwards.
