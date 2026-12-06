@@ -173,6 +173,20 @@
           echo '</h2></div><div class="collection-seo-rich__copy">'
           render 'collection-guide-family-pajamas', field: 'guide'
           echo '</div>'
+        when 'maternity'
+          comment
+            English only (SEO 2026-12-06); other languages get blank here and keep the generic block.
+          endcomment
+          capture mat_guide
+            render 'collection-guide-maternity', field: 'guide'
+          endcapture
+          if mat_guide != blank
+            echo '<div class="collection-seo-rich__intro"><h2>'
+            render 'collection-guide-maternity', field: 'heading'
+            echo '</h2></div><div class="collection-seo-rich__copy">'
+            echo mat_guide
+            echo '</div>'
+          endif
       endcase
       endcapture
 

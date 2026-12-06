@@ -18,7 +18,7 @@
   assign seo_lang = request.locale.iso_code | default: localization.language.iso_code | default: 'en' | downcase | split: '-' | first
   assign head_guide = ''
   case collection_handle
-    when 'mommy-and-me', 'christmas-pajamas', 'daddy-me', 'swimsuits', 'family-pajamas'
+    when 'mommy-and-me', 'christmas-pajamas', 'daddy-me', 'swimsuits', 'family-pajamas', 'maternity'
       assign head_guide = collection_handle
     when 'daddy-and-me'
       assign head_guide = 'daddy-me'
@@ -716,6 +716,19 @@
           if field == 'body_description'
             capture head_guide_html
               render 'collection-guide-family-pajamas', field: 'guide'
+            endcapture
+          endif
+        when 'maternity'
+          comment
+            English only (SEO 2026-12-06): the snippet is blank in other languages,
+            so head_lead stays blank there and their current intro is kept.
+          endcomment
+          capture head_lead
+            render 'collection-guide-maternity', field: 'lead'
+          endcapture
+          if field == 'body_description'
+            capture head_guide_html
+              render 'collection-guide-maternity', field: 'guide'
             endcapture
           endif
       endcase

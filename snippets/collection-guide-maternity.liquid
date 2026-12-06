@@ -1,0 +1,29 @@
+{%- comment -%}
+  Buyer guide for /collections/maternity (Experto SEO, 2026-12-06, CEO-approved
+  maternity landing proposal: ops/category-team/state/maternity-landing-proposal-2026-12-06.md).
+  English only for now: every other language renders blank, so localized pages keep
+  their current intro (collection-intro-esdefr) and lower block. es/de/fr follow as a
+  second release after native reads.
+  Fields: lead (one sentence, plain text, shown above the grid), heading (plain text),
+  guide (HTML, shown below the grid).
+  Truth rules: every linked gown is ACTIVE and every colour named is a live,
+  sellable variant of the linked gown (Admin read 2026-12-06; Maternity confirms).
+  Making time differs per gown, so no number here: the product page states it.
+  No stock, delivery-date, review or bestseller claims.
+  Usage: {% render 'collection-guide-maternity', field: 'guide' %}
+{%- endcomment -%}
+{%- liquid
+  assign cg_lang = request.locale.iso_code | default: localization.language.iso_code | default: 'en' | downcase | split: '-' | first
+  assign cg_p = routes.root_url | append: '/products/' | replace: '//', '/'
+  assign cg_guide_url = routes.root_url | append: '/blogs/news/maternity-photoshoot-gown-guide' | replace: '//', '/'
+-%}
+{%- if cg_lang == 'en' -%}
+  {%- case field -%}
+    {%- when 'lead' -%}Maternity gowns for your photoshoot: tulle, flowy and off-shoulder dresses and gowns for bump photos, plus photo sets. Check colors, sizes and the estimated delivery window on each product page.
+    {%- when 'heading' -%}How to choose a maternity photoshoot gown
+    {%- when 'guide' -%}
+      <p><strong>Pick the shape:</strong> for a full skirt that moves in the wind, start with a <a href="{{ cg_p }}tiered-ruffle-tulle-off-shoulder-maternity-gown">tulle maternity gown for your photoshoot</a>. For a lighter, <a href="{{ cg_p }}pleated-ruffle-tulle-v-neck-maternity-gown">flowy maternity photoshoot dress</a>, choose pleated ruffles and a V-neck, and for a soft, <a href="{{ cg_p }}cloud-sleeve-ruffle-tulle-slit-maternity-gown">fluffy maternity dress</a>, cloud sleeves. Off-shoulder and deep-V necklines frame the shoulders and the bump, slits and capes add movement in outdoor shots, and the two-piece lace-top sets show the bump itself.</p>
+      <p><strong>Pick the color:</strong> white and ivory are the classic choice. For a darker, editorial look, the <a href="{{ cg_p }}tiered-ruffle-tulle-off-shoulder-maternity-gown">tiered ruffle tulle off-shoulder gown</a> and the <a href="{{ cg_p }}dotted-tulle-off-shoulder-maternity-gown">dotted tulle off-shoulder gown</a> also come in black. For spring and Easter sessions, the <a href="{{ cg_p }}pleated-ruffle-tulle-v-neck-maternity-gown">pleated ruffle V-neck gown</a> comes in lavender, soft yellow, mint green, light blue and white, and the <a href="{{ cg_p }}tiered-tulle-sweetheart-sheer-waist-maternity-gown">tiered tulle sweetheart gown</a> in sky blue. Red, burgundy and emerald green suit winter and holiday sessions.</p>
+      <p><strong>Size and timing:</strong> each gown has its own size chart on the product page; for most gowns you choose by your bust, and the high waist and full skirt leave room for the bump. Follow the sizing tip on each product page. Most gowns are made to order after you buy, and each product page states the making time and the estimated delivery window. More tips: <a href="{{ cg_guide_url }}">how to choose a maternity photoshoot gown</a>.</p>
+  {%- endcase -%}
+{%- endif -%}
