@@ -58259,3 +58259,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T16:49Z family-matching part 48: santa-and-friends es/de search titles shortened to ≤65. Rollback: santa_friends_titles_part48.json.
 
 - 2026-12-06T17:05Z CEO: size chart audit now flags chart loss (English has 2+ charts, translation would render fewer); 7 new tests, 12 pass. Found by Calidad on green-palm-safari and red-gingham (24 product-locale pairs); data fix with Family and Mommy.
+
+- 2026-12-06T17:10Z family-matching part 49: green-palm-safari chart comment removed in 10 locales (both size charts live); es/de/fr search pairs on next 5 by sessions; dec26 batch fixed so sold-out listings stay last; winter/Valentine 1688 gap brief. Rollback: greenpalm_next5_dec26check_part49.json (+ private before-bodies).

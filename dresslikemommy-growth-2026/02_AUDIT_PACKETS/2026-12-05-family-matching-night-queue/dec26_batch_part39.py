@@ -47,9 +47,10 @@ for h in ['family-sweaters', 'matching-outfits', 'family-tops', 'fall-winter', '
         want = seq + rest
     else:
         want = [x for x in P28[h]['proposed'] if x in by]
-    # stock rule: nothing unsellable inside the first 12 of the block
-    held = [x for x in want[:12] if not sellable(by[x])]
-    want = [x for x in want if x not in held] + held
+    # stock rule (part 49): unsellable-on-the-day listings are not placed at all; they keep their
+    # current slot (sold-out rows were moved to last on 2026-12-06 and must stay there)
+    held = [x for x in want if not sellable(by[x])]
+    want = [x for x in want if x not in held]
     slots = sorted(hs.index(x) for x in want)
     final = list(hs)
     for s, x in zip(slots, want): final[s] = x
