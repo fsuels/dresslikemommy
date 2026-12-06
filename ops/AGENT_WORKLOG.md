@@ -58021,6 +58021,11 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 - 2026-12-06T03:32Z Mommy & Me: winter-first order on mommy-and-me, pajamas and mother-daughter dresses collections; french-halter height dash; receipts 2026-12-06/mm-collections-winter-2, mm-french-halter-height-dash.
 
+## 2026-12-06T04:04Z - Family Matching part 14: red-plaid children relabel; reindeer post-Christmas proposal (family-matching expert, Opus)
+- red-plaid-family-matching-tops: with the CEO-approved exception, Girl and Boy sizes are now 1-2, 2-3, 3-4, 4-5, 5-6, 7-8, 9-10, 11-12. The change covers the picker (renamed in place), SKUs, chart label and Age cell, EN + 20 locales; the rest of the body is byte-identical. 0 open orders; 0 outdated; 22 variants kept. Adults wait for the 1688 read.
+- Nordic Yoke was already ahead of both reindeer designs in family-sweaters, family-tops and fall-winter, so no reorder was made. Photo and English-text proposal for after 24 Dec: night-queue `reindeer_after_dec24_proposal_part14.md`. nordic-heart-reindeer #2→#1 (head to shoes) proposed to Calidad.
+- Receipt: night-queue `redplaid_children_part14.json`.
+
 ## 2026-12-06T03:57Z - Family Matching part 13: nordic-half-zip 7-8 relabel; red-plaid sizes held for CEO (family-matching expert, Opus)
 - nordic-half-zip-family-matching-sweaters: the "Child 6-7 Years" size (120–130 cm) is now "Child 7-8 Years". The change covers the picker (value renamed in place), the SKU (KID67Y→KID78Y), the chart label and the Age cell, in EN and 20 locales. 0 outdated; 16 variants kept.
 - red-plaid-family-matching-tops: no change. The 86-95 and 96-105 rows both map to 2-3, so the proposal (1-2, 2-3, 3-4, 4-5, 5-6, 7-8, 9-10, 11-12) went to the CEO. The adult sizes (no M, Father XL sold out) are queued for the 1688 offer read.

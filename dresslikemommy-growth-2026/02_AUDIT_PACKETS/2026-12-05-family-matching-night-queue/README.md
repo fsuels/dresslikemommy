@@ -185,3 +185,8 @@ Before-states and rollback: `media_changes_part5.json`.
 
 - **nordic-half-zip:** the "Child 6-7 Years" size (120–130 cm) is now "Child 7-8 Years". The change covers the picker, the SKU (KID78Y), the chart label and the Age cell, in EN and all 20 locales. Each locale keeps its own wording; 0 translations are outdated; 16 variants are kept. Receipt: `halfzip_relabel_part13.json`.
 - **red-plaid tops:** on hold with the CEO. Two child rows come out as 2-3 under the midpoint rule; the proposal is 1-2, 2-3, 3-4, 4-5, 5-6, 7-8, 9-10, 11-12. The adult sizes (no M, Father XL sold out) wait for the next 1688 read.
+
+## Part 14
+
+- **red-plaid tops, children (CEO-approved exception):** Girl and Boy sizes now read 1-2, 2-3, 3-4, 4-5, 5-6, 7-8, 9-10, 11-12 Years. The change covers the picker, the SKUs, the chart label and the Age cell, in EN and all 20 locales. The rest of the body is byte-identical (checked), size translations are 280/280, 0 translations are outdated, and the 22 variants are kept. There were no open orders on these variants. Adult sizes wait for the 1688 read. Receipt: `redplaid_children_part14.json`.
+- **Reindeer vs Nordic Yoke:** Nordic Yoke was already #1 in family-sweaters, family-tops and fall-winter, so nothing changed. The post-24-Dec photo and text proposal is in `reindeer_after_dec24_proposal_part14.md`.
