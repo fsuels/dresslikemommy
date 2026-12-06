@@ -256,3 +256,4 @@ Elsewhere: ro locale-file keys («Caută», slideshow, ~55) go to the theme agen
 - 2026-12-06 later 43 (Experto SEO): nl/da guide batch 3 live (216 fixes, 6 guides); nl/da at 18 guides. Summer-guide nl/da missing section + maternity nl captions reported to CEO (structural). Answered Mommy (5 el search pairs free).
 - 2026-12-06 later 44 (Experto SEO): nl/da guide batch 4 live (223 fixes); nl/da at 24 guides. Next pair proposed to CEO: no + ja by 90d blog search sessions (ja 153, no 104). Answered Mommy (23 el titles free).
 - 2026-12-06 later 45 (Experto SEO): nl/da structural inserts live (daddy-xmas picks nl/da, summer Christmas-in-summer section nl/da, maternity nl captions); no/ja batch 1 live (154 fixes). Calidad PASS §83/§85/§87. Next: no/ja batches 2-4, then ko + pt (CEO).
+- 2026-12-06 later 46 (Experto SEO): no/ja guide batch 2 live (170 fixes); no/ja at 12 guides. Answered Mommy (54 hi/ko listings free; 3 el/nl fields free, nl 'Tulerokken' wording note).
