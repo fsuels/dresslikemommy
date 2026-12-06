@@ -94,4 +94,7 @@
 - Alts translated in 20 locales (80 registered 2026-12-06 21:35Z): ops/listings/alt-translations-double-heart-couples-sweatshirts.json.
 
 ## Manual follow-ups
+- Fulfilment: the maker's offer comes in a thin spring-autumn version and a fleece-lined version; this listing (like the family listing, tag «Fleece Lined») sells the fleece-lined one, so order the fleece SKU of each colour.
+- 1688 re-read (next «TURN de 1688»): confirm 48 h dispatch, the adult size table, that the fleece-lined option is still offered, and whether the double heart is embroidered or printed (the body label says «Print»; sourcing notes say embroidered). Fix the label if needed before activation.
+- 2026-12-06 Siblings read (via CEO): pt-BR «Dia dos Namorados» → «Dia de São Valentim» (body ×2 + Valentine label); one address form per page: es ustedes, de Sie, it voi, pt-BR vocês. Receipt ops/category-team/state/receipts-couples/dhcs-address-forms-2026-12-06.json.
 - The maker is UNPROVEN in our record: watch first-order pickup.
