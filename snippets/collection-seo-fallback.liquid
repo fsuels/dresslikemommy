@@ -952,6 +952,15 @@
   endif
 
   # SEO 2026-12-06: sweaters hero links the siblings collection and the mommy and me sweaters guide (all languages).
+  comment
+    Experto SEO 2026-12-06 (CEO): one descriptive link from the family-matching hub to the shirts page
+    (/collections/family-tops), for the US "matching family shirts" cluster.
+  endcomment
+  if collection_handle == 'matching-outfits' or collection_handle == 'family-matching' or collection_handle == 'family-matching-outfits'
+    assign csf_shirts_url = routes.collections_url | append: '/family-tops'
+    assign csf_shirts_link = 'sections.collection_seo.body.family_shirts_link_html' | t: shirts_url: csf_shirts_url
+    assign generated_hero_summary = generated_hero_summary | append: csf_shirts_link
+  endif
   if collection_handle == 'sweaters'
     assign csf_siblings_url = routes.collections_url | append: '/siblings-matching-outfits'
     assign csf_guide_url = routes.root_url | append: '/blogs/news/mommy-and-me-sweaters-guide' | replace: '//', '/'

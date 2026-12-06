@@ -172,6 +172,16 @@
           assign curated_tile_slug = 'mommy-me'
           assign curated_tile_handle = 'navy-sprig-mommy-and-me-dresses'
           assign curated_tile_focal = '50% 10%'
+          comment
+            Winter (same window as winter_swap: Dec 1 to Feb 29, not AU/NZ), CEO yes 2026-12-06, pick by
+            Experto Mommy & Me: the cream heart cardigans winter pair photo (product media #2) replaces the
+            summer garden dress photo. Alt comes from that media (translated in all languages).
+          endcomment
+          if winter_swap
+            assign curated_tile_slug = 'mommy-me-winter'
+            assign curated_tile_handle = 'cream-heart-mommy-and-me-cardigans'
+            assign curated_tile_focal = '50% 15%'
+          endif
         when 'category:new-women-outfits', 'category:matching-outfits'
           assign curated_tile_slug = 'family-matching'
           assign curated_tile_handle = 'reindeer-row-family-matching-sweaters'
@@ -232,6 +242,14 @@
         continue
       endif
       assign curated_tile_alt = curated_tile_product.featured_image.alt | default: curated_tile_product.title | strip_newlines | replace: '~', '-' | replace: '^', ' '
+      if curated_tile_slug == 'mommy-me-winter'
+        for curated_tile_media in curated_tile_product.media
+          if curated_tile_media.preview_image.src contains 'winter-pair' and curated_tile_media.alt != blank
+            assign curated_tile_alt = curated_tile_media.alt | strip_newlines | replace: '~', '-' | replace: '^', ' '
+            break
+          endif
+        endfor
+      endif
       assign curated_tile_entries = curated_tile_entries | append: block.id | append: '~' | append: curated_tile_slug | append: '~' | append: curated_tile_focal | append: '~' | append: curated_tile_height | append: '~' | append: curated_tile_alt | append: '^'
     endfor
   endif

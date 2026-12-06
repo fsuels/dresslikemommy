@@ -34,23 +34,24 @@
     {%- endcase -%}
   {%- when 'siblings-matching-outfits' -%}
     {%- comment -%}
-      Experto SEO 2026-12-05: the collection now holds year-round sibling pieces (cable knits, colour-block
-      sweatshirts, fleece pajamas) next to the Christmas knits; title keeps "Christmas" for the season's queries.
+      Experto SEO 2026-12-06 (CEO): the collection opens on hearts and winter knits, so the copy leads with
+      winter and Valentine's Day; Christmas comes second until 25 Dec. The phrase "sibling Christmas outfits"
+      stays in the body for the query this page ranks for.
     {%- endcomment -%}
+    {%- assign sib_md = 'now' | date: '%m%d' | plus: 0 -%}
     {%- case field -%}
       {%- when 'display_title' -%}Sibling Matching Outfits
       {%- when 'meta_title' -%}
-        {%- comment -%}Experto SEO 2026-12-05: Christmas wording until 25 Dec, year-round wording 26 Dec to 31 Oct.{%- endcomment -%}
-        {%- assign sib_md = 'now' | date: '%m%d' | plus: 0 -%}
-        {%- if sib_md >= 1101 and sib_md <= 1225 -%}Sibling Matching Outfits: Christmas Sweaters & Winter Knits{%- else -%}Sibling Matching Outfits: Sweaters, Knits & Sweatshirts{%- endif -%}
-      {%- when 'meta_description' -%}Matching outfits for brothers and sisters: Christmas and everyday sweaters, heart knits and sweatshirts in kids' sizes, chosen per child.
-      {%- when 'lead' -%}Sibling matching outfits for brothers and sisters: Christmas sweaters, plain cable knits, heart knits and colour-block sweatshirts in kids’ sizes. Choose each child’s size with the chart on the product page.
+        {%- if sib_md >= 1101 and sib_md <= 1225 -%}Sibling Matching Outfits: Winter, Valentine's & Christmas Sweaters{%- elsif sib_md >= 1226 or sib_md <= 214 -%}Sibling Matching Outfits: Winter & Valentine's Day Sweaters{%- else -%}Sibling Matching Outfits: Sweaters, Knits & Sweatshirts{%- endif -%}
+      {%- when 'meta_description' -%}
+        {%- if sib_md >= 1101 and sib_md <= 1225 -%}Matching outfits for brothers and sisters: winter cable knits, Valentine's heart sweaters and sibling Christmas outfits, sized per child.{%- else -%}Matching outfits for brothers and sisters: winter cable knits, Valentine's heart sweaters and colour-block sweatshirts, sized per child.{%- endif -%}
+      {%- when 'lead' -%}Sibling matching outfits for brothers and sisters: plain cable knits and colour-block sweatshirts for winter, and heart knits for Valentine's Day{% if sib_md >= 1101 and sib_md <= 1225 %}, plus Christmas sweaters for the holiday photos{% endif %}. Choose each child’s size with the chart on the product page.
       {%- when 'heading' -%}How to match brothers and sisters
       {%- when 'guide' -%}
         <p>Pick one design that comes in every child's size, then size each child on their own. Some sibling pieces start at 1-2 years and run to 11-12 or 13-14 years, so a baby and a tween can wear the same look.</p>
         <ul>
-          <li><strong>Christmas photos:</strong> Fair Isle knits with reindeer, trucks or teddy bears.</li>
-          <li><strong>After the holidays:</strong> plain cable knits in five colours, colour-block sweatshirts with no print, and burgundy heart or red diamond knits for Valentine's Day.</li>
+          <li><strong>Winter and Valentine's Day:</strong> plain cable knits in five colours, colour-block sweatshirts with no print, and burgundy heart or red diamond knits for Valentine's Day; see our <a href="/blogs/news/sibling-valentines-day-outfits">sibling Valentine's Day outfits</a>.</li>
+          <li><strong>Sibling Christmas outfits:</strong> Fair Isle knits with reindeer, trucks or teddy bears for the holiday photos.</li>
           <li><strong>The whole family:</strong> many designs also come in adult sizes in <a href="{{ cg_base }}/family-sweaters">family sweaters</a> and <a href="{{ cg_base }}/matching-family-sweatshirts">matching family sweatshirts</a>.</li>
         </ul>
         <p>For age-by-age ideas, read our guide to <a href="/blogs/news/siblings-matching-outfits-by-age">siblings matching outfits by age</a>. {{ cg_delivery }}</p>
@@ -162,17 +163,19 @@
         <p>Want the whole family in pajamas? Shop <a href="{{ cg_base }}/family-pajamas">matching family pajamas</a> or <a href="{{ cg_base }}/christmas-pajamas">matching family Christmas pajamas</a>. {{ cg_delivery }}</p>
     {%- endcase -%}
   {%- when 'family-tops' -%}
+    {%- comment -%}Experto SEO 2026-12-06 (CEO/Merchant): US "matching family shirts" cluster (1,088 impressions, 0 clicks); page leads with shirts.{%- endcomment -%}
     {%- case field -%}
-      {%- when 'display_title' -%}Matching Family Shirts & Tops
-      {%- when 'meta_title' -%}Matching Family Shirts & T-Shirts | Family Tees and Button-Ups
-      {%- when 'meta_description' -%}Matching family shirts for mom, dad and kids: T-shirts, button-up shirts, sweatshirts and sweaters, with a size chosen for each person.
-      {%- when 'lead' -%}Matching family shirts are the simplest way to coordinate everyone: pick one family matching T-shirt or button-up design and choose a size for each person.
+      {%- when 'display_title' -%}Matching Family Shirts
+      {%- when 'meta_title' -%}Matching Family Shirts & T-Shirts for Mom, Dad and Kids
+      {%- when 'meta_description' -%}Matching family shirts for mom, dad and kids: plaid and stripe shirts, family T-shirt sets and sweatshirts, with a size chosen for each person.
+      {%- when 'lead' -%}Matching family shirts are the simplest way to coordinate everyone: pick one shirt, T-shirt or sweatshirt design and choose a size for each person, from kids to adults.
       {%- when 'heading' -%}Which matching family shirts to choose
       {%- when 'guide' -%}
         <ul>
-          <li><strong>T-shirts:</strong> heart, stripe and graphic tees for birthdays, trips, theme-park days and casual photos.</li>
-          <li><strong>Button-up shirts:</strong> tropical, palm and plaid prints for vacations, cruises and dressier pictures.</li>
-          <li><strong>Sweatshirts and sweaters:</strong> crewnecks and knits for fall photos, {% if cg_thanksgiving_season %}<a href="{{ cg_base }}/thanksgiving-family-outfits">Thanksgiving</a> and the holidays{% else %}<a href="{{ cg_base }}/matching-family-christmas-outfits">Christmas</a> and winter{% endif %}; see all <a href="{{ cg_base }}/matching-family-sweatshirts">matching family sweatshirts and hoodies</a>.</li>
+          <li><strong>Plaid and stripe shirts:</strong> red plaid, red stripe and blue stripe designs for winter photos and family dinners.</li>
+          <li><strong>T-shirt sets:</strong> heart, stripe and graphic tees for birthdays, trips, theme-park days and casual photos.</li>
+          <li><strong>Button-up shirts:</strong> denim, tropical and palm prints for vacations and dressier pictures.</li>
+          <li><strong>Sweatshirts and sweaters:</strong> crewnecks and knits for {% if cg_thanksgiving_season %}<a href="{{ cg_base }}/thanksgiving-family-outfits">Thanksgiving</a> and the holidays{% else %}<a href="{{ cg_base }}/matching-family-christmas-outfits">Christmas</a> and winter{% endif %}; see all <a href="{{ cg_base }}/matching-family-sweatshirts">matching family sweatshirts and hoodies</a> and <a href="{{ cg_base }}/family-sweaters">matching family sweaters</a>.</li>
         </ul>
         <p><strong>Sizing:</strong> each shirt lists separate adult and kids' sizes, and the size chart on every product page shows chest and length. Pair a shirt with jeans or shorts everyone already owns, or see <a href="{{ cg_base }}/matching-outfits">family matching outfits</a> for full sets and dresses. {{ cg_delivery }}</p>
     {%- endcase -%}
