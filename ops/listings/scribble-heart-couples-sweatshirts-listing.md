@@ -24,7 +24,7 @@ Women keep the maker's letters (CEO: Woman M and up, never an invented S). Men b
 - $44.99, compare-at $54.99, 24 variants (6 sizes x 4 colours), 100 each, cost field 22.50 (50% rule).
 - Landed: (CNY 28 adult + 8 domestic + 13.5 services + 80.88 freight at 500 g) / 6.6459 = $19.62 = 43.6%; net after 2.9% + $0.30 and 3.7% refunds = 49.1%.
 
-## Photos (7, each colour linked to its own photo)
+## Photos (6, each colour linked to its own photo; maker light-blue front view #7 removed 2026-12-06: child garment, Calidad + CEO)
 1. Red couple, full length (hero; Red variants). 2. Pink couple at a cafe (Pink). 3. Light blue couple, lakeside walk (Light Blue). 4. White couple at home (White). 5. Heart close-up (maker photo). 6. White front view (maker). 7. Light blue front view (maker).
 - 1-4: Codex image run from the family photos (uploads/scribble-heart-couples-sweatshirts/ai/, prompt.txt); checked: rainbow brush heart, colour right per image, no lettering, no child, image 1 head-to-shoe.
 - Alts in EN + 20 locales (140 registered, 0 errors).

@@ -31,7 +31,7 @@
 ## Title and SEO
 - Title (47/70): Red Heart Couples Sweaters — His and Hers Knits
 - SEO title (45/60): Red Heart Couples Sweaters | Dress Like Mommy
-- SEO description (111/155): Red Heart: matching his and hers cream knit sweaters with red trim and a small red heart. Woman S–2XL, Man S–XL.
+- SEO description (111/155): Red Heart: matching his and hers cream knit sweaters with red trim and a small red heart. Woman S–4XL, Man S–XL.
 - Copy written for couples: intro, matching-look text, closing line, print sentence (the family one said "whole family"); hand-translated in 20 locales. Fabric, design, care, labels, chart heading and headers reuse the family listing's English sentences and their published translations; size range, chart note and men's note reuse nordic-yoke-couples-sweaters.
 - Valentine's Day tag: YES (heart design; feeds /collections/valentines-day-matching-outfits-1).
 - Tag dlm-design-repeat (TEAM.md "One card per design in New Arrivals"): the family listing is the design's New Arrivals card.
@@ -57,6 +57,7 @@
 - Fulfilment note: order the maker size in the second column (Man L = maker 2XL; Man XL = maker 3XL keeps the old DLM-RHCS-MAN-L-* SKU).
 
 ## Images
+- 2026-12-06 solo fit photos (CEO phone-read order, Calidad PASS 4/4): #2 woman alone, #3 man alone (same models as the hero, ChatGPT-app Codex, 936x1664 native, uploads/red-heart-couples-sweaters/ai-solo/), close-up moved to #4; order now hero, woman, man, close-up, Valentine evening, walk, flat lay, home. Alts in 20 languages; size links unchanged.
 - 4 Codex photos (ChatGPT app, owner Pro login, first try), checked against the maker references: 1 hero (woman and man head to shoes, side by side), 3 walk, 5 product-only flat lay of a women's and a men's sweater, 6 sofa. Adults only, no logo or extra text.
 - One colour: the hero is linked to all 8 variants.
 

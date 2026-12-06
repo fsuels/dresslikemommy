@@ -58,6 +58,7 @@ Maker table (unisex adult, garment cm, half chest doubled, jin to kg): S 104/60/
 - Tags: Couples (feeds /collections/couples), Valentine's Day (feeds the Valentine's collection: a red knit for couples' dates), plus Couples Sweaters, Matching Couples, His and Hers, Women's Sweater, Men's Sweater, Sweaters, Knit Sweater, Crewneck, Diamond Pattern, Long Sleeve Top, Tops, Fall, Winter, Red, Red Diamond Knit and the 8 size labels.
 
 ## Images
+- 2026-12-06 solo fit photos (CEO phone-read order, Calidad PASS 4/4): #2 woman alone, #3 man alone (same models as the hero, ChatGPT-app Codex, 936x1664 native, uploads/red-diamond-knit-couples-sweaters/ai-solo/), close-up moved to #4; order now hero, woman, man, close-up, Valentine evening, winter date, flat lay, home. Alts in 20 languages; size links unchanged.
 - 4 Codex photos (ChatGPT app, owner Pro login): 1 hero (woman and man head to shoes, whole garment), 3 date-day street walk, 5 product-only flat lay of a women's and a men's sweater, 6 sofa at home. Reviewed against the vendor adult sweater (two rows of white diamonds, dark-red zigzag between, grey-blue framing lines, plain red ribbed neck/cuffs/hem). Image 5 regenerated once (smudged diamonds on the first try).
 
 ## Manual follow-ups

@@ -31,7 +31,7 @@
 ## Title and SEO
 - Title (53/70): Nordic Half-Zip Couples Sweaters — His and Hers Knits
 - SEO title (51/60): Nordic Half-Zip Couples Sweaters | Dress Like Mommy
-- SEO description (118/155): Nordic Half-Zip: matching his and hers dark red half-zip knit sweaters with a cream Nordic band. Woman S–2XL, Man S–XL.
+- SEO description (118/155): Nordic Half-Zip: matching his and hers dark red half-zip knit sweaters with a cream Nordic band. Woman S–4XL, Man S–XL.
 - Copy written for couples: intro, matching-look text, closing line, print sentence (the family one said "whole family"); hand-translated in 20 locales. Fabric, design, care, labels, chart heading and headers reuse the family listing's English sentences and their published translations; size range, chart note and men's note reuse nordic-yoke-couples-sweaters.
 - Valentine's Day tag: no (no heart in the design).
 - Tag dlm-design-repeat (TEAM.md "One card per design in New Arrivals"): the family listing is the design's New Arrivals card.

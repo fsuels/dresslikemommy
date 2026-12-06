@@ -32,7 +32,7 @@ Rule: at least about 7 cm of ease over the US body chest of the size (this knit 
 ## Title and SEO
 - Title (49/70): Nordic Yoke Couples Sweaters — His and Hers Knits
 - SEO title (47/60): Nordic Yoke Couples Sweaters | Dress Like Mommy
-- SEO description (116/155): Nordic Yoke: matching his and hers knit sweaters in cream or gray with a black and white yoke. Woman S–2XL, Man S–XL.
+- SEO description (116/155): Nordic Yoke: matching his and hers knit sweaters in cream or gray with a black and white yoke. Woman S–4XL, Man S–XL.
 - Copy written for couples: intro, matching-look text, size range, chart note, men's note, closing line (hand-translated in 20 locales). Labels, fabric, print, design, care, chart heading and headers reuse the family listing's sentences and their published translations.
 - Not tagged Valentine's Day (a Nordic winter knit is not an honest Valentine's piece). Seasonal label: Winter (tags Fall, Winter).
 

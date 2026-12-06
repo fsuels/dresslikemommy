@@ -44,7 +44,7 @@ SHORTCODE = "NYCS"
 PRINT_NAME = "Nordic Yoke"
 TITLE = "Nordic Yoke Couples Sweaters — His and Hers Knits"
 SEO_TITLE = "Nordic Yoke Couples Sweaters | Dress Like Mommy"
-SEO_DESCRIPTION = "Nordic Yoke: matching his and hers knit sweaters in cream or gray with a black and white yoke. Woman S–2XL, Man S–L."
+SEO_DESCRIPTION = "Nordic Yoke: matching his and hers knit sweaters in cream or gray with a black and white yoke. Woman S–4XL, Man S–XL."
 VENDOR = "Dress Like Mommy"
 PRODUCT_TYPE = "Couples Sweaters"
 TAXONOMY_GID = "gid://shopify/TaxonomyCategory/aa-1-13-12"
@@ -80,7 +80,7 @@ EN = {
     "print_label": "Print:", "print_text": "A Nordic-style knit yoke in black and white circles the shoulders of the cream or gray sweater, with small diamond and dot bands.",
     "design_label": "Design details:", "design_text": "Long-sleeve crewneck knit sweater with a ribbed neckline, cuffs, and hem.",
     "care_label": "Care:", "care_text": "Follow the care label sewn into each garment.",
-    "size_label": "Size range:", "size_text": "Woman S through Woman 2XL, and Man S through Man XL.",
+    "size_label": "Size range:", "size_text": "Woman S through Woman 4XL, and Man S through Man XL.",
     "h3_chart": "Size Chart - Sweater",
     "th": ["Size", "Weight (kg)", "Chest/Bust (cm)", "Sleeve (cm)", "Garment Length (cm)"],
     "note": "Garment measurements in cm; chest is the full chest around the sweater. Weight is the recommended range for each size. Allow 1-3 cm difference.",
