@@ -964,6 +964,10 @@
       when 'hi'
         assign xmas_str = "छुट्टियों के लिए लुक खोज रहे हैं? {link} देखें।|पूरे परिवार के लिए मैचिंग क्रिसमस आउटफिट|पूरे परिवार के लिए मैचिंग स्वेटर|पूरे परिवार के लिए मैचिंग क्रिसमस पजामा"
     endcase
+    # SEO 2026-12-06 (CEO yes): ar mommy-and-me addresses the mother, so the shared line uses the feminine forms.
+    if xmas_lang == 'ar' and collection_handle == 'mommy-and-me'
+      assign xmas_str = xmas_str | replace: 'هل تبحث عن', 'هل تبحثين عن' | replace: 'اطّلع على', 'اطّلعي على'
+    endif
     if xmas_str != ''
       assign xmas_parts = xmas_str | split: '|'
       assign xmas_idx = 1
@@ -1042,6 +1046,9 @@
           when 'hi'
             assign val_str = "वैलेंटाइन डे की तैयारी कर रहे हैं? हमारे {link} देखें।|मैचिंग वैलेंटाइन डे आउटफिट"
         endcase
+        if val_lang == 'ar' and collection_handle == 'mommy-and-me'
+          assign val_str = val_str | replace: 'هل تستعد', 'هل تستعدّين' | replace: 'اطّلع على', 'اطّلعي على'
+        endif
         if val_str != '' and generated_hero_summary != blank
           assign val_parts = val_str | split: '|'
           assign val_href = routes.collections_url | append: '/valentines-day-matching-outfits-1'
