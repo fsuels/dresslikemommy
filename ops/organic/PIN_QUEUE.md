@@ -377,3 +377,51 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: A fuchsia pink sheer tulle maternity gown with a ruffle collar, puffed sleeves, a tie waist and a long ruffled train, photographed in a frosty winter field. Also in white, gray, bright blue. Made to order; the product page shows the make time and the delivery estimate for your country. Sizes US 2 to US 26W.
 - Board: OWNER_PICK (suggest the same Valentine's maternity photoshoot board as Pins 22-33)
 - Status: READY_FOR_OWNER
+
+## Pin 9: red-heart-couples-sweaters — READY_FOR_OWNER (queued 2026-12-06T03:40Z, Experto Couples)
+- Destination: https://www.dresslikemommy.com/products/red-heart-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentine-couples-red-heart (checked 200 on 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/red-heart-couples-sweaters-new2.png?v=1796524961 (couple at home on Valentine's evening in the cream Red Heart knits; Calidad PASS 2026-12-06; vertical 891x1584)
+- Title: Matching Valentine's Sweaters for Couples: Cream Knit with a Little Red Heart
+- Description: A cozy his-and-hers knit for Valentine's Day: cream sweaters with red trim and a small red heart on the chest. The same sweater in women's and men's sizes, for a dinner at home, a winter date or your photos together.
+- Board: OWNER_PICK
+- Status: READY_FOR_OWNER
+
+## Pin 10: red-diamond-knit-couples-sweaters — READY_FOR_OWNER (queued 2026-12-06T03:40Z, Experto Couples)
+- Destination: https://www.dresslikemommy.com/products/red-diamond-knit-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentine-couples-red-diamond (checked 200 on 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/red-diamond-knit-couples-sweaters-new2.png?v=1796524955 (couple by a candlelit window on Valentine's evening in the red diamond knits; Calidad PASS 2026-12-06; vertical 936x1664)
+- Title: Red His and Hers Sweaters for Valentine's Day: Matching Diamond Knits
+- Description: Matching red knit sweaters with a band of white diamonds across the chest, in women's and men's sizes. An easy couples look for Valentine's dinner, a cozy evening in or a winter photo together.
+- Board: OWNER_PICK
+- Status: READY_FOR_OWNER
+
+## Pin 11: couples collection (Valentine order) — READY_FOR_OWNER (queued 2026-12-06T03:40Z, Experto Couples)
+- Destination: https://www.dresslikemommy.com/collections/couples?utm_source=pinterest&utm_medium=organic&utm_campaign=valentine-couples-collection (checked 200 on 2026-12-06; red and heart pieces lead the collection since 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_cde47551-89ec-4bec-8879-d41b8b364934.png?v=1796519047 (Red Heart couple standing side by side, head to shoes; listing hero; vertical 936x1664)
+- Title: Matching Couple Outfits for Valentine's Day: Red and Heart Knits for Two
+- Description: Ideas for matching as a couple this Valentine's Day: red knits, little hearts and cozy sweaters that come in both women's and men's sizes. Pick one design, choose a size for each of you, and match without dressing identically.
+- Board: OWNER_PICK
+- Status: READY_FOR_OWNER
+
+## Pin 12: together-heart-family-matching-sweaters (couple photo) — READY_FOR_OWNER (queued 2026-12-06T03:40Z, Experto Couples)
+- Destination: https://www.dresslikemommy.com/products/together-heart-family-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentine-couples-together-heart (checked 200 on 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/together-heart-family-matching-sweaters.png?v=1796520322 (couple in red Together Heart tops; listing photo 5, Family Matching 2026-12-06)
+- Title: "Together" Heart Matching Tops for Couples: A Simple Valentine's Look
+- Description: A small brush-stroke heart with the word Together, in red and six other colours. Adult sizes for both of you, and kids' sizes too if the whole family wants to join in for Valentine's Day.
+- Board: OWNER_PICK
+- Status: READY_FOR_OWNER
+
+## Pin 13: little-heart-family-matching-sweatshirts (couple photo) — READY_FOR_OWNER (queued 2026-12-06T03:40Z, Experto Couples)
+- Destination: https://www.dresslikemommy.com/products/little-heart-family-matching-sweatshirts?utm_source=pinterest&utm_medium=organic&utm_campaign=valentine-couples-little-heart (checked 200 on 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/couple-red-2026-12-06.png?v=1796522402 (couple in red Little Heart sweatshirts with a small gold heart; listing's last photo, Family Matching 2026-12-06; vertical 941x1672)
+- Title: Little Heart Matching Sweatshirts for Him and Her
+- Description: Red sweatshirts with one small heart on the chest: a quiet, easy way to match for Valentine's Day. Seven colours in adult sizes, with kids' sizes in the same design.
+- Board: OWNER_PICK
+- Status: READY_FOR_OWNER
+
+## Pin 14: smiley-heart-family-matching-sweatshirts (couple photo) — READY_FOR_OWNER (queued 2026-12-06T03:40Z, Experto Couples)
+- Destination: https://www.dresslikemommy.com/products/smiley-heart-family-matching-sweatshirts?utm_source=pinterest&utm_medium=organic&utm_campaign=valentine-couples-smiley-heart (checked 200 on 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/smiley-heart-family-matching-sweatshirts.png?v=1796520316 (couple in navy raglan Smiley Heart sweatshirts; listing photo 3, Family Matching 2026-12-06; vertical 936x1664)
+- Title: Smiley Heart Couple Sweatshirts: A Playful Valentine's Match
+- Description: A little scribble heart with a smiling face on cream sweatshirts with navy, red or lilac raglan sleeves, among seven colours. Matching sweatshirts for the two of you, for a relaxed Valentine's weekend.
+- Board: OWNER_PICK
+- Status: READY_FOR_OWNER
