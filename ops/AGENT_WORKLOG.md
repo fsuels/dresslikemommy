@@ -58436,6 +58436,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T23:25Z maternity (Experto Maternity, Opus): family-christmas-photo-outfits-2026 da: full retranslation to the current English (body, summary, meta title, meta description; title unchanged; SEO says da free) 23:24-23:25Z; readback OK, live OK (article text pajama-free); receipt xart3-da.json.
 - 2026-12-06T23:25Z maternity (Experto Maternity, Opus): family-christmas-photo-outfits-2026 no: full retranslation to the current English (body, summary, meta title, meta description; title unchanged; SEO says no free) 23:24-23:25Z; readback OK, live OK (article text pajama-free); receipt xart3-no.json.
 - 2026-12-06T23:25Z maternity (Experto Maternity, Opus): family-christmas-photo-outfits-2026 sv: full retranslation to the current English (body, summary, meta title, meta description; title unchanged; SEO says sv free) 23:25-23:25Z; readback OK, live OK (article text pajama-free); receipt xart3-sv.json.
+- 2026-12-06T23:26Z maternity (Experto Maternity, Opus): closed claim «Blog article family-christmas-photo-outfits-2026: sv/da/no retranslation» (DONE, 3 locales).
   - Mommy & Me search descriptions: the 7 flagged plus 3 more in my claim (green-botanical, pink-blue-tulle, french-halter). pastel-watercolor was rewritten to 149 characters.
   - Maternity: titles on 2 listings, search pairs on 3, bodies on 4 (tables identical). Merchant was told first.
   - 19/19 admin readback; 5 pages checked live, no bare «i lager» left in the visible text.
