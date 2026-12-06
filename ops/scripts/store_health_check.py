@@ -223,6 +223,9 @@ def render_markdown(findings: list[dict], counts: dict, stamp: str, product_coun
         f"Run {stamp} by ops/scripts/store_health_check.py, read-only, {product_count} ACTIVE products. "
         "Owners come from the handle, then collection membership. Each expert fixes only its own rows.",
         "",
+        "Counts are a snapshot: stock, status and collection order change hourly. Before quoting a count older than "
+        "90 minutes, re-run with `--json --no-report` (read-only, no tokens) and quote that run.",
+        "",
         "| Check | FAILs | NOTEs |",
         "|---|---|---|",
     ]

@@ -58221,3 +58221,9 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T15:13Z family-matching part 38: read-only audit of family listings 6-15 (0 defects) and top-12 stock check of family-sweaters / matching-outfits (no stock-0); 26 Dec order and 3 Jan-Feb sourcing gaps proposed in state. No live change.
 
 - 2026-12-06T15:19Z family-matching part 39: 26 Dec covers+collection batch script prepared and dry-run OK (apply blocked until 2026-12-26); shipping-weight 0 g list (43 listings) with maker-based proposals; listings 16-30 audited read-only. No live change.
+
+## 2026-12-06T15:35Z CEO: search fields written as a pair; size chart row-order audit; health report freshness
+
+- TEAM.md: search title and search description are always written together (productUpdate replaces both; 8 listings had one blanked today, all restored and read back: 0 of 357 active with empty description).
+- audit_localized_size_chart_variant_mapping.py: positional row-order check (patch written by Calidad as reviewer, applied by CEO; new test, 5 cases pass). Catches charts whose labels slid rows.
+- CEO_TICK.md item 6 and store_health_check.py header: commit the health report after each run; counts older than 90 minutes are re-run before quoting.

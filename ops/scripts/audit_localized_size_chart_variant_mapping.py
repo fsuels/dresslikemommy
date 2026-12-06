@@ -610,6 +610,59 @@ def variant_matches_table(variant: dict[str, Any], size_name: str, type_name: st
     return False, f"no_row_match:{expected_role}:{size_value}:{type_value}"
 
 
+ROW_NUMBER_RE = re.compile(r"\d+(?:[.,]\d+)?")
+
+
+def row_numbers(text: str) -> list[str]:
+    """Numbers in a cell, decimal comma as dot, any script's digits as ASCII."""
+    out = []
+    for match in ROW_NUMBER_RE.finditer(text or ""):
+        raw = match.group(0).replace(",", ".")
+        whole, _, frac = raw.partition(".")
+        value = str(int(whole)) + ("." + "".join(str(int(ch)) for ch in frac) if frac else "")
+        out.append(value)
+    return out
+
+
+def row_order_issues(source_html: str, translated_html: str) -> list[str]:
+    """Positional check: translated chart row i must carry English row i's size and measurements.
+
+    The token match in variant_matches_table only proves a matching label exists somewhere in
+    the table; a chart whose labels slid down two rows (baby-set rebuild bug, 2026-12-06) still
+    passes it. Here row i is compared with row i: same row count, same numbers in every
+    measurement cell, and the same numbers in the size label whenever the translated label has
+    digits (Arabic duals such as "two years" are written without digits and are skipped).
+    """
+    def chart_tables(html: str) -> list[Any]:
+        soup = BeautifulSoup(html or "", "html.parser")
+        return soup.select('table[id*="size-chart"], table.size-chart')
+
+    issues: list[str] = []
+    source_tables = chart_tables(source_html)
+    translated_tables = chart_tables(translated_html)
+    for index, source_table in enumerate(source_tables):
+        if index >= len(translated_tables):
+            issues.append(f"table{index}:missing")
+            continue
+        source_rows = table_rows(source_table)
+        translated_rows = table_rows(translated_tables[index])
+        if len(source_rows) != len(translated_rows):
+            issues.append(f"table{index}:row_count:{len(source_rows)}!={len(translated_rows)}")
+            continue
+        for row_index, (source_row, translated_row) in enumerate(zip(source_rows, translated_rows), start=1):
+            source_label = source_row[0] if source_row else ""
+            translated_label = translated_row[0] if translated_row else ""
+            translated_label_numbers = row_numbers(translated_label)
+            if translated_label_numbers and row_numbers(source_label) != translated_label_numbers:
+                issues.append(f"table{index}:row{row_index}:label:{source_label}=>{translated_label}")
+                continue
+            for cell_index, (source_cell, translated_cell) in enumerate(zip(source_row[1:], translated_row[1:]), start=1):
+                if row_numbers(source_cell) != row_numbers(translated_cell):
+                    issues.append(f"table{index}:row{row_index}:cell{cell_index}:{source_cell}=>{translated_cell}")
+                    break
+    return issues
+
+
 def body_item(snapshot: Any) -> dict[str, str] | None:
     for item in snapshot.translatable_content:
         if item.get("key") == "body_html":
@@ -633,6 +686,8 @@ def audit_product(client: ShopifyClient, product: dict[str, Any], locales: list[
         "variant_locale_checks": 0,
         "unmatched_count": 0,
         "unmatched": [],
+        "row_order_issue_count": 0,
+        "row_order_issues": [],
     }
     if not row["source_has_size_chart"] or not size_name:
         return row
@@ -641,6 +696,12 @@ def audit_product(client: ShopifyClient, product: dict[str, Any], locales: list[
     for locale in locales:
         existing = snapshot.existing_translations.get((locale, "body_html"))
         html = existing.value if existing and clean(existing.value) else (item or {}).get("value", source_html)
+        if existing and clean(existing.value):
+            order_issues = row_order_issues((item or {}).get("value") or source_html, existing.value)
+            if order_issues:
+                row["row_order_issue_count"] += 1
+                if len(row["row_order_issues"]) < 20:
+                    row["row_order_issues"].append({"locale": locale, "first": order_issues[0], "count": len(order_issues)})
         for variant in variants:
             ok, reason = variant_matches_table(variant, size_name, type_name, html)
             row["variant_locale_checks"] += 1
@@ -667,6 +728,8 @@ def write_reports(rows: list[dict[str, Any]], report_json: Path, report_csv: Pat
         "variant_locale_checks": sum(int(row["variant_locale_checks"]) for row in rows),
         "products_with_unmatched_variants": sum(1 for row in rows if row["unmatched_count"]),
         "unmatched_variant_locale_count": sum(int(row["unmatched_count"]) for row in rows),
+        "products_with_row_order_issues": sum(1 for row in rows if row.get("row_order_issue_count")),
+        "row_order_issue_locale_count": sum(int(row.get("row_order_issue_count") or 0) for row in rows),
     }
     report_json.parent.mkdir(parents=True, exist_ok=True)
     report_json.write_text(json.dumps({"summary": summary, "rows": rows}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -674,7 +737,7 @@ def write_reports(rows: list[dict[str, Any]], report_json: Path, report_csv: Pat
     with report_csv.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(
             handle,
-            fieldnames=["product_id", "handle", "source_has_size_chart", "available_variants", "variants_checked", "variant_locale_checks", "unmatched_count", "unmatched"],
+            fieldnames=["product_id", "handle", "source_has_size_chart", "available_variants", "variants_checked", "variant_locale_checks", "unmatched_count", "unmatched", "row_order_issue_count", "row_order_issues"],
         )
         writer.writeheader()
         for row in rows:
@@ -688,6 +751,8 @@ def write_reports(rows: list[dict[str, Any]], report_json: Path, report_csv: Pat
                     "variant_locale_checks": row["variant_locale_checks"],
                     "unmatched_count": row["unmatched_count"],
                     "unmatched": json.dumps(row["unmatched"], ensure_ascii=False),
+                    "row_order_issue_count": row.get("row_order_issue_count", 0),
+                    "row_order_issues": json.dumps(row.get("row_order_issues", []), ensure_ascii=False),
                 }
             )
     return summary
@@ -720,7 +785,7 @@ def main() -> None:
             print(f"[progress] {index}/{len(products)} scanned", flush=True)
     summary = write_reports(rows, Path(args.report_json), Path(args.report_csv))
     print(json.dumps(summary, indent=2, ensure_ascii=False))
-    if args.fail_on_unmatched and summary["unmatched_variant_locale_count"]:
+    if args.fail_on_unmatched and (summary["unmatched_variant_locale_count"] or summary["row_order_issue_locale_count"]):
         raise SystemExit(1)
 
 
