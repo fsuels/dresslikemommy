@@ -58021,6 +58021,11 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 - 2026-12-06T03:32Z Mommy & Me: winter-first order on mommy-and-me, pajamas and mother-daughter dresses collections; french-halter height dash; receipts 2026-12-06/mm-collections-winter-2, mm-french-halter-height-dash.
 
+## 2026-12-06T04:09Z - Family Matching part 15: Valentine additions and similar-styles audit (family-matching expert, Opus)
+- The "Valentine's Day" tag was added to red-stripe-family-matching-tops, colorful-i-love and love-grows tees (Merchant told first). love-grows joined the Valentine collection and was moved to #34, beside the family heart tees; the other 65 positions are unchanged. Receipt: night-queue `valentine_part15.json`.
+- Similar-styles lists on the 10 busiest Family Matching pages, read live: all are winter or Christmas items; no pajamas and none sold out. Weak spots, sent to the CEO: red-plaid shows a summer cat tee (#6, the "tops" collection is newest-first), and nordic-yoke family shows 2 children-only sibling sweaters.
+- The private 1688 list is rewritten in turn order (pom-pom replacement, red-plaid adult M/XL, beach chart rows, together-heart fabric, sweatsuits, then reads).
+
 ## 2026-12-06T04:04Z - Family Matching part 14: red-plaid children relabel; reindeer post-Christmas proposal (family-matching expert, Opus)
 - red-plaid-family-matching-tops: with the CEO-approved exception, Girl and Boy sizes are now 1-2, 2-3, 3-4, 4-5, 5-6, 7-8, 9-10, 11-12. The change covers the picker (renamed in place), SKUs, chart label and Age cell, EN + 20 locales; the rest of the body is byte-identical. 0 open orders; 0 outdated; 22 variants kept. Adults wait for the 1688 read.
 - Nordic Yoke was already ahead of both reindeer designs in family-sweaters, family-tops and fall-winter, so no reorder was made. Photo and English-text proposal for after 24 Dec: night-queue `reindeer_after_dec24_proposal_part14.md`. nordic-heart-reindeer #2→#1 (head to shoes) proposed to Calidad.

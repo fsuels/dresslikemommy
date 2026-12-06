@@ -190,3 +190,8 @@ Before-states and rollback: `media_changes_part5.json`.
 
 - **red-plaid tops, children (CEO-approved exception):** Girl and Boy sizes now read 1-2, 2-3, 3-4, 4-5, 5-6, 7-8, 9-10, 11-12 Years. The change covers the picker, the SKUs, the chart label and the Age cell, in EN and all 20 locales. The rest of the body is byte-identical (checked), size translations are 280/280, 0 translations are outdated, and the 22 variants are kept. There were no open orders on these variants. Adult sizes wait for the 1688 read. Receipt: `redplaid_children_part14.json`.
 - **Reindeer vs Nordic Yoke:** Nordic Yoke was already #1 in family-sweaters, family-tops and fall-winter, so nothing changed. The post-24-Dec photo and text proposal is in `reindeer_after_dec24_proposal_part14.md`.
+
+## Part 15
+
+- **Valentine:** red-stripe tops, colorful-i-love tees and love-grows tees (red hearts) now carry the "Valentine's Day" tag. love-grows joined the Valentine collection and sits at #34, next to the family heart tees; nothing else moved. The family heart knits and sweatshirts were already there (positions 2-7). Receipt: `valentine_part15.json`.
+- **Similar-styles lists on the 10 busiest Family Matching pages:** live read; no pajamas, none sold out. Two weak spots need theme or shared-collection owners (reported to the CEO): red-plaid shows a summer cat tee as #6 (the "tops" collection is newest-first), and nordic-yoke family shows 2 children-only sibling sweaters.
