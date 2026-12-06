@@ -663,8 +663,16 @@ def row_order_issues(source_html: str, translated_html: str) -> list[str]:
     return issues
 
 
-RANGE_DASH_RE = re.compile(r"(?<=\d)\s*[\u2013\u2014\u2212~\uff5e\u301c]\s*(?=\d)")
+# Only dashes proven to break the hint join live (pl «9–10», 2026-12-06). «～» labels join fine
+# on ja pages (palm-tree 男の子 3～4 歳 shows its hint), so the wave dashes are not flagged.
+RANGE_DASH_RE = re.compile(r"(?<=\d)\s*[\u2013\u2014\u2212]\s*(?=\d)")
 LABEL_EDGE_STRIP = " ,.;:()（）[]、，"
+ADULT_LETTER_SIZE_RE = re.compile(r"\d\s*X+[SL]\b|\b[SML]\b", re.IGNORECASE)
+
+
+def _label_key(label: str) -> tuple[tuple[str, ...], bool]:
+    """Numbers plus an adult-letter-size flag, so «Lapsi 2 v» never pairs with «Isä 2XL»."""
+    return tuple(row_numbers(label)), bool(ADULT_LETTER_SIZE_RE.search(label))
 
 
 def option_value_translations_query(locales: list[str]) -> str:
@@ -731,7 +739,7 @@ def label_mismatch_issues(translated_html: str, buttons: set[str]) -> list[str]:
 
     The hint joins the selected button to a chart row by its text; the token audit above
     is more lenient than the storefront. Three failures seen live on 2026-12-06:
-    - dash: «Dziecko 9–10 lat» / «2～3 歳» against the button «Dziecko 9-10 lat» / «2-3歳»;
+    - dash: «Dziecko 9–10 lat» against the button «Dziecko 9-10 lat» (the wave dash «～» joins fine);
     - unit: «Dziecko 1-2 lata» / «1-2 roky» against «… 1-2 lat» / «… 1-2 let»;
     - role_word: «Kinder, 1-2 Jahre» / «Lasten koko, 1-2 vuotta» / «Kinderen 1-2 jaar»,
       a lead word that is neither the button's word nor a role word the parser knows.
@@ -740,11 +748,11 @@ def label_mismatch_issues(translated_html: str, buttons: set[str]) -> list[str]:
     """
     if not buttons:
         return []
-    by_numbers: dict[tuple[str, ...], list[str]] = {}
+    by_numbers: dict[tuple[tuple[str, ...], bool], list[str]] = {}
     for button in sorted(buttons):
-        numbers = tuple(row_numbers(button))
-        if numbers:
-            by_numbers.setdefault(numbers, []).append(button)
+        key = _label_key(button)
+        if key[0]:
+            by_numbers.setdefault(key, []).append(button)
     known = _known_role_words() | {_label_parts(button)[0] for button in buttons}
     issues: list[str] = []
     soup = BeautifulSoup(translated_html or "", "html.parser")
@@ -753,7 +761,7 @@ def label_mismatch_issues(translated_html: str, buttons: set[str]) -> list[str]:
             label = " ".join((row[0] if row else "").split())
             if not label or label in buttons:
                 continue
-            candidates = by_numbers.get(tuple(row_numbers(label)))
+            candidates = by_numbers.get(_label_key(label))
             if not candidates:
                 continue
             where = f"table{table_index}:row{row_index}"

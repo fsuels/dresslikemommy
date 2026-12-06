@@ -262,8 +262,11 @@ def main() -> None:
     assert label_mismatch_issues(chart("Kind 2-3 Jahre", "Kind 4 Jahre", "XL"), de_buttons) == []  # known role word; no button for 4
     es_buttons = {"Infantil 1-2 años"}
     assert label_mismatch_issues(chart("Infantil, 1-2 años"), es_buttons) == []  # works live
+    fi_buttons = {"Isä 2XL", "Isä 3XL", "Lapsi 2 v"}
+    assert label_mismatch_issues(chart("Lapsi 3 v"), fi_buttons) == []  # child label never pairs with adult 3XL
+    assert label_mismatch_issues(chart("Isä 2XL"), fi_buttons) == []
     ja_buttons = {"女の子 2-3歳"}
-    assert label_mismatch_issues(chart("2～3 歳の女の子"), ja_buttons) == ["table0:row1:dash:2～3 歳の女の子=>女の子 2-3歳"]
+    assert not any(":dash:" in issue for issue in label_mismatch_issues(chart("女の子 2～3 歳"), ja_buttons))  # wave dash joins live
 
     launch_args = build_program_arguments(
         SimpleNamespace(
