@@ -57809,3 +57809,11 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - christmas-knit-family-matching-hats: per-style photos appended, 8/8 variants linked.
 - 6 new family heroes and 11 tropical close-up photos (plus 1 hero candidate) appended, waiting for Calidad photo-truth; no first photo changed yet.
 - Outdated translations: Codex-updated, validated and registered; happy-faces done, 23 listings queued.
+
+## 2026-12-06T01:10Z - Siblings: red diamond siblings Calidad fixes, PASS, ACTIVE (siblings expert, Opus)
+- Calidad's first review FAILED red-diamond-knit-siblings-matching-sweaters on 2 points; both fixed on the DRAFT:
+  - Added the dlm-design-repeat tag.
+  - The band copy now says white diamonds with a dark-red zigzag, edged by grey lines and zigzags.
+- Closeout rerun: passed. Translations: 0 missing, 0 outdated.
+- Calidad then passed it 11/11 (receipt ops/category-team/receipts/red-diamond-knit-siblings-matching-sweaters-qa.json). The CEO activated it; channels 8/8.
+- The CEO ruled that the release attribute (Fall 2026) defines a new design, not the upload date, so the small-hearts siblings knit qualifies. Build in progress.
