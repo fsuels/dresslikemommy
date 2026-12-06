@@ -223,3 +223,4 @@ Unbranded only (skip AMI/CDG/Kith).
 - 2026-12-06 Couples own-listing he body read: 5 bodies, 10 fixes («מראה תואם קל» → «פשוט», cuffs not sleeves, «מתוק» → «חמוד»); live /he 2/2 at 20:22Z.
 - 2026-12-06 Couples own-listing ko body read: 2 bodies, 2 fixes («밸런타인», «부담 없는 커플룩»); live /ko 1/1 at 20:22Z.
 - 2026-12-06 Couples own-listing ar body read: 5 bodies, 7 fixes («إطلالة متطابقة سهلة» → «بسيطة», vintage-argyle cozy weekends); live /ar 2/2 at 20:23Z.
+- 2026-12-06 Couples own-listing hi body read: 3 bodies, 3 fixes (English «हेम/नेकलाइन» → native, nukta «कफ़»); live /hi 2/2 at 20:23Z. Claim complete: it native (0), 16 languages written.

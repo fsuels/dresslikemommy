@@ -1,0 +1,50 @@
+{
+ "locale": "hi",
+ "date": "2026-12-06",
+ "writer": "Experto Couples (CEO claim: body native read, own couples listings)",
+ "field": "body_html (outside tables)",
+ "bodies": 3,
+ "fixes": 3,
+ "guards": "tables byte-identical, digits identical, banned words absent; checked before write",
+ "readback_ok": 3,
+ "live_check": "live /hi 2/2",
+ "before_copies": "private, not in repo",
+ "items": [
+  {
+   "handle": "red-heart-couples-sweaters",
+   "fixes": [
+    {
+     "old": "रिब्ड नेकलाइन, कफ और हेम के साथ",
+     "new": "रिब्ड गले, कफ़ और निचले किनारे के साथ",
+     "why": "English loanwords; nukta as elsewhere",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "nordic-half-zip-couples-sweaters",
+   "fixes": [
+    {
+     "old": "हाफ ज़िप और रिब्ड कफ के साथ",
+     "new": "हाफ ज़िप और रिब्ड कफ़ के साथ",
+     "why": "nukta as elsewhere",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "red-striped-cuff-couples-sweaters",
+   "fixes": [
+    {
+     "old": "कफ़ और हेम पर पतली",
+     "new": "कफ़ और निचले किनारे पर पतली",
+     "why": "English loanword \"hem\"",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  }
+ ]
+}
