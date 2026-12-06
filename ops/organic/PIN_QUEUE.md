@@ -480,6 +480,7 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Matching red cable-knit crewneck sweaters with cream trim for a father and son, a warm red for a Valentine's Day photo at home. Child sizes from 6-12 months, father sizes up to 4XL. Delivery time depends on your country; the product page shows the estimate.
 - Board: OWNER_PICK (suggest a daddy and me Valentine's Day board)
 - Status: READY_FOR_OWNER
+- Re-checked 2026-12-06 (Daddy & Me, Admin): product ACTIVE, all variants available (min stock 100), child/father size range in the text matches the picker, image still in the listing gallery, no price in the text. Postable as written.
 
 ## Pin 68: red-striped-cuff-daddy-and-me-sweaters — READY_FOR_OWNER (queued 2026-12-06T03:24Z, daddy-and-me expert, Valentine angle; second Pin for this listing, different photo from the first)
 - Destination: https://www.dresslikemommy.com/products/red-striped-cuff-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-valentine-red-striped-cuff (product ACTIVE by Admin readback 2026-12-06; 16/16 variants available)
@@ -488,6 +489,7 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Matching red crewneck knit sweaters with thin cream stripes at the cuffs and hem for a dad and son, an easy red outfit for Valentine's Day at home. Child sizes from 6-12 months, father sizes up to 4XL. Delivery time depends on your country; the product page shows the estimate.
 - Board: OWNER_PICK (suggest a daddy and me Valentine's Day board)
 - Status: READY_FOR_OWNER
+- Re-checked 2026-12-06 (Daddy & Me, Admin): product ACTIVE, all variants available (min stock 100), child/father size range in the text matches the picker, image still in the listing gallery, no price in the text. Postable as written.
 
 ## Pin 69: burgundy-trim-crew-daddy-and-me-sweaters — READY_FOR_OWNER (queued 2026-12-06T03:24Z, daddy-and-me expert, Valentine angle; second Pin for this listing, different photo from the first)
 - Destination: https://www.dresslikemommy.com/products/burgundy-trim-crew-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-valentine-burgundy-trim-crew (product ACTIVE by Admin readback 2026-12-06; 16/16 variants available)
@@ -496,6 +498,7 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Matching burgundy crewneck knit sweaters with thin cream trim for a father and son, a deep red look for Valentine's Day and winter weekends. Child sizes from 6-12 months, father sizes up to 4XL. Delivery time depends on your country; the product page shows the estimate.
 - Board: OWNER_PICK (suggest a daddy and me Valentine's Day board)
 - Status: READY_FOR_OWNER
+- Re-checked 2026-12-06 (Daddy & Me, Admin): product ACTIVE, all variants available (min stock 100), child/father size range in the text matches the picker, image still in the listing gallery, no price in the text. Postable as written.
 
 ## Pin 70: red-diamond-knit-daddy-and-me-sweaters — READY_FOR_OWNER (queued 2026-12-06T03:24Z, daddy-and-me expert, Valentine angle; second Pin for this listing, different photo from the first)
 - Destination: https://www.dresslikemommy.com/products/red-diamond-knit-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-valentine-red-diamond-knit (product ACTIVE by Admin readback 2026-12-06; 10/10 variants available)
@@ -504,6 +507,7 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Matching red crewneck knit sweaters with a band of white diamonds for a father and son, a cosy red pattern for Valentine's Day at home. Child sizes from 1-2 years, father sizes up to XL. Delivery time depends on your country; the product page shows the estimate.
 - Board: OWNER_PICK (suggest a daddy and me Valentine's Day board)
 - Status: READY_FOR_OWNER
+- Re-checked 2026-12-06 (Daddy & Me, Admin): product ACTIVE, all variants available (min stock 100), child/father size range in the text matches the picker, image still in the listing gallery, no price in the text. Postable as written.
 
 ## Pin 71: navy-cable-crew-daddy-and-me-sweaters — READY_FOR_OWNER (queued 2026-12-06T03:24Z, daddy-and-me expert, winter at home angle; second Pin for this listing, different photo from the first)
 - Destination: https://www.dresslikemommy.com/products/navy-cable-crew-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-winter-home-navy-cable-crew (product ACTIVE by Admin readback 2026-12-06; 16/16 variants available)
@@ -512,6 +516,7 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Matching navy cable-knit crewneck sweaters for a father and son, a cozy winter look for slow weekends at home and family photos. Child sizes from 6-12 months, father sizes up to 4XL. Delivery time depends on your country; the product page shows the estimate.
 - Board: OWNER_PICK (suggest a daddy and me winter outfits board)
 - Status: READY_FOR_OWNER
+- Re-checked 2026-12-06 (Daddy & Me, Admin): product ACTIVE, all variants available (min stock 100), child/father size range in the text matches the picker, image still in the listing gallery, no price in the text. Postable as written.
 
 ## Pin 72: charcoal-layered-daddy-and-me-sweaters — READY_FOR_OWNER (queued 2026-12-06T03:24Z, daddy-and-me expert, winter at home angle; second Pin for this listing, different photo from the first)
 - Destination: https://www.dresslikemommy.com/products/charcoal-layered-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-winter-home-charcoal-layered (product ACTIVE by Admin readback 2026-12-06; 16/16 variants available)
@@ -520,6 +525,7 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Matching charcoal knit sweaters with a cream keyhole neckline and cream layered hem for a dad and son, a calm grey look for winter days at home. Child sizes from 6-12 months, father sizes up to 4XL. Delivery time depends on your country; the product page shows the estimate.
 - Board: OWNER_PICK (suggest a daddy and me winter outfits board)
 - Status: READY_FOR_OWNER
+- Re-checked 2026-12-06 (Daddy & Me, Admin): product ACTIVE, all variants available (min stock 100), child/father size range in the text matches the picker, image still in the listing gallery, no price in the text. Postable as written.
 
 ## Pin 73: navy-raglan-daddy-and-me-sweatshirts — READY_FOR_OWNER (queued 2026-12-06T03:24Z, daddy-and-me expert, winter at home angle; second Pin for this listing, different photo from the first)
 - Destination: https://www.dresslikemommy.com/products/navy-raglan-daddy-and-me-sweatshirts?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-winter-home-navy-raglan (product ACTIVE by Admin readback 2026-12-06; 10/10 variants available)
@@ -528,6 +534,7 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Matching cream crewneck sweatshirts with navy raglan sleeves and a red collar for a father and son, an easy everyday look for winter weekends. Child sizes from 1-2 years, father sizes up to XL. Delivery time depends on your country; the product page shows the estimate.
 - Board: OWNER_PICK (suggest a daddy and me winter outfits board)
 - Status: READY_FOR_OWNER
+- Re-checked 2026-12-06 (Daddy & Me, Admin): product ACTIVE, all variants available (min stock 100), child/father size range in the text matches the picker, image still in the listing gallery, no price in the text. Postable as written.
 
 ## Pin 61: mommy-and-me-valentines-day-outfits — READY_FOR_OWNER (queued 2026-12-06T03:40Z)
 - Destination: https://www.dresslikemommy.com/blogs/news/mommy-and-me-valentines-day-outfits?utm_source=pinterest&utm_medium=organic&utm_campaign=mommy-and-me-valentines-day-outfits (page checked 200 on 2026-12-06)
