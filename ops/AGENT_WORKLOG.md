@@ -58610,3 +58610,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 - 2026-12-06 22:55Z Family: part 129 live — Calidad §84 markup nits: nl curly quotes in data-* attrs on 3 listings (7 tags), ja fresh-blue-plaid missing </li>; ru ivory-stripe-cargo <em> NO_CHANGE (no option word to wrap). Parity bad 0.
 - 2026-12-06T22:56Z Experto SEO: no/ja guide batch 3 (CEO standing go): holiday-family-matching-outfits-complete-guide, matching-family-hawaiian-outfits, what-to-wear-for-family-photos-matching-outfit-ideas, babys-first-christmas-matching-family-outfits, matching-family-holiday-party-outfits, matching-family-shirts-for-pictures (no no/ja measure). Opus native reads no 116 + ja 76 fixes (ja Hawaiian 衣装->コーデ, bare トランクス->スイムトランクス), verify ERRORS none, guards clean, readback exact; new no meta_titles <=46, ja titles <=30 chars; no href or structural change (tag counts identical). Live 12/12: titles <=65, 0 unprefixed links, all fixes present. Receipts ops/organic/receipts/2026-12-06/noja-guides3-native-read/.
+
+- 2026-12-06 23:05Z Family: part 130 live — Calidad §96 nit: ja citrus-bloom missing </li> added (li 11/11). Parity bad 0.
