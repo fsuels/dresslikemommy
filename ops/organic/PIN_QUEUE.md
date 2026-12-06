@@ -122,21 +122,21 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
 - Status: READY_FOR_OWNER
 
-## Pin 16: red-heart-couples-sweaters — READY_FOR_OWNER (queued 2026-12-06T07:30Z, couples expert, Valentine set)
+## Pin 16: red-heart-couples-sweaters — SUPERSEDED by Pin 98 (2026-12-06: same photo, size range updated, es added) (queued 2026-12-06T07:30Z, couples expert, Valentine set)
 - Destination: https://www.dresslikemommy.com/products/red-heart-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-red-heart-couples-sweaters (product ACTIVE by Admin readback 2026-12-06; page 200)
 - Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_cde47551-89ec-4bec-8879-d41b8b364934.png?v=1796519047 (woman and man side by side on a sunny cobbled street in matching cream knit sweaters with red trim and a small red heart; the listing's first photo; downloaded and viewed OK; vertical 936x1664)
 - Title: Matching Valentine's Sweaters for Couples: Cream Knit With a Small Red Heart
 - Description: His and hers cream knit sweaters with red collar, cuffs and one small red heart on the chest. An easy matching look for a Valentine's Day date or winter weekend photos. Women's S–2XL, men's S–L.
 - Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
-- Status: READY_FOR_OWNER
+- Status: SUPERSEDED by Pin 98 (do not post)
 
-## Pin 17: red-diamond-knit-couples-sweaters — READY_FOR_OWNER (queued 2026-12-06T07:30Z, couples expert, Valentine set)
+## Pin 17: red-diamond-knit-couples-sweaters — SUPERSEDED by Pin 100 (2026-12-06: same photo, size range updated, es added) (queued 2026-12-06T07:30Z, couples expert, Valentine set)
 - Destination: https://www.dresslikemommy.com/products/red-diamond-knit-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-red-diamond-knit-couples-sweaters (product ACTIVE by Admin readback 2026-12-06; page 200)
 - Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_88b4f368-8291-421f-846f-b872f662d02d.png?v=1796504271 (woman and man in a winter park in matching red knit sweaters with a band of white diamonds; the listing's first photo; downloaded and viewed OK; vertical 936x1664)
 - Title: Red Diamond Knit Couples Sweaters for Winter and Valentine's Day
 - Description: Matching red knit sweaters with one band of white diamonds for the two of you. No Christmas motif, so they work from winter walks to Valentine's Day. Women's S–2XL, men's M–XL.
 - Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
-- Status: READY_FOR_OWNER
+- Status: SUPERSEDED by Pin 100 (do not post)
 
 ## Pin 18: nordic-yoke-couples-sweaters — READY_FOR_OWNER (queued 2026-12-06T07:30Z, couples expert, winter set)
 - Destination: https://www.dresslikemommy.com/products/nordic-yoke-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=couples-nordic-yoke-couples-sweaters (product ACTIVE by Admin readback 2026-12-06; page 200)
@@ -378,21 +378,21 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Board: OWNER_PICK (suggest the same Valentine's maternity photoshoot board as Pins 22-33)
 - Status: READY_FOR_OWNER
 
-## Pin 55: red-heart-couples-sweaters — READY_FOR_OWNER (queued 2026-12-06T03:40Z, Experto Couples)
+## Pin 55: red-heart-couples-sweaters — SUPERSEDED by Pin 99 (2026-12-06: same photo, size range updated, es added) (queued 2026-12-06T03:40Z, Experto Couples)
 - Destination: https://www.dresslikemommy.com/products/red-heart-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentine-couples-red-heart (checked 200 on 2026-12-06)
 - Image: https://cdn.shopify.com/s/files/1/1557/1635/files/red-heart-couples-sweaters-new2.png?v=1796524961 (couple at home on Valentine's evening in the cream Red Heart knits; Calidad PASS 2026-12-06; vertical 891x1584)
 - Title: Matching Valentine's Sweaters for Couples: Cream Knit with a Little Red Heart
 - Description: A cozy his-and-hers knit for Valentine's Day: cream sweaters with red trim and a small red heart on the chest. The same sweater in women's and men's sizes, for a dinner at home, a winter date or your photos together.
 - Board: OWNER_PICK
-- Status: READY_FOR_OWNER
+- Status: SUPERSEDED by Pin 99 (do not post)
 
-## Pin 56: red-diamond-knit-couples-sweaters — READY_FOR_OWNER (queued 2026-12-06T03:40Z, Experto Couples)
+## Pin 56: red-diamond-knit-couples-sweaters — SUPERSEDED by Pin 101 (2026-12-06: same photo, size range updated, es added) (queued 2026-12-06T03:40Z, Experto Couples)
 - Destination: https://www.dresslikemommy.com/products/red-diamond-knit-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentine-couples-red-diamond (checked 200 on 2026-12-06)
 - Image: https://cdn.shopify.com/s/files/1/1557/1635/files/red-diamond-knit-couples-sweaters-new2.png?v=1796524955 (couple by a candlelit window on Valentine's evening in the red diamond knits; Calidad PASS 2026-12-06; vertical 936x1664)
 - Title: Red His and Hers Sweaters for Valentine's Day: Matching Diamond Knits
 - Description: Matching red knit sweaters with a band of white diamonds across the chest, in women's and men's sizes. An easy couples look for Valentine's dinner, a cozy evening in or a winter photo together.
 - Board: OWNER_PICK
-- Status: READY_FOR_OWNER
+- Status: SUPERSEDED by Pin 101 (do not post)
 
 ## Pin 57: couples collection (Valentine order) — READY_FOR_OWNER (queued 2026-12-06T03:40Z, Experto Couples)
 - Destination: https://www.dresslikemommy.com/collections/couples?utm_source=pinterest&utm_medium=organic&utm_campaign=valentine-couples-collection (checked 200 on 2026-12-06; red and heart pieces lead the collection since 2026-12-06)
@@ -780,4 +780,95 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Title: Mommy and Me Burgundy Cardigans with Lace Ruffles
 - Description: Matching burgundy knit cardigans with white lace ruffles at the cuffs and hem and a tie at the waist, a cozy winter look for mother and daughter at home. Child sizes from 6-12 months to 13-14 years, mother sizes S to 3XL; each size is one cardigan. Delivery time depends on your country; the product page shows the estimate.
 - Board: OWNER_PICK (suggest a mommy and me winter outfits board)
+- Status: DRAFT
+
+## Couples Valentine Pins 98–105 (Experto Couples, queued 2026-12-06; CEO request; drafts only)
+Shared for all 8: board OWNER_PICK; status DRAFT; post only on Frank's yes and inside the 3-Pins-per-168 h limit. Existing product photo only (position given; no new media). Destination pages read 200 in en and es on 2026-12-06 (in-app browser). Photos fetched: 200 image/jpeg. No stock, shipping, review, bestseller or delivery-by-Valentine wording. Spanish uses «ustedes» or neutral phrasing.
+
+## Pin 98: red-heart-couples-sweaters (photo 1) — DRAFT (queued 2026-12-06, couples expert, Valentine set; publishing waits for Frank)
+- Destination (en): https://www.dresslikemommy.com/collections/valentines-day-matching-outfits-1/products/red-heart-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-heart-couples-sweaters-valentine
+- Destination (es): https://www.dresslikemommy.com/es/collections/valentines-day-matching-outfits-1/products/red-heart-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-heart-couples-sweaters-valentine-es
+- Image: product photo 1 of red-heart-couples-sweaters, 936x1664: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_cde47551-89ec-4bec-8879-d41b8b364934.png?v=1796519047 (Matching couples sweaters: a woman and a man in cream knit sweaters with red trim and a small red heart, standing side by side.)
+- Title (en, 72): Matching Couples Sweaters with a Red Heart: His and Hers Valentine Knits
+- Description (en, 288): Matching couples sweaters for Valentine's Day: cream knits with red trim and a small red heart, the same design in women's and men's sizes. Women's S–4XL and men's S–XL, so each of you picks your own fit. A simple his and hers look for a Valentine's date, dinner at home or couple photos.
+- Title (es, 71): Suéteres a juego para parejas con corazón rojo: punto para San Valentín
+- Description (es, 293): Suéteres a juego para parejas en San Valentín: punto color crema con ribetes rojos y un pequeño corazón rojo, el mismo diseño en tallas de mujer y de hombre. Mujer S–4XL y hombre S–XL, para que cada uno elija su talla. Un look de pareja sencillo para una cita, una cena en casa o fotos juntos.
+- Board: OWNER_PICK
+- Status: DRAFT
+
+## Pin 99: red-heart-couples-sweaters (photo 5) — DRAFT (queued 2026-12-06, couples expert, Valentine set; publishing waits for Frank)
+- Destination (en): https://www.dresslikemommy.com/collections/valentines-day-matching-outfits-1/products/red-heart-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-heart-couples-sweaters-valentine
+- Destination (es): https://www.dresslikemommy.com/es/collections/valentines-day-matching-outfits-1/products/red-heart-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-heart-couples-sweaters-valentine-es
+- Image: product photo 5 of red-heart-couples-sweaters, 891x1584: https://cdn.shopify.com/s/files/1/1557/1635/files/red-heart-couples-sweaters-new2.png?v=1796524961 (A couple in matching Red Heart knit sweaters at home on Valentine's evening.)
+- Title (en, 57): Valentine's Night In: Matching Red Heart Couples Sweaters
+- Description (en, 263): Valentine's evening at home in matching couples sweaters: cream knits with a small red heart and red trim. The same sweater for her and for him, women's S–4XL and men's S–XL. Ideas for a cosy couple look for a dinner at home, a movie night or a Valentine's photo.
+- Title (es, 66): Noche de San Valentín en casa: suéteres de pareja con corazón rojo
+- Description (es, 271): Una noche de San Valentín en casa con suéteres a juego: punto color crema con un pequeño corazón rojo y ribetes rojos. El mismo suéter para ella y para él, mujer S–4XL y hombre S–XL. Una idea para una cena en casa, una noche de película o una foto de San Valentín juntos.
+- Board: OWNER_PICK
+- Status: DRAFT
+
+## Pin 100: red-diamond-knit-couples-sweaters (photo 1) — DRAFT (queued 2026-12-06, couples expert, Valentine set; publishing waits for Frank)
+- Destination (en): https://www.dresslikemommy.com/collections/valentines-day-matching-outfits-1/products/red-diamond-knit-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-diamond-knit-couples-sweaters-valentine
+- Destination (es): https://www.dresslikemommy.com/es/collections/valentines-day-matching-outfits-1/products/red-diamond-knit-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-diamond-knit-couples-sweaters-valentine-es
+- Image: product photo 1 of red-diamond-knit-couples-sweaters, 936x1664: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_88b4f368-8291-421f-846f-b872f662d02d.png?v=1796504271 (Matching couples sweaters: a woman and a man in red crewneck knit sweaters with a band of white diamonds across the chest.)
+- Title (en, 68): Red Matching Couples Sweaters with a Diamond Knit Band: His and Hers
+- Description (en, 250): Red matching couples sweaters with a band of white diamonds across the chest, the same knit in women's and men's sizes. Women's S–3XL and men's S–XL. A classic red Valentine's look for the two of you, for a date night, a winter walk or couple photos.
+- Title (es, 67): Suéteres rojos a juego para parejas con rombos: para él y para ella
+- Description (es, 261): Suéteres rojos a juego para parejas con una franja de rombos blancos en el pecho, el mismo punto en tallas de mujer y de hombre. Mujer S–3XL y hombre S–XL. Un look rojo clásico de San Valentín para los dos, para una cita, un paseo de invierno o fotos en pareja.
+- Board: OWNER_PICK
+- Status: DRAFT
+
+## Pin 101: red-diamond-knit-couples-sweaters (photo 5) — DRAFT (queued 2026-12-06, couples expert, Valentine set; publishing waits for Frank)
+- Destination (en): https://www.dresslikemommy.com/collections/valentines-day-matching-outfits-1/products/red-diamond-knit-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-diamond-knit-couples-sweaters-valentine
+- Destination (es): https://www.dresslikemommy.com/es/collections/valentines-day-matching-outfits-1/products/red-diamond-knit-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-diamond-knit-couples-sweaters-valentine-es
+- Image: product photo 5 of red-diamond-knit-couples-sweaters, 936x1664: https://cdn.shopify.com/s/files/1/1557/1635/files/red-diamond-knit-couples-sweaters-new2.png?v=1796524955 (A couple in matching Red Diamond Knit sweaters at home on Valentine's evening.)
+- Title (en, 62): Valentine's Evening at Home: Red Diamond Knit Couples Sweaters
+- Description (en, 246): A Valentine's evening at home in matching red couples sweaters with a white diamond band. Same design for her and for him, women's S–3XL and men's S–XL. A warm, simple his and hers outfit idea for a dinner in or a Valentine's photo by the window.
+- Title (es, 57): San Valentín en casa: suéteres rojos de pareja con rombos
+- Description (es, 252): Una velada de San Valentín en casa con suéteres rojos a juego y una franja de rombos blancos. El mismo diseño para ella y para él, mujer S–3XL y hombre S–XL. Una idea de look de pareja sencilla y cálida para una cena en casa o una foto de San Valentín.
+- Board: OWNER_PICK
+- Status: DRAFT
+
+## Pin 102: red-cable-crew-couples-sweaters (photo 1) — DRAFT (queued 2026-12-06, couples expert, Valentine set; publishing waits for Frank)
+- Destination (en): https://www.dresslikemommy.com/collections/valentines-day-matching-outfits-1/products/red-cable-crew-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-cable-crew-couples-sweaters-valentine
+- Destination (es): https://www.dresslikemommy.com/es/collections/valentines-day-matching-outfits-1/products/red-cable-crew-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-cable-crew-couples-sweaters-valentine-es
+- Image: product photo 1 of red-cable-crew-couples-sweaters, 882x1568: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_0b0e0189-dbd8-4be4-b5b7-97912129ca70.png?v=1796526721 (Matching couples sweaters: a woman and a man in red cable-knit crewneck sweaters with cream trim, standing side by side.)
+- Title (en, 64): Red Cable Knit Matching Couples Sweaters: His and Hers Crewnecks
+- Description (en, 237): Red cable-knit crewneck sweaters with cream trim, the same design for her and for him. Women's S–4XL and men's S–2XL, so each of you chooses your own size. A timeless red couple look for Valentine's Day, a winter date or matching photos.
+- Title (es, 67): Suéteres de trenzas rojos a juego para parejas: para él y para ella
+- Description (es, 261): Suéteres rojos de punto de trenzas con cuello redondo y ribetes crema, el mismo diseño para ella y para él. Mujer S–4XL y hombre S–2XL, para que cada uno elija su talla. Un look de pareja rojo y atemporal para San Valentín, una cita de invierno o fotos a juego.
+- Board: OWNER_PICK
+- Status: DRAFT
+
+## Pin 103: red-cable-crew-couples-sweaters (photo 4) — DRAFT (queued 2026-12-06, couples expert, Valentine set; publishing waits for Frank)
+- Destination (en): https://www.dresslikemommy.com/collections/valentines-day-matching-outfits-1/products/red-cable-crew-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-cable-crew-couples-sweaters-valentine
+- Destination (es): https://www.dresslikemommy.com/es/collections/valentines-day-matching-outfits-1/products/red-cable-crew-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-cable-crew-couples-sweaters-valentine-es
+- Image: product photo 4 of red-cable-crew-couples-sweaters, 891x1584: https://cdn.shopify.com/s/files/1/1557/1635/files/image6_3be50051-74d5-4149-b834-8dac333ac60d.png?v=1796526723 (A couple relaxing at home in matching Red Cable Crew knit sweaters.)
+- Title (en, 58): Cosy Couple Look: Matching Red Cable Knit Sweaters at Home
+- Description (en, 220): A relaxed couple look at home in matching red cable-knit sweaters with cream trim. Women's S–4XL and men's S–2XL in the same design. Ideas for a Valentine's night in, a weekend at home or an easy matching photo together.
+- Title (es, 57): Look de pareja en casa: suéteres rojos de trenzas a juego
+- Description (es, 230): Un look de pareja relajado en casa con suéteres rojos de trenzas a juego y ribetes crema. Mujer S–4XL y hombre S–2XL, con el mismo diseño. Ideas para una noche de San Valentín en casa, un fin de semana tranquilo o una foto juntos.
+- Board: OWNER_PICK
+- Status: DRAFT
+
+## Pin 104: red-striped-cuff-couples-sweaters (photo 1) — DRAFT (queued 2026-12-06, couples expert, Valentine set; publishing waits for Frank)
+- Destination (en): https://www.dresslikemommy.com/collections/valentines-day-matching-outfits-1/products/red-striped-cuff-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-striped-cuff-couples-sweaters-valentine
+- Destination (es): https://www.dresslikemommy.com/es/collections/valentines-day-matching-outfits-1/products/red-striped-cuff-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-striped-cuff-couples-sweaters-valentine-es
+- Image: product photo 1 of red-striped-cuff-couples-sweaters, 936x1664: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_e1d67038-fc32-4699-90aa-3abf4a0bbe9f.png?v=1796526729 (Matching couples sweaters: a woman and a man in red crewneck knit sweaters with cream striped cuffs and hem, standing side by side.)
+- Title (en, 68): Red Matching Couples Sweaters with Striped Cuffs: His and Hers Knits
+- Description (en, 231): Red knit couples sweaters with cream stripes at the cuffs and hem, the same sweater for her and for him. Women's S–4XL and men's S–2XL. A clean red Valentine's look for the two of you, for a date, a winter weekend or couple photos.
+- Title (es, 54): Suéteres rojos a juego para parejas con puños de rayas
+- Description (es, 258): Suéteres rojos de punto para parejas con rayas crema en los puños y el bajo, el mismo suéter para ella y para él. Mujer S–4XL y hombre S–2XL. Un look rojo y sencillo de San Valentín para los dos, para una cita, un fin de semana de invierno o fotos en pareja.
+- Board: OWNER_PICK
+- Status: DRAFT
+
+## Pin 105: red-striped-cuff-couples-sweaters (photo 4) — DRAFT (queued 2026-12-06, couples expert, Valentine set; publishing waits for Frank)
+- Destination (en): https://www.dresslikemommy.com/collections/valentines-day-matching-outfits-1/products/red-striped-cuff-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-striped-cuff-couples-sweaters-valentine
+- Destination (es): https://www.dresslikemommy.com/es/collections/valentines-day-matching-outfits-1/products/red-striped-cuff-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-striped-cuff-couples-sweaters-valentine-es
+- Image: product photo 4 of red-striped-cuff-couples-sweaters, 936x1664: https://cdn.shopify.com/s/files/1/1557/1635/files/image6_d62f0f11-49f1-4f40-84e5-6e2c4ae8c001.png?v=1796526732 (A couple relaxing at home in matching Red Striped Cuff knit sweaters.)
+- Title (en, 63): Valentine's Weekend at Home: Matching Red Striped Cuff Sweaters
+- Description (en, 226): Matching red couples sweaters with cream striped cuffs and hem for a relaxed weekend at home. Same design in women's S–4XL and men's S–2XL. A simple his and hers outfit idea for a Valentine's night in or a cosy photo together.
+- Title (es, 65): Fin de semana de San Valentín: suéteres rojos de pareja con rayas
+- Description (es, 257): Suéteres rojos a juego para parejas con rayas crema en los puños y el bajo, para un fin de semana tranquilo en casa. El mismo diseño en mujer S–4XL y hombre S–2XL. Una idea sencilla de look de pareja para una noche de San Valentín en casa o una foto juntos.
+- Board: OWNER_PICK
 - Status: DRAFT
