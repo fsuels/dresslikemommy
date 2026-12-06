@@ -407,3 +407,5 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
 - 2026-12-06 night: Calidad §97 passed the 46 European rows. The 5 later rows are waiting on Calidad.
 - 2026-12-06 night: Calidad §99 passed both writes.json files (77 + 51). Nothing to revert.
 - 2026-12-07: claimed the Hebrew blog-article translations (he only) by CEO assignment; SEO told before writing.
+
+- 2026-12-07 he blog step (1) done: 104 rows / 55 writes / 37 articles (Couples batches 2-7 + sweep), all read back; 4 insert pages live-checked 200. Receipt ops/organic/receipts/2026-12-07/daddy-he-blog-apply/. Open: retranslations wait for SEO written release; batch 8 needs CEO scope; row 154 duplicate skipped.
