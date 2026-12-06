@@ -58726,3 +58726,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T23:47Z CEO: ops/scripts/price_floor_check.py added to git (was only in the shared checkout). It is the price GATE used by every expert: --freight-cny/--fx/--item; no behaviour change.
 
 - 2026-12-06T23:46Z Family part 141: 7 length-held fi/ro guide search fields written after SEO clear; readback OK.
+
+- 2026-12-06T23:50Z Family part 142: Calidad §119 1-char FAIL fixed, couples guide fi meta_description 156->150; readback OK.
