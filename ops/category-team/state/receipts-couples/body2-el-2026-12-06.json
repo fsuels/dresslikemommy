@@ -1,0 +1,63 @@
+{
+ "at": "2026-12-06T22:03:08Z",
+ "locale": "el",
+ "key": "body_html",
+ "guards": "tables byte-identical, digits outside tables unchanged, fail-closed on changed value/digest",
+ "listings": [
+  {
+   "handle": "red-diamond-knit-couples-sweaters",
+   "fixes": [
+    {
+     "old": "Η ίδια κόκκινη πλέξη και για τους δυο σας",
+     "new": "Το ίδιο κόκκινο πλεκτό και για τους δυο σας",
+     "why": "«πλέξη» is the knitting technique, not the garment; a native says «το ίδιο κόκκινο πλεκτό» for 'the same red knit'"
+    }
+   ],
+   "readback": true
+  },
+  {
+   "handle": "red-heart-couples-sweaters",
+   "fixes": [
+    {
+     "old": "από μείγμα 30% ακρυλικό",
+     "new": "από μείγμα με 30% ακρυλικό",
+     "why": "Mixed cases (ακρυλικό nominative-looking vs πολυεστέρα accusative) are ungrammatical without «με»; aligns with the other listings"
+    }
+   ],
+   "readback": true
+  },
+  {
+   "handle": "vintage-argyle-couples-sweaters",
+   "fixes": [
+    {
+     "old": "από μείγμα 42,9% ακρυλικό",
+     "new": "από μείγμα με 42,9% ακρυλικό",
+     "why": "Same case mismatch (ακρυλικό / πολυεστέρα); «με» makes the fibre list grammatical"
+    }
+   ],
+   "readback": true
+  },
+  {
+   "handle": "nordic-yoke-couples-sweaters",
+   "fixes": [
+    {
+     "old": "ή ένα ο καθένας",
+     "new": "ή διαφορετικό ο καθένας",
+     "why": "«ένα ο καθένας» is an unclear calque of 'one of each'; meaning is each wears a different colour"
+    }
+   ],
+   "readback": true
+  },
+  {
+   "handle": "navy-raglan-couples-sweatshirts",
+   "fixes": [
+    {
+     "old": "σας δίνουν ένα απλό ασορτί",
+     "new": "σας δίνουν ένα εύκολο ασορτί",
+     "why": "«απλό» repeated from the previous sentence; English says 'easy' here"
+    }
+   ],
+   "readback": true
+  }
+ ]
+}
