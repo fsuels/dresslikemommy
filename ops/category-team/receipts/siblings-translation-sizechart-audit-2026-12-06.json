@@ -1,0 +1,40 @@
+{
+ "unit": "siblings active listings: translation completeness + localized size-chart variant mapping",
+ "date": "2026-12-06",
+ "checked_at": "2026-12-06T05:30Z",
+ "commands": [
+  "python3 ops/scripts/run_with_throttle_retry.py ops/scripts/audit_shopify_product_translation_completeness.py --handles <9 handles>",
+  "python3 ops/scripts/run_with_throttle_retry.py ops/scripts/audit_localized_size_chart_variant_mapping.py --handles <9 handles>"
+ ],
+ "handles": [
+  "teddy-bear-siblings-christmas-sweaters",
+  "red-truck-siblings-christmas-sweaters",
+  "nordic-hearts-siblings-christmas-sweaters",
+  "pumpkin-patch-siblings-matching-sweaters",
+  "cozy-fleece-siblings-matching-pajamas",
+  "cable-knit-siblings-matching-sweaters",
+  "navy-raglan-siblings-matching-sweatshirts",
+  "red-diamond-knit-siblings-matching-sweaters",
+  "burgundy-heart-knit-siblings-matching-sweaters"
+ ],
+ "translation": {
+  "products_checked": 9,
+  "locales_checked": 20,
+  "eligible_translation_slots": 5040,
+  "missing_count": 0,
+  "outdated_count": 0,
+  "source_equal_count": 0,
+  "body_language_issue_count": 0,
+  "issue_count": 0
+ },
+ "size_chart_mapping": {
+  "products_scanned": 9,
+  "products_with_source_size_chart": 9,
+  "variants_checked": 141,
+  "variant_locale_checks": 2820,
+  "products_with_unmatched_variants": 0,
+  "unmatched_variant_locale_count": 0
+ },
+ "fixes": "none needed (0 gaps)",
+ "storefront_readback": "6 Pin destinations /products/<h>.js 200, available, 0 sold-out variants; Shopify.theme.role = main (theme 133290917985)"
+}

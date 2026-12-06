@@ -589,3 +589,51 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Matching red knit sweaters for mom and daughter with a white lace bow at the collar. An easy Valentine's Day and winter match; pick one size for each from the size chart.
 - Board: OWNER_PICK
 - Status: READY_FOR_OWNER
+
+## Pin 74: navy-raglan-siblings-matching-sweatshirts (winter, second photo) — READY_FOR_OWNER (queued 2026-12-06T05:45Z, siblings expert, winter/Valentine set 3; DRAFT, publishing waits for the owner)
+- Destination: https://www.dresslikemommy.com/products/navy-raglan-siblings-matching-sweatshirts?utm_source=pinterest&utm_medium=organic&utm_campaign=winter-siblings-navy-raglan (checked 200 on 2026-12-06 from the live storefront, Shopify.theme.role = main; available, 0 variants sold out)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/depth_winter.png?v=1796531963 (brother and sister on a snowy path in matching cream sweatshirts with navy raglan sleeves and a red collar; 891x1584; two children wearing the listed product; downloaded and viewed OK; vertical; not used by any earlier Pin)
+- Title: Matching Sibling Sweatshirts for Winter: Navy Raglan for Brother and Sister
+- Description: A cream sweatshirt with navy raglan sleeves and a red ribbed collar, made to match for a brother and sister. Kids' sizes 1-2 to 11-12 Years, so a toddler and an older sibling can wear the same look on snowy days.
+- Board: OWNER_PICK (suggest a winter family outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 75: red-diamond-knit-siblings-matching-sweaters (Valentine, second photo) — READY_FOR_OWNER (queued 2026-12-06T05:45Z, siblings expert, winter/Valentine set 3; DRAFT, publishing waits for the owner)
+- Destination: https://www.dresslikemommy.com/products/red-diamond-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-siblings-red-diamond (checked 200 on 2026-12-06 from the live storefront, Shopify.theme.role = main; available, 0 variants sold out)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_de2f7b00-9363-404e-b7ba-710665da5342.png?v=1796516983 (brother and sister standing at home in matching red sweaters with a white diamond band; 936x1664; two children wearing the listed product; downloaded and viewed OK; vertical; not used by any earlier Pin)
+- Title: Red Matching Sweaters for Siblings: Valentine's Day and Winter Photos
+- Description: A red knit with a white diamond band for a brother and sister to wear together. No Christmas motif, so it works from winter through Valentine's Day. Kids' sizes 1-2 to 11-12 Years.
+- Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 76: cable-knit-siblings-matching-sweaters (winter, second photo) — READY_FOR_OWNER (queued 2026-12-06T05:45Z, siblings expert, winter/Valentine set 3; DRAFT, publishing waits for the owner)
+- Destination: https://www.dresslikemommy.com/products/cable-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=winter-siblings-cable-knit (checked 200 on 2026-12-06 from the live storefront, Shopify.theme.role = main; available, 0 variants sold out)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_69ed7f4a-e1b6-463e-bca6-9f5f38d5ea96.png?v=1796480992 (brother and sister standing at home in matching ivory cable knit sweaters; 891x1584; two children wearing the listed product; downloaded and viewed OK; vertical; not used by any earlier Pin)
+- Title: Cable Knit Sweaters for Brother and Sister: Simple Matching Winter Look
+- Description: Plain cable knit sweaters for siblings in ivory, camel, pink, red or mocha. Choose one colour for both children or pair two. Kids' sizes 1-2 to 13-14 Years.
+- Board: OWNER_PICK (suggest a winter family outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 77: teddy-bear-siblings-christmas-sweaters (winter, second photo) — READY_FOR_OWNER (queued 2026-12-06T05:45Z, siblings expert, winter/Valentine set 3; DRAFT, publishing waits for the owner)
+- Destination: https://www.dresslikemommy.com/products/teddy-bear-siblings-christmas-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=christmas-siblings-teddy-bear (checked 200 on 2026-12-06 from the live storefront, Shopify.theme.role = main; available, 0 variants sold out)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/depth_fullbody.png?v=1796521878 (brother and sister on a snowy path in matching cream Fair Isle sweaters with teddy bears in Santa hats; 927x1648; two children wearing the listed product; downloaded and viewed OK; vertical; not used by any earlier Pin)
+- Title: Sibling Christmas Outfits: Matching Teddy Bear Sweaters
+- Description: Cream Fair Isle Christmas sweaters with teddy bears in Santa hats, trees and red bands, made to match for a brother and sister. Kids' sizes 2 to 7-8 Years. Check the delivery estimate on the product page before ordering for Christmas.
+- Board: OWNER_PICK (suggest a Christmas family outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 78: nordic-hearts-siblings-christmas-sweaters (winter, second photo) — READY_FOR_OWNER (queued 2026-12-06T05:45Z, siblings expert, winter/Valentine set 3; DRAFT, publishing waits for the owner)
+- Destination: https://www.dresslikemommy.com/products/nordic-hearts-siblings-christmas-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=christmas-siblings-nordic-hearts (checked 200 on 2026-12-06 from the live storefront, Shopify.theme.role = main; available, 0 variants sold out)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/depth_fullbody_8b45f8ce-4b0d-436f-8f46-b664d69ff48d.png?v=1796522422 (brother and sister on a snowy path in matching cream Fair Isle sweaters with reindeer, red snowflakes and pink hearts; 936x1664; two children wearing the listed product; downloaded and viewed OK; vertical; not used by any earlier Pin)
+- Title: Sibling Christmas Sweaters: Nordic Hearts for Brother and Sister
+- Description: Cream Fair Isle sweaters with reindeer, red snowflakes and small hearts, made to match for siblings at Christmas. Kids' sizes 2 to 7-8 Years. Check the delivery estimate on the product page before ordering for Christmas.
+- Board: OWNER_PICK (suggest a Christmas family outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 79: red-truck-siblings-christmas-sweaters (winter, second photo) — READY_FOR_OWNER (queued 2026-12-06T05:45Z, siblings expert, winter/Valentine set 3; DRAFT, publishing waits for the owner)
+- Destination: https://www.dresslikemommy.com/products/red-truck-siblings-christmas-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=christmas-siblings-red-truck (checked 200 on 2026-12-06 from the live storefront, Shopify.theme.role = main; available, 0 variants sold out)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/depth_fullbody_5dedda59-599f-4efb-b64f-c3924effe513.png?v=1796522438 (brother and sister on a snowy path in matching navy Fair Isle sweaters with red trucks carrying trees; 936x1664; two children wearing the listed product; downloaded and viewed OK; vertical; not used by any earlier Pin)
+- Title: Matching Sibling Christmas Sweaters: Red Truck Fair Isle
+- Description: Navy Fair Isle Christmas sweaters with red trucks carrying trees, green trees and white snowflakes, made to match for a brother and sister. Kids' sizes 2 to 7-8 Years. Check the delivery estimate on the product page before ordering for Christmas.
+- Board: OWNER_PICK (suggest a Christmas family outfits board)
+- Status: READY_FOR_OWNER

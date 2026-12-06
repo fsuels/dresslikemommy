@@ -58129,3 +58129,8 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 - red-plaid-family-matching-tops: source offer delisted. With the CEO's yes, its stock went to 0 at 05:29:36Z (22 variants, ACTIVE, DENY, 0 sellable, re-read). It moved to last place in thanksgiving-family-outfits. Receipt: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/red_plaid_stock0_part21.json`. Opened PROB-2026-12-06-FAMILY-SOURCE-OFFERS-DELISTED, which also covers pom-pom star.
 - Top-10 source check: `ops/category-team/state/family-matching-source-check-2026-12-06.md` (8 of 10 not re-read in 30 days; find their offers in the BuckyDrop order history first).
+
+## 2026-12-06T05:50Z siblings expert: audits clean, Pins 74-79 drafted, 1688 turn list sharpened
+- Translation completeness + localized size-chart mapping audits on the 9 active siblings listings via run_with_throttle_retry.py: 0 gaps (receipt ops/category-team/receipts/siblings-translation-sizechart-audit-2026-12-06.json). No writes.
+- Pins 74-79 added to ops/organic/PIN_QUEUE.md as READY_FOR_OWNER drafts (navy-raglan winter, red-diamond Valentine, cable-knit, teddy-bear, nordic-hearts, red-truck); destinations read 200 on theme role main. Nothing published.
+- ops/category-team/state/siblings.md: 1688 turn list rewritten with reject-fast rules at the top (5+ years, 48 h pickup 97%+, two child sizes, boy+girl) and 3 searches (heart sweatshirt set, heart knit, winter set).
