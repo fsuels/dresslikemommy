@@ -57844,3 +57844,11 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - Unit 2: siblings-matching-outfits stays MANUAL. Positions 1-9 are nordic-yoke, red-diamond, navy-raglan, burgundy-heart, cable-knit, christmas-reindeer, teddy-bear, nordic-heart-reindeer, cozy-fleece. navy-raglan now sits between red-diamond and burgundy-heart so the two red knits are not neighbours, and the autumn pumpkin-patch moved to last. Receipt: `ops/category-team/receipts/siblings-collection-order-2026-12-06b.json`, with the before and after orders.
   - Unit 3, size picker: all 21 ACTIVE listings list Child sizes youngest to oldest with clear Child N Years labels. No writes. Receipt: `ops/category-team/receipts/siblings-size-picker-order-2026-12-06.json`.
   - Rollback: reorder the collection back to before_order in the receipt.
+
+- 2026-12-06T03:40Z siblings (Claude): CEO batch, no 1688.
+  - Unit 1, sleepwear hold: siblings-matching-outfits reordered (MANUAL); readback matches. The two pajama listings (cozy-fleece, plaid-reindeer) now sit at 19 and 20. Positions 9-12 are little-heart, nordic-hearts, sky-blue-stripe and red-truck. A contact sheet of the first 16 shows no look-alike neighbours. Receipt: `ops/category-team/receipts/siblings-collection-order-2026-12-06c.json`.
+  - Unit 2, fabric: 20 of 21 ACTIVE listings already have shopify.fabric. together-heart-family-matching-sweaters has no maker composition on file (its listing md records the exact fibre as unknown), so it is left unset. No writes.
+  - Unit 3, heroes: two are under 900 px wide, navy-raglan and cable-knit (both 891×1584). Proposed to Calidad: regenerate photo 1 only, at least 936 px wide. No media changed yet. together-heart's beach hero was flagged as out of season.
+  - Unit 4, Valentine: all 7 listings that truthfully fit (red, pink or hearts) are already tagged and in the Valentine collection. nordic-hearts is a Christmas design, so it is not tagged. Handles sent to SEO, and the pajama hold was added to the shared guide notes.
+  - Unit 5: the next 1688 turn queue is in the private notes (heart image search, sweatsuits/joggers, hoodies).
+  - Rollback: reorder the collection back to before_order in the receipt.
