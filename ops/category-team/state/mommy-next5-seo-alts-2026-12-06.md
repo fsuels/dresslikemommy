@@ -189,3 +189,19 @@
 **Not in scope, left for later:**
 - ja product titles still say 「ママと私」 (e.g. red-gingham). A literal "Mom and me" that reads machine-made in Japanese. Same sweep for ja/it/nl would be a next round.
 - ivory-bow-back EN alts say "lace shift dress"; the listing is a bow-back embroidered sundress. Check against the photos before any alt edit.
+
+## Round 7b (2026-12-06 17:17–17:22Z): same title sweep in it / nl / ja (CEO yes)
+- **it/nl, 96 changes, readback 96/96, 0 outdated.** Receipt: `itnl-apply.json`.
+  - Shortened 59 search titles that were over 65 (up to 106).
+  - Removed English leftovers: Blush Garden, Red Resort, Golden Daisy, Scarlet, Blue Daisy, Cascade, "Mommy and Me", "Mama & Mini".
+  - Rewrote Title Case template search titles ("Abiti Lunghi Mamma e figlia - Rosa", "Maxi Jurken mama en dochter - Geel").
+  - Changed the product title only where it was machine-like too.
+  - geometric-print nl description: 156 → 153.
+- **ja: one term, 「親子おそろい」.** It replaces 「ママと私」, 「ママ&ミー」, 「ママのようにドレスアップ」 and English names.
+  - Where the ja search title was already natural (「ママと子どものおそろい…」, 「母娘おそろい…」), it stays and the product title copies it.
+  - Calidad sample of 10: 9 PASS. golden-daisy changed to 「デイジー刺繍の親子おそろいトップスまたはパンツ」 (sold separately; the pants are ivory).
+  - Rule from Calidad: products sold in parts (Type with 2 values) use 「または」, unless the English says "&".
+  - 52 listings, readback 52/52. Re-scan of all my non-pajama listings: 0 machine forms left in ja, 0 outdated.
+  - Receipts: `ja-sample-apply.json`, `ja-golden-fix.json`, `ja-rest-apply.json`.
+- Live: 6/6 (it blue-baroque, it golden-daisy, nl geometric-print, nl blush-garden, ja lavender, ja navy-sprig).
+- Optional, from Calidad: the ja product titles of the swimsuits still use 「ママとおそろい」 (natural, kept); they could be unified to 親子おそろい later.
