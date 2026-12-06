@@ -20,7 +20,7 @@
     (snippets/christmas-after-note.liquid) replaces both lines below.
   endcomment
   capture cob_after
-    render 'christmas-after-note', is_christmas: is_christmas, extra_days: extra_days
+    render 'christmas-after-note', is_christmas: is_christmas, extra_days: extra_days, any_product: any_product
   endcapture
   assign cob_after = cob_after | strip
   if cob_after != blank

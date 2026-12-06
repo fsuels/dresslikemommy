@@ -235,14 +235,14 @@
                   for cob_item in cart.items
                     if cob_item.product.tags contains 'Christmas'
                       assign cob_cart = true
-                      assign cob_item_extra = cob_item.product.metafields.custom.made_to_order_days.value | default: 0
-                      if cob_item_extra > cob_cart_extra
-                        assign cob_cart_extra = cob_item_extra
-                      endif
+                    endif
+                    assign cob_item_extra = cob_item.product.metafields.custom.made_to_order_days.value | default: 0
+                    if cob_item_extra > cob_cart_extra
+                      assign cob_cart_extra = cob_item_extra
                     endif
                   endfor
                 -%}
-                {% render 'christmas-order-by', is_christmas: cob_cart, extra_days: cob_cart_extra %}
+                {% render 'christmas-order-by', is_christmas: cob_cart, extra_days: cob_cart_extra, any_product: true %}
                 <div class="cart-page__country-checker">
                   {% render 'shipping-country-checker-trigger', context: 'cart' %}
                 </div>

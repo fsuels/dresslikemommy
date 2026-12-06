@@ -9,12 +9,18 @@
   (c) it ends on or before 24 December: nothing.
   A country without carrier evidence in snippets/dlm-transit-map.liquid gets nothing, because its pages show
   no dated estimate either. Each date rolls a Sunday to Monday, like assets/dlm-delivery-dates.js.
-  Needs: `is_christmas` (true/false). Optional: `extra_days` (made-to-order days).
+  Needs: `is_christmas` (true/false). Optional: `extra_days` (made-to-order days), `any_product` (true: the line
+  also shows for products without a Christmas tag; the sweatshirts link stays for Christmas designs only).
 {%- endcomment -%}
 {%- liquid
   assign can_state = ''
   assign can_mmdd = 'now' | date: '%m%d' | plus: 0
-  if is_christmas == true and can_mmdd >= 1101 and can_mmdd <= 1225
+  if is_christmas == true or any_product == true
+    assign can_any = true
+  else
+    assign can_any = false
+  endif
+  if can_any and can_mmdd >= 1101 and can_mmdd <= 1225
     capture can_transit
       render 'dlm-transit-map', country: localization.country.iso_code
     endcapture
@@ -138,10 +144,12 @@
   endcase
   assign can_url = routes.collections_url | append: '/matching-family-sweatshirts'
 -%}
-{%- if can_state == 'a' -%}
+{%- if can_state == 'a' and is_christmas == true -%}
 <p class="dlm-christmas-after" data-dlm-christmas-after="a">
   {{- can_text | escape }} <a href="{{ can_url }}" class="dlm-christmas-after__link">{{ can_link | escape }}</a>
 </p>
+{%- elsif can_state == 'a' -%}
+<p class="dlm-christmas-after" data-dlm-christmas-after="a">{{ can_text | escape }}</p>
 {%- elsif can_state == 'b' -%}
 <p class="dlm-christmas-after" data-dlm-christmas-after="b">{{ can_may | escape }}</p>
 {%- endif -%}
