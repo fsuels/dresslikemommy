@@ -26,3 +26,16 @@ The rest are medium/low wording fixes. Highlights:
 - Read-back identical on all 52, no userErrors, tables and digits unchanged.
 - Live: 52 pages, 71 of 71 show the new text and 0 old text remains.
 - Merchant was told before and after. Calidad was sent this receipt.
+
+## Addendum: CEO decisions on the held rows
+- (a) top-dad, 9 style rows: NOT applied. The rule stands: the source is unproven, so truth fixes only.
+- (b) cow-print ar and he: NOT applied until Frank decides the rename.
+- (d) hi «ब्लश»: NOT applied. It is an option (button) value.
+- (c) The 5 rows next to <strong> tags are APPLIED:
+  - he green-black hawaiian «עלים טרופיים»
+  - he black-rose: a space added before <strong>
+  - hi green-daisy
+  - hi green-black hawaiian
+  - ja tropical-floral 100-cotton heading «サイズ展開»
+
+  Only text changed: the HTML tag sequence is byte-identical, and no size labels or tables were touched. All 5 were digest-guarded, read back identical with no userErrors, and are live. Merchant was told after (I missed the before notice). Calidad got the exact list to read one by one; any row that fails is reverted.
