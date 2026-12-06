@@ -148,6 +148,9 @@ Description gaps (English descriptions on live listings are out of my scope; pro
 
 ## Next 1688 turn list (CEO batch 2026-12-06): newest from GOOD makers first, red/pink Western gowns for Valentine
 Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, dispatch <= 48 h (Fanke alone up to 15 days, honest note), landed <= 50%, net >= 35%, a maker photo for every colour, never BLOCKED or PROBLEM.
+0. **FIRST: feather robe colour check.** Open the robe's own offer page (no search) and read the full-size photo of every colour we sell: Black, Burgundy, Forest Green, Champagne, Blush Pink and White. Compare the feather layout with our photos (one wide cuff band plus feather down the whole front edge). Do not message the maker.
+   - If they differ: make new per-colour photos that match the maker, get Calidad's check, then restore stock from `receipts/maternity-2026-12-06/feather-robe-pause-before.json`.
+   - The 4 colours are paused at 0 since 2026-12-06.
 1. **Followed-suppliers feed** first (FOLLOWED_SUPPLIERS_FEED.md). Keep maternity cards only.
 2. **Fanke**, the proven gown shop.
    - Open its maternity category sorted by newest. Qualify only releases dated after 2026-10-31.
@@ -158,3 +161,14 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
 4. **Open search** (only if 2 and 3 give nothing; 1688's 48-hour and years-open filters on): 欧美 孕妇 红色 礼服 拖尾 2026, then 孕妇 缎面 一字肩 礼服 拖尾. Read the first screen, open at most 3 shops, check the shop gates before the product.
 5. **AlphaShop in Chrome** (test profile; at most 2 requests; never Inquiry): everyday nursing knit maxi dress. Makers 曹县孕味研发服装厂, then 曹县弯月服饰. Nursing access must be shown in the maker's own photos. Ships in 48 h, store 5 years or more.
 - Do not retry: the 1-year Lu'an gown shops 源尚 and 唯诺 (shop age), unless the owner grants a trial exception. Also everything in "Failed 2026-12-04" above.
+
+## 2026-12-06 Calidad PASS items done
+- Fabric close-ups added as gallery photo 3 on the 10 most-visited gowns.
+  - They are crops of the approved first photos; nothing was generated.
+  - First photo unchanged on all 10.
+  - Receipt: `receipts/maternity-2026-12-06/detail-photos.json`.
+- Feather robe: Black, Burgundy, Forest Green and Champagne Gold are paused at 0 available (52 stock levels; CEO order after Calidad's swatch finding).
+  - Blush Pink and White are unchanged at 100.
+  - Admin shows availableForSale false on the 52 paused variants.
+  - Live `.js` shows 13/13 sold out for each paused colour, and the Black option is disabled on the product page.
+  - Before-state and restore plan: `receipts/maternity-2026-12-06/feather-robe-pause-before.json`.
