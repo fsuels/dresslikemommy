@@ -88,7 +88,7 @@ MEDIA_ALT = "A woman in a cream and a man in a gray Nordic yoke knit sweater, st
 TAGS = sorted(dict.fromkeys([
     "Couples", "Couples Sweaters", "Matching Couples", "His and Hers", "Women's Sweater", "Men's Sweater",
     "Sweaters", "Knit Sweater", "Crewneck Sweater", "Nordic", "Fair Isle", "Long Sleeve Top", "Tops", "Fall", "Winter",
-    "Cream", "Gray", PRINT_NAME, *[r[0] for r in ROWS],
+    "Cream", "Gray", "dlm-design-repeat", PRINT_NAME, *[r[0] for r in ROWS],
 ]), key=str.lower)
 BLOCKED_TERMS = ("1688", "alibaba", "taobao", "supplier", "vendor", "森大", "senda", "disney",
                  "person's", "season", "bestseller", "best seller", "in stock", "ships in", "review")
