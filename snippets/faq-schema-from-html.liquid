@@ -3,6 +3,10 @@
   assign faq_items = ''
   assign faq_separator = ''
   assign heading_tags = 'h2|h3' | split: '|'
+  comment
+    Greek writes the question mark as ';' (2026-12-06); only Greek pages accept it.
+  endcomment
+  assign faq_lang = request.locale.iso_code | default: 'en' | downcase | split: '-' | first
 -%}
 
 {%- if faq_source_content != blank -%}
@@ -19,7 +23,14 @@
       {%- assign answer_raw = segment | split: end_delimiter | last -%}
       {%- assign answer_text = answer_raw | split: '<h2' | first | split: '<h3' | first | strip_html | strip | replace: '&nbsp;', ' ' | replace: '  ', ' ' | truncatewords: 80 -%}
 
-      {%- if heading_text contains '?' and answer_text != blank -%}
+      {%- assign faq_is_question = false -%}
+      {%- if heading_text contains '?' -%}
+        {%- assign faq_is_question = true -%}
+      {%- elsif faq_lang == 'el' -%}
+        {%- assign faq_last_char = heading_text | slice: -1, 1 -%}
+        {%- if faq_last_char == ';' or faq_last_char == ';' -%}{%- assign faq_is_question = true -%}{%- endif -%}
+      {%- endif -%}
+      {%- if faq_is_question and answer_text != blank -%}
         {%- capture faq_items -%}{{ faq_items }}{{ faq_separator }}{
           "@type": "Question",
           "name": {{ heading_text | json }},
