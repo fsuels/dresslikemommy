@@ -145,3 +145,16 @@ Description gaps (English descriptions on live listings are out of my scope; pro
 - Top 10 by 90-day sessions with no order. Checked on mobile and by Admin data: first photo, gallery order, variant photos, size chart labels, translations (no outdated or missing in 20 locales), option value translations, made-to-order line.
   - Handles: ruffled tulle, strapless mermaid, tiered sweetheart, ruffle-slit, cloud-sleeve, feather robe, bloom fishtail, ruffle-trim V-neck, sheer ruffle robe, floral cape.
   - No defect in my scope.
+
+## Next 1688 turn list (CEO batch 2026-12-06): newest from GOOD makers first, red/pink Western gowns for Valentine
+Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, dispatch <= 48 h (Fanke alone up to 15 days, honest note), landed <= 50%, net >= 35%, a maker photo for every colour, never BLOCKED or PROBLEM.
+1. **Followed-suppliers feed** first (FOLLOWED_SUPPLIERS_FEED.md). Keep maternity cards only.
+2. **Fanke**, the proven gown shop.
+   - Open its maternity category sorted by newest. Qualify only releases dated after 2026-10-31.
+   - Order: red or burgundy long-sleeve tulle or satin gown (Valentine plus winter); the sibling of the dotted best seller in red with long sleeves; the tiered-ruffle winter version with long sheer sleeves.
+   - On the offer pages of our live Fanke gowns (no search), read lining (里料/内衬), stretch (弹力), closure and any back photo for the 6 top sellers. This unblocks back views and the description gaps.
+   - Feather robe: the maker's colour list mixes a satin robe (Blush Pink, White) with what look like sheer robes (Black, Burgundy, Forest Green, Champagne). Check that every colour we sell is the same satin feather robe. Calidad is asked.
+3. **东莞泳顺制衣** (14 years, pickup 100%): look for a 2026, minimum-1 satin off-shoulder gown with train in red, burgundy or champagne.
+4. **Open search** (only if 2 and 3 give nothing; 1688's 48-hour and years-open filters on): 欧美 孕妇 红色 礼服 拖尾 2026, then 孕妇 缎面 一字肩 礼服 拖尾. Read the first screen, open at most 3 shops, check the shop gates before the product.
+5. **AlphaShop in Chrome** (test profile; at most 2 requests; never Inquiry): everyday nursing knit maxi dress. Makers 曹县孕味研发服装厂, then 曹县弯月服饰. Nursing access must be shown in the maker's own photos. Ships in 48 h, store 5 years or more.
+- Do not retry: the 1-year Lu'an gown shops 源尚 and 唯诺 (shop age), unless the owner grants a trial exception. Also everything in "Failed 2026-12-04" above.
