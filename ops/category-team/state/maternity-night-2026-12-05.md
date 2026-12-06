@@ -669,3 +669,103 @@ Offer ids are in the private list only.
 - The offer has fewer than 10 sales a year.
 
 **Recommendation:** keep it in reserve. Build it only if Frank says yes to downloads AND the next turn finds no stronger new gown. If built, the draft title would be "Pink Organza Off-Shoulder Ruffle Maternity Robe Gown with Train", sent to Frank as a proposal like every English title.
+
+## 2026-12-06 (later): CEO batch 2: listings 6–15 check, why the top 5 do not sell, collection first 12
+
+### D. Listings 6–15 by search visits: data check
+**Source:** Shopify, search referrers, 28 days, all languages. Read live through the Admin API.
+
+**Listings checked:**
+- sweetheart
+- ruffle-trim
+- deep-V
+- feather robe
+- strapless
+- pleated-ruffle
+- lavender-halter
+- bloom
+- cloud-sleeve
+- ivory-floral-lace
+
+**Result:** nothing to fix, nothing written.
+
+**Checked on all 10:**
+- **Photo per colour:** each colour has its own photo, attached to the product. Deep-V 7/7, feather robe 6/6, pleated-ruffle 5/5, the rest 1/1.
+- **Size options and stock:**
+  - Gowns: US 2–26W (13 sizes).
+  - Lavender-halter: S–L.
+  - Ivory-floral: One Size.
+  - Every variant is for sale with stock, except the feather robe (below).
+- **Size chart:** the rows match the size options.
+- **Translations:** 0 missing or outdated in 20 languages, for product fields, option names and option values.
+- **Photo alts:** 1,280 slots, 0 missing, outdated or left in English. Chart row labels match the size options on all 10.
+
+**Feather robe:** 52 of 78 variants are paused (Black, Burgundy, Forest Green, Champagne Gold). That is the known hold until the 1688 colour photos are fixed; it is not a defect to repair.
+
+### E. Why the 5 most visited listings do not sell: comparison with the maternity listings that had orders
+**The premise is partly wrong.** Real orders, read from Shopify; none are test orders and none are cancelled:
+
+| Order | Date | Listing | Colour and size | Price | Visit source |
+|---|---|---|---|---|---|
+| #9582 | 10-08 | deep-V | Black, US 6 | $136.99 | Google, landed on the product |
+| #9592 | 10-18 | ivory-floral set | One Size | $48.99 | ChatGPT |
+| #9594 | 10-20 | chocolate set + **ivory-pleated** | One Size | $99.98 | ChatGPT |
+| #9643 | 11-14 | **dotted** | Champagne Gold, US 12 | $107.99 | Google |
+| #9664 | 11-22 | **dotted** | Champagne Gold, US 4 | $107.99 | direct, then Google |
+| #9687 | 11-29 | **tiered-ruffle** | Dusty Blue, US 12 | about $163 with shipping/tax | direct |
+| #9700 | 12-02 | pleated-ruffle | Lavender, US 24W | $139.99 | direct |
+
+So 3 of the top 5 sold: tiered-ruffle 1, dotted 2, ivory-pleated 1. Only **ruffled** and **white-lace** have no order.
+
+**Comparison: price, first photo, sizes, make time shown.** No difference separates the listings that sold from the ones that did not.
+
+| Group | Price | Sizes | Make time | First photo |
+|---|---|---|---|---|
+| Gowns that sold | $107.99–139.99 | US 2–26W | 7–10 days | Model or flat gown |
+| Ruffled (no sale) | $140.99 | US 2–26W | 7 days | Model photo, like the sellers |
+| Sets that sold | $48.99–50.99 | One Size | in stock | Model photo |
+| White-lace (no sale) | $58.99, $8–10 above the sold sets | One Size | in stock | Model photo |
+
+**Funnel, last 60 days, sessions that landed on the page:**
+
+| Listing | Sessions | Carts | Reached checkout | Orders in that session |
+|---|---|---|---|---|
+| ruffled | 66 | 6 | 1 | 0 |
+| tiered-ruffle, EN + /es | 229 | 9 | 3 | 0 (its 1 order came on a later direct visit) |
+| dotted | 105 | 2 | 2 | 2 |
+| white-lace, EN + /pt | 24+8 | 0 / 1 | 0 | 0 |
+
+**Most likely cause, by listing:**
+1. **Ruffled:** the page works, since it has the best cart rate of any maternity listing (6/66). Buyers stop between cart and checkout: 1 of 6 carts reached checkout. That points to what the cart shows (total or delivery date), not to the product page.
+   - Next step: a read-only cart check on a phone for this gown. Do not change the template.
+   - Second factor: one colour only (Nude Blush), where the sellers offer 6–7.
+2. **White-lace:** wrong visitors. Most of its Google exposure is image and Lens look-alike searches, more image impressions than web (728 against 399), and buyers who reach it see no fit range (proposal #6). The two sets that sold came from ChatGPT visitors at $48.99–50.99.
+3. **Tiered-ruffle:** it does sell, but slowly for its traffic, with 9 carts and 3 checkouts. Same cart-to-checkout gap as ruffled.
+
+**Sample size:** 8 orders in total. This is a direction, not proof.
+
+### F. Maternity collection, first 12 (manual order, 56 products)
+- **Read 2026-12-06:** in the first 12, nothing is sold out and no size is paused. All 12 are ACTIVE, every variant is for sale with stock.
+- **Only paused colours in the collection:** the feather robe at #14 (4 colours paused, see D).
+- **3 DRAFTs at #32–34**, not shown to shoppers. Already known: the two robes and the duplicate cream 3-piece, which waits for owner/CEO.
+
+**Proposed order, NOT applied.** Put the gowns with orders first, keep the Valentine red/pink block, and add ruffled for its carts:
+
+| # | Listing | Reason |
+|---|---|---|
+| 1 | dotted | 2 orders, Red first, $107.99 |
+| 2 | tiered-ruffle | 1 order, most visits, Red first |
+| 3 | deep-V | 1 order, Red first |
+| 4 | puff-sleeve-ruffle-cloud | Red first, new, about 15-day make |
+| 5 | ruffle-slit | Fuchsia Pink first |
+| 6 | rose-hem | Blush Pink |
+| 7 | one-shoulder-rosette | Dusty Rose |
+| 8 | ruffled | 6 carts in 60 days, from #18 |
+| 9 | floral-cape | Dusty Pink |
+| 10 | ruffle-trim | Dusty Rose; the buyer of order #9594 landed here first |
+| 11 | off-shoulder robe | Burgundy |
+| 12 | sheer-ruffle-collar | Fuchsia Pink |
+
+- **Leaves the first 12:** organza-puff-sleeve, which goes to #13. It sells only US 4/8/12/16, against US 2–26W on the others.
+- **Unchanged:** the rest of the order.
+- **Rollback:** the current order is in `receipts/maternity-2026-12-06/maternity-collection-order-robe-move.json`.
