@@ -38,7 +38,7 @@ Yields at once on the CEO's «TURN de 1688».
 
 ## Maternity robe gown: title + search pair in el/fr/it/nl/sv (Experto Maternity) — 2026-12-06
 
-Status: ACTIVE (waiting SEO OK). CEO yes (2026-12-06) to make title, meta_title and meta_description of off-shoulder-sheer-tiered-ruffle-maternity-robe-gown say robe/open gown like the body (96af96d): el φόρεμα-ρόμπα, fr robe peignoir, it vestaglia, nl open tulen jurk, sv öppen tyllklänning (sv title only). English untouched, so no other locale goes outdated. Search title and description written together, <=65/<=155, digits unchanged, Merchant before and after, receipt to Calidad. Receipts: ops/category-team/receipts/maternity-2026-12-06/rbt5-title-seo-<locale>.json.
+Status: DONE (SEO OK; 13 fields: el/fr/it/nl title+meta_title+meta_description, sv title; 23:32:19-23:32:34Z; readback 5/5, live 5/5; Merchant before 23:32:08Z and after; receipts rbt5-title-seo-<locale>.json) (waiting SEO OK). CEO yes (2026-12-06) to make title, meta_title and meta_description of off-shoulder-sheer-tiered-ruffle-maternity-robe-gown say robe/open gown like the body (96af96d): el φόρεμα-ρόμπα, fr robe peignoir, it vestaglia, nl open tulen jurk, sv öppen tyllklänning (sv title only). English untouched, so no other locale goes outdated. Search title and description written together, <=65/<=155, digits unchanged, Merchant before and after, receipt to Calidad. Receipts: ops/category-team/receipts/maternity-2026-12-06/rbt5-title-seo-<locale>.json.
 
 ## Maternity robe gown: robe wording in el/fr/it/nl/sv body (Experto Maternity) — 2026-12-06
 
