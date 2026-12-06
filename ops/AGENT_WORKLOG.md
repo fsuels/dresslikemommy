@@ -57853,3 +57853,11 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - Unit 5: the next 1688 turn queue is in the private notes (heart image search, sweatsuits/joggers, hoodies).
   - Rollback: reorder the collection back to before_order in the receipt.
 - 2026-12-06T00:30Z mommy-and-me (Claude): night unit 4 (202 translations) plus the CEO and Calidad queue: red diamond fabric field corrected to the stated viscose blend; Knit-knit alts; puppy variant photos; red-resort small image removed; size labels on 2 dresses (closeout PASS); fabric field on 22 listings; first photo reordered on 6; supplier notes removed from 60 translations. Receipts ops/organic/receipts/2026-12-05/mm-*.
+
+- 2026-12-06T04:20Z siblings (Claude): CEO batch, EU languages.
+  - Unit 0: the hero-regeneration request to Calidad is withdrawn. Under TEAM.md "Photo width", 891 px is a note, not a defect.
+  - Unit 1: audited the translated title, option name and size labels of the 21 ACTIVE listings in ro, cs, nl, it, pl and de (1,998 items). 0 missing, 0 outdated, 0 maker codes. One inconsistency in Italian: 5 kids-only listings (teddy-bear, nordic-hearts, red-truck, cozy-fleece, pumpkin-patch) used "Bambino N anni" where the store standard is "Bimbi N anni" (112 of 141 labels). I registered 29 labels as "Bimbi" with the same digests. Receipt: `ops/category-team/receipts/siblings-eu-size-labels-2026-12-06.json`. Storefront readback of teddy-bear and red-diamond in all six languages: titles, option names and size order are correct. Store-wide grammar note, not changed: cs "Dítě 1-2 let" and pl "Dziecko 1-2 lat" (plural forms after ranges ending in 2-4) are the same on every listing.
+  - Unit 2: all 21 first-photo alts are filled, with no claims. One is inaccurate: little-heart says "burgundy" but the hero shows burgundy and cream. Sent to Family Matching, the listing owner.
+  - Unit 3: the together-heart fabric read is added to the private 1688 queue.
+  - Unit 4: none of the 7 Valentine listings shows an order-by line. The theme only has Christmas (Nov 1-Dec 7) and Halloween lines and no Valentine rule, so this is correct. Nothing changed.
+  - Rollback: re-register the "before" values in the receipt.
