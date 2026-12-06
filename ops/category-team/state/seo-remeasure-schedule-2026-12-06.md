@@ -65,7 +65,8 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 - Valentine internal links — re-measure 2026-12-27 views and GSC impressions for the collection
 - UK "matching family outfits" -> winter hub — Re-measure 2026-12-27 and 2027-01-10: GSC country=GBR, query "matching family outfits", landing page split (target: /collections/matching-outfits or the winter
 
-## 2027-01-03 (24 units)
+## 2027-01-03 (25 units)
+- sv/it evergreen guides batch 3 native read — Re-measure 2027-01-03 (28d): clicks, CTR, impressions per locale vs the 2026-12-06 baseline
 - es/de/fr guides 52-56 native read — Re-measure 2027-01-03 (28d): main-URL clicks, CTR, impressions per locale vs the 2026-12-06 baseline
 - es/de/fr guides 57-61 native read — Re-measure 2027-01-03 (28d): main-URL clicks, CTR, impressions per locale vs the 2026-12-06 baseline; repeat 2027-04-15 for the spring season
 - es/de/fr guides 62-66 native read — Re-measure 2027-01-03 (28d): main-URL clicks, CTR, impressions per locale vs the 2026-12-06 baseline; seasonal repeats Father's Day 2027-06-30, back-to-school 2027-09-15, fall/Thanksgiving 2027-11-30
