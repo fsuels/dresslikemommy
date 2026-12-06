@@ -19,6 +19,8 @@ Starts only on the CEO's «TURN de 1688». Chrome test profile / in-app pane, on
    - Or one search `母女 针织连衣裙 冬` (mother-daughter winter knit dress), filter Guangdong + 48 h, pre-screen first.
    - Read at most 1 offer.
 
+4. **Star-knit replacement (CEO 2026-12-06), only if pages are left after 1–3:** a plain cream knit dress, or a star knit with no letters or lettering anywhere on it. Mother and girl sizes in the same offer, all strict gates. The current star-knit draft stays DRAFT; it is not reworked.
+
 No pajamas (hold).
 
 **No senda at all.** No search terms already used on 12-05/12-06: 母女装 毛衣 2026冬, 母女装 红色 爱心 毛衣, heart knit, red knit dress, 2026 knit dress.
