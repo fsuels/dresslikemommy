@@ -57833,3 +57833,8 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - Gap found: the photo alts on 5 newer siblings listings (red diamond, navy raglan, cable knit, cozy fleece, pumpkin patch) had no translations. 33 alts were translated into 20 languages (ChatGPT-app Codex; es aligned to "jersey") and registered. Readback: es 33/33 current. The 4 burgundy alts were also done.
   - Nordic Yoke (family listing): product_type translation outdated in 20 locales; reported to Family Matching.
 - Unit 3: ordered handles per age band (toddler / preschool / school age / big kids / teens) from Admin size readback, in the shared notes file siblings-by-age-guide-handles-2026-12-06.md for SEO.
+
+## 2026-12-06T02:45Z - Siblings: burgundy heart siblings PASS and ACTIVE; placement (siblings expert, Opus)
+- Calidad passed burgundy-heart-knit-siblings-matching-sweaters 11/11 (receipt ops/category-team/receipts/burgundy-heart-knit-siblings-matching-sweaters-qa.json). The CEO activated it; channels 8/8.
+- Readback: it is in valentines-day-matching-outfits-1, fall-winter, family-photo-outfits and siblings-matching-outfits. Moved to position 3 in the manual siblings order (receipt ops/category-team/receipts/siblings-collection-order-burgundy-2026-12-06.json).
+- SEO shared note siblings-by-age-guide-handles-2026-12-06.md updated: burgundy is #2 in each age band up to 12, plus a Valentine guide order.
