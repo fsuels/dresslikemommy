@@ -222,3 +222,9 @@ English, prices, photos and the product page are untouched.
 
 ## pl/ro page text, listings 21-30 (2026-12-06 ~18:10Z)
 Native read of pl and ro body on 10 listings (feather robe not in this set). 18 edits: single-colour label Kolory->Kolor / Culori->Culoare (5 pl, 6 ro), ro boho colour 'ivoire' (French) -> 'Ivoar', pl 'na boso' -> 'boso', pl/ro chocolate set studio sentence rewritten, pl/ro tie-waist made-to-order sentence smoothed, ro two repeated length sentences shortened. Readback 18/18, size tables byte-identical, check_size_chart_tables 0 findings. Receipts: body-pl-ro-listings-21-30-fixes.json, size-chart-audit-21-30-pl-ro.json.
+
+## cs/sv page text top 10, es white/ivory descriptions, pl bloom alt (2026-12-06 ~18:35Z)
+- cs/sv body, top 10: 14 edits (single-colour labels Barva/Färg on 4 listings each; 6 sv length sentences that said the same thing twice shortened to 'Längden mäts barfota från halsgropen till golvet.'). Readback 14/14, size tables byte-identical, audit 0 findings.
+- Found, not changed (English needs a yes): English body colour line omits Red on tiered-ruffle-tulle-off-shoulder (says 6, sells 7) and deep-v-tiered-ruffle-tulle (says 6, sells 7); every locale copies it.
+- es search descriptions (CEO yes, descriptions only, titles resent unchanged): 5 listings now say blanco/marfil; floral cape already did. Live check 5/5. Merchant told before. SEO measures es 'blanco/marfil' queries on 2026-12-20. Titles 'Vestido blanco…' wait for option B after 12-26.
+- pl bloom alt (Calidad note): 'z falbaniastymi rękawami w kształcie kwiatów' -> 'z falbaniastymi, bufiastymi rękawami'. Readback ok.
