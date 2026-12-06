@@ -1,0 +1,41 @@
+{
+ "at": "2026-12-06T22:09:38Z",
+ "locale": "de",
+ "key": "body_html",
+ "guards": "tables byte-identical, digits outside tables unchanged, fail-closed on changed value/digest",
+ "listings": [
+  {
+   "handle": "red-diamond-knit-couples-sweaters",
+   "fixes": [
+    {
+     "old": "Größe und Gewicht dienen",
+     "new": "Körpergröße und Gewicht dienen",
+     "why": "English 'Height'; bare 'Größe' reads as clothing size in a sizing paragraph"
+    }
+   ],
+   "readback": true
+  },
+  {
+   "handle": "nordic-yoke-couples-sweaters",
+   "fixes": [
+    {
+     "old": "dieselbe Farbe oder je eine.",
+     "new": "dieselbe Farbe oder je eine der beiden Farben.",
+     "why": "'oder je eine' is elliptical/unclear; English 'one of each'"
+    }
+   ],
+   "readback": true
+  },
+  {
+   "handle": "nordic-half-zip-couples-sweaters",
+   "fixes": [
+    {
+     "old": "Polokragen, Halbreißverschluss und",
+     "new": "Polokragen, kurzem Reißverschluss und",
+     "why": "'Halbreißverschluss' is not idiomatic German (calque of half zip)"
+    }
+   ],
+   "readback": true
+  }
+ ]
+}
