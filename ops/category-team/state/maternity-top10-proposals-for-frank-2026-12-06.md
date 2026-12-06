@@ -61,5 +61,37 @@ Fuchsia Pink was added on 2026-12-05 and is now the first colour and first photo
 ### Titles and prices, 11–25
 I read all 15 titles and prices and propose no change. On the feather robe, Black, Burgundy, Forest Green and Champagne Gold have no stock; that is the known pause until the 1688 colour photos are fixed.
 
+## Photoshoot-ideas check: three gowns with visits and no carts (2026-12-06)
+Calidad's reading was that these visitors are looking for photoshoot ideas and not buying. I checked where the visits come from (Shopify sessions, last 30 days) and what the first phone screen shows (375×812, live pages).
+
+| Listing | Sessions / carts | Main sources | First phone screen |
+|---|---|---|---|
+| white-lace-halter-crop-top-flowing-skirt-maternity-photoshoot-set ($58.99, one size) | 24 / 0 | Google desktop US 12 (92% leave at once), Brazil 5 (6 on /pt), Google free listings 3 | Photo, price, "Standard shipping included", sticky button |
+| ivory-pleated-off-shoulder-rosette-maternity-photoshoot-dress ($48.99, one size) | 20 / 1 | Google free listings 15 (7 English, 6 /es, 2 /ro); the one cart was Mexico mobile /es; Google desktop US 5 (100% leave) | Same |
+| pleated-ruffle-tulle-v-neck-maternity-gown ($139.99, US 2–26W) | 36 / 0 | Direct mobile US 12, Facebook mobile 10 (90% leave), Google desktop 8 (100% leave), chatgpt.com 4, free listings 4 | Same |
+
+**Where the answers sit on a phone** (1.00 = one screen):
+- Delivery estimate: 1.13 on all three, just below the first screen.
+- Size: 1.25–1.37 on the one-size pieces, 1.77 on pleated-ruffle.
+- What is in the white-lace set: the title says "Halter Top & Flowing Skirt" (0.96, at the fold). The full line sits at 2.65.
+- Fit on the one-size pieces: none. Both pages say "No body-measurement range is available… message us your bust, waist and weight".
+
+**Reading:** partly confirmed. Google desktop visits leave at once on all three (92–100%), which fits people browsing for ideas. The visits that can buy (free listings, direct and Facebook mobile) get no shoot-date answer on the first screen, and the one-size pieces give no fit answer at all. Search queries are not in yet; I asked SEO and Merchant.
+
+### 5. Delivery estimate on the first phone screen (my pick: yes, first)
+- **Test page:** pleated-ruffle (most visits; it already has full sizes and colours, so delivery is the only unanswered question). If it works, extend to every maternity gown.
+- **Change:** show the "Estimated delivery: …" line directly under the price, in the first screen. Today it sits at 1.13 screens. This changes the buy area (theme), so it is Frank's call.
+- **Measure:** carts per session on maternity product pages, 14 days before against 14 days after. The volumes are small (36 sessions in 30 days), so treat the result as a direction, not proof.
+- **Stop if:** carts per session falls, or the line pushes the price or button out of the first screen.
+
+### 6. A real fit range on the two one-size pieces (my pick: yes, after the 1688 read)
+- **Listings:** white-lace-halter-crop-top-flowing-skirt-maternity-photoshoot-set and ivory-pleated-off-shoulder-rosette-maternity-photoshoot-dress.
+- **Change:** replace "No body-measurement range is available…" with the maker's own range (bust, waist, weight). The range has to come from the maker's page, so it waits for 1688 TURN step 0b, where these two are already #5 and #7.
+- **Note:** if this goes ahead, it replaces #2 for these two listings. The one-cell table becomes a real chart instead of being removed.
+- **Measure:** the same 14-day carts per session.
+
+### Held, not run
+White as the first colour on pleated-ruffle. It is my lane and reversible, but it would run on the same page as #5 and muddy that result. It waits until #5 is decided.
+
 ## Not proposed
 Titles, prices and the make-time sentence. The make-time sentence stays gated until Frank answers the separate make-time file.
