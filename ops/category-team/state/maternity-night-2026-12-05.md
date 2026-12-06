@@ -103,3 +103,13 @@ Description gaps (English descriptions on live listings are out of my scope; pro
 3. **Long-sleeve winter gown from Fanke**: a velvet or satin long-sleeve maternity gown with a train, newest first. Search 孕妇 丝绒 长袖 拖尾 礼服 欧美. Only Fanke or a maker that passes every rule.
 4. **Satin off-shoulder wrap gown with train**: 东莞泳顺 first, then Fanke. Satin search today found nothing qualifying. Retry with 孕妇 缎面 一字肩 礼服 拖尾.
 5. **Red Valentine gown with long sleeves** from Fanke (e.g. the dotted-tulle shape in red velvet) to deepen the Valentine collection. Check that it does not cannibalise the dotted tulle in Red.
+
+## Done after Calidad PASS (2026-12-05)
+
+- Tiered ruffle off-shoulder gown: Red added. 13 variants at $133.99 / compare-at $143.99, SKUs DLM-MOST-RED-*, 100 available each. Variants 78 → 91.
+  - Its own photo is linked to all 13 Red variants.
+  - Colour name translated in 20/20 locales, copied from the dotted gown's Red.
+  - Rollback: before-state saved privately.
+- Red couple photos added as the last gallery photo on the tiered gown (11 photos) and the dotted gown (10 photos). The first photos are unchanged.
+- Live readback: 13/13 Red variants available with a photo; the other 78/78 are still linked.
+- Note: Red stock sits at the main location only (the other colours have 100 at two locations).
