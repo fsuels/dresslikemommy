@@ -99,6 +99,8 @@ The existing list stays:
 | Maternity titles, **fi** | fi offer if it exists (feed label not yet confirmed; try EUR_544800865 first) | same as cs. If there's no fi offer, note "storefront-only" |
 | Maternity titles, **ko** and **ru** | **no feed offers** in either language | storefront check only: the title renders on the /ko and /ru product pages. Not a Merchant item |
 | Family fabric on doodle-christmas-tree and sky-blue-stripe (20:14–20:15Z); Mommy fabric Wool 100% on argyle-wool | en-US US offers | Material = cotton/polyester (Family 2) or wool (argyle-wool); Approved; no new issue |
+| Maternity es search pairs on feather (20:35:30Z) and ruffle-trim (20:35:42Z), bb7310d | USD_544866401 offers | new es title on the offer; Approved; no new issue |
+| Mommy sv search title on red-gingham (20:30:31Z) | SEK_544800865 offer | new sv title on the offer; Approved |
 | SEO's collection-copy changes | **no feed effect**: collection H1, intro and guide come from theme snippets, not product data | spot-check 1 changed collection page live (cache-busted) for the new copy; no Merchant read |
 
 Order: the suffix test first (pick: whether the nordic+polar test is worth running this season), then the translated offers, then the storefront-only checks.

@@ -345,3 +345,22 @@ Then classify each issue: fixable in Shopify product data vs feed/Worker vs Merc
   - (3) The 15 weakest thumbnails are all maternity studio gowns.
   - Merchant Reports API: 403, insufficient scopes. Not re-authorised.
   - File: merchant-batch45-feed-leaks-us-lowclick-contrast-2026-12-06.md.
+- 2026-12-06 ~21:35Z Family BEFORE: 14 body wording fixes on 13 listings (sv, fr, ru, fi, pl). Body only, no feed effect, no hold. Pajamas held.
+- 2026-12-06 20:11–20:36Z peer AFTER notices, body only unless noted:
+  - Family 468d9b6 (14 fixes, 20:23:10Z).
+  - Couples: 8 couples knits, 17 languages, 20:11–20:23Z. hi red-striped-cuff search description at 20:31Z (no hi feed). Then Family's 30 knits in ru/el/ar/hi/he/ja/ko.
+  - Maternity:
+    - hi «gender reveal» removed, 26 listings (d0d702e, 20:21Z).
+    - ar/hi/he 13 title and search pairs (fc7a7fd, 20:21Z; no feed).
+    - 14 Mommy top listings, body in ja/ru/el/ar/hi/he/ko, 20:31–20:32Z.
+    - **es search pairs on feather and ruffle-trim, 20:35:30Z and 20:35:42Z (bb7310d; feed USD_544866401). Read at 03:30Z.** The other 19 es product titles: no feed effect.
+  - Mommy:
+    - fabric Wool on argyle-wool at 20:20:58Z (5a0fc9d); the source page says Wool 100%.
+    - Body rebuilds 20:21–20:34Z (8fa3982).
+    - **sv search title on red-gingham at 20:30:31Z (SEK feed). Read at 03:30Z.**
+  - Family BEFORE: 62 replacements of internal notes and stale paragraphs, then about 100 anchor inserts. Body only.
+- 2026-12-06 ~22:10Z Batch 46, no writes:
+  - Proposed en search pairs for 4 low-click knits: embroidered-heart 615/2, pom-pom-star 485/2, burgundy-ruffle 303/0, red-lace-bow 283/2. None is a top-5 page.
+  - Fabric: embroidered-heart is blank (Family to source the full blend). The other 3 say Viscose; owners to confirm it's the whole blend.
+  - Spanish in the US: Christmas es 26.7K impressions at 0.16% vs en 0.45%. Pick: «Jerséis»→«Suéteres» on 8 es search titles only.
+  - File: merchant-batch46-knit-search-pairs-us-spanish-2026-12-06.md.
