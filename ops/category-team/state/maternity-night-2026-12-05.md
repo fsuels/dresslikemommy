@@ -535,3 +535,21 @@ Source: `ops/sourcing/state/skus/` and the recipes. The maker charges the same p
 **Result:** nothing to fix. Nothing written.
 
 **Ivory-pleated SEO title:** it reads "Ivory Pleated Rosette Maternity Dress". It is not empty, and the page already sits about #2 for "maternity photoshoot dress" in GB and AU. Left as is, so it does not risk the ranking.
+
+## 1688 TURN result (2026-12-06, about 04:46–05:00 EST): found 0
+**Setup:** Chrome test profile verified. Lock written and deleted. Copilot list pre-filter only; 0 offer pages opened, no slider or CAPTCHA.
+
+**Search A** (chiffon photoshoot gown, Western, 48 h): 39 offers, 27 maternity.
+- The only one passing the list gates (48 h ≥97%, store ≥5 years, released 2026) is an offer already rejected on 12-04 for its 45-day promise.
+- Near misses: two 4-year stores and one 2023 design.
+
+**Search B** (white gender-reveal gown), pages 1–2: 8 passed the list gates, none usable.
+- 2 were already rejected (the 45-day promise; a minimum of 2 sets).
+- 5 are Asian studio (影楼) sets, which fail the Western-style rule.
+- 1 is a bridal ball gown shown on a model who is not pregnant, which is off category.
+
+**Lesson:** for white and photoshoot maternity gowns, the 1688 search results that pass the maker gates are mostly Asian studio sets. The Western cross-border gowns come from 1–2-year shops or show no 48 h data.
+
+**Next turn:** start from makers instead, using AlphaShop's merchant table and the followed-suppliers feed, not a keyword search.
+
+Offer ids are in the private list only.
