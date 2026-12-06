@@ -233,6 +233,17 @@ Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/wint
   Write: tried 1-2 (burgundy-heart it+es) once; refused by my permission control ('Destructive or Unwanted Actions'). Stopped, no retry, nothing written. These 7 cells go to Frank together with the 77 size-table cells.
 - 2026-12-06 PM32 (CEO, read-only): Valentine collection table (63 active, owner, stock, hero colour), top-12 order for 12-26, sibling demand outside Christmas and 3 source types with passing prices at 250/300/350 g: state/siblings-valentine-and-season-demand-2026-12-06.md. No store writes.
 - 2026-12-06 PM33 (CEO, no store write): siblings collection guide proposal (en+es lead/heading/guide, maternity pattern, links to 5 active non-pajama listings + Christmas guide article) handed to SEO in the shared notes as siblings-collection-guide-proposal-2026-12-06.md; Easter/spring turn prep (phrases, GOOD/strict-gate shortlist, gate checklists for type 2 and 3): state/siblings-easter-spring-turn-prep-2026-12-06.md.
+- 2026-12-06 PM34 (CEO, no store write):
+  - Easter prep corrected: 涟可's offers now promise 15 days (Couples' read), so it is first only if its offer card shows 24/48 h; otherwise 城北依曼 + a strict-gate search.
+  - Formula-price column in the season-demand file corrected to autosource price() (the gap is $3-7, not $5-6).
+  - Three-price table (live / formula / lowest Q-pass) added to siblings-landed-cost-2026-12-06.md. Under Q, no live listing changes and the scribble draft becomes 31.99 or 32.99. Under the formula, every listing would fail Q.
+  - Easter/spring Pin ideas (ideas only, nothing in PIN_QUEUE until a product exists):
+    1. "Brother and sister Easter outfits": boy shirt + girl dress in one print, outdoor spring photo. Destination: the future type-2 listing, en+es.
+    2. "Sibling spring picture outfits": the same set, flower field or garden, wide shot. Destination: the siblings collection.
+    3. "Matching sibling sweatshirts in spring colours": solid sweatshirts in pink/sage/light blue on two kids. Destination: the future type-3 listing.
+    4. "Pink cable knit for spring photos": existing cable-knit Pink colour photo. Destination: the cable-knit listing. Only if a Pin with that photo does not already exist (check PIN_QUEUE before drafting).
+    5. "Easter photo ideas for siblings": a guide-style Pin. Destination: a future Easter sibling guide article (SEO decides). Idea only.
+    Rules for when they are drafted: sizes equal live variants, no stock/shipping/review/delivery-by-Easter wording, existing photos by position, append after the last queued Pin.
 
 ## Assortment gaps for January-February (CEO, 2026-12-06; Google autocomplete read 2026-12-06)
 Rules for all three: kids 90/100-140 cm or wider in a unisex or boy+girl cut of the same design, no sleepwear wording or 家居服/睡衣 cut, no brand, licensed character, logo or big lettering, release 2026, 48 h, MOQ 1, photo per colour. Skip if the same design is already a Family or Siblings listing.

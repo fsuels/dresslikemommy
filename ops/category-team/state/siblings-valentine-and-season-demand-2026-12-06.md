@@ -105,13 +105,13 @@ Positions 13-24 keep the current relative order of the rest; red maternity gowns
 Gate: landed cost <= 50% of price on the packet basis (unit CNY + 8 + quoted YunExpress US freight + CNY 13.5 services, fx 6.6459), against the autosource formula price that the drafts would get. Prices are the lowest .99 that pass.
 | Type (order) | Live by | Unit CNY | 250 g | 300 g | 350 g | Formula price at 300 g |
 |---|---|---|---|---|---|---|
-| 1. Valentine heart top, boy + girl (crewneck sweatshirt or long-sleeve tee, heart only, red/pink/white) | early January (orders to about 01-25) | 20 | 29.99 | 30.99 | 32.99 | 25.99 |
-| | | 26 | 31.99 | 32.99 | 34.99 | 27.99 |
-| | | 32 | 33.99 | 34.99 | 36.99 | 29.99 |
-| 2. Easter / spring boy + girl coordinated set (girl dress + boy shirt and trousers in the same pastel gingham or floral, cotton street wear, not 家居服) | mid-February (Easter 2027-03-28) | 35 | 34.99 | 35.99 | 37.99 | 29.99 |
-| | | 45 | 37.99 | 38.99 | 40.99 | 32.99 |
-| | | 55 | 40.99 | 41.99 | 43.99 | 35.99 |
-| 3. Plain multi-colour sweatshirt or hoodie, one per child (red/pink/cream for Valentine, navy/grey/sage for spring) | January, sells to April | 18 | 29.99 | 30.99 | 32.99 | 25.99 |
-| | | 24 | 31.99 | 31.99 | 33.99 | 26.99 |
-| | | 30 | 32.99 | 33.99 | 35.99 | 28.99 |
-Reading: the formula price fails the packet basis in every cell by $5-6, the same finding as the scribble draft (already with Frank). Each new listing needs the passing price above, or Frank's decision on the price basis first.
+| 1. Valentine heart top, boy + girl (crewneck sweatshirt or long-sleeve tee, heart only, red/pink/white) | early January (orders to about 01-25) | 20 | 29.99 | 30.99 | 32.99 | 26.99 |
+| | | 26 | 31.99 | 32.99 | 34.99 | 28.99 |
+| | | 32 | 33.99 | 34.99 | 36.99 | 30.99 |
+| 2. Easter / spring boy + girl coordinated set (girl dress + boy shirt and trousers in the same pastel gingham or floral, cotton street wear, not 家居服) | mid-February (Easter 2027-03-28) | 35 | 34.99 | 35.99 | 37.99 | 31.99 |
+| | | 45 | 37.99 | 38.99 | 40.99 | 34.99 |
+| | | 55 | 40.99 | 41.99 | 43.99 | 37.99 |
+| 3. Plain multi-colour sweatshirt or hoodie, one per child (red/pink/cream for Valentine, navy/grey/sage for spring) | January, sells to April | 18 | 29.99 | 30.99 | 32.99 | 26.99 |
+| | | 24 | 31.99 | 31.99 | 33.99 | 28.99 |
+| | | 30 | 32.99 | 33.99 | 35.99 | 29.99 |
+Reading (formula column corrected 2026-12-06 PM34 to ops/sourcing/autosource.py price(); first version used an approximation): the formula price fails the packet basis in every cell by $3-7, the same finding as the scribble draft (already with Frank). Each new listing needs the passing price above, or Frank's decision on the price basis first.

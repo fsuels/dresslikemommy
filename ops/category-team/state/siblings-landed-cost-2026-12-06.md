@@ -32,3 +32,28 @@ Notes for January:
 - navy-raglan: the declared weight is low for a fleece sweatshirt; at 300 g it is still F 41.8% / Q 48.3%, pass.
 - cozy-fleece: one pack weight for every size; at 600 g the largest size is still a pass.
 - Christmas trio (27.99, frozen until the 2026-12-20 readout): no unit cost or weight on record (as in price-check-2026-12-04.md). On the Q basis a 300 g kids knit at 27.99 passes only at a unit cost far below every kids knit costed above (break-even in the private notes), so the trio is the January price-review risk. Read cost + gram weight on the 3 source offers in the next 1688 TURN, then decide price after 12-20.
+
+## Three price points per listing (PM34, 2026-12-06, so Frank's answer on the price basis applies at once)
+Prices are per listing, from the same costs and weights as the table above. Columns:
+- Live = the price now. Formula = ops/sourcing/autosource.py price() at that cost/weight. Lowest Q-pass = the lowest .99 price where the Q basis stays at or under 50%.
+- If Frank picks the Q basis, no live listing needs a change: every live price already passes Q.
+- If Frank picks the formula, every listing would drop to a price that fails Q (55-59%). That path only works for F-basis-only.
+- The scribble draft is the one that changes either way: 31.99 (lead A1) or 32.99 (lead A2) under Q.
+- The trio is not in this table: cost/weight n/r, read in the next TURN.
+
+| Listing | Size | Weight basis | Live price | Q at live | Formula price | Q at formula | Lowest Q-pass price | Q at lowest |
+|---|---|---|---|---|---|---|---|---|
+| burgundy-heart-knit | Child 1-2 Years | declared | 52.99 | 47.3% | 44.99 | 55.7% | 50.99 | 49.1% |
+| burgundy-heart-knit | Child 11-12 Years | declared | 52.99 | 47.3% | 44.99 | 55.7% | 50.99 | 49.1% |
+| red-diamond-knit | Child 1-2 Years | ASSUMED | 39.99 | 47.4% | 33.99 | 55.7% | 37.99 | 49.9% |
+| red-diamond-knit | Child 11-12 Years | ASSUMED | 39.99 | 47.4% | 33.99 | 55.7% | 37.99 | 49.9% |
+| cable-knit | Child 1-2 Years | declared | 37.99 | 45.3% | 28.99 | 59.4% | 34.99 | 49.2% |
+| cable-knit | Child 13-14 Years | declared | 37.99 | 48.3% | 32.99 | 55.6% | 36.99 | 49.6% |
+| navy-raglan | Child 1-2 Years | declared | 35.99 | 45.3% | 28.99 | 56.3% | 32.99 | 49.5% |
+| navy-raglan | Child 11-12 Years | declared | 35.99 | 45.3% | 28.99 | 56.3% | 32.99 | 49.5% |
+| pumpkin-patch | Child 2 Years | declared | 40.99 | 49.3% | 35.99 | 56.2% | 40.99 | 49.3% |
+| pumpkin-patch | Child 7-8 Years | declared | 41.99 | 48.9% | 35.99 | 57.0% | 41.99 | 48.9% |
+| cozy-fleece | Child 2 Years | declared | 43.99 | 48.6% | 37.99 | 56.3% | 42.99 | 49.7% |
+| cozy-fleece | Child 15-16 Years | declared (one figure for all sizes) | 57.99 | 41.0% | 42.99 | 55.3% | 47.99 | 49.6% |
+| scribble-heart (DRAFT, lead A1) | all | provisional | 27.99 | 55.9% | 27.99 | 55.9% | 31.99 | 48.9% |
+| scribble-heart (DRAFT, lead A2) | all | provisional | 27.99 | 58.1% | 28.99 | 56.1% | 32.99 | 49.3% |

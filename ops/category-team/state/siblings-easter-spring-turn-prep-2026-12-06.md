@@ -10,7 +10,7 @@ Search phrases (in order; stop at the first usable page):
 3. 兄妹装 纯棉 春款 外出服 拍照 2026
 Fallback (one maker's girl dress + the same print boy shirt in two offers): 儿童 格子连衣裙 2026春 同款 男童衬衫
 Maker shortlist (track record; GOOD or strict-gate only):
-- 绍兴市越城区涟可服装厂: GOOD (history), family dress + shirt sets, 149 units. Exactly this format, so it goes first: open its shop list and look for a 2026 spring gingham/floral girl dress + boy shirt in the same print. Watch: Zhejiang (not Guangdong); lead 3.5 d with a slow p90 tail of 10.3 d, so re-read 48 h pickup on the page.
+- 绍兴市越城区涟可服装厂: GOOD (history), family dress + shirt sets, 149 units. Correction (CEO 2026-12-06): Couples read today that its offers now promise 15 days, which fails the 48 h rule. It is first only if the offer card itself shows 24/48 h dispatch; otherwise skip it without opening the shop and go straight to 城北依曼 and a strict-gate search.
 - 廉江市城北依曼: GOOD (history), mommy-and-me dresses, lead 2.6 d. Second: check whether it makes a boy shirt in the same print as a girl dress.
 - Excluded: 湖州托马拓 (shop gone), 广州千程 (BLOCKED, 22% returns, spring dresses), 虎门昱宝贝 (BLOCKED), 广州布莱士 (WATCH, slow).
 - A new maker only if it passes the strict gate below.
@@ -46,4 +46,4 @@ Gate checklist (same order):
 8. Price check at the read weight (packet basis ≤ 50%).
 9. Not the same blank as an existing Family sweatshirt listing (little-heart, smiley-heart): a solid, unprinted body is a different product, but check the maker is not the same blank supplier with a print we already sell.
 
-Page budget for that turn: type 2 maker shop (涟可) 1, type 2 search 1, type 3 search 1, spare 1 for the best lead's offer page.
+Page budget for that turn: type 2 search 1 (look at 涟可's card dispatch line there; open its shop only if it shows 24/48 h, else 城北依曼's shop), type 3 search 1, best type 2 offer page 1, spare 1.
