@@ -367,3 +367,10 @@ Source: `ops/sourcing/state/skus/` and the recipes. The maker charges the same p
 - **Not proposed:** dotted Ivory (too close to White) and the robe's Yellow (no demand signal).
 - Added to the 1688 plan, step 4.
 - Receipt: `ops/category-team/receipts/maternity-2026-12-06/ceo-batch-abcd.json`.
+
+## 2026-12-06: Alt-translation gaps closed (Mommy & Me request)
+- **Queue before:** 11 maternity rows (204 locale pairs).
+- **10 DRAFT alts** (fold-over knit maxi ×4, textured-dot photoshoot dress ×6): written in 20 languages by a Claude subagent, not machine translation. Dry run planned 200 with 0 rejected. Execute with `--force` wrote 200, with 0 errors and 0 readback mismatches.
+- **ACTIVE tiered-tulle-sweetheart alt (cs/es/nl/no):** the live text was already current. Only the tool's local digest record was stale. I recorded the live digest in `~/.config/dresslikemommy/image-alt-translation-state.json` and kept a backup. No Shopify write was needed.
+- **Queue after:** our rows 0. The 4 remaining maternity-looking rows are blog article cover images on the SEO guides, which belong to SEO.
+- Receipt: `ops/category-team/receipts/maternity-2026-12-06/alt-gap-fix.json`.
