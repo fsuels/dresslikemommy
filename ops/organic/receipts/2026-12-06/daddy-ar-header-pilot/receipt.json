@@ -1,0 +1,76 @@
+{
+ "unit": "CEO pilot: Arabic size-chart header cells on 6 own listings (3 class E, 3 class A); header cells only, chosen by EN header of the same column",
+ "written": "2026-12-06T21:19:28Z..21:19:36Z",
+ "listings": [
+  {
+   "handle": "father-and-son-matching-swim-trunks-classic-paisley-pattern-in-blue-and-yellow",
+   "class": "E",
+   "col": 3,
+   "en_header": "Length (cm / in)",
+   "ar_old": "الطول (سم / إنش)",
+   "ar_new": "طول القطعة (سم / إنش)",
+   "readback_equal": true,
+   "at": "21:19:28Z"
+  },
+  {
+   "handle": "father-and-son-matching-swim-trunks-tropical-floral-print-family-swimwear",
+   "class": "E",
+   "col": 3,
+   "en_header": "Length (cm / in)",
+   "ar_old": "الطول (سم / إنش)",
+   "ar_new": "طول القطعة (سم / إنش)",
+   "readback_equal": true,
+   "at": "21:19:30Z"
+  },
+  {
+   "handle": "matching-dad-and-son-green-stripe-swim-trunks-beach-shorts",
+   "class": "E",
+   "col": 3,
+   "en_header": "Length (cm / in)",
+   "ar_old": "الطول (سم / إنش)",
+   "ar_new": "طول القطعة (سم / إنش)",
+   "readback_equal": true,
+   "at": "21:19:31Z"
+  },
+  {
+   "handle": "daddy-baby-matching-daddysaurus-and-babysaurus-t-shirt-set-fun-dinosaur-dad-and-baby-outfit",
+   "class": "A",
+   "col": 0,
+   "en_header": "Size",
+   "ar_old": "الحجم",
+   "ar_new": "المقاس",
+   "readback_equal": true,
+   "at": "21:19:33Z"
+  },
+  {
+   "handle": "daddy-me-beer-monster-milk-monster-matching-t-shirt-set",
+   "class": "A",
+   "col": 0,
+   "en_header": "Size",
+   "ar_old": "الحجم",
+   "ar_new": "المقاس",
+   "readback_equal": true,
+   "at": "21:19:35Z"
+  },
+  {
+   "handle": "father-baby-player-1-and-player-2-matching-t-shirt-onesie-set-perfect-gamer-dad-gift",
+   "class": "A",
+   "col": 0,
+   "en_header": "Size",
+   "ar_old": "الحجم",
+   "ar_new": "المقاس",
+   "readback_equal": true,
+   "at": "21:19:36Z"
+  }
+ ],
+ "guards": "one table each; digits and all rows other than the header row byte-identical; first column contains مقاس; body-height column «نطاق الطول» untouched",
+ "harness_before": {
+  "E": "parseSizeGuideTable heightCol=3:الطول (garment length read as height); hint Dad M «الطول 50 سم», child 2-3Y «الطول 28 سم | نطاق الطول 80-100 سم»",
+  "A": "first header «الحجم» sizeLike=true; heightCol=1:الطول; snapshot baby 6-9M «الطول 41 سم»"
+ },
+ "harness_after": {
+  "E": "live 3/3: heightCol=5:نطاق الطول (real height range); hint Dad M «طول القطعة 50 سم», child «طول القطعة 28 سم | نطاق الطول 80-100 سم»; rows 9 unchanged",
+  "A": "live 3/3: first header «المقاس» sizeLike=true; rows 14/14/15 unchanged; hint unchanged (tees still show length as «الطول» = class E, outside this pilot)"
+ },
+ "pipeline": "diff for ops/scripts/poll_shopify_product_translations.py sent to CEO (not committed): ar-only header-row repair keyed on EN column; reproduces the pilot exactly on the 3 trunks"
+}
