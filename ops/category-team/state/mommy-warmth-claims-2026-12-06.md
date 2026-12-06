@@ -40,3 +40,22 @@ None.
 - Live readback 3/3: red-cable es, argyle fr and burgundy-heart es serve the new phrase and not the old one.
 - Receipt with before and after: `ops/organic/receipts/2026-12-06/mm-warmth-drift/apply.json`.
 - Not touched: English, titles, SEO fields, other languages and pajamas.
+
+## D. Translation drift in the other 17 languages (FIXED 2026-12-06, same 8 listings)
+- Read: every body_html in ar, cs, da, el, fi, he, hi, it, ja, ko, nl, no, pl, pt-BR, ro, ru and sv. Lines checked: the closing line, "Family story", "Soft knit", and the red-cable "cozy cable knit" line.
+- Fixed only where the translation says "warm" about the garment or the outfit and the English says "cozy". 62 replacements in 58 body_html translations, in 6 languages. Admin readback 58/58. Live readback 3/3: ro red-cable, it argyle, ja red-diamond.
+
+| Language | Before (meaning) | After |
+|---|---|---|
+| ar | "سميكة ودافئة" (thick and warm), "حياكة دافئة" (warm knit), "إطلالة دافئة" (warm look) | "مريحة" (comfortable/cozy) |
+| el | "ζεστή πλέξη / εμφάνιση" (warm knit / look) | "άνετη" |
+| he | "חמים ונעים" (warm and pleasant) | "נעים" |
+| it | "Natale al caldo", "calda maglia", "caldo e confortevole" | "Natale accogliente", "maglia ... accogliente", "confortevole" |
+| ja | "ぬくもりのある" / "あたたかな" (warm) garment and outfit | "心地よい" |
+| ro | "călduros" / "călduroase" (warm) garment and outfit | "confortabil" / "confortabile" |
+
+- Left as is:
+  - A "warm family Christmas" idiom about the holiday, not the garment, in the closing line of ar, el, he, ja and ro. The fr version said "bien au chaud" (physically warm), which is why fr was fixed.
+  - "lun" (snug) in da/no and "behaaglijk" in nl, which are the usual words for cozy.
+  - red-diamond's "Soft knit" line, because the English itself says "warm knit".
+- Receipt: `ops/organic/receipts/2026-12-06/mm-warmth-drift/apply-17-locales.json` (before and after).
