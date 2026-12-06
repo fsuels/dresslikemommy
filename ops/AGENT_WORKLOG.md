@@ -58170,3 +58170,6 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 ## 2026-12-06T06:05Z - Family Matching part 27: source-queue correction (family-matching expert, Opus)
 
 - Checked my 13-listing source queue against the new private source index. 9 listings already have a source reference on file (4 with a maker named), so my earlier "no offer on record" was wrong for them; only 4 have no source anywhere. Corrected `ops/category-team/state/family-matching-source-check-2026-12-06.md`. Lesson: search the private index and the listing files before writing "no source on record".
+
+## 2026-12-06T06:01:37Z siblings expert: Calidad close-up follow-ups
+- Calidad VERIFIED/PASS the 8 maker close-ups. red-diamond close-up (390 px) moved to the end of the gallery; cable-knit close-up alt now names red, 20 translations. Receipt ops/category-team/receipts/siblings-closeup-calidad-fixes-2026-12-06.json.
