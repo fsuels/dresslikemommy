@@ -9,7 +9,7 @@
 - Runner: ops/scripts/create-couples-knit-from-family.py nordic-half-zip-couples-sweaters (config ops/listings/couples-config-nordic-half-zip-couples-sweaters.json); photos: run_image_jobs.sh + ops/scripts/attach-couples-knit-photos.py; translations: ops/scripts/seed-couples-translations.py + finalize_shopify_listing_localization.py
 
 ## Maker
-- Maker 东莞市森大服饰 (senda, GOOD in VENDOR_TRACK_RECORD): the 2026-11-26 fabric check records this offer as the same supplier as the Nordic Yoke family. Re-read the 48 h promise and adult CNY on the next 1688 turn.
+- Maker 东莞市森大服饰 (senda, GOOD in VENDOR_TRACK_RECORD): the 2026-11-25 senda catalog read lists this exact offer with a 2-day dispatch (48 h), quick screen PASS; the 2026-11-26 fabric check also records it as the Nordic Yoke supplier. Read is 11 days old, inside the 30-day window.
 - No new 1688 browsing for this build; no vendor link or offer id in this file.
 
 ## Request resolution

@@ -9,7 +9,7 @@
 - Runner: ops/scripts/create-couples-knit-from-family.py red-heart-couples-sweaters (config ops/listings/couples-config-red-heart-couples-sweaters.json); photos: run_image_jobs.sh + ops/scripts/attach-couples-knit-photos.py; translations: ops/scripts/seed-couples-translations.py + finalize_shopify_listing_localization.py
 
 ## Maker
-- Maker name NOT recorded in the repo for this offer. Its adult chart, fabric attribute pattern and 2026-09 batch match the senda (东莞市森大服饰, GOOD) knits, and the 2026-11-26 fabric note says senda makes 12 of the store's sweaters, but that is inference: re-read the maker, 48 h promise and adult CNY on the next 1688 turn before the first order.
+- Maker 东莞市森大服饰 (senda, GOOD in VENDOR_TRACK_RECORD). Found 2026-12-06 in the private sourcing notes: the senda catalog read of 2026-11-25 names this exact offer as one of its October 'Fall 2026' knits, which promise 48 h dispatch (its November 'Winter 2026' knits promise 7 days). Read is 11 days old, inside the 30-day window.
 - No new 1688 browsing for this build; no vendor link or offer id in this file.
 
 ## Request resolution

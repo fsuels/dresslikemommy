@@ -9,7 +9,7 @@
 - Runner: ops/scripts/create-couples-knit-from-family.py pom-pom-star-couples-sweaters (config ops/listings/couples-config-pom-pom-star-couples-sweaters.json); photos: run_image_jobs.sh + ops/scripts/attach-couples-knit-photos.py; translations: ops/scripts/seed-couples-translations.py + finalize_shopify_listing_localization.py
 
 ## Maker
-- Maker 东莞市森大服饰 (senda, GOOD in VENDOR_TRACK_RECORD; named on the family listing). Re-read the 48 h promise and adult CNY on the next 1688 turn.
+- Maker 东莞市森大服饰 (senda, GOOD in VENDOR_TRACK_RECORD; named on the family listing, supplier read 2026-09-27). That 48 h read is older than 30 days and senda's newer knits promise 7 days, so this draft WAITS: no activation until the next 1688 turn re-reads this offer's dispatch promise.
 - No new 1688 browsing for this build; no vendor link or offer id in this file.
 
 ## Request resolution
