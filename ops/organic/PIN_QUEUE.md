@@ -121,3 +121,51 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Cream raglan sweatshirts with navy or red sleeves and a small smiling red heart, for parents and kids. A soft Valentine's Day look for family photos.
 - Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
 - Status: READY_FOR_OWNER
+
+## Pin 16: red-heart-couples-sweaters — READY_FOR_OWNER (queued 2026-12-06T07:30Z, couples expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/red-heart-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-red-heart-couples-sweaters (product ACTIVE by Admin readback 2026-12-06; page 200)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_cde47551-89ec-4bec-8879-d41b8b364934.png?v=1796519047 (woman and man side by side on a sunny cobbled street in matching cream knit sweaters with red trim and a small red heart; the listing's first photo; downloaded and viewed OK; vertical 936x1664)
+- Title: Matching Valentine's Sweaters for Couples: Cream Knit With a Small Red Heart
+- Description: His and hers cream knit sweaters with red collar, cuffs and one small red heart on the chest. An easy matching look for a Valentine's Day date or winter weekend photos. Women's S–2XL, men's S–L.
+- Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 17: red-diamond-knit-couples-sweaters — READY_FOR_OWNER (queued 2026-12-06T07:30Z, couples expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/red-diamond-knit-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-red-diamond-knit-couples-sweaters (product ACTIVE by Admin readback 2026-12-06; page 200)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_88b4f368-8291-421f-846f-b872f662d02d.png?v=1796504271 (woman and man in a winter park in matching red knit sweaters with a band of white diamonds; the listing's first photo; downloaded and viewed OK; vertical 936x1664)
+- Title: Red Diamond Knit Couples Sweaters for Winter and Valentine's Day
+- Description: Matching red knit sweaters with one band of white diamonds for the two of you. No Christmas motif, so they work from winter walks to Valentine's Day. Women's S–2XL, men's M–XL.
+- Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 18: nordic-yoke-couples-sweaters — READY_FOR_OWNER (queued 2026-12-06T07:30Z, couples expert, winter set)
+- Destination: https://www.dresslikemommy.com/products/nordic-yoke-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=couples-nordic-yoke-couples-sweaters (product ACTIVE by Admin readback 2026-12-06; page 200)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_bb60c866-d6cd-4604-b884-970b628d25be.png?v=1796517061 (woman in a cream and man in a gray Nordic yoke knit sweater on a snowy mountain-village street; the listing's first photo; downloaded and viewed OK; vertical 927x1648)
+- Title: Nordic Yoke Couples Sweaters: His and Hers Fair Isle Knits
+- Description: Matching Nordic yoke knit sweaters for couples, cream or gray with a Fair Isle-style yoke. A cozy matching look for cabin weekends and winter photos. Women's S–2XL, men's S–L.
+- Board: OWNER_PICK (suggest a matching couples outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 19: vintage-argyle-couples-sweaters — READY_FOR_OWNER (queued 2026-12-06T07:30Z, couples expert, winter set)
+- Destination: https://www.dresslikemommy.com/products/vintage-argyle-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=couples-vintage-argyle-couples-sweaters (product ACTIVE by Admin readback 2026-12-06; page 200)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1-regen-native.png?v=1796520816 (woman and man on an autumn cobbled street in matching brown, mustard and cream argyle knit sweaters; the listing's first photo; downloaded and viewed OK; vertical 936x1664)
+- Title: Vintage Argyle Couples Sweaters: Matching Brown and Mustard Knits
+- Description: His and hers argyle knit sweaters in brown, mustard and cream with a relaxed fit. A warm matching look for autumn and winter walks and photos together. Women's S–2XL, men's S–L.
+- Board: OWNER_PICK (suggest a matching couples outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 20: nordic-half-zip-couples-sweaters — READY_FOR_OWNER (queued 2026-12-06T07:30Z, couples expert, winter set)
+- Destination: https://www.dresslikemommy.com/products/nordic-half-zip-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=couples-nordic-half-zip-couples-sweaters (product ACTIVE by Admin readback 2026-12-06; page 200)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_f81744f8-1024-49da-be86-1edcc3c9a42a.png?v=1796519060 (woman and man on a snowy village street in matching dark red half-zip knit sweaters with a cream Nordic band; the listing's first photo; downloaded and viewed OK; vertical 936x1664)
+- Title: Nordic Half-Zip Couples Sweaters in Dark Red
+- Description: Matching dark red half-zip knit sweaters with a cream Nordic band, for couples who like a polo collar. Made for winter walks and cabin weekends. Women's S–2XL, men's S–L.
+- Board: OWNER_PICK (suggest a matching couples outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 21: navy-raglan-couples-sweatshirts — READY_FOR_OWNER (queued 2026-12-06T07:30Z, couples expert, winter set)
+- Destination: https://www.dresslikemommy.com/products/navy-raglan-couples-sweatshirts?utm_source=pinterest&utm_medium=organic&utm_campaign=couples-navy-raglan-couples-sweatshirts (product ACTIVE by Admin readback 2026-12-06; page 200)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_c5e281de-f48c-44a0-a597-f9d569f1edcd.png?v=1796505033 (woman and man on a city street in matching cream sweatshirts with navy raglan sleeves and a red collar; the listing's first photo; downloaded and viewed OK; vertical 936x1664)
+- Title: Navy Raglan Couples Sweatshirts: Casual His and Hers Match
+- Description: Matching cream crewneck sweatshirts with navy raglan sleeves and a red collar, for an easy everyday couples look. Women's S–2XL, men's M–XL.
+- Board: OWNER_PICK (suggest a matching couples outfits board)
+- Status: READY_FOR_OWNER
