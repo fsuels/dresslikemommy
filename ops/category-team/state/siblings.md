@@ -231,6 +231,7 @@ Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/wint
   7. navy-raglan es: 'Tejido: Tejido de sudadera' -> 'Composición: Tejido de sudadera' (removes the repeated word)
   Cozy (truth only): no untrue text found; the same repeated-word label ('Tessuto: Pile' it, 'Tejido: Tejido polar' es) is listed for Frank as optional, not prepared. Pumpkin: no change ('citrouille en tissu'/'zucca in tessuto' describe the fabric appliqué, which is true).
   Write: tried 1-2 (burgundy-heart it+es) once; refused by my permission control ('Destructive or Unwanted Actions'). Stopped, no retry, nothing written. These 7 cells go to Frank together with the 77 size-table cells.
+- 2026-12-06 PM32 (CEO, read-only): Valentine collection table (63 active, owner, stock, hero colour), top-12 order for 12-26, sibling demand outside Christmas and 3 source types with passing prices at 250/300/350 g: state/siblings-valentine-and-season-demand-2026-12-06.md. No store writes.
 
 ## Assortment gaps for January-February (CEO, 2026-12-06; Google autocomplete read 2026-12-06)
 Rules for all three: kids 90/100-140 cm or wider in a unisex or boy+girl cut of the same design, no sleepwear wording or 家居服/睡衣 cut, no brand, licensed character, logo or big lettering, release 2026, 48 h, MOQ 1, photo per colour. Skip if the same design is already a Family or Siblings listing.
