@@ -8,36 +8,22 @@
 - Stop at any login or CAPTCHA.
 - No offer ids or links in repo files.
 
-**Order (CEO 2026-12-06: re-read old sources first, before any new design; source table below):**
-0. **Fanke shop list, one page:** open the shop's maternity category (sorted by time). For each of our 24 live Fanke gowns, tick listed or missing. One read covers 24 of 31 listings.
-   - Missing offer: set that listing's stock to 0 the same day, through the CEO, as with Family's red-plaid.
-0b. **Per-offer re-reads, in this order** (sources last read 2026-10-01/02, ordered by sessions; finite-stock makers marked *):
-   1. tiered-ruffle
-   2. dotted
-   3. pleated-ruffle
-   4. ruffled-tulle
-   5. white-lace-halter set*
-   6. tiered-sweetheart
-   7. ivory-pleated rosette dress*
-   8. strapless mermaid
-   9. ruffle-trim V-neck
-   10. bloom fishtail
-   11. deep-V
-   12. cloud-sleeve
-   13. feather robe (do step 1 in the same visit)
-   14. lavender halter*
-   15. ivory-floral lace set*
-   16. floral cape
-   17. ruffle-slit
-   18. organza puff-sleeve*
-   19. sheer ruffle-collar
-   20. cream sheer bustier set*
-   21. sheer tiered robe
-   22. chocolate bandeau set*
-   23. tie-waist V-neck
+**Priority change (CEO, 2026-12-06):** NEW makers and new DRAFTs come first; fixes to existing listings come after. Every approved offer in the private list is already built or rejected, so the turn opens with these two searches:
+- **Search A:** `孕妇拍照礼服 雪纺 欧美 跨境 一件代发 48小时发货 2026新款`
+  - **Why:** ivory-pleated, a simple $48.99 dress, ranks about #2 in Google for "maternity photoshoot dress" in GB and AU.
+  - **Goal:** a lower-priced Western chiffon gown in real sizes with a photo per colour, from a maker that ships in 48 h, unlike Fanke's 15 days.
+- **Search B:** `孕妇 白色 拍照 礼服 欧美 跨境 性别揭晓 2026新款`
+  - **Why:** pleated-ruffle draws Spanish searches for a white gender-reveal maternity gown.
+  - **Goal:** a white Western gown sold as a white product of its own.
+- **Gates for both:**
+  - Maker 5 years or more, 48 h pickup 97% or more.
+  - Landed cost 50% or less of the sale price, net 35% or more.
+  - Dispatch 48 h or less (the gown exception allows 15 days).
+  - Release year 2026, minimum order 1, Western style, a photo per colour.
+  - No near-duplicates of live gowns.
 
-   For each, read whether it is live, the dispatch promise and stock for every colour we sell. Record only in the private file. Sources read 2026-12-01/05 (8 gowns) are not due before 2026-12-31.
-1. **Feather robe colour photos (in the visit at 0b item 13, or first if 0 shows its offer missing).**
+**Order (after the two searches):**
+1. **Feather robe colour photos (first).**
    - Read the full-size photo of every colour we sell: Black, Burgundy, Forest Green, Champagne Gold, Blush Pink and White.
    - Check it is the same satin feather robe. Our photos show one wide cuff band plus feather down the whole front edge.
    - Make per-colour photos that match the maker's, and send them to Calidad.
@@ -50,7 +36,6 @@
    - ruffle-tulle-v-neck-tie-waist (Light Blue);
    - one-shoulder-rosette (Dusty Rose);
    - off-shoulder sheer tiered robe (Burgundy). Calidad FAIL: the stand and spring are visible, the bodice top is cut and the crop is soft at 500 px. Need a model or close-up photo without the stand.
-   - After the 2026-12-06 generated-close-up removal: pleated-ruffle (no usable maker photo on disk). Also ruffled-tulle, strapless mermaid, tiered sweetheart and cloud-sleeve, which now have 4 photos; their replacement crops on disk are small (304-381 px) if Calidad rejects them.
    Save only the files. Crops go to Calidad first.
 3. **Back photo and closure on our live Fanke gowns.** Read lining (里料/内衬), stretch (弹力), closure and any back photo for the 6 top sellers. This unblocks back views and the description gaps.
 4. **Extra maker colours:** first check for a maker photo of deep-V in Rose red (玫红); if found, swap it in for deep-V's weakest colour (100-variant cap). Then the single-colour gowns: ruffled tulle, strapless mermaid, tiered sweetheart, bloom fishtail, cloud-sleeve. Only if the maker photographs each colour.
@@ -396,106 +381,3 @@ Source: `ops/sourcing/state/skus/` and the recipes. The maker charges the same p
 - **Not proposed:** dotted Ivory (too close to White) and the robe's Yellow (no demand signal).
 - Added to the 1688 plan, step 4.
 - Receipt: `ops/category-team/receipts/maternity-2026-12-06/ceo-batch-abcd.json`.
-
-## 2026-12-06: Alt-translation gaps closed (Mommy & Me request)
-- **Queue before:** 11 maternity rows (204 locale pairs).
-- **10 DRAFT alts** (fold-over knit maxi ×4, textured-dot photoshoot dress ×6): written in 20 languages by a Claude subagent, not machine translation. Dry run planned 200 with 0 rejected. Execute with `--force` wrote 200, with 0 errors and 0 readback mismatches.
-- **ACTIVE tiered-tulle-sweetheart alt (cs/es/nl/no):** the live text was already current. Only the tool's local digest record was stale. I recorded the live digest in `~/.config/dresslikemommy/image-alt-translation-state.json` and kept a backup. No Shopify write was needed.
-- **Queue after:** our rows 0. The 4 remaining maternity-looking rows are blog article cover images on the SEO guides, which belong to SEO.
-- Receipt: `ops/category-team/receipts/maternity-2026-12-06/alt-gap-fix.json`.
-
-## 2026-12-06: Valentine slots 23/24, listings 26-31, Valentine card photos (CEO batch)
-- **Valentine collection (CEO yes, two slots only):**
-  - tiered-ruffle moved 42→23, dotted moved 43→24.
-  - Changed at 2026-12-06 05:24:43 UTC. Readback of the first 26 matches the plan, and the live page confirms it.
-  - Merchant has the time and re-measures on 12-20. Full before-order is in the receipt.
-- **Listings 26-40:**
-  - Only 31 maternity listings are active, so this is the 6 lowest-session ones.
-  - Colours, photos, hero, alts, size chart and translations were all clean.
-  - Related lists filled to 6 active in-stock maternity items: 2 had 5, 4 had 3. Readback 6/6 and live spot check OK.
-  - No English description edits needed.
-- **Valentine card photos:** 13/13 gowns with a red, pink or burgundy colour show that colour's photo on the collection card and on hover, each linked to an in-stock variant. Nothing to fix.
-- **Calidad:** sent the list of changes. No photo changed.
-- **1688:** waits for TURN, which comes after Family, Mommy and Daddy.
-- Receipts: `valentine-collection-gowns-23-24.json`, `listings-26-31-and-valentine-cards.json`.
-- **Calidad VERIFIED 6d7b971 live (2026-12-06):**
-  - In the Valentine collection, tiered-ruffle is at 23 and dotted at 24; positions 1-22 are unchanged.
-  - The related lists are confirmed.
-  - Calidad sent the CEO a theme proposal on the mobile add-to-cart depth for gowns with 7 colours × 13 sizes. It matches my earlier swatch-size proposal.
-
-## 2026-12-06: Source freshness for every ACTIVE maternity listing (CEO request after Family's delisted source)
-- **Sources:**
-  - Maker and read date: saved maker manifests and private round notes.
-  - Maker status: `ops/sourcing/VENDOR_TRACK_RECORD.md`.
-  - Sessions: 30-day sessions by landing page, all languages summed, read 2026-12-06.
-  - No offer ids or links here. They live only in the private files.
-- **"Colours with maker stock":** what the file recorded at that read. It is not a live check: nothing has been re-read on 1688 since then.
-- **Result:**
-  - A maker is recorded for 31 of 31 listings.
-  - 23 sources were last read 2026-10-01/02, 65-66 days ago. 8 were read 2026-12-01/05.
-  - Every colour we sell had maker stock at its last read.
-  - Biggest risk: the finite-stock makers (孕味, 弯月, Fuenna: 98-800 units per colour). They can sell out or delist like Family's red-plaid. Fanke is made to order, so a stock-out there is unlikely, but a delisting is not.
-
-| Read order | Listing | Sessions / carts (30 d) | Maker recorded | Maker status | Source last re-read | Colours we sell with maker stock at that read |
-|---|---|---|---|---|---|---|
-| 1 | tiered-ruffle-tulle-off-shoulder-maternity-gown | 123 / 4 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-01 (66 d) | 7/7 yes (made to order, large stock) |
-| 2 | dotted-tulle-off-shoulder-maternity-gown | 60 / 3 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-01 (66 d) | 6/6 yes (made to order, large stock) |
-| 3 | pleated-ruffle-tulle-v-neck-maternity-gown | 40 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-02 (65 d) | 5/5 yes (made to order, large stock) |
-| 4 | ruffled-tulle-off-shoulder-maternity-gown | 34 / 4 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-01 (66 d) | 1/1 yes (made to order, large stock) |
-| 5 | white-lace-halter-crop-top-flowing-skirt-maternity-photoshoot-set | 29 / 0 | yes | 曹县孕味研发服装厂: UNPROVEN | 2026-10-01 (66 d) | 1/1 yes (finite stock 199-199 units) |
-| 6 | tiered-tulle-sweetheart-sheer-waist-maternity-gown | 28 / 2 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-02 (65 d) | 1/1 yes (made to order, large stock) |
-| 7 | ivory-pleated-off-shoulder-rosette-maternity-photoshoot-dress | 26 / 1 | yes | 曹县弯月服饰: UNPROVEN | 2026-10-01 (66 d) | 1/1 yes (finite stock 98-98 units) |
-| 8 | strapless-ruffle-tulle-mermaid-maternity-gown | 24 / 1 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-01 (66 d) | 1/1 yes (made to order, large stock) |
-| 9 | ruffle-trim-v-neck-tiered-train-maternity-gown | 21 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-02 (65 d) | 1/1 yes (made to order, large stock) |
-| 10 | bloom-puff-sleeve-fishtail-maternity-gown | 19 / 1 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-02 (65 d) | 1/1 yes (made to order, large stock) |
-| 11 | deep-v-tiered-ruffle-tulle-maternity-gown | 18 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-02 (65 d) | 7/7 yes (made to order, large stock) |
-| 12 | cloud-sleeve-ruffle-tulle-slit-maternity-gown | 17 / 1 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-02 (65 d) | 1/1 yes (made to order, large stock) |
-| 13 | feather-trim-deep-v-maternity-robe-gown | 16 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-01 (66 d) | 6/6 yes (made to order, large stock); we hold 4 at 0 for the photo fix, not maker stock |
-| 14 | lavender-halter-mesh-maternity-gown | 15 / 0 | yes | 苏州富恩娜商贸 (Fuenna): not rated (no order on record) | 2026-10-01 (66 d) | 1/1 yes (finite stock 300-300 units) |
-| 15 | ivory-floral-lace-top-tiered-ruffle-skirt-maternity-photoshoot-set | 13 / 0 | yes | 曹县孕味研发服装厂: UNPROVEN | 2026-10-01 (66 d) | 1/1 yes (finite stock 200-200 units) |
-| 16 | floral-tulle-cape-slit-maternity-gown | 12 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-02 (65 d) | 2/2 yes (made to order, large stock) |
-| 17 | ruffle-slit-off-shoulder-maternity-gown | 11 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-01 (66 d) | 7/7 yes (made to order, large stock) |
-| 18 | organza-puff-sleeve-off-shoulder-maternity-gown | 11 / 1 | yes | 苏州富恩娜商贸 (Fuenna): not rated (no order on record) | 2026-10-01 (66 d) | 1/1 yes (finite stock 800-800 units) |
-| 19 | sheer-tulle-ruffle-collar-maternity-gown | 11 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-01 (66 d) | 4/4 yes (made to order, large stock) |
-| 20 | cream-sheer-top-bustier-skirt-maternity-photoshoot-set | 9 / 0 | yes | 曹县弯月服饰: UNPROVEN | 2026-10-01 (66 d) | 2/2 yes (finite stock 100-100 units) |
-| 21 | off-shoulder-sheer-tiered-ruffle-maternity-robe-gown | 7 / 1 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-02 (65 d) | 5/5 yes (made to order, large stock) |
-| 22 | chocolate-bandeau-draped-skirt-maternity-photoshoot-set | 6 / 0 | yes | 曹县弯月服饰: UNPROVEN | 2026-10-01 (66 d) | 1/1 yes (finite stock 100-100 units) |
-| 23 | ruffle-tulle-v-neck-tie-waist-maternity-gown | 6 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-01 (66 d) | 2/2 yes (made to order, large stock) |
-| - | one-shoulder-rosette-cape-chiffon-maternity-gown | 13 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-12-01 (fresh) | 4/4 yes (made to order, large stock) |
-| - | champagne-tulle-puff-sleeve-bow-maternity-gown | 13 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-12-01 (fresh) | 1/1 yes (made to order, large stock) |
-| - | ruffle-collar-organza-off-shoulder-maternity-gown | 9 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-12-01 (fresh) | 1/1 yes (made to order, large stock) |
-| - | ruffle-cloud-3d-bodice-tulle-maternity-gown | 8 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-12-01 (fresh) | 1/1 yes (made to order, large stock) |
-| - | rose-hem-tulle-off-shoulder-maternity-gown | 5 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-12-01 (fresh) | 1/1 yes (made to order, large stock) |
-| - | boho-lace-off-shoulder-2-piece-maternity-photoshoot-set | 5 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-12-01 (fresh) | 1/1 yes (made to order, large stock) |
-| - | satin-statement-puff-sleeve-ruffle-train-maternity-gown | 2 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-12-01 (fresh) | 1/1 yes (made to order, large stock) |
-| - | puff-sleeve-ruffle-cloud-high-slit-maternity-gown | 0 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-12-05 (fresh) | 7/7 yes (made to order, large stock) |
-
-### Same CEO batch: Pins, audits, pleated-ruffle
-- **Pins 86-91 (DRAFT, in `ops/organic/PIN_QUEUE.md`):** Valentine colour set on colours not used in Pins 22-47:
-  - tiered-ruffle Burgundy
-  - deep-V Blush Pink
-  - cloud-ruffle Burgundy
-  - dotted Pink
-  - ruffle-slit Dusty Pink
-  - one-shoulder Burgundy
-  Each uses the listing's own photo of that colour, viewed OK. The variant link opens the page in that colour, checked live 6/6. Every colour is in stock in all sizes. No make-time promise beyond "the product page shows".
-- **Audits on the top 15, via `run_with_throttle_retry.py`:**
-  - Translation completeness: 0 missing, 0 outdated, 0 source-equal across 10,360 slots.
-  - Size-chart mapping: 12 flags, all on the 2 one-size sets in cs/de/es/fr/it/ro. Those are audit-side only: the localized chart cell equals the localized option value. Not changed. The one-cell chart is still proposal #4 for Frank.
-- **Pleated-ruffle (40 sessions, 0 carts):** traffic quality plus a spring palette. Test White first in the colour order (paragraph in the CEO report). Not applied; awaiting the CEO.
-
-## 2026-12-06: Generated close-ups removed (Calidad cleanup, rule: a close-up comes only from a real maker photo)
-- **Correction:** the 10 "fabric close-ups" added on 2026-12-06 to the 10 most-visited gowns were crops of each listing's generated first photo, not maker photos. The line above saying "nothing was generated" was wrong. So was the later note that the 4 dusty-blue ones came from the maker photo.
-- **Removed:** 11 close-ups detached from their products at the time in the receipt, with the files kept so this can be undone:
-  - the 10 detail crops;
-  - puff-sleeve-ruffle-cloud #3.
-  Hero unchanged, no variant linked, readback 11/11, live check OK.
-- **Kept, as maker-photo crops:** bloom, ruffle-trim, ivory-pleated, white-lace, organza v2, ruffle-cloud 3D.
-- **Replacements:** 10 maker-photo crops are with Calidad, NOT applied. Pleated-ruffle has no usable maker photo and goes to the 1688 list.
-- Receipt: `receipts/maternity-2026-12-06/closeup-generated-removal.json`.
-- **Maker-photo replacements applied (Calidad PASS):**
-  - **At #3:** tiered-ruffle, dotted, deep-V, tiered-sweetheart, ruffle-slit and puff-sleeve.
-  - **At the end:** ruffled, strapless, cloud-sleeve and the feather robe, because they are small, 296-381 px.
-  - Alts in 20 languages were registered before attaching (20/20 each). Hero and variant links unchanged. Live check on EN, /fr and /ja is 10/10.
-  - Photo counts: ruffled, strapless, sweetheart and cloud-sleeve are back to 5; pleated-ruffle keeps 8.
-  - Receipt: `receipts/maternity-2026-12-06/closeup-maker-replacements-applied.json`.
