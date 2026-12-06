@@ -2,7 +2,7 @@
 
 ## Maternity robe gown: robe wording in el/fr/it/nl/sv body (Experto Maternity) — 2026-12-06
 
-Status: ACTIVE. CEO decision «robe» (2026-12-06) on off-shoulder-sheer-tiered-ruffle-maternity-robe-gown: 10 translated body_html rows from Siblings file rows 0-9 that called the open sheer tulle gown a cape, with Maternity wording: el ρόμπα, fr robe peignoir, it vestaglia, nl open tulen jurk, sv öppen tyllklänning (no house-robe words). Cape words stay only on the feather robe gown and real cape gowns. Titles not in scope. Guards: tables byte-identical, digits unchanged, no alts/media, readback, Merchant before and after, one language per commit, receipt to Calidad. Receipts: ops/category-team/receipts/maternity-2026-12-06/rb10-body-<locale>.json.
+Status: DONE (10 rows on 5 bodies: el ff4dfac, fr 12d67c3, it aa40a06, nl 8e4d32a, sv b9aa188; readback 5/5, live 5/5, applied 23:16:03-23:16:19Z. Follow-up not in scope: titles and search titles in these 5 locales still use cape words.). CEO decision «robe» (2026-12-06) on off-shoulder-sheer-tiered-ruffle-maternity-robe-gown: 10 translated body_html rows from Siblings file rows 0-9 that called the open sheer tulle gown a cape, with Maternity wording: el ρόμπα, fr robe peignoir, it vestaglia, nl open tulen jurk, sv öppen tyllklänning (no house-robe words). Cape words stay only on the feather robe gown and real cape gowns. Titles not in scope. Guards: tables byte-identical, digits unchanged, no alts/media, readback, Merchant before and after, one language per commit, receipt to Calidad. Receipts: ops/category-team/receipts/maternity-2026-12-06/rb10-body-<locale>.json.
 
 ## Maternity gowns: apply Siblings 13-locale body findings (Experto Maternity) — 2026-12-06
 
