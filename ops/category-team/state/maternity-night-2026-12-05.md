@@ -374,3 +374,18 @@ Source: `ops/sourcing/state/skus/` and the recipes. The maker charges the same p
 - **ACTIVE tiered-tulle-sweetheart alt (cs/es/nl/no):** the live text was already current. Only the tool's local digest record was stale. I recorded the live digest in `~/.config/dresslikemommy/image-alt-translation-state.json` and kept a backup. No Shopify write was needed.
 - **Queue after:** our rows 0. The 4 remaining maternity-looking rows are blog article cover images on the SEO guides, which belong to SEO.
 - Receipt: `ops/category-team/receipts/maternity-2026-12-06/alt-gap-fix.json`.
+
+## 2026-12-06: Valentine slots 23/24, listings 26-31, Valentine card photos (CEO batch)
+- **Valentine collection (CEO yes, two slots only):**
+  - tiered-ruffle moved 42→23, dotted moved 43→24.
+  - Changed at 2026-12-06 05:24:43 UTC. Readback of the first 26 matches the plan, and the live page confirms it.
+  - Merchant has the time and re-measures on 12-20. Full before-order is in the receipt.
+- **Listings 26-40:**
+  - Only 31 maternity listings are active, so this is the 6 lowest-session ones.
+  - Colours, photos, hero, alts, size chart and translations were all clean.
+  - Related lists filled to 6 active in-stock maternity items: 2 had 5, 4 had 3. Readback 6/6 and live spot check OK.
+  - No English description edits needed.
+- **Valentine card photos:** 13/13 gowns with a red, pink or burgundy colour show that colour's photo on the collection card and on hover, each linked to an in-stock variant. Nothing to fix.
+- **Calidad:** sent the list of changes. No photo changed.
+- **1688:** waits for TURN, which comes after Family, Mommy and Daddy.
+- Receipts: `valentine-collection-gowns-23-24.json`, `listings-26-31-and-valentine-cards.json`.
