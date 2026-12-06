@@ -57892,3 +57892,10 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Appended for Calidad: red Valentine first-photo candidates (scribble-heart, minimalist heart), midnight-palm grouped head-to-shoes candidate, and kids and parents photos on red-plaid, sky-blue, playful-graphic and original-remix.
 - Evidence: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/README.md` (Part 3) and `media_changes_part3.json`.
 - 2026-12-06T01:30Z mommy-and-me (Claude): translation sweep, 799 outdated strings on 34 listings re-registered, readback 799/799; receipt ops/organic/receipts/2026-12-06/mm-sweep-outdated-translations/.
+
+- 2026-12-06T08:20Z siblings (Claude): photo depth round 2. Calidad PASS 5/5.
+  - Photo counts: nordic-hearts 4→6 and red-truck 4→6 (each a new head-to-shoes snowy path photo at #2 plus a close-up at #3). pumpkin-patch 8→9 (its autumn photo stays at #2, close-up at #3).
+  - Heroes unchanged. Pumpkin's colour links are intact. 100 alt translations registered. Live check: .js order matches, and on mobile red-truck shows the new photo at 2/6.
+  - cozy-fleece skipped: it already has 9 photos, is not a knit, and the sleepwear hold applies.
+  - Live child age ranges for all 21 listings sent to SEO for the by-age guide. Private 1688 queue reordered for the next TURN.
+  - Receipt: `ops/category-team/receipts/siblings-photo-depth-round2-2026-12-06.json`.
