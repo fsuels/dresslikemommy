@@ -65,7 +65,8 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 - Valentine internal links — re-measure 2026-12-27 views and GSC impressions for the collection
 - UK "matching family outfits" -> winter hub — Re-measure 2026-12-27 and 2027-01-10: GSC country=GBR, query "matching family outfits", landing page split (target: /collections/matching-outfits or the winter
 
-## 2027-01-03 (16 units)
+## 2027-01-03 (17 units)
+- es/de/fr guides 32-36 native read — Re-measure 2027-01-03 (28d): main-URL clicks, CTR, impressions per locale vs the 2026-12-06 baseline
 - es/de/fr guides 27-31 native read — Re-measure 2027-01-03 (28d): main-URL clicks, CTR, impressions per locale vs the 2026-12-06 baseline
 - es/de/fr guides 22-26 native read — Re-measure 2027-01-03 (28d): main-URL clicks, CTR, impressions per locale vs the 2026-12-06 baseline
 - pl/ro search pairs, next 5 collections and guides — Re-measure 2027-01-03 (28d): pl/ro clicks, CTR, impressions on the 6 changed pages
