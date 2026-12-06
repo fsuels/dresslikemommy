@@ -79,7 +79,7 @@ MEDIA_ALT = "A father and son in matching cream sweatshirts with navy raglan sle
 TAGS = sorted(dict.fromkeys([
     "Daddy and Me", "Daddy and Me Sweatshirts", "Father Son", "Father Sweatshirt", "Child Sweatshirt", "Family Photos",
     "Sweatshirts", "Crewneck Sweatshirt", "Raglan", "Colour Block", "Long Sleeve Top", "Tops", "Fall", "Winter",
-    "Navy", PRINT_NAME, *[r[0] for r in ROWS],
+    "Navy", PRINT_NAME, "dlm-design-repeat", *[r[0] for r in ROWS],
 ]), key=str.lower)
 BLOCKED_TERMS = ("1688", "alibaba", "taobao", "supplier", "vendor", "四喜", "sixi", "grinch", "disney",
                  "person's", "season", "bestseller", "best seller", "in stock", "ships in", "review")
