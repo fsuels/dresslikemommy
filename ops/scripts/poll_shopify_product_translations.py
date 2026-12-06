@@ -108,6 +108,9 @@ RESOURCE_FIELD_ALLOWLIST = {
     "ProductOptionValue": {"name", "value"},
 }
 OPTION_RESOURCE_TYPES = {"ProductOption", "ProductOptionValue"}
+# Metafield namespaces that only feed Google Shopping (custom_label_*, gender, age_group, condition): never shown to
+# shoppers, so the translation audit and auto-fill skip them. Existing translations there are left as they are.
+NON_TRANSLATABLE_METAFIELD_NAMESPACES = frozenset({"mm-google-shopping"})
 
 OPTION_NAME_TRANSLATIONS = {
     "type": {
@@ -893,6 +896,32 @@ class ShopifyClient:
                 seen.add(option_value_id)
                 option_value_ids.append(option_value_id)
         return option_value_ids
+
+    def metafield_ids_in_namespaces(self, product_gid: str, namespaces: set[str] | frozenset[str]) -> set[str]:
+        ids: set[str] = set()
+        query = """
+        query NamespaceMetafields($id: ID!, $namespace: String!, $after: String) {
+          product(id: $id) {
+            metafields(first: 100, namespace: $namespace, after: $after) {
+              pageInfo { hasNextPage endCursor }
+              nodes { id }
+            }
+          }
+        }
+        """
+        for namespace in sorted(namespaces):
+            after = None
+            while True:
+                product = self.graphql(query, {"id": product_gid, "namespace": namespace, "after": after}).get("product")
+                if not product:
+                    break
+                connection = product.get("metafields") or {}
+                ids.update(clean(node.get("id")) for node in connection.get("nodes") or [] if clean(node.get("id")))
+                page_info = connection.get("pageInfo") or {}
+                if not page_info.get("hasNextPage"):
+                    break
+                after = page_info.get("endCursor")
+        return ids
 
     def fetch_resource(self, resource_id: str, locales: list[str], nested_first: int) -> ResourceSnapshot:
         translations_fragment, alias_to_locale = locale_alias_fragment(locales)
@@ -1741,12 +1770,16 @@ def collect_resource_snapshots(
     product_snapshot = client.fetch_resource(product_gid, locales, nested_limit)
     snapshots_by_id: dict[str, ResourceSnapshot] = {product_snapshot.resource_id: product_snapshot}
 
+    excluded_metafield_ids: set[str] = set()
+    if any(nested.resource_type == "Metafield" for nested in product_snapshot.nested_resources):
+        excluded_metafield_ids = client.metafield_ids_in_namespaces(product_gid, NON_TRANSLATABLE_METAFIELD_NAMESPACES)
+
     option_ids = []
     for nested in product_snapshot.nested_resources:
         if nested.resource_type == "ProductOption":
             snapshots_by_id[nested.resource_id] = nested
             option_ids.append(nested.resource_id)
-        elif nested.resource_type == "Metafield":
+        elif nested.resource_type == "Metafield" and nested.resource_id not in excluded_metafield_ids:
             snapshots_by_id[nested.resource_id] = nested
 
     for option_id in option_ids:
