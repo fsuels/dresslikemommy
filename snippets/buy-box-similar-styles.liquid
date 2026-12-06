@@ -181,10 +181,39 @@
   endif
 
   assign similar_item_limit = 6
+  comment
+    Bottom row only (layout 'recommendations', 2026-12-06): Search & Discovery related products come first
+    (available ones, not the current product), then the collection loop fills up to the limit without duplicates.
+  endcomment
+  assign related_ids = '|'
   capture similar_items_markup
-    if similar_collection != blank
+    if layout == 'recommendations'
+      assign related_list = product.metafields['shopify--discovery--product_recommendation'].related_products.value
+      for related_product in related_list
+        if related_product == blank or related_product.id == product.id or related_product.available != true
+          continue
+        endif
+        assign related_key = '|' | append: related_product.id | append: '|'
+        if related_ids contains related_key
+          continue
+        endif
+        assign related_ids = related_ids | append: related_product.id | append: '|'
+        assign rendered_similar_items_count = rendered_similar_items_count | plus: 1
+        echo '<li class="buy-box-similar-styles__item">'
+        render 'card-product', card_product: related_product, media_aspect_ratio: 'adapt', show_secondary_image: false, show_vendor: false, show_rating: false, lazy_load: true, section_id: section.id
+        echo '</li>'
+        if rendered_similar_items_count >= similar_item_limit
+          break
+        endif
+      endfor
+    endif
+    if similar_collection != blank and rendered_similar_items_count < similar_item_limit
       for browse_product in similar_collection.products
         if browse_product.id == product.id
+          continue
+        endif
+        assign related_key = '|' | append: browse_product.id | append: '|'
+        if related_ids contains related_key
           continue
         endif
 
