@@ -227,3 +227,11 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
   2. Mother-daughter knit cardigans like cream-heart, from other makers.
   3. Block A re-reads only if pages are left.
   - TEAM.md rules (e4885d4): at most 4 offer pages, one at a time, ~30 s apart; maker ≥5 years, or 3–4 years with strict numbers; no photo downloads; no sleepwear. The earlier saved searches (knit cardigan/vest, winter knit dress) are fallback terms for step 2.
+- 2026-12-06T15:10Z 1688 turn (sales-signal order), found 0. 4 offer pages, one at a time; no login, slider or CAPTCHA; nothing downloaded; no sleepwear.
+  1. Dress makers: only ocean-bloom's source is on record (polka-dot flutter dress, Zhejiang shop). That shop has 2 years on 1688: fails the maker-age gate, so I did not browse its new dresses. cream-chiffon, blue-watercolor and blue-tie-dye-butterfly have no source on record; ivory-dot's index row has no link.
+  2. Search "母女装 丝绒连衣裙 长袖" (velvet long-sleeve mother-daughter dress): 4 real mother-daughter dresses. 3 are 2023–24 offers (fail 2026). The 1 recent one (bow velvet dress, Jinhua) fails: 2 years on 1688, 57% fulfilment, 88% positive rating.
+  3. Cardigans like cream-heart (searches "母女装 爱心 针织开衫" and "亲子装 爱心 条纹 针织开衫 2026"). Most hearts are the brand-like heart-with-eyes (fail) or Chinese New Year / Christmas / licensed designs.
+     - Best design: cream-and-navy striped cardigan, plain red heart, red trim; mother cardigan + child top, dad pullover; Valentine-friendly. Maker 东莞市美吉服饰 (Dongguan, 7 years, 81.7% repeat, 99.7% pickup, dropship 48 h pickup 100%).
+     - 2026 offer: fails dispatch ("Ships in 15 days"). The "in-stock" offer of the same design: fails release year (attribute Fall 2024; the title says 2026).
+     - WATCH: re-read 美吉's 2026 offer for a 48 h promise in a later turn (cost ¥69 mother cardigan, ¥49 child top; one colour). Other shops list the same design (佩佩媞妮, 伊米); not opened (page cap).
+  - Next turn: 美吉 2026 offer 48 h re-read first, then Block A re-reads.
