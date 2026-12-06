@@ -1449,6 +1449,41 @@ def repair_common_product_html_labels(translated_html: str, locale: str) -> str:
     return repaired
 
 
+# ar only: header cells keyed on the EN header of the same column. «الطول» is the body-height
+# word the PDP size helper matches (HEIGHT_LABEL_TOKENS), so a garment-LENGTH column must not use
+# it, and the first column must read «المقاس», not «الحجم» ("volume"). Only the label word changes;
+# the cell's unit suffix stays as translated. Other locales are untouched.
+AR_HEADER_LENGTH_SOURCE_RE = re.compile(r"^length\b", flags=re.I)
+TABLE_HEADER_CELL_RE = re.compile(r"(<t[hd]\b[^>]*>)(.*?)(</t[hd]>)", flags=re.I | re.S)
+
+
+def repair_ar_header_cell(source_header: str, cell_html: str) -> str:
+    if source_header == "size":
+        return re.sub(r"^(\s*)الحجم(?=\s*$)", r"\1المقاس", cell_html)
+    if AR_HEADER_LENGTH_SOURCE_RE.match(source_header):
+        return re.sub(r"^(\s*)الطول(?=\s|\(|$)", r"\1طول القطعة", cell_html)
+    return cell_html
+
+
+def repair_ar_table_header_row(source_table_html: str, translated_table_html: str) -> str:
+    source_row = TABLE_ROW_RE.search(source_table_html)
+    translated_row = TABLE_ROW_RE.search(translated_table_html)
+    if not source_row or not translated_row:
+        return translated_table_html
+    source_headers = [clean(strip_markup(m.group(2))).lower() for m in TABLE_HEADER_CELL_RE.finditer(source_row.group(0))]
+    cells = list(TABLE_HEADER_CELL_RE.finditer(translated_row.group(0)))
+    if len(cells) != len(source_headers):
+        return translated_table_html
+    row_html = translated_row.group(0)
+    for index in range(len(cells) - 1, -1, -1):
+        cell = cells[index]
+        repaired_cell = repair_ar_header_cell(source_headers[index], cell.group(2))
+        if repaired_cell != cell.group(2):
+            row_html = row_html[: cell.start(2)] + repaired_cell + row_html[cell.end(2) :]
+    start, end = translated_row.span()
+    return translated_table_html[:start] + row_html + translated_table_html[end:]
+
+
 def repair_product_html_size_labels(
     source_html: str,
     translated_html: str,
@@ -1474,6 +1509,8 @@ def repair_product_html_size_labels(
         translated_end = translated_table_match.end() + offset
         translated_table_html = repaired[translated_start:translated_end]
         source_table_html = source_table_match.group(0)
+        if locale_root(locale) == "ar":
+            translated_table_html = repair_ar_table_header_row(source_table_html, translated_table_html)
         table_child_role = child_role_for_table(source_html[: source_table_match.start()], source_table_html, product_context)
         source_rows = list(TABLE_ROW_RE.finditer(source_table_html))
         translated_rows = list(TABLE_ROW_RE.finditer(translated_table_html))
