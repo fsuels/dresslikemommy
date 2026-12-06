@@ -57787,3 +57787,9 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Calidad failed only the first photo of DRAFT red-diamond-knit-family-matching-sweaters: the family filled about 59% of the frame height.
 - New ChatGPT-app Codex hero, the same family grouped with the kids in front, head to shoes, filling about 90% of the height, band checked. `ops/scripts/swap-rdkf-hero.py` removed the distant hero, put the new one first and linked it to all 15 variants. Readback: 4 photos, hero first, 15/15 variants on it.
 - hi meta title fixed. Activation packet written (`ops/listings/red-diamond-knit-family-matching-sweaters-activation-packet.json`). Localization closeout rerun: PASS. Sent back to Calidad; still a DRAFT.
+
+## 2026-12-06T00:55Z - Daddy & Me night queue (Experto Daddy & Me)
+- Live translations: 220 hand-written SEO translations on 9 father-and-son shirts (meta descriptions carrying the new size line, 4 meta titles) and 180 on 8 swim trunks; 0 outdated on all 23 shirts and 8 trunks; live de/fr/ja read back in the browser pane. Rollback: translationsRegister from ops/organic/receipts/2026-12-05/daddy-shirt-metas/before.json and daddy-trunk-metas/before.json.
+- Live tags: "Christmas Sweaters" added to navy-cable-crew and charcoal-layered daddy-and-me sweaters (the only dad knits without it); both now in christmas-sweaters and matching-family-christmas-outfits. Rollback: tagsRemove (receipt daddy-knit-christmas-tag/).
+- DRAFT navy-raglan-daddy-and-me-sweatshirts (9609835249761) from the family listing's saved data, no 1688; closeout PASS bound to the last write; sent to Calidad. Two shirt hero photos regenerated, waiting for Calidad photo-truth (nothing uploaded).
+- Open: Dynamic Duo trunks Pink colour has no photo of its own (needs 1688); cow-print trunk photos look like leopard spots (Calidad); 19 of 23 shirt bodies lack fit and care lines (English bodies out of scope).
