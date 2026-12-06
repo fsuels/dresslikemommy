@@ -58021,6 +58021,10 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 - 2026-12-06T03:32Z Mommy & Me: winter-first order on mommy-and-me, pajamas and mother-daughter dresses collections; french-halter height dash; receipts 2026-12-06/mm-collections-winter-2, mm-french-halter-height-dash.
 
+## 2026-12-06T04:11Z - Family Matching part 16: nordic-heart-reindeer full-length hero (family-matching expert, Opus)
+- nordic-heart-reindeer-family-matching-sweaters: media #2 (snowy path, head to shoes, no tree) moved to #1 with productReorderMedia, on Calidad's PASS and the CEO's approval. The knee-cut fireplace hero is now #2. Variant image links are unchanged; live featured image read back. Receipt: night-queue `heart_reindeer_hero_part16.json`.
+- Calidad VERIFIED the red-plaid children relabel; the adult sizes wait for the 1688 read.
+
 ## 2026-12-06T04:09Z - Family Matching part 15: Valentine additions and similar-styles audit (family-matching expert, Opus)
 - The "Valentine's Day" tag was added to red-stripe-family-matching-tops, colorful-i-love and love-grows tees (Merchant told first). love-grows joined the Valentine collection and was moved to #34, beside the family heart tees; the other 65 positions are unchanged. Receipt: night-queue `valentine_part15.json`.
 - Similar-styles lists on the 10 busiest Family Matching pages, read live: all are winter or Christmas items; no pajamas and none sold out. Weak spots, sent to the CEO: red-plaid shows a summer cat tee (#6, the "tops" collection is newest-first), and nordic-yoke family shows 2 children-only sibling sweaters.

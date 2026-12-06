@@ -195,3 +195,8 @@ Before-states and rollback: `media_changes_part5.json`.
 
 - **Valentine:** red-stripe tops, colorful-i-love tees and love-grows tees (red hearts) now carry the "Valentine's Day" tag. love-grows joined the Valentine collection and sits at #34, next to the family heart tees; nothing else moved. The family heart knits and sweatshirts were already there (positions 2-7). Receipt: `valentine_part15.json`.
 - **Similar-styles lists on the 10 busiest Family Matching pages:** live read; no pajamas, none sold out. Two weak spots need theme or shared-collection owners (reported to the CEO): red-plaid shows a summer cat tee as #6 (the "tops" collection is newest-first), and nordic-yoke family shows 2 children-only sibling sweaters.
+
+## Part 16
+
+- **nordic-heart-reindeer hero:** photo #2 (family of three on a snowy path, head to shoes, no tree) moved to #1, and the old knee-cut fireplace hero to #2. Calidad gave PASS first; the CEO approved. 6 media and every variant image link are unchanged. Live: the snowy-path photo is media[0] and featured. Receipt: `heart_reindeer_hero_part16.json`.
+- red-plaid children relabel: Calidad VERIFIED it live; the adults wait for the 1688 read.
