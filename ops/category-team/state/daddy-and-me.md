@@ -265,17 +265,17 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
 - 2026-12-06 URGENT it baby option values (Calidad/CEO, after 7c8ae72): the table said Bebè but the it Size option values still said Bambino, so /it showed child measurements for baby sizes. it option-value translations "Bambino 6-9/9-12 mesi" -> "Bebè 6-9/9-12 mesi" on the 10 dad-baby tees, 20 values, readback 20/20 (Merchant told first). pizza-slice first: live /it Bebè 6-9 = 41/24/8 cm/7 kg and 9-12 = 44/25/9 cm/10 kg, equal to English; then the other 9. Cross-check of 4,960 size option values in cs/ja/ko/pl/ar/he/hi/ru: the parent values already used the page's words (Tatínek, パパ, 아빠, Tata, الأب, אבא, पिता, Папа), so today's table role-word fixes align tables to options (no regression); live pl Tata M equals English. 1,855 values differ from table text (mostly boy vs child wording), which predates today and is left for Calidad's page-reader check. Receipts: ops/organic/receipts/2026-12-06/daddy-it-baby-option-values/.
 - 2026-12-06 SEO pairs top 15 (CEO, Calidad WATCH on bc90371): search title + description written together on every pair outside the limits: sv 9, nl 12, it 13, plus pl 3 and ro 3 on shirts 11-14 (40 pairs). Sweaters had titles without the brand rendering 73-89 chars; long shirt titles rendered up to 102. Now titles 52-65 with brand, descriptions 110-155; neutral child wording. Cow-print trunks excluded (Frank's rename decision). Readback 40/40, 0 outdated; live 5/5 (rendered titles 55-60). Before/after: ops/organic/receipts/2026-12-06/daddy-seo-top15-sv-nl-it-pl-ro/apply-log.json.
 - 2026-12-06 top-dad-and-top-son (CEO yes; listing frozen for Frank's trademark decision): the ONLY edit was the it Size option-value translations "Bambino 6-9/9-12 mesi" -> "Bebè 6-9/9-12 mesi" (2 values). Why: its it table already said Bebè (not my edit), so /it showed child measurements for baby sizes, a customer-truth error on a live page. Merchant told before. Readback 2/2; live /it Bebè 6-9 = 41/24/8 cm/7 kg and 9-12 = 44/25/9 cm/10 kg, equal to English. Status, title, English, handle, film mention and the other translations untouched.
-- 2026-12-06T18:45Z size-note fixes on CEO yes (receipt ops/organic/receipts/2026-12-06/daddy-it-bimbi-pl-lat):
+- 2026-12-06T18:24Z size-note fixes on CEO yes (receipt ops/organic/receipts/2026-12-06/daddy-it-bimbi-pl-lat):
   - A: it table «Bambino/a» → «Bimbi» on navy-cable and burgundy-trim, 18 cells; audit 0; live child note = EN.
   - B: striped cardigan it/sv baby option values; listing is Family's, so Family wrote it and I verified the picker live.
   - pl «2-3 lata» → «2-3 lat» on 2 trunks; audit 0; note = EN.
   - Sweep of 49 listings × 20 locales: «/» labels cause no other breakage. 40 pages (ja/ko/sv/hi on 10 father-baby tees) have no size picker because of unknown baby words. 23 pages (ar/pl/cs) put the baby under the child tab, with a correct note. Both wait for the CEO.
-- 2026-12-06T19:20Z baby words on CEO yes (receipt ops/organic/receipts/2026-12-06/daddy-baby-words-ja-ko-sv):
+- 2026-12-06T18:34Z baby words on CEO yes (receipt ops/organic/receipts/2026-12-06/daddy-baby-words-ja-ko-sv):
   - Change: 10 father-baby tees, ja/ko/sv baby option values plus table cells to the page's words (ベビー/베이비/Baby + space + size). 60 values and 60 cells; Merchant told first; audit 0 of 696.
   - Live mobile: the picker loads, and the baby note = EN on 5 samples (sent to Calidad).
   - hi held: child options «बच्चों के लिए N वर्ष» are also unknown to the page (170 values), so a baby-only fix would not load the picker; to the CEO.
   - Fix 3 left by CEO decision: ar/pl/cs baby sizes sit under the child tab (46 values, 23 pages), and the note is correct.
-- 2026-12-06T19:50Z Hindi on CEO yes (receipt ops/organic/receipts/2026-12-06/daddy-baby-words-hi):
+- 2026-12-06T18:39Z Hindi on CEO yes (receipt ops/organic/receipts/2026-12-06/daddy-baby-words-hi):
   - Change: 10 father-baby tees, «बेबी 9-12 महीने» → «शिशु …» and «बच्चों के लिए N वर्ष» → «बच्चा N वर्ष»; 90 option values + 90 table cells; Merchant told first; audit 0 of 232.
   - Live mobile: the picker loads (पिता/बच्चा/शिशु), and the notes = EN on 3 samples (sent to Calidad).
   - Other 9 listings in hi still say «बच्चों के लिए …» (73 values), but the picker loads and the notes are correct (navy-cable, navy-raglan checked), so this is cosmetic only; nothing written.
@@ -298,7 +298,7 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
 - 2026-12-06 SEO length he: 19 title+description pairs rewritten together (title ≤65 incl. brand, search phrase first; description 110–155); readback OK; receipt ops/organic/receipts/2026-12-06/daddy-seo-length/he.
 - 2026-12-06 SEO length ja: 6 title+description pairs rewritten together (title ≤65 incl. brand, search phrase first; description 110–155); readback OK; receipt ops/organic/receipts/2026-12-06/daddy-seo-length/ja.
 - 2026-12-06 SEO length ko: 6 title+description pairs rewritten together (title ≤65 incl. brand, search phrase first; description 110–155); readback OK; receipt ops/organic/receipts/2026-12-06/daddy-seo-length/ko.
-- 2026-12-06T19:40Z SEO length pass done:
+- 2026-12-06T18:57Z SEO length pass done:
   - 486 pairs over 17 languages; one commit per language, the search phrase first in each title.
   - Rescan: 0 over in scope. Still over: the cow print (Frank's rename) and Family's cardigan (Family takes it).
   - Slip: the cardigan was in my handle list (census = Family). Its ro/it pairs were written, then restored to the exact before-values minutes later (readback equal), and Family was told. The cardigan is now out of my lists.
@@ -309,4 +309,6 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
   1-2) father-son knit sweaters (cable/crew/half-zip, non-Christmas winter colours, adult + kids in one offer, strict-gate makers, not 四喜/合肥野狼魅力);
   3) 涟可 plaid shirt only if the card shows 48 h, else a 3rd sweater;
   4) big-trouble source photo confirm; green-stripe moves to the next turn.
-- 2026-12-06T19:50Z sv SEO wording: 5 tee descriptions said «tröjor» (reads as sweaters); changed to «t-shirts», with title + description written together; readback OK (receipt daddy-seo-length/sv/sv-tshirt-fix.json).
+- 2026-12-06T18:59Z sv SEO wording: 5 tee descriptions said «tröjor» (reads as sweaters); changed to «t-shirts», with title + description written together; readback OK (receipt daddy-seo-length/sv/sv-tshirt-fix.json).
+- 2026-12-06T19:01Z fi dash labels on CEO yes: «Lapsi N–M vuotta» → «-» in the first-column label only, 57 cells on 19 shirts. This reconciles Calidad's count: my first detector needed table = option text, and the buttons say «Poika», so it missed them. The blue palm shirt was not in my saved handle list. 0 en-dash labels left; audit 0 of 228; mobile notes = EN on 3 shirts. Receipt ops/organic/receipts/2026-12-06/daddy-fi-dash-shirts.
+- Clock correction 19:02Z: five stamps above were ahead of the real write times; they are corrected from the receipt file times (size-note 18:24, baby 18:34, hi 18:39, SEO 18:57, sv 18:59, cardigan slip about 18:50).
