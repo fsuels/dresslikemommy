@@ -29,3 +29,24 @@
   - red-resort, black-and-white-stripe and powder-blue alts already describe the photo.
   - black-and-white-stripe #5 really is a pastel Easter backdrop, so its alt is accurate. Whether that photo belongs in a winter gallery is the CEO's call.
 - **Not touched:** prices, template, photos and variant links.
+
+## Round 2: the following 5 (applied 2026-12-06 ~18:10Z, same format)
+
+| Listing | Impressions 28d | Clicks |
+|---|---|---|
+| elegant-beige-chiffon | 55 (en 32, es 22) | 6 |
+| mom-child-matching-two-piece-swimsuit | 51 (de 50) | 2 |
+| argyle-wool | 47 (sv 35) | 5 |
+| ivory-cascade set | 45 | 3 |
+| color-block swimsuits | 37 (he 20, ru 14) | 5 |
+
+- **Search pairs:** es/de/fr 15/15 in admin and live 5/5.
+- **Fixed on the way:**
+  - es "Bikini para Mamá y Bebé" (it is a mother-daughter bikini, not baby).
+  - Literal brand-like names "Cascada Marfil", "Elfenbeinkaskade" and "Cascade Ivoire".
+  - Beige child range: es/de/fr now say 1-12 years, from the size options.
+- **Alts:**
+  - 7 English alts rewritten from the photos: elegant-beige #4–#7 and argyle #2–#4.
+  - Argyle photos show mom in GRAY and daughter in NAVY with red diamonds. The old alts said "matching Argyle sweaters", which hid that.
+  - 140 translations (7 × 20). One stale pt-BR translation was forced; it is live on /pt/.
+- **For the CEO (English, not touched):** the elegant-beige English SEO description says "Kids 2 to 14 years". The size options run Child 1-2 to 11-12 Years, so the English is wrong.
