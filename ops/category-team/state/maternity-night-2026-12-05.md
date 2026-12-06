@@ -389,3 +389,7 @@ Source: `ops/sourcing/state/skus/` and the recipes. The maker charges the same p
 - **Calidad:** sent the list of changes. No photo changed.
 - **1688:** waits for TURN, which comes after Family, Mommy and Daddy.
 - Receipts: `valentine-collection-gowns-23-24.json`, `listings-26-31-and-valentine-cards.json`.
+- **Calidad VERIFIED 6d7b971 live (2026-12-06):**
+  - In the Valentine collection, tiered-ruffle is at 23 and dotted at 24; positions 1-22 are unchanged.
+  - The related lists are confirmed.
+  - Calidad sent the CEO a theme proposal on the mobile add-to-cart depth for gowns with 7 colours × 13 sizes. It matches my earlier swatch-size proposal.
