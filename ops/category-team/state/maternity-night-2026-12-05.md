@@ -50,6 +50,7 @@
    - ruffle-tulle-v-neck-tie-waist (Light Blue);
    - one-shoulder-rosette (Dusty Rose);
    - off-shoulder sheer tiered robe (Burgundy). Calidad FAIL: the stand and spring are visible, the bodice top is cut and the crop is soft at 500 px. Need a model or close-up photo without the stand.
+   - After the 2026-12-06 generated-close-up removal: pleated-ruffle (no usable maker photo on disk). Also ruffled-tulle, strapless mermaid, tiered sweetheart and cloud-sleeve, which now have 4 photos; their replacement crops on disk are small (304-381 px) if Calidad rejects them.
    Save only the files. Crops go to Calidad first.
 3. **Back photo and closure on our live Fanke gowns.** Read lining (里料/内衬), stretch (弹力), closure and any back photo for the 6 top sellers. This unblocks back views and the description gaps.
 4. **Extra maker colours:** first check for a maker photo of deep-V in Rose red (玫红); if found, swap it in for deep-V's weakest colour (100-variant cap). Then the single-colour gowns: ruffled tulle, strapless mermaid, tiered sweetheart, bloom fishtail, cloud-sleeve. Only if the maker photographs each colour.
@@ -482,3 +483,13 @@ Source: `ops/sourcing/state/skus/` and the recipes. The maker charges the same p
   - Translation completeness: 0 missing, 0 outdated, 0 source-equal across 10,360 slots.
   - Size-chart mapping: 12 flags, all on the 2 one-size sets in cs/de/es/fr/it/ro. Those are audit-side only: the localized chart cell equals the localized option value. Not changed. The one-cell chart is still proposal #4 for Frank.
 - **Pleated-ruffle (40 sessions, 0 carts):** traffic quality plus a spring palette. Test White first in the colour order (paragraph in the CEO report). Not applied; awaiting the CEO.
+
+## 2026-12-06: Generated close-ups removed (Calidad cleanup, rule: a close-up comes only from a real maker photo)
+- **Correction:** the 10 "fabric close-ups" added on 2026-12-06 to the 10 most-visited gowns were crops of each listing's generated first photo, not maker photos. The line above saying "nothing was generated" was wrong. So was the later note that the 4 dusty-blue ones came from the maker photo.
+- **Removed:** 11 close-ups detached from their products at the time in the receipt, with the files kept so this can be undone:
+  - the 10 detail crops;
+  - puff-sleeve-ruffle-cloud #3.
+  Hero unchanged, no variant linked, readback 11/11, live check OK.
+- **Kept, as maker-photo crops:** bloom, ruffle-trim, ivory-pleated, white-lace, organza v2, ruffle-cloud 3D.
+- **Replacements:** 10 maker-photo crops are with Calidad, NOT applied. Pleated-ruffle has no usable maker photo and goes to the 1688 list.
+- Receipt: `receipts/maternity-2026-12-06/closeup-generated-removal.json`.
