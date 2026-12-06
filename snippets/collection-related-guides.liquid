@@ -19,7 +19,7 @@
   assign crg_handles = ''
   case collection.handle
     when 'valentines-day-matching-outfits-1'
-      assign crg_handles = 'matching-family-valentines-day-photo-outfits,couples-matching-sweaters-valentines-guide,valentines-day-maternity-photoshoot-gowns,family-heart-sweaters-and-sweatshirts-guide'
+      assign crg_handles = 'matching-family-valentines-day-photo-outfits,mommy-and-me-valentines-day-outfits,couples-matching-sweaters-valentines-guide,valentines-day-maternity-photoshoot-gowns,family-heart-sweaters-and-sweatshirts-guide'
     when 'christmas-pajamas'
       assign crg_handles = 'matching-family-christmas-pajamas-guide-2026,matching-family-pajamas-sizing-newborn-to-adult,family-christmas-card-photo-ideas'
     when 'christmas-sweaters'
@@ -89,10 +89,15 @@
 
   assign crg_articles = ''
   assign crg_count = 0
+  # Valentine collection shows 4 guides (family, mommy and me, couples, maternity); others stay at 3.
+  assign crg_max = 3
+  if collection.handle == 'valentines-day-matching-outfits-1'
+    assign crg_max = 4
+  endif
   if crg_handles != blank
     assign crg_list = crg_handles | split: ','
     for crg_handle in crg_list
-      if crg_count < 3
+      if crg_count < crg_max
         assign crg_key = 'news/' | append: crg_handle
         assign crg_article = articles[crg_key]
         if crg_article != blank
