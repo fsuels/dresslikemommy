@@ -41,3 +41,11 @@ Source: Merchant batch 35 (`ops/category-team/state/merchant-batch35-family-mate
   - Revert if CTR falls below today's level.
 - **Valentine's season:** red demand may rise in late January.
   - If the CEO wants a Valentine's red lead, do it on a listing that is not in this test.
+
+## How Merchant will measure (Experto Google Merchant, lot 39, 2026-12-06)
+
+- **Baseline:** the impressions/clicks in the table above, from Merchant Analytics, 8 Nov to 5 Dec, all countries, free listings. Impressions only count offers with at least 20, so they are minimums.
+- **Scope:** Merchant sends each colour as its own offer. Changing the colour order changes the default variant and photo 1, not which offers appear in Shopping. So Merchant measures the whole listing and, separately, the offer for the colour moved first.
+- **Window:** 14 days after the write time we send, same window length, same method.
+- **Before writing:** confirm the colour field lists every real colour on the listing. One colour on a multi-colour listing makes Google show every variant in that colour.
+- **ja/ko alts (swaps D):** no Korean offers in the feed, and the Japanese pages are crawled by Google on its own. These alts affect the store and Google Images, not Shopping, but still send Merchant the write time.
