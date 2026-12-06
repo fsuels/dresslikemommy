@@ -78,6 +78,18 @@ Calidad's reading was that these visitors are looking for photoshoot ideas and n
 
 **Reading:** partly confirmed. Google desktop visits leave at once on all three (92–100%), which fits people browsing for ideas. The visits that can buy (free listings, direct and Facebook mobile) get no shoot-date answer on the first screen, and the one-size pieces give no fit answer at all. Search queries are not in yet; I asked SEO and Merchant.
 
+**Search queries** (from Experto Google Merchant; Search Console, last 28 days, all search types):
+
+| Listing | Clicks / impressions, position | Main queries | Free listings |
+|---|---|---|---|
+| white-lace set | 6 / 399, pos 4.6 | Portuguese, Swedish and Slovak set searches: "conjunto branco gestante", "gravidsett", "tehotensky komplet". Few English ("two piece maternity sets for photoshoot", 2) | 0 / 6 |
+| ivory-pleated dress | 10 / 239, pos 2.6 | "maternity photoshoot dress" 3/33 (pos 2.1), "maternity shoot dresses", "maternity dress for photoshoot". By country: UK 4/74, Australia 1/33, Mexico 1/21 | 2 / 24 |
+| pleated-ruffle gown | 3 / 147, pos 6.6 | Mostly Spanish white and gender-reveal searches: "vestidos para revelación de género blanco", "vestido blanco embarazada", "vestido de maternidad" | 1 / 28 |
+
+- **What the queries say:** the searches are for the product type, not for general ideas. Merchant Center has all three Approved, in stock, at prices that match the store, with no price or availability warnings.
+- **Ivory-pleated:** it ranks about #2 for "maternity photoshoot dress" in the UK and Australia. The visits are real buyers, and the fit answer (#6) is what is missing.
+- **Pleated-ruffle:** its Spanish searchers look for a **white** gown, but the page opens on Light Blue.
+
 ### 5. Delivery estimate on the first phone screen (my pick: yes, first)
 - **Test page:** pleated-ruffle (most visits; it already has full sizes and colours, so delivery is the only unanswered question). If it works, extend to every maternity gown.
 - **Change:** show the "Estimated delivery: …" line directly under the price, in the first screen. Today it sits at 1.13 screens. This changes the buy area (theme), so it is Frank's call.
@@ -91,7 +103,7 @@ Calidad's reading was that these visitors are looking for photoshoot ideas and n
 - **Measure:** the same 14-day carts per session.
 
 ### Held, not run
-White as the first colour on pleated-ruffle. It is my lane and reversible, but it would run on the same page as #5 and muddy that result. It waits until #5 is decided.
+White as the first colour on pleated-ruffle. It is my lane and reversible, and the Spanish white and gender-reveal searches now support it. It would still run on the same page as #5 and mix the two results. If Frank says no to #5, or #5 runs on another gown, White first becomes pleated-ruffle's test.
 
 ## Not proposed
 Titles, prices and the make-time sentence. The make-time sentence stays gated until Frank answers the separate make-time file.
