@@ -344,3 +344,4 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
   - navy-gingham-bow: «cable» and «brooch» removed from the search description in en and 20 languages. Titles and everything else unchanged.
   - Calidad §47 nits: pl floral-smocked strap phrase fixed; de ruffle-hem «Tüllüberlage» → «Tülllage» (3 places). Tables and digits unchanged.
   - The other 4 knits wait for the 01-06 read. Merchant told before and after. Receipts: ops/organic/receipts/2026-12-06/mm-knit-pairs/.
+- 2026-12-06 21:18:05Z, Siblings sample FAIL on 7fcbbad fixed: pl pink-halter body «bez rękawów i a sukienka» → «bez rękawów, a sukienka». Readback matches; Merchant told before and after. Receipt: ops/organic/receipts/2026-12-06/mm-knit-pairs/pl-pink-halter.json.
