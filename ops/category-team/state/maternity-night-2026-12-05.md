@@ -20,7 +20,8 @@
    - floral-tulle-cape (a photo without the watermark);
    - sheer-tulle-ruffle-collar (Fuchsia Pink);
    - ruffle-tulle-v-neck-tie-waist (Light Blue);
-   - one-shoulder-rosette (Dusty Rose).
+   - one-shoulder-rosette (Dusty Rose);
+   - off-shoulder sheer tiered robe (Burgundy). Calidad FAIL: the stand and spring are visible, the bodice top is cut and the crop is soft at 500 px. Need a model or close-up photo without the stand.
    Save only the files. Crops go to Calidad first.
 3. **Back photo and closure on our live Fanke gowns.** Read lining (里料/内衬), stretch (弹力), closure and any back photo for the 6 top sellers. This unblocks back views and the description gaps.
 4. **Extra maker colours** for the single-colour gowns: ruffled tulle, strapless mermaid, tiered sweetheart, bloom fishtail, cloud-sleeve. Only if the maker photographs each colour.
@@ -311,3 +312,6 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
   - **Bump sizing line:** "Choose by your bust today; the empire waist and full skirt leave room for the bump" exists, but sits far down in the description, below the fold.
   - **First screen:** the photo only, at full width; this is an owner rule, so no change.
   - **Cheapest test:** show that sizing sentence right under "2. CHOOSE SIZE". That is a theme change, owned by the theme owner. Proposed to the CEO; not mine to apply.
+- **CEO redo (2026-12-06):**
+  - **organza v2:** a clean crop from the maker's uncut studio photo, 640×800, sent to Calidad and not applied.
+  - **Sheer burgundy robe and one-shoulder:** they need a 1688 read (1688 plan, step 2). A generated close-up would invent fabric detail, so none was made.
