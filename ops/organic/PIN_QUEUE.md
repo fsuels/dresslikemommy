@@ -65,3 +65,59 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Looking for daddy and me Christmas outfits? Ideas for matching dad and child in knit sweaters, pajamas and shirts, how to pick colors that coordinate, and looks that work for holiday photos and Christmas morning.
 - Board: OWNER_PICK
 - Status: READY_FOR_OWNER
+
+## Pin 9: burgundy-heart-knit-siblings-matching-sweaters — READY_FOR_OWNER (queued 2026-12-06T05:00Z, siblings expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/burgundy-heart-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-burgundy-heart-knit-siblings-matching-sweaters (product ACTIVE by Admin readback 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image3_e04dd87d-9581-4759-acfe-3195a508fa85.png?v=1796519224 (brother and sister making Valentine cards at a kitchen table in matching burgundy knit sweaters with a small white heart; downloaded and viewed OK; vertical 936x1664)
+- Title: Brother and Sister Valentine Sweaters: Matching Burgundy Heart Knits
+- Description: Matching burgundy knit sweaters with a small heart for brothers and sisters, in kids' sizes from 1-2 to 11-12 years. A simple Valentine's Day look for card-making, school parties and family photos.
+- Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 10: red-diamond-knit-siblings-matching-sweaters — READY_FOR_OWNER (queued 2026-12-06T05:00Z, siblings expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/red-diamond-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-red-diamond-knit-siblings-matching-sweaters (product ACTIVE by Admin readback 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image3_c9c7ae6c-ee55-415f-9d92-4fbb959b78dc.png?v=1796516984 (brother and sister walking hand in hand on a snowy path in matching red sweaters with a white diamond band; downloaded and viewed OK; vertical 936x1664)
+- Title: Matching Red Sibling Sweaters for Winter and Valentine's Day
+- Description: Red knit sweaters with one band of white diamonds, made to match for a brother and sister. No Christmas motif, so they work from winter photos through Valentine's Day. Kids' sizes 1-2 to 11-12 years.
+- Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 11: cable-knit-siblings-matching-sweaters — READY_FOR_OWNER (queued 2026-12-06T05:00Z, siblings expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/cable-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-cable-knit-siblings-matching-sweaters (product ACTIVE by Admin readback 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image3_9dd91713-46e4-44d2-b847-4411e5d80445.png?v=1796480993 (brother and sister walking on a snowy path in matching ivory cable knit sweaters; downloaded and viewed OK; vertical 936x1664)
+- Title: Matching Cable Knit Sweaters for Siblings: Ivory, Red or Pink
+- Description: Classic cable knit sweaters for brothers and sisters, offered in ivory, red, pink, camel and mocha. Pick red or pink for a Valentine's Day photo. Kids' sizes 1-2 to 13-14 years.
+- Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 12: little-heart-family-matching-sweatshirts — READY_FOR_OWNER (queued 2026-12-06T05:00Z, siblings expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/little-heart-family-matching-sweatshirts?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-little-heart-family-matching-sweatshirts (product ACTIVE by Admin readback 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_b0413bb6-d68e-44e8-a939-426a6043db57.png?v=1790544965 (family of four in an autumn park in burgundy and cream crewneck sweatshirts with a small heart on the chest; downloaded and viewed OK; vertical 936x1664)
+- Title: Little Heart Family Sweatshirts for Valentine's Day Photos
+- Description: Matching crewneck sweatshirts with a small heart on the chest, in adult and kids' sizes. Mix burgundy and cream across the family for an easy Valentine's Day photo.
+- Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 13: together-heart-family-matching-sweaters — READY_FOR_OWNER (queued 2026-12-06T05:00Z, siblings expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/together-heart-family-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-together-heart-family-matching-sweaters (product ACTIVE by Admin readback 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/hero_together_heart.png?v=1796501264 (family of four on a beach, parents in red and kids in white sweatshirts with a red heart; downloaded and viewed OK; vertical 936x1664; caveat: summer beach scene, out of season for February; listing owner flagged)
+- Title: Together Heart Matching Family Sweatshirts
+- Description: Matching crewneck tops with a heart print for parents and kids. A simple heart design for Valentine's Day family photos.
+- Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 14: scribble-heart-family-matching-sweatshirts — READY_FOR_OWNER (queued 2026-12-06T05:00Z, siblings expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/scribble-heart-family-matching-sweatshirts?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-scribble-heart-family-matching-sweatshirts (product ACTIVE by Admin readback 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_935e4fa0-fd78-4a33-9bf2-290f7a962655.png?v=1790642738 (family of four in an autumn park in white and light blue sweatshirts with a big rainbow scribble heart; downloaded and viewed OK; vertical 936x1664)
+- Title: Rainbow Scribble Heart Family Sweatshirts
+- Description: Matching crewneck sweatshirts with a big rainbow scribble heart, in adult and kids' sizes. A bright, playful heart for Valentine's Day at home or school.
+- Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 15: smiley-heart-family-matching-sweatshirts — READY_FOR_OWNER (queued 2026-12-06T05:00Z, siblings expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/smiley-heart-family-matching-sweatshirts?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-smiley-heart-family-matching-sweatshirts (product ACTIVE by Admin readback 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_aeb8f1cf-9dee-42ef-b937-bd60dd53f041.png?v=1790543524 (family of four in an autumn park in cream raglan sweatshirts with navy or red sleeves and a small smiling red heart; downloaded and viewed OK; vertical 936x1664)
+- Title: Smiley Heart Raglan Sweatshirts for the Whole Family
+- Description: Cream raglan sweatshirts with navy or red sleeves and a small smiling red heart, for parents and kids. A soft Valentine's Day look for family photos.
+- Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
+- Status: READY_FOR_OWNER

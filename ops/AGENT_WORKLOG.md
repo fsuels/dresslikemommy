@@ -57861,3 +57861,8 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - Unit 3: the together-heart fabric read is added to the private 1688 queue.
   - Unit 4: none of the 7 Valentine listings shows an order-by line. The theme only has Christmas (Nov 1-Dec 7) and Halloween lines and no Valentine rule, so this is correct. Nothing changed.
   - Rollback: re-register the "before" values in the receipt.
+
+- 2026-12-06T05:05Z siblings (Claude): CEO basket-size batch. No live writes.
+  - Unit 1: the PDP "You may also like" row comes from a collection loop in `snippets/buy-box-similar-styles.liquid`. No theme file reads the Search & Discovery related_products metafield, so setting it would change nothing visible and was not written. The row today on 5 PDPs, plus a map of the same design in other categories (red-diamond ×4, navy-raglan ×3, burgundy-heart ×1, nordic-yoke ×1), is in `ops/category-team/receipts/siblings-basket-size-2026-12-06.json`. Putting the same design first would need a theme change (theme owner's call).
+  - Unit 2: 0 stock holes in child sizes. Every chart or recipe size is live.
+  - Unit 3: 7 Valentine Pin drafts added (PIN_QUEUE Pins 9-15, READY_FOR_OWNER, nothing posted).
