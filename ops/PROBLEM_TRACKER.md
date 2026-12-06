@@ -17,7 +17,9 @@ Falsifier result (2026-12-06, release 66042e0 seo-col-esdefr, Experto SEO): push
 
 Root cause: CONFIRMED as drop at the 15-min scale (mechanism inside Shopify's GitHub integration still unknown). Earlier hypothesis: the GitHub integration imports locale JSON with a long or indefinite delay (or skips it), unlike code files. Not yet separated from plain sync lag, because every release today applied the drift within ~3 minutes instead of waiting. Falsifier: on the next locale release, poll `sync-locales` (read-only) every 2 minutes for 15 minutes before applying; if the keys arrive on their own, it is lag, not a drop.
 
-Workaround (in use): after every theme release that touches `locales/`, run `ceo_worktree.py sync-locales` (read-only); if the only differing keys are the ones in your commit, run `--apply` (backs up the live files first), then re-run read-only until "locales in sync". Commit the backup folder with the release receipts.
+Tooling (CEO, 8c41f61, 2026-12-06): `ceo_worktree.py commit` now adds `locales_changed` and `release_not_done_until` to its result whenever the pushed commit touched `locales/*.json`. It does not auto-apply (commit never writes to the live theme). Release steps in `ops/category-team/TEAM.md` (one theme release at a time) carry the rule.
+
+Workaround (mandatory): after every theme release that touches `locales/`, run `ceo_worktree.py sync-locales` (read-only); if the only differing keys are the ones in your commit, run `--apply` (backs up the live files first), then re-run read-only until "locales in sync". Commit the backup folder with the release receipts.
 
 Fixed criteria: 3 consecutive locale releases reach live with no `--apply` within 5 minutes, or `ceo_worktree.py commit` runs the read-only locale check itself and blocks "release done" until it says in sync.
 
