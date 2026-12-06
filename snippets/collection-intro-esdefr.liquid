@@ -1,0 +1,55 @@
+{%- comment -%}
+  Real one-line collection intros in es, de and fr for category collections that otherwise show the generic
+  "browse X and compare the styles" fallback (Experto SEO, 2026-12-06, CEO request from Siblings' mobile read).
+  Translated from the English leads in snippets/collection-guide-english-terms.liquid. Plain text, no HTML.
+  Usage: render 'collection-intro-esdefr', handle: collection_handle   (renders nothing for other languages/handles)
+{%- endcomment -%}
+{%- liquid
+  assign cie_lang = request.locale.iso_code | default: 'en' | downcase | split: '-' | first
+  assign cie_md = 'now' | date: '%m%d' | plus: 0
+  assign cie_xmas = false
+  if cie_md >= 1101 and cie_md <= 1225
+    assign cie_xmas = true
+  endif
+  case handle
+    when 'siblings-matching-outfits'
+      case cie_lang
+        when 'es'
+          echo 'Conjuntos a juego para hermanos y hermanas: jerséis lisos de punto trenzado y sudaderas de bloques de color para el invierno, y jerséis con corazones para San Valentín'
+          if cie_xmas
+            echo ', además de jerséis navideños para las fotos de las fiestas'
+          endif
+          echo '. Elige la talla de cada niño con la tabla de la página del producto.'
+        when 'de'
+          echo 'Geschwister-Partnerlook für Brüder und Schwestern: schlichte Zopfstrickpullover und Colour-Block-Sweatshirts für den Winter sowie Strickpullover mit Herzen zum Valentinstag'
+          if cie_xmas
+            echo ', dazu Weihnachtspullover für die Fotos an den Feiertagen'
+          endif
+          echo '. Wählen Sie die Größe jedes Kindes mit der Tabelle auf der Produktseite.'
+        when 'fr'
+          echo 'Tenues assorties pour frères et sœurs : pulls unis en maille torsadée et sweat-shirts color block pour l’hiver, et pulls à cœurs pour la Saint-Valentin'
+          if cie_xmas
+            echo ', ainsi que des pulls de Noël pour les photos des fêtes'
+          endif
+          echo '. Choisissez la taille de chaque enfant avec le tableau de la page produit.'
+      endcase
+    when 'maternity'
+      case cie_lang
+        when 'es'
+          echo 'Vestidos de maternidad para tu sesión de fotos de embarazo: vestidos de tul, con volantes, de hombros descubiertos y con abertura, además de conjuntos de dos piezas para las fotos. Consulta las tallas y el plazo de entrega estimado en cada página de producto.'
+        when 'de'
+          echo 'Umstandskleider für Ihr Babybauch-Fotoshooting: Kleider aus Tüll, mit Rüschen, schulterfrei und mit Schlitz, dazu zweiteilige Foto-Sets. Größen und das voraussichtliche Lieferfenster finden Sie auf jeder Produktseite.'
+        when 'fr'
+          echo 'Robes de grossesse pour votre séance photo : robes en tulle, à volants, épaules dénudées ou fendues, ainsi que des ensembles deux pièces pour les photos. Vérifiez les tailles et le délai de livraison estimé sur chaque page produit.'
+      endcase
+    when 'fall-winter'
+      case cie_lang
+        when 'es'
+          echo 'Ropa de otoño e invierno a juego para la familia: jerséis de punto, cárdigans y sudaderas para mamá, papá y los niños, para los días fríos, las fiestas y las fotos de invierno. Elige la talla de cada persona en la página del producto.'
+        when 'de'
+          echo 'Partnerlook für Herbst und Winter: Strickpullover, Cardigans und Sweatshirts für Mama, Papa und Kinder, für kalte Tage, die Feiertage und Winterfotos. Wählen Sie auf der Produktseite für jede Person die passende Größe.'
+        when 'fr'
+          echo 'Tenues assorties d’automne et d’hiver pour la famille : pulls en maille, cardigans et sweat-shirts pour maman, papa et les enfants, pour les jours froids, les fêtes et les photos d’hiver. Choisissez la taille de chaque personne sur la page produit.'
+      endcase
+  endcase
+-%}

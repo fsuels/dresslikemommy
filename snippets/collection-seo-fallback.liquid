@@ -731,6 +731,11 @@
     assign head_lead = head_lead | strip
   endif
 
+  capture csf_intro_esdefr
+    render 'collection-intro-esdefr', handle: collection_handle
+  endcapture
+  assign csf_intro_esdefr = csf_intro_esdefr | strip
+
   capture generated_body_description
     if head_lead != blank
       echo '<p>'
@@ -749,6 +754,10 @@
       endcapture
       assign translated_body_description = translated_body_description | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&amp;', '&'
       echo translated_body_description
+    elsif csf_intro_esdefr != blank
+      echo '<p>'
+      echo csf_intro_esdefr | escape
+      echo '</p>'
     elsif request.locale.iso_code != 'en'
       echo 'storefront.collection_fallback_body_html' | t: title: effective_display_title
     elsif collection_handle == 'mommy-and-me'

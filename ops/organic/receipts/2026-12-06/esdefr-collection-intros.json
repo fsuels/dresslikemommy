@@ -1,0 +1,12 @@
+{
+ "unit": "es/de/fr real collection intros (Siblings defect, CEO 2026-12-06)",
+ "status": "preview only, waiting on Calidad PASS",
+ "files": [
+  "snippets/collection-intro-esdefr.liquid (new)",
+  "snippets/collection-seo-fallback.liquid (render + elsif branch before the generic non-English line)"
+ ],
+ "before": "siblings-matching-outfits, maternity and fall-winter in es/de/fr showed the generic template line ('browse X and compare the styles'); English showed the real intro. Other 8 category collections already had real intros in all 4 languages (Siblings audit 2026-12-06).",
+ "after_preview": "9/9 (3 handles x es/de/fr) show the real translated intro on preview theme 158206558305; siblings Christmas clause only 11-01..12-25; English and couples unchanged.",
+ "not_fixed": "best-sellers and new-arrivals (utility pages) still show the generic line in es/de/fr.",
+ "rollback": "git revert"
+}
