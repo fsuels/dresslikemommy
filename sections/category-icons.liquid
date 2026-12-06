@@ -54,6 +54,15 @@
   if today_month_day >= 1201 or today_month_day <= 214
     assign valentines_season = true
   endif
+  # Northern winter (Dec 1 to Feb 29, not Australia/New Zealand): the Swimsuits tile shows the
+  # sweaters collection and the Vacation tile shows Fall & Winter (see tile_collection below).
+  # The summer collections stay published and indexable; the swap ends by itself on Mar 1.
+  assign winter_swap = false
+  if southern != 'true'
+    if today_month_day >= 1201 or today_month_day <= 229
+      assign winter_swap = true
+    endif
+  endif
   assign homepage_collection_candidate_limit = 8
   assign category_heading_url = section.settings.category_heading_link
   assign occasion_heading_url = section.settings.occasion_heading_link
@@ -87,14 +96,25 @@
 
   if section.settings.display_mode == 'grouped'
     for block in section.blocks
-      if block.settings.collection != blank
-        assign collection_product_count = block.settings.collection.products_count | default: block.settings.collection.products.size
+      assign tile_collection = block.settings.collection
+      assign tile_label = block.settings.custom_label
+      if winter_swap and tile_collection != blank
+        if tile_collection.handle == 'swimsuits'
+          assign tile_collection = collections['sweaters']
+          assign tile_label = 'Sweaters'
+        elsif tile_collection.handle == 'matching-family-vacation-outfits'
+          assign tile_collection = collections['fall-winter']
+          assign tile_label = 'Winter'
+        endif
+      endif
+      if tile_collection != blank
+        assign collection_product_count = tile_collection.products_count | default: tile_collection.products.size
         if block.settings.browse_path == 'occasion'
           assign occasion_off_season = false
-          if halloween_season == false and block.settings.collection.handle contains 'halloween'
+          if halloween_season == false and tile_collection.handle contains 'halloween'
             assign occasion_off_season = true
           endif
-          if valentines_season == false and block.settings.collection.handle contains 'valentines'
+          if valentines_season == false and tile_collection.handle contains 'valentines'
             assign occasion_off_season = true
           endif
           if collection_product_count >= occasion_min_products and occasion_off_season == false
@@ -127,11 +147,22 @@
   assign curated_tile_entries = ''
   if section.settings.use_curated_tile_images
     for block in section.blocks
-      if block.settings.collection == blank
+      assign tile_collection = block.settings.collection
+      assign tile_label = block.settings.custom_label
+      if winter_swap and tile_collection != blank
+        if tile_collection.handle == 'swimsuits'
+          assign tile_collection = collections['sweaters']
+          assign tile_label = 'Sweaters'
+        elsif tile_collection.handle == 'matching-family-vacation-outfits'
+          assign tile_collection = collections['fall-winter']
+          assign tile_label = 'Winter'
+        endif
+      endif
+      if tile_collection == blank
         continue
       endif
       assign curated_tile_path = block.settings.browse_path | default: 'category'
-      assign curated_tile_key = curated_tile_path | append: ':' | append: block.settings.collection.handle
+      assign curated_tile_key = curated_tile_path | append: ':' | append: tile_collection.handle
       assign curated_tile_slug = ''
       assign curated_tile_handle = ''
       assign curated_tile_focal = '50% 20%'
@@ -188,7 +219,7 @@
           assign curated_tile_focal = '50% 20%'
       endcase
       if southern == 'true'
-        case block.settings.collection.handle
+        case tile_collection.handle
           when 'dresses', 'matching-outfits', 'mommy-and-me', 'family-photo-outfits'
             assign curated_tile_slug = ''
         endcase
@@ -302,8 +333,21 @@
             {%- assign rendered_category_count = 0 -%}
             {%- for tile_pass in (1..tile_passes) -%}
             {%- for block in section.blocks -%}
+              {%- liquid
+                assign tile_collection = block.settings.collection
+                assign tile_label = block.settings.custom_label
+                if winter_swap and tile_collection != blank
+                  if tile_collection.handle == 'swimsuits'
+                    assign tile_collection = collections['sweaters']
+                    assign tile_label = 'Sweaters'
+                  elsif tile_collection.handle == 'matching-family-vacation-outfits'
+                    assign tile_collection = collections['fall-winter']
+                    assign tile_label = 'Winter'
+                  endif
+                endif
+              -%}
               {%- if southern == 'true' -%}
-                {%- case block.settings.collection.handle -%}
+                {%- case tile_collection.handle -%}
                   {%- when 'swimsuits', 'matching-family-vacation-outfits' -%}{%- assign tile_rank = 1 -%}
                   {%- when 'dresses', 'family-photo-outfits' -%}{%- assign tile_rank = 2 -%}
                   {%- when 'matching-outfits', 'matching-family-christmas-outfits' -%}{%- assign tile_rank = 3 -%}
@@ -313,15 +357,15 @@
                 {%- endcase -%}
                 {%- if tile_rank != tile_pass -%}{%- continue -%}{%- endif -%}
               {%- endif -%}
-              {%- if block.settings.collection != blank and block.settings.browse_path != 'occasion' -%}
+              {%- if tile_collection != blank and block.settings.browse_path != 'occasion' -%}
                 {%- liquid
-                  assign icon_label = block.settings.custom_label | default: block.settings.collection.title
+                  assign icon_label = tile_label | default: tile_collection.title
                   assign icon_image = blank
                   assign icon_image_alt = icon_label
                   assign icon_image_key = blank
-                  assign products = block.settings.collection.products
+                  assign products = tile_collection.products
                   assign product_count = products.size
-                  assign featured_collection_count = block.settings.collection.products_count | default: product_count
+                  assign featured_collection_count = tile_collection.products_count | default: product_count
                   assign homepage_collection_image_candidate_count = 0
                   assign homepage_collection_image_candidates_json = blank
 
@@ -361,7 +405,7 @@
                       endif
 
                       capture candidate_alt
-                        render 'product-image-alt', product: candidate_product, media: candidate_media, collection: block.settings.collection, fallback_title: icon_label
+                        render 'product-image-alt', product: candidate_product, media: candidate_media, collection: tile_collection, fallback_title: icon_label
                       endcapture
                       assign candidate_alt = candidate_alt | strip
 
@@ -433,7 +477,7 @@
                           assign icon_image = try_product.featured_image
                           assign icon_image_key = 'image-' | append: icon_image.id
                           capture icon_image_alt
-                            render 'product-image-alt', product: try_product, media: icon_image, collection: block.settings.collection, fallback_title: icon_label
+                            render 'product-image-alt', product: try_product, media: icon_image, collection: tile_collection, fallback_title: icon_label
                           endcapture
                           assign icon_image_alt = icon_image_alt | strip
                           assign fallback_icon_found = true
@@ -444,7 +488,7 @@
                   assign southern_tile_handle = blank
                   assign southern_tile_url = blank
                   if southern == 'true'
-                    case block.settings.collection.handle
+                    case tile_collection.handle
                       when 'dresses'
                         assign southern_tile_handle = 'coral-blossom-mommy-and-me-dresses'
                       when 'matching-outfits'
@@ -477,11 +521,11 @@
                 {%- endcapture -%}
                 {%- assign icon_label = icon_label_localized | strip -%}
                 {%- capture icon_caption -%}
-                  {%- render 'home-category-card-caption', icon_label: icon_label_source, collection_handle: block.settings.collection.handle -%}
+                  {%- render 'home-category-card-caption', icon_label: icon_label_source, collection_handle: tile_collection.handle -%}
                 {%- endcapture -%}
                 {%- assign icon_caption = icon_caption | strip -%}
                 <li class="category-icons__item" data-homepage-collection-card {{ block.shopify_attributes }}>
-                  <a href="{% if southern_tile_url != blank %}{{ southern_tile_url }}{% elsif block.settings.collection.handle == 'dresses' and collections['mother-daughter-matching-dresses'] != blank %}{{ collections['mother-daughter-matching-dresses'].url }}{% else %}{{ block.settings.collection.url }}{% endif %}" class="category-icons__link">
+                  <a href="{% if southern_tile_url != blank %}{{ southern_tile_url }}{% elsif tile_collection.handle == 'dresses' and collections['mother-daughter-matching-dresses'] != blank %}{{ collections['mother-daughter-matching-dresses'].url }}{% else %}{{ tile_collection.url }}{% endif %}" class="category-icons__link">
                     <div class="category-icons__image-wrap">
                       {%- if curated_tile_slug != blank -%}
                         {%- assign curated_tile_asset = 'category-tile-' | append: curated_tile_slug -%}
@@ -558,8 +602,21 @@
           >
             {%- for tile_pass in (1..tile_passes) -%}
             {%- for block in section.blocks -%}
+              {%- liquid
+                assign tile_collection = block.settings.collection
+                assign tile_label = block.settings.custom_label
+                if winter_swap and tile_collection != blank
+                  if tile_collection.handle == 'swimsuits'
+                    assign tile_collection = collections['sweaters']
+                    assign tile_label = 'Sweaters'
+                  elsif tile_collection.handle == 'matching-family-vacation-outfits'
+                    assign tile_collection = collections['fall-winter']
+                    assign tile_label = 'Winter'
+                  endif
+                endif
+              -%}
               {%- if southern == 'true' -%}
-                {%- case block.settings.collection.handle -%}
+                {%- case tile_collection.handle -%}
                   {%- when 'swimsuits', 'matching-family-vacation-outfits' -%}{%- assign tile_rank = 1 -%}
                   {%- when 'dresses', 'family-photo-outfits' -%}{%- assign tile_rank = 2 -%}
                   {%- when 'matching-outfits', 'matching-family-christmas-outfits' -%}{%- assign tile_rank = 3 -%}
@@ -569,25 +626,25 @@
                 {%- endcase -%}
                 {%- if tile_rank != tile_pass -%}{%- continue -%}{%- endif -%}
               {%- endif -%}
-              {%- if block.settings.collection != blank and block.settings.browse_path == 'occasion' -%}
+              {%- if tile_collection != blank and block.settings.browse_path == 'occasion' -%}
                 {%- liquid
-                  assign icon_label = block.settings.custom_label | default: block.settings.collection.title
+                  assign icon_label = tile_label | default: tile_collection.title
                   assign icon_image = blank
                   assign icon_image_alt = icon_label
                   assign icon_image_key = blank
-                  assign products = block.settings.collection.products
+                  assign products = tile_collection.products
                   assign product_count = products.size
-                  assign featured_collection_count = block.settings.collection.products_count | default: product_count
+                  assign featured_collection_count = tile_collection.products_count | default: product_count
                   assign homepage_collection_image_candidate_count = 0
                   assign homepage_collection_image_candidates_json = blank
 
                   if featured_collection_count < occasion_min_products
                     continue
                   endif
-                  if halloween_season == false and block.settings.collection.handle contains 'halloween'
+                  if halloween_season == false and tile_collection.handle contains 'halloween'
                     continue
                   endif
-                  if valentines_season == false and block.settings.collection.handle contains 'valentines'
+                  if valentines_season == false and tile_collection.handle contains 'valentines'
                     continue
                   endif
 
@@ -615,7 +672,7 @@
                       endif
 
                       capture candidate_alt
-                        render 'product-image-alt', product: candidate_product, media: candidate_media, collection: block.settings.collection, fallback_title: icon_label
+                        render 'product-image-alt', product: candidate_product, media: candidate_media, collection: tile_collection, fallback_title: icon_label
                       endcapture
                       assign candidate_alt = candidate_alt | strip
 
@@ -687,7 +744,7 @@
                           assign icon_image = try_product.featured_image
                           assign icon_image_key = 'image-' | append: icon_image.id
                           capture icon_image_alt
-                            render 'product-image-alt', product: try_product, media: icon_image, collection: block.settings.collection, fallback_title: icon_label
+                            render 'product-image-alt', product: try_product, media: icon_image, collection: tile_collection, fallback_title: icon_label
                           endcapture
                           assign icon_image_alt = icon_image_alt | strip
                           assign fallback_icon_found = true
@@ -698,7 +755,7 @@
                   assign southern_tile_handle = blank
                   assign southern_tile_url = blank
                   if southern == 'true'
-                    case block.settings.collection.handle
+                    case tile_collection.handle
                       when 'dresses'
                         assign southern_tile_handle = 'coral-blossom-mommy-and-me-dresses'
                       when 'matching-outfits'
@@ -731,11 +788,11 @@
                 {%- endcapture -%}
                 {%- assign icon_label = icon_label_localized | strip -%}
                 {%- capture icon_caption -%}
-                  {%- render 'home-category-card-caption', icon_label: icon_label_source, collection_handle: block.settings.collection.handle -%}
+                  {%- render 'home-category-card-caption', icon_label: icon_label_source, collection_handle: tile_collection.handle -%}
                 {%- endcapture -%}
                 {%- assign icon_caption = icon_caption | strip -%}
                 <li class="category-icons__item" data-homepage-collection-card {{ block.shopify_attributes }}>
-                  <a href="{% if southern_tile_url != blank %}{{ southern_tile_url }}{% elsif block.settings.collection.handle == 'dresses' and collections['mother-daughter-matching-dresses'] != blank %}{{ collections['mother-daughter-matching-dresses'].url }}{% else %}{{ block.settings.collection.url }}{% endif %}" class="category-icons__link">
+                  <a href="{% if southern_tile_url != blank %}{{ southern_tile_url }}{% elsif tile_collection.handle == 'dresses' and collections['mother-daughter-matching-dresses'] != blank %}{{ collections['mother-daughter-matching-dresses'].url }}{% else %}{{ tile_collection.url }}{% endif %}" class="category-icons__link">
                     <div class="category-icons__image-wrap">
                       {%- if curated_tile_slug != blank -%}
                         {%- assign curated_tile_asset = 'category-tile-' | append: curated_tile_slug -%}
@@ -793,15 +850,28 @@
     {%- else -%}
       <ul class="category-icons__scroll" role="list" aria-label="{{ section.settings.title | default: 'Shop by category' | escape }}">
         {%- for block in section.blocks -%}
-          {%- if block.settings.collection != blank -%}
+          {%- liquid
+            assign tile_collection = block.settings.collection
+            assign tile_label = block.settings.custom_label
+            if winter_swap and tile_collection != blank
+              if tile_collection.handle == 'swimsuits'
+                assign tile_collection = collections['sweaters']
+                assign tile_label = 'Sweaters'
+              elsif tile_collection.handle == 'matching-family-vacation-outfits'
+                assign tile_collection = collections['fall-winter']
+                assign tile_label = 'Winter'
+              endif
+            endif
+          -%}
+          {%- if tile_collection != blank -%}
             {%- liquid
-              assign icon_label = block.settings.custom_label | default: block.settings.collection.title
+              assign icon_label = tile_label | default: tile_collection.title
               assign icon_image = blank
               assign icon_image_alt = icon_label
               assign icon_image_key = blank
-              assign products = block.settings.collection.products
+              assign products = tile_collection.products
               assign product_count = products.size
-              assign featured_collection_count = block.settings.collection.products_count | default: product_count
+              assign featured_collection_count = tile_collection.products_count | default: product_count
               assign homepage_collection_image_candidate_count = 0
               assign homepage_collection_image_candidates_json = blank
 
@@ -833,7 +903,7 @@
                   endif
 
                   capture candidate_alt
-                    render 'product-image-alt', product: candidate_product, media: candidate_media, collection: block.settings.collection, fallback_title: icon_label
+                    render 'product-image-alt', product: candidate_product, media: candidate_media, collection: tile_collection, fallback_title: icon_label
                   endcapture
                   assign candidate_alt = candidate_alt | strip
 
@@ -905,7 +975,7 @@
                       assign icon_image = try_product.featured_image
                       assign icon_image_key = 'image-' | append: icon_image.id
                       capture icon_image_alt
-                        render 'product-image-alt', product: try_product, media: icon_image, collection: block.settings.collection, fallback_title: icon_label
+                        render 'product-image-alt', product: try_product, media: icon_image, collection: tile_collection, fallback_title: icon_label
                       endcapture
                       assign icon_image_alt = icon_image_alt | strip
                       assign fallback_icon_found = true
@@ -921,11 +991,11 @@
             {%- endcapture -%}
             {%- assign icon_label = icon_label_localized | strip -%}
             {%- capture icon_caption -%}
-              {%- render 'home-category-card-caption', icon_label: icon_label_source, collection_handle: block.settings.collection.handle -%}
+              {%- render 'home-category-card-caption', icon_label: icon_label_source, collection_handle: tile_collection.handle -%}
             {%- endcapture -%}
             {%- assign icon_caption = icon_caption | strip -%}
             <li class="category-icons__item" data-homepage-collection-card {{ block.shopify_attributes }}>
-              <a href="{% if block.settings.collection.handle == 'dresses' and collections['mother-daughter-matching-dresses'] != blank %}{{ collections['mother-daughter-matching-dresses'].url }}{% else %}{{ block.settings.collection.url }}{% endif %}" class="category-icons__link">
+              <a href="{% if tile_collection.handle == 'dresses' and collections['mother-daughter-matching-dresses'] != blank %}{{ collections['mother-daughter-matching-dresses'].url }}{% else %}{{ tile_collection.url }}{% endif %}" class="category-icons__link">
                 <div class="category-icons__image-wrap">
                   {%- if curated_tile_slug != blank -%}
                     {%- assign curated_tile_asset = 'category-tile-' | append: curated_tile_slug -%}

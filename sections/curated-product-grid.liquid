@@ -24,6 +24,30 @@
   endif
   # "Mother daughter matching dresses" leads to the full dresses collection, not to formal dresses.
   assign curated_footer_body = curated_footer_body | replace: 'collections/formal-dresses', 'collections/mother-daughter-matching-dresses'
+  # Northern winter (Dec 1 to Feb 29, not Australia/New Zealand): the vacation and swimsuit
+  # sentence becomes a winter sentence (sweaters, sweatshirts, Valentine). Ends by itself on Mar 1.
+  assign curated_today_md = 'now' | date: '%m%d' | plus: 0
+  if southern != 'true'
+    if curated_today_md >= 1201 or curated_today_md <= 229
+      assign curated_first_paragraph = curated_footer_body | split: '</p>' | first
+      if curated_first_paragraph contains 'vacation-outfits'
+        assign curated_winter_sweaters_url = routes.collections_url | append: '/sweaters'
+        assign curated_winter_sweatshirts_url = routes.collections_url | append: '/matching-family-sweatshirts'
+        assign curated_winter_valentine_url = routes.collections_url | append: '/valentines-day-matching-outfits-1'
+        assign curated_winter_paragraph = 'sections.home_category_copy.footer_winter_html' | t: sweaters_url: curated_winter_sweaters_url, sweatshirts_url: curated_winter_sweatshirts_url, valentine_url: curated_winter_valentine_url
+        assign curated_footer_body = curated_footer_body | replace_first: curated_first_paragraph, curated_winter_paragraph
+      endif
+    endif
+  endif
+  # Daddy & Me shirts holds only short-sleeve shirts: until flannel shirts are listed, the
+  # "daddy and me shirts" link goes to the main Daddy & Me collection with an honest label.
+  assign curated_daddy_parts = curated_footer_body | split: 'collections/daddy-me-shirts">'
+  if curated_daddy_parts.size == 2
+    assign curated_daddy_old_label = curated_daddy_parts[1] | split: '</a>' | first
+    assign curated_daddy_tail = curated_daddy_parts[1] | remove_first: curated_daddy_old_label
+    assign curated_daddy_label = 'sections.home_category_copy.link_daddy_me_outfits' | t
+    assign curated_footer_body = curated_daddy_parts[0] | append: 'collections/daddy-me">' | append: curated_daddy_label | append: curated_daddy_tail
+  endif
   comment
     Count only cards that will actually render: a product that was deleted, unpublished,
     or sold out resolves to blank/unavailable and is skipped below, so the grid layout

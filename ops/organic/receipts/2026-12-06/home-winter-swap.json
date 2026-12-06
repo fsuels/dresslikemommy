@@ -1,0 +1,43 @@
+{
+  "unit": "home winter swap (Swimsuits/Vacation tiles, footer sentence, daddy shirts link)",
+  "date": "2026-12-06",
+  "requested_by": "CEO (Calidad sweep 8)",
+  "before": {
+    "base_commit": "6052bb3",
+    "category_tile": {
+      "label": "Swimsuits",
+      "href": "/collections/swimsuits"
+    },
+    "occasion_tile": {
+      "label": "Vacation",
+      "href": "/collections/matching-family-vacation-outfits"
+    },
+    "footer_paragraph_1_en": "Planning a <a href=/collections/matching-family-vacation-outfits>matching family vacation outfits</a> edit or a <a href=/collections/swimsuits>matching beach swimsuits</a> collection? Start with coordinated family sets and swim looks that keep the whole group in one clear color story.",
+    "footer_daddy_link": {
+      "href": "/collections/daddy-me-shirts",
+      "label_en": "daddy and me shirts",
+      "label_es": "camisas para papá y peque",
+      "label_de": "Papa-und-Kind-Hemden"
+    },
+    "templates_index_json": "unchanged (settings and translations of footer_body untouched)"
+  },
+  "after": {
+    "category_tile": {
+      "label": "Sweaters (translated)",
+      "href": "/collections/sweaters"
+    },
+    "occasion_tile": {
+      "label": "Winter (translated)",
+      "href": "/collections/fall-winter"
+    },
+    "footer_paragraph_1": "locale key sections.home_category_copy.footer_winter_html: sweaters, matching-family-sweatshirts, valentines-day-matching-outfits-1",
+    "footer_daddy_link": {
+      "href": "/collections/daddy-me",
+      "label_key": "sections.home_category_copy.link_daddy_me_outfits"
+    }
+  },
+  "scope": "Northern winter only: Dec 1 to Feb 29 and not AU/NZ (dlm-southern-summer). Swap is Liquid-only; reverts itself on Mar 1. Summer collections untouched, published and indexable; header menu untouched.",
+  "daddy_link_revert": "Not date-gated. When Daddy & Me reports flannel shirts listed, delete the 'Daddy & Me shirts holds only short-sleeve shirts' block in sections/curated-product-grid.liquid.",
+  "rollback": "git revert <release commit> then ceo_worktree sync-theme --apply",
+  "remeasure": "2026-12-20: home tile clicks are not tracked separately; read sessions landing on /collections/sweaters and /collections/fall-winter from the home (Shopify referrer) and home sessions-to-cart."
+}
