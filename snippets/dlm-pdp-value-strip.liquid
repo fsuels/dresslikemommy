@@ -166,6 +166,7 @@
   }
   .dlm-value-strip__cob:not([data-dlm-cob-ready]) { visibility: hidden; }
   .dlm-value-strip__cob[hidden] { display: none; }
+  .dlm-value-strip__after[hidden], .dlm-christmas-after[hidden], [data-dlm-can-text][hidden] { display: none; }
   .dlm-value-strip .dlm-christmas-after { margin: 0; font-size: inherit; font-weight: 600; line-height: inherit; color: inherit; }
   .dlm-christmas-after__link { font-weight: 400; text-decoration: underline; text-underline-offset: 0.2em; }
   .dlm-value-strip .dlm-christmas-order-by {
@@ -198,7 +199,7 @@
   {%- else -%}
     {%- capture vs_after -%}{%- render 'christmas-after-note', is_christmas: vs_christmas, extra_days: vs_cob_extra_all, any_product: true -%}{%- endcapture -%}
     {%- if vs_after != blank -%}
-      <div class="dlm-value-strip__item dlm-value-strip__after">
+      <div class="dlm-value-strip__item dlm-value-strip__after"{% if vs_after contains 'data-dlm-christmas-after="" ' %} hidden{% endif %}>
         <svg class="dlm-value-strip__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>
         <span class="dlm-value-strip__text">{{ vs_after }}</span>
       </div>

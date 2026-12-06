@@ -81,3 +81,15 @@ test('Christmas estimate line never prints two periods after an abbreviated mont
   const fixed = 'Estimation : commandez avant le mer. 2 déc. pour recevoir avant le mer. 23 déc.. Ce n\'est pas.'.replace(/([^.])\.\.(?!\.)/g, '$1.');
   assert.equal(fixed.includes('..'), false);
 });
+
+test('after-Christmas state is recomputed on the shopper clock from the same window (US 12-19 rolls to b on Dec 6)', () => {
+  const api = load();
+  assert.equal(api.christmasAfterState(12, 19, new Date(2026, 11, 5, 23, 59)), '');
+  assert.equal(api.christmasAfterState(12, 19, new Date(2026, 11, 6, 0, 1)), 'b');
+  assert.equal(api.christmasAfterState(12, 19, new Date(2026, 11, 13)), 'a');
+  assert.equal(api.christmasAfterState(12, 19, new Date(2026, 11, 26)), '');
+  assert.equal(api.christmasAfterState(12, 19, new Date(2026, 9, 30)), '');
+  const source2 = readFileSync(new URL('../../snippets/christmas-after-note.liquid', import.meta.url), 'utf8');
+  assert.doesNotMatch(source2, /25 декабря|24 декабря/);
+  assert.match(source2, /data-min-days="\{\{ can_min \}\}" data-max-days="\{\{ can_max \}\}"/);
+});

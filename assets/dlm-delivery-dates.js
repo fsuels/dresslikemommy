@@ -110,11 +110,50 @@
     else slot.hidden = true;
   }
 
-  window.DLMDeliveryDates = { computeWindow: computeWindow, formatWindow: formatWindow, render: render };
+  // After-Christmas line (snippets/christmas-after-note.liquid): recomputed here from the same day
+  // window and the same clock as the visible dates, so a cached page or the shop time zone cannot make
+  // it disagree with them. a: earliest arrival after 24 Dec; b: latest arrival after 24 Dec; else hidden.
+  function christmasAfterState(min, max, today) {
+    var now = today || new Date();
+    var day = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    if (day.getMonth() !== 10 && day.getMonth() !== 11) return '';
+    if (day.getMonth() === 11 && day.getDate() > 25) return '';
+    var eve = new Date(day.getFullYear(), 11, 24);
+    if (addDays(day, min).getTime() > eve.getTime()) return 'a';
+    if (addDays(day, max).getTime() > eve.getTime()) return 'b';
+    return '';
+  }
+
+  function renderChristmasAfter(root, today) {
+    var nodes = (root || document).querySelectorAll('[data-dlm-christmas-after][data-max-days]:not([data-dlm-can-done])');
+    Array.prototype.forEach.call(nodes, function (node) {
+      node.setAttribute('data-dlm-can-done', '');
+      var min = Number(node.getAttribute('data-min-days'));
+      var max = Number(node.getAttribute('data-max-days'));
+      if (!(min >= 1) || !(max >= min) || max > 90) return;
+      var state = christmasAfterState(min, max, today);
+      node.setAttribute('data-dlm-christmas-after', state);
+      Array.prototype.forEach.call(node.querySelectorAll('[data-dlm-can-text]'), function (span) {
+        span.hidden = span.getAttribute('data-dlm-can-text') !== state;
+      });
+      node.hidden = !state;
+      var row = typeof node.closest === 'function' ? node.closest('.dlm-value-strip__after') : null;
+      if (row) row.hidden = !state;
+    });
+  }
+
+  window.DLMDeliveryDates = {
+    computeWindow: computeWindow,
+    formatWindow: formatWindow,
+    render: render,
+    christmasAfterState: christmasAfterState,
+    renderChristmasAfter: renderChristmasAfter
+  };
 
   function start() {
     render(document);
     renderChristmasOrderBy(document);
+    renderChristmasAfter(document);
     // The cart drawer and /cart footer are re-rendered from section HTML on
     // every cart change, so pick up fresh estimate nodes as they arrive.
     if (typeof MutationObserver === 'function' && document.body) {
@@ -127,6 +166,7 @@
           scheduled = false;
           if (document.querySelector(SELECTOR)) render(document);
           renderChristmasOrderBy(document);
+          renderChristmasAfter(document);
         }, 80);
       }).observe(document.body, { childList: true, subtree: true });
     }

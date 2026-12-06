@@ -6,7 +6,10 @@
       sweatshirts that are not Christmas-themed;
   (b) it starts on or before 24 December and ENDS after it: "it may arrive after Christmas", no link, no urgency;
       the dates themselves are in the delivery estimate line printed right above it on every surface;
-  (c) it ends on or before 24 December: nothing.
+  (c) it ends on or before 24 December: nothing (or, when tomorrow's estimate ends after 24 December, the line
+      rendered hidden so a cached page can still show it).
+  assets/dlm-delivery-dates.js recomputes the state from data-min-days/data-max-days on the shopper's own clock,
+  the same clock that prints the visible dates, so the line cannot lag a cached page or the shop time zone.
   A country without carrier evidence in snippets/dlm-transit-map.liquid gets nothing, because its pages show
   no dated estimate either. Each date rolls a Sunday to Monday, like assets/dlm-delivery-dates.js.
   Needs: `is_christmas` (true/false). Optional: `extra_days` (made-to-order days), `any_product` (true: the line
@@ -52,6 +55,22 @@
         assign can_state = 'a'
       elsif can_end_year > can_year or can_end_md > 1224
         assign can_state = 'b'
+      endif
+
+      comment
+        Tomorrow's state (one day later): a page cached before midnight still carries the line, hidden,
+        and assets/dlm-delivery-dates.js recomputes the state from the same window on the shopper's clock.
+      endcomment
+      assign can_next = ''
+      assign can_end2 = can_max | plus: 1 | times: 86400 | plus: can_now
+      assign can_dow = can_end2 | date: '%w' | plus: 0
+      if can_dow == 0
+        assign can_end2 = can_end2 | plus: 86400
+      endif
+      assign can_end2_md = can_end2 | date: '%m%d' | plus: 0
+      assign can_end2_year = can_end2 | date: '%Y' | plus: 0
+      if can_end2_year > can_year or can_end2_md > 1224
+        assign can_next = 'b'
       endif
     endif
   endif
@@ -122,9 +141,9 @@
       assign can_link = '크리스마스 테마가 아닌 겨울 맨투맨 보기'
       assign can_may = '크리스마스 이후에 도착할 수 있습니다.'
     when 'ru'
-      assign can_text = 'При заказе сегодня доставка ожидается после 25 декабря.'
+      assign can_text = 'При заказе сегодня доставка ожидается после католического Рождества.'
       assign can_link = 'Посмотреть зимние свитшоты без рождественской темы'
-      assign can_may = 'Заказ может прийти после 24 декабря.'
+      assign can_may = 'Заказ может прийти после католического Рождества.'
     when 'ar'
       assign can_text = 'عند الطلب اليوم، يُتوقع أن يصل الطلب بعد عيد الميلاد.'
       assign can_link = 'تصفح سويتشيرتات شتوية بدون طابع عيد الميلاد'
@@ -144,12 +163,13 @@
   endcase
   assign can_url = routes.collections_url | append: '/matching-family-sweatshirts'
 -%}
-{%- if can_state == 'a' and is_christmas == true -%}
-<p class="dlm-christmas-after" data-dlm-christmas-after="a">
-  {{- can_text | escape }} <a href="{{ can_url }}" class="dlm-christmas-after__link">{{ can_link | escape }}</a>
+{%- if can_state != blank or can_next != blank -%}
+<p class="dlm-christmas-after" data-dlm-christmas-after="{{ can_state }}" data-min-days="{{ can_min }}" data-max-days="{{ can_max }}"{% if can_state == blank %} hidden{% endif %}>
+  {%- if is_christmas == true -%}
+    <span data-dlm-can-text="a"{% if can_state != 'a' %} hidden{% endif %}>{{ can_text | escape }} <a href="{{ can_url }}" class="dlm-christmas-after__link">{{ can_link | escape }}</a></span>
+  {%- else -%}
+    <span data-dlm-can-text="a"{% if can_state != 'a' %} hidden{% endif %}>{{ can_text | escape }}</span>
+  {%- endif -%}
+  <span data-dlm-can-text="b"{% if can_state != 'b' %} hidden{% endif %}>{{ can_may | escape }}</span>
 </p>
-{%- elsif can_state == 'a' -%}
-<p class="dlm-christmas-after" data-dlm-christmas-after="a">{{ can_text | escape }}</p>
-{%- elsif can_state == 'b' -%}
-<p class="dlm-christmas-after" data-dlm-christmas-after="b">{{ can_may | escape }}</p>
 {%- endif -%}
