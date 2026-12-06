@@ -58263,3 +58263,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T17:05Z CEO: size chart audit now flags chart loss (English has 2+ charts, translation would render fewer); 7 new tests, 12 pass. Found by Calidad on green-palm-safari and red-gingham (24 product-locale pairs); data fix with Family and Mommy.
 
 - 2026-12-06T17:10Z family-matching part 49: green-palm-safari chart comment removed in 10 locales (both size charts live); es/de/fr search pairs on next 5 by sessions; dec26 batch fixed so sold-out listings stay last; winter/Valentine 1688 gap brief. Rollback: greenpalm_next5_dec26check_part49.json (+ private before-bodies).
+
+- 2026-12-06T17:15Z family-matching parts 50-51: es/de/fr search pairs on next 5 by sessions; size-chart labels fixed on 3 summer sets (audit 187 -> 0); offer-reuse list (fleece-lined, colours, 5XL with landed %). Rollback: next5_and_chart_labels_part50_51.json (+ private before-bodies).
