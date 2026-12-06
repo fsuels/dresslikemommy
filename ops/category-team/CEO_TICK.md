@@ -8,6 +8,7 @@ Owner goal: sell more, organically; no tokens on work that does not help sell. R
 3. `growth` lists `organic` or `merchant`: send the daily growth unit per TEAM.md "Daily organic growth units", then `growth-sent --role`.
 4. `growth` lists `vendors`: launch one read-only subagent (model opus; owner 2026-12-05: nothing below Opus 5.5) to update `ops/sourcing/VENDOR_TRACK_RECORD.md` from orders since its last update (cancellations, refunds, chargebacks, unfulfilled after 72 h and 5 days, dispatch time per maker; shop names only, no order or customer data), then `growth-sent --role vendors`. Status changes and BLOCKED makers with active products come back as a CEO decision.
 5. New expert report: verify on the live store, send finished drafts to Experto Calidad, activate with the gated activator only after Calidad PASS, one line in `state/ceo.md` and, if a shopper can see the change, in `state/RESUMEN_FRANK.md`.
+6. Once per hour: run `python3 ops/scripts/store_health_check.py` (read-only, no tokens; report `state/store-health-latest.md`, grouped by owner); route FAILs: send each owner its FAIL lines once. NOTEs need no action.
 
 Weekly items:
 - Every Monday: send family-matching "run `python3 ops/scripts/refresh_best_sellers.py` (dry run), then `--apply` if the diff is sane; commit the before-state and ledger". It keeps best-sellers = most-ordered in 90 days. It refuses below 12 products.

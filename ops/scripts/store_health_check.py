@@ -5,8 +5,10 @@ Runs seven checks over every ACTIVE product through the Admin API token and prin
 category expert. No writes, no model calls, so it costs no tokens to run.
 
   1 variant_without_photo      ACTIVE product with a variant that has no photo
-  2 fully_unavailable          ACTIVE product whose every variant is unavailable (+ first-24 positions in manual collections)
-  3 maker_size_label           Size values that look like maker codes: bare cm, "T" codes, "Adult", lowercase "years"
+  2 fully_unavailable          ACTIVE product whose every variant is unavailable (+ first-24 positions in manual collections);
+                               NOTE when it sits in the unavailable tail of every manual collection that holds it
+  3 maker_size_label           Size values that look like maker codes: number+T, number+cm, bare numbers, parenthesised
+                               maker notes (FAIL); "Adult" and lowercase "years" are cosmetic (NOTE)
   4 sleepwear_in_first16       Kids' sleepwear (pajama / nightgown types) in the first 16 of a non-pajama manual collection
   5 bad_related_product        related_products entry that is not ACTIVE, fully unavailable, the product itself, or sleepwear
   6 design_repeat_untagged     Same design name ACTIVE in two categories and more than one version lacks dlm-design-repeat
@@ -14,7 +16,8 @@ category expert. No writes, no model calls, so it costs no tokens to run.
 
 Usage: store_health_check.py [--json] [--report PATH] [--no-report]
 Writes ops/category-team/state/store-health-latest.md (handles only: no secrets, no vendor URLs).
-Exit code 1 when any check FAILs, 0 when clean, 2 on an API error.
+Each finding has a level: FAIL (exit code 1) or NOTE (listed, never fails the run).
+Exit code 1 when any check FAILs, 0 when only NOTEs or clean, 2 on an API error.
 """
 from __future__ import annotations
 
@@ -48,12 +51,16 @@ OWNERS = ("mommy-and-me", "daddy-and-me", "family-matching", "siblings", "couple
 CATEGORY_TOKENS = ("family-matching", "matching-family", "daddy-and-me", "mommy-and-me", "siblings", "couples",
                    "maternity", "daddy-me", "mommy-me")
 SLEEPWEAR_RE = re.compile(r"pajama|pyjama|nightgown|sleepwear", re.I)
+# (label, pattern, level). First match wins, so FAIL patterns come first.
 MAKER_SIZE_RES = (
-    ("bare cm", re.compile(r"^\s*\d+(?:[.,]\d+)?\s*(?:cm)?\s*$", re.I)),
-    ("cm code", re.compile(r"^\s*\d+\s*cm\b", re.I)),
-    ("T code", re.compile(r"^\s*T\s?\d+\b")),
-    ("Adult", re.compile(r"\bAdult\b", re.I)),
-    ('lowercase "years"', re.compile(r"\byears\b")),
+    ("T code", re.compile(r"\d\s*T\b|^\s*T\s?\d+\b"), "FAIL"),            # Boy 2T, Girl 1-2T, 3-4T, T110
+    ("cm code", re.compile(r"\d\s*cm\b", re.I), "FAIL"),                  # 90cm, Child 110 cm
+    ("bare number", re.compile(r"^\s*\d+(?:[.,]\d+)?\s*$"), "FAIL"),     # 120
+    # Maker notes in brackets, e.g. "S (Adult Normal/Extended Version)"; a plain size conversion such as
+    # "S (US 4)" or "M (EU 38)" is shopper-facing and allowed.
+    ("maker note", re.compile(r"\((?!\s*(?:US|UK|EU|AU)\s*\d+(?:[-/]\d+)?\s*\))[^)]*\)", re.I), "FAIL"),
+    ("Adult", re.compile(r"\bAdult\b", re.I), "NOTE"),
+    ('lowercase "years"', re.compile(r"\byears?\b"), "NOTE"),
 )
 MIN_FIRST_PHOTO_WIDTH = 500
 FIRST_N_AVAILABLE = 24
@@ -117,17 +124,25 @@ def run_checks(data: dict) -> list[dict]:
     by_id = {p["id"]: p for p in products}
     findings: list[dict] = []
 
-    def add(check: str, product: dict, detail: str) -> None:
-        findings.append({"check": check, "owner": owner_of(product), "handle": product["handle"], "detail": detail})
+    def add(check: str, product: dict, detail: str, level: str = "FAIL") -> None:
+        findings.append({"check": check, "level": level, "owner": owner_of(product), "handle": product["handle"],
+                         "detail": detail})
 
     positions: dict[str, list[str]] = defaultdict(list)
+    not_in_tail: set[str] = set()  # sold-out products placed above an available product in some manual collection
+    in_manual: set[str] = set()
     for col in data.get("collections", []):
         if not col.get("manual"):
             continue
+        order = [by_id.get(pid) for pid in col["active_order"]]
+        last_available = max((i for i, prod in enumerate(order) if prod and not fully_unavailable(prod)), default=-1)
         for pos, pid in enumerate(col["active_order"], start=1):
             product = by_id.get(pid)
             if not product:
                 continue
+            in_manual.add(pid)
+            if pos - 1 < last_available:
+                not_in_tail.add(pid)
             if pos <= FIRST_N_AVAILABLE:
                 positions[pid].append(f"{col['handle']}#{pos}")
             # Pajama collections are where sleepwear belongs; only flag it elsewhere.
@@ -141,11 +156,14 @@ def run_checks(data: dict) -> list[dict]:
             add("variant_without_photo", p, f"{len(no_photo)} of {len(p['variants'])} variants, e.g. {no_photo[0]}")
         if fully_unavailable(p):
             where = ", ".join(positions.get(p["id"], [])) or "not in any first 24"
-            add("fully_unavailable", p, f"first 24: {where}")
+            if p["id"] in in_manual and p["id"] not in not_in_tail:
+                add("fully_unavailable", p, f"last in every manual collection; first 24: {where}", "NOTE")
+            else:
+                add("fully_unavailable", p, f"first 24: {where}")
         for value in p.get("sizeValues", []):
-            for label, rx in MAKER_SIZE_RES:
+            for label, rx, level in MAKER_SIZE_RES:
                 if rx.search(value):
-                    add("maker_size_label", p, f'"{value}" ({label})')
+                    add("maker_size_label", p, f'"{value}" ({label})', level)
                     break
         for ref in p.get("related", []):
             target = by_id.get(ref["id"])
@@ -186,24 +204,31 @@ def render_markdown(findings: list[dict], counts: dict, stamp: str, product_coun
         f"Run {stamp} by ops/scripts/store_health_check.py, read-only, {product_count} ACTIVE products. "
         "Owners come from the handle, then collection membership. Each expert fixes only its own rows.",
         "",
-        "| Check | FAILs |",
-        "|---|---|",
+        "| Check | FAILs | NOTEs |",
+        "|---|---|---|",
     ]
-    lines += [f"| {CHECKS[c]} (`{c}`) | {counts.get(c, 0)} |" for c in CHECKS]
-    by_owner: dict[str, list[dict]] = defaultdict(list)
-    for f in findings:
-        by_owner[f["owner"]].append(f)
-    for owner in OWNERS:
-        rows = by_owner.get(owner)
-        if not rows:
+    notes = {c: sum(1 for f in findings if f["check"] == c and f.get("level") == "NOTE") for c in CHECKS}
+    lines += [f"| {CHECKS[c]} (`{c}`) | {counts.get(c, 0)} | {notes[c]} |" for c in CHECKS]
+    for level, title in (("FAIL", "FAILs (fix)"), ("NOTE", "NOTEs (cosmetic or low risk, no action required)")):
+        rows_at = [f for f in findings if f.get("level", "FAIL") == level]
+        if not rows_at:
             continue
-        lines += ["", f"## {owner} ({len(rows)})", ""]
-        merged: dict[tuple[str, str], list[str]] = defaultdict(list)  # one line per check and listing
-        for f in rows:
-            merged[(f["check"], f["handle"])].append(f["detail"])
-        for (check, handle), details in sorted(merged.items(), key=lambda kv: (list(CHECKS).index(kv[0][0]), kv[0][1])):
-            lines.append(f"- `{check}` {handle}: {'; '.join(details)}")
-    if not findings:
+        lines += ["", f"# {title}"]
+        by_owner: dict[str, list[dict]] = defaultdict(list)
+        for f in rows_at:
+            by_owner[f["owner"]].append(f)
+        for owner in OWNERS:
+            rows = by_owner.get(owner)
+            if not rows:
+                continue
+            merged: dict[tuple[str, str], list[str]] = defaultdict(list)  # one line per check and listing
+            for f in rows:
+                merged[(f["check"], f["handle"])].append(f["detail"])
+            lines += ["", f"## {owner} {level} ({len(rows)} rows, {len(merged)} lines)", ""]
+            for (check, handle), details in sorted(merged.items(),
+                                                   key=lambda kv: (list(CHECKS).index(kv[0][0]), kv[0][1])):
+                lines.append(f"- `{check}` {handle}: {'; '.join(details)}")
+    if not any(f.get("level", "FAIL") == "FAIL" for f in findings):
         lines += ["", "No FAILs."]
     return "\n".join(lines) + "\n"
 
@@ -215,20 +240,25 @@ class Admin:
 
     def gql(self, query: str, variables: dict | None = None) -> dict:
         body = json.dumps({"query": query, "variables": variables or {}}).encode()
-        for attempt in range(8):
+        for attempt in range(30):  # patient: peers share the rate bucket
             req = urllib.request.Request(self.url, data=body, headers={
                 "Content-Type": "application/json", "X-Shopify-Access-Token": self.token})
             try:
                 with urllib.request.urlopen(req, timeout=90) as resp:
                     payload = json.loads(resp.read())
             except urllib.error.HTTPError as exc:
-                if exc.code in (429, 502, 503) and attempt < 7:
+                if exc.code in (429, 502, 503) and attempt < 29:
                     time.sleep(2 + 3 * attempt)
                     continue
                 raise
             errors = payload.get("errors") or []
-            if any((e.get("extensions") or {}).get("code") == "THROTTLED" for e in errors) and attempt < 7:
-                time.sleep(2 + 3 * attempt)
+            throttled = any((e.get("extensions") or {}).get("code") == "THROTTLED"
+                            or "throttled" in str(e.get("message", "")).lower() for e in errors)
+            if throttled and attempt < 29:  # the store's rate bucket is shared with other sessions
+                cost = (payload.get("extensions") or {}).get("cost") or {}
+                status = cost.get("throttleStatus") or {}
+                need = (cost.get("requestedQueryCost") or 0) - (status.get("currentlyAvailable") or 0)
+                time.sleep(max(2.0, need / (status.get("restoreRate") or 50) + 1) + min(3 * attempt, 30))
                 continue
             if errors:
                 raise RuntimeError("; ".join(e.get("message", "error") for e in errors))
@@ -236,7 +266,7 @@ class Admin:
         raise RuntimeError("throttled")
 
 
-PRODUCTS_Q = """query($c:String){products(first:25,after:$c,query:"status:active"){pageInfo{hasNextPage endCursor}
+PRODUCTS_Q = """query($c:String){products(first:10,after:$c,query:"status:active"){pageInfo{hasNextPage endCursor}
  nodes{id handle productType tags collections(first:40){nodes{handle}}
   featuredMedia{... on MediaImage{image{width}}}
   options{name values}
@@ -244,7 +274,7 @@ PRODUCTS_Q = """query($c:String){products(first:25,after:$c,query:"status:active
   metafield(namespace:"shopify--discovery--product_recommendation",key:"related_products"){
    references(first:20){nodes{... on Product{id handle status}}}}}}}"""
 COLLECTIONS_Q = """query($c:String){collections(first:100,after:$c){pageInfo{hasNextPage endCursor} nodes{id handle sortOrder}}}"""
-COLLECTION_PRODUCTS_Q = """query($id:ID!){collection(id:$id){products(first:80,sortKey:COLLECTION_DEFAULT){nodes{id status}}}}"""
+COLLECTION_PRODUCTS_Q = """query($id:ID!){collection(id:$id){products(first:250,sortKey:COLLECTION_DEFAULT){nodes{id status}}}}"""
 
 
 def fetch_store(admin: Admin) -> dict:
@@ -295,16 +325,18 @@ def main(argv: list[str] | None = None) -> int:
         print(f"store health check: API error ({type(exc).__name__}: {str(exc)[:200]})", file=sys.stderr)
         return 2
     findings = run_checks(data)
-    counts = {c: sum(1 for f in findings if f["check"] == c) for c in CHECKS}
+    counts = {c: sum(1 for f in findings if f["check"] == c and f["level"] == "FAIL") for c in CHECKS}
+    notes = {c: sum(1 for f in findings if f["check"] == c and f["level"] == "NOTE") for c in CHECKS}
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     if not args.no_report:
         Path(args.report).write_text(render_markdown(findings, counts, stamp, len(data["products"])), encoding="utf-8")
     if args.json:
         print(json.dumps({"run": stamp, "active_products": len(data["products"]), "counts": counts,
-                          "findings": findings}, indent=1, ensure_ascii=False))
+                          "notes": notes, "findings": findings}, indent=1, ensure_ascii=False))
     else:
-        print(f"{len(data['products'])} ACTIVE products; FAILs: " + ", ".join(f"{c}={n}" for c, n in counts.items()))
-    return 1 if findings else 0
+        print(f"{len(data['products'])} ACTIVE products; FAILs: " + ", ".join(f"{c}={n}" for c, n in counts.items())
+              + "; NOTEs: " + ", ".join(f"{c}={n}" for c, n in notes.items() if n))
+    return 1 if any(counts.values()) else 0
 
 
 if __name__ == "__main__":

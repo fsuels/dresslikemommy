@@ -29,7 +29,13 @@ def main() -> None:
                        variants=[{"title": "Father M", "availableForSale": True, "hasMedia": False}])
     sold_out = product("P4", "pom-pom-star-family-matching-sweaters",
                        variants=[{"title": "Child 2 Years", "availableForSale": False, "hasMedia": True}])
-    maker = product("P5", "ruffle-mommy-and-me-dresses", sizeValues=["110cm", "Mother S", "Child 5-6 years"])
+    # Calidad's real cases (2026-12-06): T codes on tropical family sets, cm and a maker note on the French halter dress.
+    maker = product("P5", "ruffle-mommy-and-me-dresses",
+                    sizeValues=["90cm", "160cm", "Boy 2T", "Girl 1-2T", "S (Adult Normal/Extended Version)", "120",
+                                "Mother S", "S (US 4)", "Mother S – Regular Length", "Father 2XL", "Child 5-6 years",
+                                "Adult M"])
+    tail = product("P11", "old-plaid-daddy-and-me-shirts",
+                   variants=[{"title": "Father M", "availableForSale": False, "hasMedia": True}])
     pajama = product("P6", "plaid-tree-family-matching-pajamas", productType="Matching Family Pajamas")
     related_bad = product("P7", "teal-palm-daddy-and-me-shirts", related=[
         {"id": "P7", "handle": "teal-palm-daddy-and-me-shirts", "status": "ACTIVE"},
@@ -39,18 +45,21 @@ def main() -> None:
     twin_a = product("P8", "red-heart-mommy-and-me-sweaters")
     twin_b = product("P9", "red-heart-family-matching-sweaters")
     narrow = product("P10", "navy-raglan-siblings-matching-sweatshirts", firstPhotoWidth=416)
-    data = {"products": [clean, ok2, no_photo, sold_out, maker, pajama, related_bad, twin_a, twin_b, narrow],
-            "collections": [{"handle": "daddy-me", "manual": True, "active_order": ["P6", "P1", "P4"]},
+    data = {"products": [clean, ok2, no_photo, sold_out, maker, pajama, related_bad, twin_a, twin_b, narrow, tail],
+            "collections": [{"handle": "daddy-me", "manual": True, "active_order": ["P6", "P1", "P4", "P2", "P11"]},
                             {"handle": "family-pajamas", "manual": True, "active_order": ["P6"]},
                             {"handle": "auto", "manual": False, "active_order": ["P6"]}]}
 
     findings = run_checks(data)
     got = {(f["check"], f["handle"]) for f in findings}
     assert ("variant_without_photo", "green-daisy-daddy-and-me-shirts") in got
-    sold = [f for f in findings if f["check"] == "fully_unavailable"]
-    assert len(sold) == 1 and "daddy-me#3" in sold[0]["detail"], sold
-    makers = [f["detail"] for f in findings if f["check"] == "maker_size_label"]
-    assert len(makers) == 2 and any("110cm" in d for d in makers) and any("years" in d for d in makers), makers
+    sold = {f["handle"]: f["level"] for f in findings if f["check"] == "fully_unavailable"}
+    # P4 sits above an available product -> FAIL; P11 is last in its only manual collection -> NOTE.
+    assert sold == {"pom-pom-star-family-matching-sweaters": "FAIL", "old-plaid-daddy-and-me-shirts": "NOTE"}, sold
+    makers = {f["detail"].split('" (')[0].strip('"'): f["level"] for f in findings if f["check"] == "maker_size_label"}
+    assert makers == {"90cm": "FAIL", "160cm": "FAIL", "Boy 2T": "FAIL", "Girl 1-2T": "FAIL",
+                      "S (Adult Normal/Extended Version)": "FAIL", "120": "FAIL",
+                      "Child 5-6 years": "NOTE", "Adult M": "NOTE"}, makers
     sleep = [f for f in findings if f["check"] == "sleepwear_in_first16"]
     assert len(sleep) == 1 and "position 1" in sleep[0]["detail"], sleep  # pajama and automatic collections ignored
     bad = sorted(f["detail"].split(": ", 1)[1] for f in findings if f["check"] == "bad_related_product")
@@ -67,9 +76,12 @@ def main() -> None:
     assert design_name("red-cable-crew-daddy-and-me-sweaters") == "red-cable-crew"
     assert design_name("men-s-short-sleeve-cotton-button-up-shirt") == ""
 
-    counts = {c: sum(1 for f in findings if f["check"] == c) for c in CHECKS}
+    counts = {c: sum(1 for f in findings if f["check"] == c and f["level"] == "FAIL") for c in CHECKS}
     report = render_markdown(findings, counts, "2026-12-06T00:00Z", len(data["products"]))
-    assert "## daddy-and-me" in report and "http" not in report
+    assert "## daddy-and-me FAIL" in report and "## daddy-and-me NOTE" in report and "http" not in report
+    notes_only = [f for f in run_checks({"products": [tail], "collections": [
+        {"handle": "daddy-me", "manual": True, "active_order": ["P11"]}]})]
+    assert notes_only and all(f["level"] == "NOTE" for f in notes_only), notes_only
     assert run_checks({"products": [clean, ok2], "collections": []}) == []
     print("store health check fixtures: PASS")
 
