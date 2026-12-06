@@ -62,3 +62,6 @@
 - Size range and men's note now say Man S–2XL in English and 20 locales; SEO description updated.
 - Landed at an assumed 600 g: 47.6% (at 700 g: 50.0%). Confirm the per-size weight and that maker 3XL/4XL are in stock at the 1688 turn (activation condition).
 - Rollback: delete the two variants and restore body/SEO/tags from the scratch receipt (before-state captured).
+
+## Activation condition (CEO 2026-12-06, tightened)
+Stays DRAFT until ALL three hold: (1) Calidad PASS (photos/text PASS 2026-12-06; the 10-size chart is with Calidad); (2) the couples 1688 turn confirms the senda offer is still listed with the red adult sizes (S-4XL) in stock and a 48 h promise; (3) senda is back to GOOD in ops/sourcing/VENDOR_TRACK_RECORD.md with 5 clean orders picked up within 48 h (median order time with us was 64 h, which fails the ship-within-48-h rule). If the offer is gone, delete this DRAFT.
