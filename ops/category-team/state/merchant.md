@@ -294,3 +294,26 @@ Then classify each issue: fixable in Shopify product data vs feed/Worker vs Merc
   - Countries: Mexico 24.5K impressions, 8 clicks (0.03%), the lowest. Australia 0.11%, US 0.53%, Canada 0.68%.
   - Pick: Mexican Spanish native read of the 12 Family Christmas knits, plus a check of the Mexico offer.
   - File: merchant-batch42-translation-readback-knit-attributes-countries-2026-12-06.md.
+- 2026-12-06 19:49:38–19:52:11Z Daddy AFTER: ru/el/ar/hi/he/ja/ko bodies on 5 sweaters and 19 shirts (commit 0e3aaf3). Next: es vosotros bodies on player-1-and-player-2, pizza-slice and red-diamond-knit, plus ja «Tシャツセット» on 6 tees (some ja search descriptions). ja has no feed offers, so no Merchant readback; time to follow.
+- 2026-12-06 notices 19:52–20:07Z. Body-only unless noted; no feed text moves, and no listing in the suffix test was touched.
+  - Mommy: it search title on the chic swimsuit set «mamma e figlia» ~19:52Z (b3edbf5). **Reaches the it offer; read back at 03:30Z.** Mommy next: red-resort skirt note, 2 sv size headings, pt-BR/da/no/fi/cs bodies on top 15 non-knits.
+  - Daddy:
+    - es bodies (3) and ja search descriptions (5 tees) to 19:55:17Z (ja has no feed offers).
+    - ru/el/ar/hi/he/ja/ko bodies on 24 more listings 19:59:59–20:01:31Z (1912396).
+  - Family:
+    - pl red-plaid restore pilot 19:55Z.
+    - picnic-plaid 6-locale restore 19:58:29Z.
+    - nl/sv tees, 240 fixes, 19:59:32Z (1505e84).
+    - pl restore on 13 tees 20:03:42Z.
+    - nl/sv/pl/ro/it calque fixes, 67, 20:06:42Z (f4200f7).
+    - No more Family writes until the CEO answers.
+  - Couples:
+    - Family tees da/no/fi/pt-BR/cs 19:48–19:59Z (sent as 14:48–14:59 EST; 9982bdd, 5786a39, 40b7970, 9bd48dd, fbbe39b).
+    - BEFORE: pt-BR/da/no/fi/cs bodies on Mommy's 14 knits plus together-heart.
+  - Maternity: BEFORE fi/cs/el/ru/ja/ko bodies, 45 changes.
+- 2026-12-06 20:04–20:08Z Couples AFTER: Mommy's 14 knits, bodies in da/no/fi/pt-BR/cs (8a2129a, 0d5f8ab, 293fc0b, 57b6086, aff5cba). Next: own couples listings in 17 languages, notice first.
+- 2026-12-06 20:25Z batch 43: Mexico and Australia knit offers.
+  - Mexico is served by USD_544866401 (es, USD). Approved; Google shows «MXN 711.41 (USD 36)» against a page median of MXN 290 (55 prices). No shipping or delivery text on our cards. Google's card title is «Dress Like Mommy Adulto …», so the Spanish wording is not the cause.
+  - Australia: AU feed, A$67 sale (+20% price list), A$0 shipping from the feed. The Australian Google view hit a CAPTCHA: BLOCKED, not bypassed.
+  - Pick: no Spanish rewrite. Leave both and add them to Frank's January price review.
+  - File: merchant-batch43-mexico-australia-knit-offers-2026-12-06.md.
