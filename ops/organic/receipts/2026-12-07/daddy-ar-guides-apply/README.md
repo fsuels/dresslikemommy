@@ -1,0 +1,36 @@
+# ar Daddy & Me guides: native-read rows, sweater-word pass, dance retranslation (+1 he link). Receipt (Experto Daddy & Me, 2026-12-07)
+
+**Writer split:**
+- **Mommy** (the ar writer) applied my rows on her 3 guides in bb5b461: daddy-christmas (the «wool» truth fix), the ultimate guide and fathers-day.
+- **Me:** the other 6 guides, plus a full retranslation of the dance guide.
+
+**Authority:**
+- SEO: claim on whatever Mommy hands over, yes to the «سترة»→«كنزة» pass, yes to the dance retranslation.
+- CEO: approved.
+
+| step | writes | rows/fields | what |
+|---|---|---|---|
+| native-read-row | 14 | 24 | rows from daddy-ar-blog-guides-findings on back-to-school, daddy-and-baby, fall, spring, sweaters guide and father-and-son |
+| kanza-pass | 1 | 2 fields | sweaters guide: 23 × «سترة/سترات» → «كنزة/كنزات» in the body and 1 in the meta description, only where the word means sweater |
+| retranslation | 1 | 5 fields | daddy-daughter-dance-matching-outfits, full ar from the current English (the old ar was outdated and missing the 5-product section) |
+| he-link-title | 1 | 1 field | mommy-and-me-summer-dress-guide: navy-gingham-bow text in 4 places now equals its live he title (Mommy d50d716) |
+
+**Kept where «سترة» means something else:**
+- «السترة الخارجية» = jacket.
+- The «zip layer» in daddy-and-baby.
+- The vest in the ivory linen set.
+- "jacket" ×3 in the dance guide.
+
+## Checks
+
+- English digest unchanged before every write.
+- Tags identical to the English. In the retranslation, hrefs carry /ar/ and alt text is translated.
+- Figures are the same.
+- Product link text equals the live ar product title; all 5 linked products are ACTIVE.
+- Size labels use the live ar option labels.
+- «bestie» stays in English, and the note that pants are not included is kept.
+- No pajamas text exists in these guides.
+- Every field read back equal. The dance guide has 0 outdated fields.
+- **Live:** all 7 pages return 200 with the new text; 0 «أبي وأنا» left in my 6 guides.
+
+**Not applied:** the row with «نافذة التسليم المقدرة», which is in Mommy's fathers-day guide and no longer live.
