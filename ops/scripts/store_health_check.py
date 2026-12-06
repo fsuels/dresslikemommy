@@ -1,0 +1,311 @@
+#!/usr/bin/env python3
+"""Read-only store health check (Experto Daddy & Me for the CEO, 2026-12-06).
+
+Runs seven checks over every ACTIVE product through the Admin API token and prints FAILs grouped by the owning
+category expert. No writes, no model calls, so it costs no tokens to run.
+
+  1 variant_without_photo      ACTIVE product with a variant that has no photo
+  2 fully_unavailable          ACTIVE product whose every variant is unavailable (+ first-24 positions in manual collections)
+  3 maker_size_label           Size values that look like maker codes: bare cm, "T" codes, "Adult", lowercase "years"
+  4 sleepwear_in_first16       Kids' sleepwear (pajama / nightgown types) in the first 16 of a non-pajama manual collection
+  5 bad_related_product        related_products entry that is not ACTIVE, fully unavailable, the product itself, or sleepwear
+  6 design_repeat_untagged     Same design name ACTIVE in two categories and more than one version lacks dlm-design-repeat
+  7 narrow_first_photo         First photo narrower than 500 px
+
+Usage: store_health_check.py [--json] [--report PATH] [--no-report]
+Writes ops/category-team/state/store-health-latest.md (handles only: no secrets, no vendor URLs).
+Exit code 1 when any check FAILs, 0 when clean, 2 on an API error.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+from collections import defaultdict
+from datetime import datetime, timezone
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+DEFAULT_REPORT = REPO_ROOT / "ops/category-team/state/store-health-latest.md"
+API_VERSION = "2025-07"
+CHECKS = {
+    "variant_without_photo": "ACTIVE product with a variant that has no photo",
+    "fully_unavailable": "ACTIVE product with every variant unavailable",
+    "maker_size_label": "Size value looks like a maker code",
+    "sleepwear_in_first16": "Kids' sleepwear in the first 16 of a manual collection",
+    "bad_related_product": "related_products entry that should not be shown",
+    "design_repeat_untagged": "Same design in two categories without dlm-design-repeat",
+    "narrow_first_photo": "First photo narrower than 500 px",
+}
+OWNERS = ("mommy-and-me", "daddy-and-me", "family-matching", "siblings", "couples", "maternity", "unassigned")
+CATEGORY_TOKENS = ("family-matching", "matching-family", "daddy-and-me", "mommy-and-me", "siblings", "couples",
+                   "maternity", "daddy-me", "mommy-me")
+SLEEPWEAR_RE = re.compile(r"pajama|pyjama|nightgown|sleepwear", re.I)
+MAKER_SIZE_RES = (
+    ("bare cm", re.compile(r"^\s*\d+(?:[.,]\d+)?\s*(?:cm)?\s*$", re.I)),
+    ("cm code", re.compile(r"^\s*\d+\s*cm\b", re.I)),
+    ("T code", re.compile(r"^\s*T\s?\d+\b")),
+    ("Adult", re.compile(r"\bAdult\b", re.I)),
+    ('lowercase "years"', re.compile(r"\byears\b")),
+)
+MIN_FIRST_PHOTO_WIDTH = 500
+FIRST_N_AVAILABLE = 24
+FIRST_N_SLEEPWEAR = 16
+
+
+def _has(text: str, pattern: str) -> bool:
+    return re.search(r"(?<![a-z])(?:" + pattern + r")(?![a-z])", text) is not None
+
+
+def owner_of(product: dict) -> str:
+    """Owning category expert from the handle first, then collection membership."""
+    h = product["handle"].lower()
+    words = h.replace("-", " ")
+    cols = set(product.get("collections") or [])
+    if "maternity" in h or (product.get("productType") or "").lower().startswith("maternity") or "maternity" in cols:
+        return "maternity"
+    if _has(words, "couples?|his and hers"):
+        return "couples"
+    if _has(words, "siblings?"):
+        return "siblings"
+    if re.match(r"(daddy|father|dad|men|mens|men s)\b", words):
+        return "daddy-and-me"
+    if re.match(r"(mommy|mother|mom|mum)\b", words):
+        return "mommy-and-me"
+    if _has(words, "family|families"):
+        return "family-matching"
+    if _has(words, "daddy|father|dad|men s|men"):
+        return "daddy-and-me"
+    if _has(words, "mommy|mother|mom|daughter"):
+        return "mommy-and-me"
+    for col, owner in (("daddy-me", "daddy-and-me"), ("daddy-and-me", "daddy-and-me"), ("mommy-and-me", "mommy-and-me"),
+                       ("siblings-matching-outfits", "siblings"), ("couples", "couples"), ("matching-outfits", "family-matching")):
+        if col in cols:
+            return owner
+    return "unassigned"
+
+
+def design_name(handle: str) -> str:
+    """'red-cable-crew-daddy-and-me-sweaters' -> 'red-cable-crew'; '' when the handle has no category token."""
+    best = None
+    for token in CATEGORY_TOKENS:
+        idx = handle.find("-" + token)
+        if idx > 0 and (best is None or idx < best):
+            best = idx
+    return handle[:best] if best else ""
+
+
+def is_sleepwear(product: dict) -> bool:
+    return bool(SLEEPWEAR_RE.search(product.get("productType") or ""))
+
+
+def fully_unavailable(product: dict) -> bool:
+    variants = product.get("variants") or []
+    return bool(variants) and not any(v.get("availableForSale") for v in variants)
+
+
+def run_checks(data: dict) -> list[dict]:
+    """data = {"products": [...ACTIVE products...], "collections": [{"handle", "manual", "active_order": [ids]}]}"""
+    products = data["products"]
+    by_id = {p["id"]: p for p in products}
+    findings: list[dict] = []
+
+    def add(check: str, product: dict, detail: str) -> None:
+        findings.append({"check": check, "owner": owner_of(product), "handle": product["handle"], "detail": detail})
+
+    positions: dict[str, list[str]] = defaultdict(list)
+    for col in data.get("collections", []):
+        if not col.get("manual"):
+            continue
+        for pos, pid in enumerate(col["active_order"], start=1):
+            product = by_id.get(pid)
+            if not product:
+                continue
+            if pos <= FIRST_N_AVAILABLE:
+                positions[pid].append(f"{col['handle']}#{pos}")
+            # Pajama collections are where sleepwear belongs; only flag it elsewhere.
+            if pos <= FIRST_N_SLEEPWEAR and is_sleepwear(product) and not SLEEPWEAR_RE.search(col["handle"]):
+                add("sleepwear_in_first16", product, f"{col['handle']} position {pos}")
+
+    design_groups: dict[str, list[dict]] = defaultdict(list)
+    for p in products:
+        no_photo = [v["title"] for v in p.get("variants", []) if not v.get("hasMedia")]
+        if no_photo:
+            add("variant_without_photo", p, f"{len(no_photo)} of {len(p['variants'])} variants, e.g. {no_photo[0]}")
+        if fully_unavailable(p):
+            where = ", ".join(positions.get(p["id"], [])) or "not in any first 24"
+            add("fully_unavailable", p, f"first 24: {where}")
+        for value in p.get("sizeValues", []):
+            for label, rx in MAKER_SIZE_RES:
+                if rx.search(value):
+                    add("maker_size_label", p, f'"{value}" ({label})')
+                    break
+        for ref in p.get("related", []):
+            target = by_id.get(ref["id"])
+            reason = None
+            if ref["id"] == p["id"]:
+                reason = "points to itself"
+            elif ref.get("status") != "ACTIVE" or target is None:
+                reason = f"not ACTIVE ({ref.get('status', 'unknown')})"
+            elif fully_unavailable(target):
+                reason = "fully unavailable"
+            elif is_sleepwear(target):
+                reason = "kids' sleepwear"
+            if reason:
+                add("bad_related_product", p, f"{ref.get('handle', ref['id'])}: {reason}")
+        width = p.get("firstPhotoWidth")
+        if width is None:
+            add("narrow_first_photo", p, "no first photo")
+        elif width < MIN_FIRST_PHOTO_WIDTH:
+            add("narrow_first_photo", p, f"{width} px")
+        name = design_name(p["handle"])
+        if name:
+            design_groups[name].append(p)
+
+    for name, group in design_groups.items():
+        owners = {owner_of(p) for p in group}
+        untagged = [p for p in group if "dlm-design-repeat" not in (p.get("tags") or [])]
+        if len(owners) > 1 and len(untagged) > 1:
+            others = ", ".join(sorted(x["handle"] for x in untagged))
+            for p in untagged:
+                add("design_repeat_untagged", p, f"design '{name}' untagged in: {others}")
+    return findings
+
+
+def render_markdown(findings: list[dict], counts: dict, stamp: str, product_count: int) -> str:
+    lines = [
+        "# Store health check (latest run)",
+        "",
+        f"Run {stamp} by ops/scripts/store_health_check.py, read-only, {product_count} ACTIVE products. "
+        "Owners come from the handle, then collection membership. Each expert fixes only its own rows.",
+        "",
+        "| Check | FAILs |",
+        "|---|---|",
+    ]
+    lines += [f"| {CHECKS[c]} (`{c}`) | {counts.get(c, 0)} |" for c in CHECKS]
+    by_owner: dict[str, list[dict]] = defaultdict(list)
+    for f in findings:
+        by_owner[f["owner"]].append(f)
+    for owner in OWNERS:
+        rows = by_owner.get(owner)
+        if not rows:
+            continue
+        lines += ["", f"## {owner} ({len(rows)})", ""]
+        merged: dict[tuple[str, str], list[str]] = defaultdict(list)  # one line per check and listing
+        for f in rows:
+            merged[(f["check"], f["handle"])].append(f["detail"])
+        for (check, handle), details in sorted(merged.items(), key=lambda kv: (list(CHECKS).index(kv[0][0]), kv[0][1])):
+            lines.append(f"- `{check}` {handle}: {'; '.join(details)}")
+    if not findings:
+        lines += ["", "No FAILs."]
+    return "\n".join(lines) + "\n"
+
+
+class Admin:
+    def __init__(self, domain: str, token: str):
+        self.url = f"https://{domain}/admin/api/{API_VERSION}/graphql.json"
+        self.token = token
+
+    def gql(self, query: str, variables: dict | None = None) -> dict:
+        body = json.dumps({"query": query, "variables": variables or {}}).encode()
+        for attempt in range(8):
+            req = urllib.request.Request(self.url, data=body, headers={
+                "Content-Type": "application/json", "X-Shopify-Access-Token": self.token})
+            try:
+                with urllib.request.urlopen(req, timeout=90) as resp:
+                    payload = json.loads(resp.read())
+            except urllib.error.HTTPError as exc:
+                if exc.code in (429, 502, 503) and attempt < 7:
+                    time.sleep(2 + 3 * attempt)
+                    continue
+                raise
+            errors = payload.get("errors") or []
+            if any((e.get("extensions") or {}).get("code") == "THROTTLED" for e in errors) and attempt < 7:
+                time.sleep(2 + 3 * attempt)
+                continue
+            if errors:
+                raise RuntimeError("; ".join(e.get("message", "error") for e in errors))
+            return payload["data"]
+        raise RuntimeError("throttled")
+
+
+PRODUCTS_Q = """query($c:String){products(first:25,after:$c,query:"status:active"){pageInfo{hasNextPage endCursor}
+ nodes{id handle productType tags collections(first:40){nodes{handle}}
+  featuredMedia{... on MediaImage{image{width}}}
+  options{name values}
+  variants(first:100){nodes{title availableForSale media(first:1){nodes{id}}}}
+  metafield(namespace:"shopify--discovery--product_recommendation",key:"related_products"){
+   references(first:20){nodes{... on Product{id handle status}}}}}}}"""
+COLLECTIONS_Q = """query($c:String){collections(first:100,after:$c){pageInfo{hasNextPage endCursor} nodes{id handle sortOrder}}}"""
+COLLECTION_PRODUCTS_Q = """query($id:ID!){collection(id:$id){products(first:80,sortKey:COLLECTION_DEFAULT){nodes{id status}}}}"""
+
+
+def fetch_store(admin: Admin) -> dict:
+    products, cursor = [], None
+    while True:
+        page = admin.gql(PRODUCTS_Q, {"c": cursor})["products"]
+        for n in page["nodes"]:
+            size_values = [v for o in n["options"] if "size" in o["name"].lower() for v in o["values"]]
+            refs = ((n.get("metafield") or {}).get("references") or {}).get("nodes") or []
+            products.append({
+                "id": n["id"], "handle": n["handle"], "productType": n.get("productType") or "", "tags": n.get("tags") or [],
+                "collections": [c["handle"] for c in n["collections"]["nodes"]],
+                "firstPhotoWidth": ((n.get("featuredMedia") or {}).get("image") or {}).get("width"),
+                "sizeValues": size_values,
+                "variants": [{"title": v["title"], "availableForSale": v["availableForSale"],
+                              "hasMedia": bool(v["media"]["nodes"])} for v in n["variants"]["nodes"]],
+                "related": [r for r in refs if r],
+            })
+        if not page["pageInfo"]["hasNextPage"]:
+            break
+        cursor = page["pageInfo"]["endCursor"]
+    collections, cursor = [], None
+    while True:
+        page = admin.gql(COLLECTIONS_Q, {"c": cursor})["collections"]
+        for c in page["nodes"]:
+            if c["sortOrder"] != "MANUAL":
+                continue
+            nodes = admin.gql(COLLECTION_PRODUCTS_Q, {"id": c["id"]})["collection"]["products"]["nodes"]
+            collections.append({"handle": c["handle"], "manual": True,
+                                "active_order": [x["id"] for x in nodes if x["status"] == "ACTIVE"]})
+        if not page["pageInfo"]["hasNextPage"]:
+            break
+        cursor = page["pageInfo"]["endCursor"]
+    return {"products": products, "collections": collections}
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--json", action="store_true", help="print findings as JSON on stdout")
+    parser.add_argument("--report", default=str(DEFAULT_REPORT), help="markdown report path")
+    parser.add_argument("--no-report", action="store_true", help="do not write the markdown report")
+    args = parser.parse_args(argv)
+    from ops.scripts.shopify_admin_config import load_access_token, resolve_store_domain
+
+    try:
+        data = fetch_store(Admin(resolve_store_domain(), load_access_token()))
+    except Exception as exc:  # report the class of error only; never echo tokens
+        print(f"store health check: API error ({type(exc).__name__}: {str(exc)[:200]})", file=sys.stderr)
+        return 2
+    findings = run_checks(data)
+    counts = {c: sum(1 for f in findings if f["check"] == c) for c in CHECKS}
+    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    if not args.no_report:
+        Path(args.report).write_text(render_markdown(findings, counts, stamp, len(data["products"])), encoding="utf-8")
+    if args.json:
+        print(json.dumps({"run": stamp, "active_products": len(data["products"]), "counts": counts,
+                          "findings": findings}, indent=1, ensure_ascii=False))
+    else:
+        print(f"{len(data['products'])} ACTIVE products; FAILs: " + ", ".join(f"{c}={n}" for c, n in counts.items()))
+    return 1 if findings else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
