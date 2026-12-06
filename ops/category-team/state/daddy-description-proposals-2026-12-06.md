@@ -42,3 +42,29 @@ Listings: burgundy-trim-crew-daddy-and-me-sweaters, navy-cable-crew-daddy-and-me
 - Before: `Sizes available for dads and infants for a snug and comfortable fit`
 - After: `Sizes from Baby 6-9 months to Child 10-12 years, and Father M to 2XL.`
 - Why: today a buyer of a 4-year size can't tell whether a t-shirt or a onesie arrives.
+
+## 6. Compare-at prices (check 2026-12-06, 48 ACTIVE, 677 variants; nothing changed)
+The owner rule is compare-at = price + $10. 41 listings follow no compare-at at all (consistent, no strike-through shown) and 7 break the rule:
+
+| Listing | Price | Compare-at | Problem |
+|---|---|---|---|
+| green-tropical-leaf-daddy-and-me-matching-swim-shorts-for-pool-days | child 21.99 / father 24.99 | 32.45 / 35.40 | above price + $10 (+10.46 / +10.41), odd cents |
+| men-s-kids-matching-hawaiian-shirt-blue-tropical-cotton-short-sleeve-button-up | child 19.99 / father 24.99 | 24.88 (child 1-8), 29.06 (child 9-10), 36.81 (father) | father above price + $10 (+11.82); three different gaps on one page |
+| father-and-baby-matching-pizza-slice-t-shirts-whole-pizza-slice-set | 19.99 / 22.99 | 32.99 on the 4 father sizes only | missing on the 26 child/baby variants |
+| father-baby-matching-big-trouble-and-little-trouble-t-shirt-onesie-set-playful-family-outfit | 19.99 / 22.99 | 32.99 on the 4 father sizes only | missing on the 26 child/baby variants |
+| father-and-baby-matching-ctrl-c-ctrl-v-t-shirt-set-copy-and-paste-duo | 19.99 / 22.99 | 32.99 on the 4 father sizes only | missing on the 11 child variants |
+| father-baby-mr-fix-it-mr-broke-it-matching-t-shirt-onesie-set-perfect-gift-for-handy-dads | 19.99 / 22.99 | 32.99 on the 4 father sizes only | missing on the 11 child variants |
+| daddy-baby-bestie-heart-matching-t-shirt-onesie-set-adorable-father-and-child-outfit | 19.99 / 22.99 | 32.99 on the 4 father sizes only | missing on the 10 child/baby variants |
+
+Recommendation: make each of the 7 uniform at price + $10 (child 29.99 / father 32.99 on the tee sets; 31.99 / 34.99 on the green trunks; 29.99 / 34.99 on the blue shirt). Today a dad sees "sale" on his size and none on the child's, on the same page. Prices are unchanged; this needs the CEO/Frank yes.
+
+## 7. Phone read 375 px (role main, dresslikemommy/main) — burgundy-trim and red-cable vs nordic-yoke-family-matching-sweaters (9 orders since 1 Sep, the best family knit)
+- First screen (all three): header, the cover photo, and a sticky bar "Kids from $X · Adults from $Y — SELECT SIZE". Title, the size picker and the delivery line are below the first screen. Burgundy's cover = Christmas tree and fireplace; red cable = snowy park; nordic yoke = four people in snow.
+- Dad + one child: tap SELECT SIZE (scrolls to the builder, Father preselected) → dad size → ADD THIS PIECE TO BAG → tap Child → child size → ADD again: 6 taps, two separate adds. Nordic yoke is the same builder (Child/Adult + a colour row: 7 taps). After the first add I did not add to a cart, so the cart screen between the two adds is not verified.
+- Delivery line, all three: "Standard shipping included · Estimated delivery: Fri, Dec 18 – Fri, Dec 25".
+- The 3 most likely reasons a dad leaves: (1) the delivery window ends on 25 Dec, so a Christmas gift buyer cannot be sure it arrives in time (same on every knit; not mine to change); (2) "Fabric & feel: Thick, soft knit." does not answer "is it wool, is it itchy?" (the maker lists modal yarn, item 1); (3) the matching price is not obvious: "Kids from / Adults from" plus a per-piece note, so the cost of the pair (about $85) is never shown, and the title says "Matching Knits" (plural).
+- The ONE change to test first: item 1 + item 2 together on the 5 senda knits (modal yarn in the fabric line, and "each sweater is sold on its own: choose one size for dad and one for each child"). It is English text (Frank's call), fact-backed, needs no theme change, and removes reasons 2 and 3 at once. Measure add-to-cart per session on the 5 knits, 14 days before vs after; samples are small (23-39 sessions each per 28 days), so read it as direction, not proof. Not proposed: a "next person" chip or add-both button (owner removed it 2026-09-30).
+
+## 8. 26 Dec collection order (daddy-me and daddy-and-me; prepared, NOT applied)
+Exact order: ops/organic/receipts/2026-12-06/daddy-dec26-order/dec26-order-plan.json. 1-12 unchanged (my 7 winter knits/sweatshirt, Bestie, 4 all-winter family knits); 13-22 the 10 tee and onesie sets (year-round gifts, Bestie-style Valentine); 23-49 summer shirts and trunks (January cruise and beach trips; still below 16 until March); 50-59 the 10 Christmas-only family sweaters, the sold-out one last; 60 archived. Apply on 26 Dec with collectionReorderProducts on both, read back the first 24.
+Also for now (needs a yes, I did not apply it): nordic-heart-reindeer-family-matching-sweaters is sold out (0 stock, DENY) at #14 in both collections, inside the first 16; move it to #22 (end of the Christmas block).
