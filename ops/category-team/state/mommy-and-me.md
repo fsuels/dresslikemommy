@@ -222,3 +222,8 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
   - willow-mist (21), navy-gingham-bow (20), red-cable-cardigan (20), blue-gingham-collar (20): no SEO title is empty.
   - All 5: title and meta translations current in 20 languages; every image has an English alt; alt translations 480/480 current; every size is for sale.
 - 2026-12-06T06:41Z green-botanical #3 alt fix (Calidad note, CEO yes, alt text only): photo checked first, and the bottom inset does show the drawstring waist. English is now "…detail insets of the tie neck and drawstring waist", readback OK. 20 languages rewritten with --force: 20 planned, 0 rejected, 0 errors, 0 mismatches; independent readback 20/20 current. Receipts in ops/organic/receipts/2026-12-06/mm-green-botanical-alt/.
+- 2026-12-06T14:22Z CEO re-ordered the next 1688 turn (~10:10 EST) on the real sales signal since Nov 26. Mommy & Me sells DRESSES (cream-chiffon maxi, ivory-dot, ocean-bloom, blue-watercolor, tie-dye butterfly) and the cream-heart cardigan (4 orders). Order, replacing the earlier list:
+  1. Makers of the dresses that sell: their own 2026 mother-daughter dresses (long sleeve, velvet or knit) for parties and Valentine's Day.
+  2. Mother-daughter knit cardigans like cream-heart, from other makers.
+  3. Block A re-reads only if pages are left.
+  - TEAM.md rules (e4885d4): at most 4 offer pages, one at a time, ~30 s apart; maker ≥5 years, or 3–4 years with strict numbers; no photo downloads; no sleepwear. The earlier saved searches (knit cardigan/vest, winter knit dress) are fallback terms for step 2.
