@@ -1042,8 +1042,8 @@
   assign winter_md = 'now' | date: '%m%d' | plus: 0
   if collection_handle == 'family-sweaters' and seo_lang == 'en' and request.page_type == 'collection'
     if winter_md >= 1226 or winter_md <= 228
-      assign effective_meta_title = 'Matching Family Sweaters: Winter Knits for Mom, Dad & Kids'
-      assign generated_meta_description = 'Matching family sweaters for mom, dad and kids: cable knits, Fair Isle, Nordic and heart designs and cardigans, sized per person.'
+      assign effective_meta_title = 'Family Matching Sweaters: Winter Knits for Mom, Dad & Kids'
+      assign generated_meta_description = 'Family matching sweaters for mom, dad and kids: cable knits, Fair Isle, Nordic and heart designs, cardigans and sweatshirts, sized per person.'
     endif
   endif
 
