@@ -61,3 +61,12 @@ Recommendation: the season-first order. Gaps 1 and 2 only have demand now, while
 - daddy-me-shirts at position 28 for "father son matching shirts": collection title and intro work.
 - "matchande tröja pappa son" (53 impressions at 9.3) lands on /sv/collections/daddy-me: Swedish collection title work.
 - Blue-and-white paisley trunks: 121 Swedish impressions and 3 units sold since 1 October, but the listing is ARCHIVED. Reactivating it is a CEO / source decision, not a title fix.
+
+## 7. CEO decision (2026-12-06, after 3b4c4c0)
+"Sí, temporada primero", with one change: 四喜 is UNPROVEN, so no new build there until its orders prove it, and no first page spent on it (read-only at most).
+Next 1688 turn, in order (4 pages max, one at a time, side browser, SOURCING_LOCK):
+1. Dad + child Nordic / fair-isle knit with no Christmas motif, searched by keyword or image (not 四喜). The maker must pass the strict gate on its own: at least 5 years on 1688 (or 3–4 years with the strict stats), a 48 h dispatch promise, and adult + kids sizes in one offer.
+2. Plaid flannel dad + son shirt at 涟可, only if it promises 48 h dispatch.
+3. One big-trouble offer page, to confirm by photo (it sold this week with no confirmed source).
+4. Green-stripe swim image search, if a page is left.
+Also decided: dynamic-duo stays untouched; no Valentine build; the archived blue-white paisley trunks are not reactivated (owner yes needed, CEO asks with the January items).
