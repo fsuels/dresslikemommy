@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-06",
+ "by": "Experto Couples",
+ "collection": "couples (manual), visible products",
+ "visible": 82,
+ "owners": {
+  "Couples": 8,
+  "Family Matching": 74
+ },
+ "mobile_check": "375x812, English PDP: photos HEAD 200 + first image rendered, size chart (details.matching-size-guide visible, opens, table rows>1, height>0), add button enabled, size labels with role word",
+ "pass": 80,
+ "findings": [
+  {
+   "handle": "nordic-heart-reindeer-family-matching-sweaters",
+   "owner": "Family",
+   "issue": "all variants 0 stock, Sold out button, default variant sold out"
+  },
+  {
+   "handle": "pom-pom-star-family-matching-sweaters",
+   "owner": "Family",
+   "issue": "all variants 0 stock, Sold out button, default variant sold out"
+  }
+ ],
+ "broken_photos": 0,
+ "size_chart_not_opening": 0,
+ "adult_sizes_without_role": 0,
+ "buy_flow": {
+  "locales": [
+   "sv",
+   "pl",
+   "ro"
+  ],
+  "listings": 8,
+  "tests": 24,
+  "pass": 24,
+  "note": "size pick -> chart opens -> add to cart -> cart.js variant matches -> localized cart page shows translated size/colour and checkout button; stopped before checkout; cart cleared. 3 ro runs first failed because another session shared the browser cart (foreign siblings item, cart emptied); re-run 3/3 pass."
+ },
+ "source_risk": {
+  "in_private_index": "8/8",
+  "maker_confirmed": {
+   "senda GOOD": [
+    "red-cable-crew",
+    "red-striped-cuff",
+    "nordic-yoke"
+   ],
+   "sixi UNPROVEN (0 orders)": [
+    "navy-raglan"
+   ]
+  },
+  "maker_inferred_only": {
+   "red-heart": "senda, by chart/fabric match",
+   "red-diamond-knit": "sixi, from twin listing",
+   "nordic-half-zip": "index blank; listing file says senda by 2026-11-26 fabric check",
+   "vintage-argyle": "index blank; listing file says sixi"
+  }
+ }
+}
