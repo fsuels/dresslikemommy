@@ -430,3 +430,4 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
 - 2026-12-06 23:40Z pl/ar guides batches 2+3 applied under SEO claim: 21 pairs, 183 rows + 50 live-title alt/caption/link fixes, 35 fields, readback ok; measured pairs and pajama links skipped. Receipt mm-plar-guides-batch2-3-apply.
 - 2026-12-06 23:45Z ar guides: product names re-synced to Family/Daddy fixed live titles (8 bodies), Daddy wool HIGH + 2 rows applied on my dad guides. Receipt mm-ar-guide-title-resync.
 - 2026-12-06 23:46Z navy-gingham-bow he title meaning fix (gingham = bow), CEO yes; listing stays on hold; 62 chars; meta pair unchanged (follows English SEO). Receipt mm-navy-gingham-he-title.
+- 2026-12-06 23:51Z pl/ar guides batch 4 applied (10 pairs, 45 rows + 14 live-title; summer body skipped: Couples wrote it 23:49Z, guard refused; summer meta/summary rows applied) + §119 سترات fixes. Receipt mm-plar-guides-batch4-apply.
