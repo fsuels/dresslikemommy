@@ -42,5 +42,24 @@ On **ivory-pleated-off-shoulder-rosette-maternity-photoshoot-dress** and **white
 
 Why: on a phone it looks like a chart failed to load.
 
+## Listings 11–25 (second pass, 2026-12-06)
+
+### 3. Fuchsia Pink is missing from the ruffle-slit colour list (my pick: yes)
+Fuchsia Pink was added on 2026-12-05 and is now the first colour and first photo.
+
+**ruffle-slit-off-shoulder-maternity-gown**
+- Description, before: `Colors: Dusty Blue, Champagne Gold, Dusty Pink, Ivory, Deep Emerald and Burgundy.`
+- Description, after: `Colors: Fuchsia Pink, Dusty Blue, Champagne Gold, Dusty Pink, Ivory, Deep Emerald and Burgundy.`
+- SEO description, before: `… a ruffled slit skirt. 6 colors, US 2 to 26W, made to order.`
+- SEO description, after: `… a ruffled slit skirt. 7 colors, US 2 to 26W, made to order.`
+
+### 4. The same one-cell size chart on three more one-size sets (my pick: yes, with #2)
+- **Listings:** ivory-floral-lace-top-tiered-ruffle-skirt-maternity-photoshoot-set, chocolate-bandeau-draped-skirt-maternity-photoshoot-set, cream-sheer-top-bustier-skirt-maternity-photoshoot-set.
+- **Edit:** the same one as #2. Remove the "Size Chart - Dress" heading and the one-cell "One Size" table, and keep the one-size sentence after it.
+- **Check first:** if the cream set's description gives the about 50–72 kg range, keep that line.
+
+### Titles and prices, 11–25
+I read all 15 titles and prices and propose no change. On the feather robe, Black, Burgundy, Forest Green and Champagne Gold have no stock; that is the known pause until the 1688 colour photos are fixed.
+
 ## Not proposed
 Titles, prices and the make-time sentence. The make-time sentence stays gated until Frank answers the separate make-time file.

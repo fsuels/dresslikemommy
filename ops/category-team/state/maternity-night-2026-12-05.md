@@ -233,3 +233,14 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
 - **Baby shower:** sent SEO the 8 pieces.
 - **Proposals for Frank:** `ops/category-team/state/maternity-top10-proposals-for-frank-2026-12-06.md` (Red missing from 2 colour lists; one-cell size chart on 2 one-size sets).
 - Receipt: `ops/category-team/receipts/maternity-2026-12-06/top10-google-valentine-cards.json`.
+
+## Listings 11-25, close-ups, Valentine Pin set (CEO, 2026-12-06)
+- **11-25 checks:** preselected colour matches the hero on 15/15. Photo per colour OK.
+- **11-25 fixes:** 7 related lists topped up from 3 to 5 (readback 7/7). 2 alts capitalised.
+- **Proposals for Frank:** #3 Fuchsia Pink is missing from the ruffle-slit colours. #4 The one-cell size chart shows on 3 more sets.
+- **Close-ups at photo 3:** packet sent to Calidad (`side-session-notes/.../maternity-closeups-2026-12-06/`).
+  - 6 new crops from the maker photos.
+  - On 4 gowns, the existing close-up moves from 5 to 3.
+  - Not applied until Calidad gives a PASS.
+- **Pins 42-47:** Valentine maternity photoshoot set built from the winter-field photo 2 of 6 gowns, READY_FOR_OWNER. Nothing is posted.
+- Receipt: `ops/category-team/receipts/maternity-2026-12-06/listings-11-25-and-pins.json`.

@@ -329,3 +329,51 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Matching cream crewneck sweatshirts with navy raglan sleeves and a red collar for a father and son, an easy everyday winter look. Child sizes from 1-2 years, father sizes up to XL. Delivery time depends on your country; the product page shows the estimate.
 - Board: OWNER_PICK (suggest a daddy and me winter outfits board)
 - Status: READY_FOR_OWNER
+
+## Pin 42: tiered-ruffle-tulle-off-shoulder-maternity-gown — READY_FOR_OWNER (queued 2026-12-06T12:00Z, maternity expert, Valentine maternity photoshoot set, winter photos)
+- Destination: https://www.dresslikemommy.com/products/tiered-ruffle-tulle-off-shoulder-maternity-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-winter-tiered-ruffle-tulle-off-shoulder-maternity-gown (product ACTIVE by Admin readback 2026-12-06; Red in stock in all 13 sizes and preselected on the page)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/second_RED_4bbe25bf-e448-4c40-90b6-fe3e052baa5a.png?v=1796523690 (listing photo 2: Pregnant woman in a red off-shoulder maternity gown with a ruffled tulle skirt, train and front slit outdoors in a frosty winter park; downloaded and viewed OK; vertical 828x1472; a different image from the studio Pin for this gown in Pins 22-33)
+- Title: Red Ruffle Maternity Gown for a Winter Valentine Photoshoot
+- Description: A red off-shoulder maternity gown with a cloud of ruffled tulle, a train and a front slit, photographed in a frosty winter field. Also in dusty blue, black, ivory, blush pink, burgundy, emerald green. Made to order; the product page shows the make time and the delivery estimate for your country. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest the same Valentine's maternity photoshoot board as Pins 22-33)
+- Status: READY_FOR_OWNER
+
+## Pin 43: dotted-tulle-off-shoulder-maternity-gown — READY_FOR_OWNER (queued 2026-12-06T12:00Z, maternity expert, Valentine maternity photoshoot set, winter photos)
+- Destination: https://www.dresslikemommy.com/products/dotted-tulle-off-shoulder-maternity-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-winter-dotted-tulle-off-shoulder-maternity-gown (product ACTIVE by Admin readback 2026-12-06; Red in stock in all 13 sizes and preselected on the page)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/second_RED.png?v=1796523685 (listing photo 2: Pregnant woman in a red dotted tulle off-shoulder maternity gown with long sheer sleeves outdoors in a frosty winter park; downloaded and viewed OK; vertical 891x1584; a different image from the studio Pin for this gown in Pins 22-33)
+- Title: Red Dotted Tulle Maternity Gown with Sheer Sleeves for Valentine Photos
+- Description: A red dotted tulle maternity gown with long sheer sleeves worn off the shoulder and a sweeping skirt, photographed in a frosty winter field. Also in dusty blue, black, white, champagne gold, pink. Made to order; the product page shows the make time and the delivery estimate for your country. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest the same Valentine's maternity photoshoot board as Pins 22-33)
+- Status: READY_FOR_OWNER
+
+## Pin 44: deep-v-tiered-ruffle-tulle-maternity-gown — READY_FOR_OWNER (queued 2026-12-06T12:00Z, maternity expert, Valentine maternity photoshoot set, winter photos)
+- Destination: https://www.dresslikemommy.com/products/deep-v-tiered-ruffle-tulle-maternity-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-winter-deep-v-tiered-ruffle-tulle-maternity-gown (product ACTIVE by Admin readback 2026-12-06; Red in stock in all 13 sizes and preselected on the page)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/second_RED_9c21b59b-64e8-4ecd-9e86-f4ee8296a9dc.png?v=1796523695 (listing photo 2: Pregnant woman in a red deep-V maternity gown with a full skirt of tulle tiers outdoors in a frosty winter park; downloaded and viewed OK; vertical 936x1664; a different image from the studio Pin for this gown in Pins 22-33)
+- Title: Red Deep-V Tiered Tulle Maternity Gown for Valentine's Day
+- Description: A red sleeveless deep-V maternity gown with a full ball-gown skirt of tulle tiers, photographed in a frosty winter field. Also in dusty blue, champagne gold, white, black, blush pink, burgundy. Made to order; the product page shows the make time and the delivery estimate for your country. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest the same Valentine's maternity photoshoot board as Pins 22-33)
+- Status: READY_FOR_OWNER
+
+## Pin 45: ruffle-slit-off-shoulder-maternity-gown — READY_FOR_OWNER (queued 2026-12-06T12:00Z, maternity expert, Valentine maternity photoshoot set, winter photos)
+- Destination: https://www.dresslikemommy.com/products/ruffle-slit-off-shoulder-maternity-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-winter-ruffle-slit-off-shoulder-maternity-gown (product ACTIVE by Admin readback 2026-12-06; Fuchsia Pink in stock in all 13 sizes and preselected on the page)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/second_FUC.png?v=1796523700 (listing photo 2: Pregnant woman in a fuchsia pink off-shoulder maternity gown with flutter sleeves and a ruffled slit outdoors in a frosty winter park; downloaded and viewed OK; vertical 936x1664; a different image from the studio Pin for this gown in Pins 22-33)
+- Title: Fuchsia Pink Off-Shoulder Maternity Gown for a Valentine Shoot
+- Description: A fuchsia pink off-shoulder maternity gown with flutter sleeves, a high waist and a ruffled front slit, photographed in a frosty winter field. Also in dusty blue, champagne gold, dusty pink, ivory, deep emerald, burgundy. Made to order; the product page shows the make time and the delivery estimate for your country. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest the same Valentine's maternity photoshoot board as Pins 22-33)
+- Status: READY_FOR_OWNER
+
+## Pin 46: off-shoulder-sheer-tiered-ruffle-maternity-robe-gown — READY_FOR_OWNER (queued 2026-12-06T12:00Z, maternity expert, Valentine maternity photoshoot set, winter photos)
+- Destination: https://www.dresslikemommy.com/products/off-shoulder-sheer-tiered-ruffle-maternity-robe-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-winter-off-shoulder-sheer-tiered-ruffle-maternity-robe-gown (product ACTIVE by Admin readback 2026-12-06; Burgundy in stock in all 13 sizes and preselected on the page)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/second_BUR.png?v=1796523704 (listing photo 2: Pregnant woman in a burgundy sheer tiered ruffle maternity robe gown outdoors in a frosty winter park; downloaded and viewed OK; vertical 936x1664; a different image from the studio Pin for this gown in Pins 22-33)
+- Title: Burgundy Sheer Ruffle Maternity Robe for Valentine Photos
+- Description: A burgundy sheer maternity robe gown with tiered ruffles, an off-shoulder ruffle neckline and an open front, photographed in a snowy winter field. Also in sky blue, dusty rose, lilac, black. Made to order; the product page shows the make time and the delivery estimate for your country. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest the same Valentine's maternity photoshoot board as Pins 22-33)
+- Status: READY_FOR_OWNER
+
+## Pin 47: sheer-tulle-ruffle-collar-maternity-gown — READY_FOR_OWNER (queued 2026-12-06T12:00Z, maternity expert, Valentine maternity photoshoot set, winter photos)
+- Destination: https://www.dresslikemommy.com/products/sheer-tulle-ruffle-collar-maternity-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-winter-sheer-tulle-ruffle-collar-maternity-gown (product ACTIVE by Admin readback 2026-12-06; Fuchsia Pink in stock in all 13 sizes and preselected on the page)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/second_FUS.png?v=1796523709 (listing photo 2: Pregnant woman in a fuchsia pink sheer tulle maternity gown with a ruffle collar outdoors in a frosty winter park; downloaded and viewed OK; vertical 936x1664; a different image from the studio Pin for this gown in Pins 22-33)
+- Title: Fuchsia Pink Sheer Tulle Maternity Robe Gown for Valentine's Day
+- Description: A fuchsia pink sheer tulle maternity gown with a ruffle collar, puffed sleeves, a tie waist and a long ruffled train, photographed in a frosty winter field. Also in white, gray, bright blue. Made to order; the product page shows the make time and the delivery estimate for your country. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest the same Valentine's maternity photoshoot board as Pins 22-33)
+- Status: READY_FOR_OWNER
