@@ -115,3 +115,8 @@ How to read it in one pass:
 3. If the cost is above that cell, table B gives the lowest price that would pass. Any price above 54.99 is a CEO decision; this sheet sets no price.
 
 Unit costs and the offer itself stay in the private round notes; the repo records only the pass/fail result and percentages.
+
+### Price rule (CEO, 2026-12-06; replaces the reading steps above)
+A new listing is priced by the owner's formula: (CNY + 8) / 7.11 × 4.2, rounded to .99. The offer must pass both gates (landed ≤ 50%, net ≥ 35%) at that formula price at 600 g; if it fails, the offer fails. The price is never raised above the formula on our own. Because the formula price sits below the passing floor at every cost in table B, a hoodie will usually fail at the formula price.
+
+The draft packet records two numbers: (1) the formula price and its gate result; (2) the result at the 49.99–54.99 band, from table A. The CEO takes the band question to Frank only if a real offer needs it.
