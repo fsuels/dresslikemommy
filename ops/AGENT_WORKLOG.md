@@ -58192,3 +58192,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 ## 2026-12-06T06:26Z - Family Matching part 30: group D alt fix, 33 photos (family-matching expert, Opus)
 - Calidad list, CEO yes. Alt text only (fileUpdate + translationsRegister on new digest), 06:22-06:25:46Z. Each photo viewed; alts describe the real photo, no "close-up". Readback 33/33 EN + 20 locales, none outdated. No photo, order, link or template change.
 - Receipt: dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/groupD_alt_fix_part30.json (before/after per locale).
+
+## 2026-12-06T06:45Z - Family Matching part 32: nordic-heart-reindeer moved down in 8 collections (family-matching expert, Opus)
+- CEO request after the health check. collectionReorderProducts, one move per collection, to #24 (right behind the last in-stock product of the top 24). Readback: only this product moved in all 8. Other experts' collections untouched.
+- Receipt: dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/nhr_collection_demote_part32.json (order before/after, restore positions).
