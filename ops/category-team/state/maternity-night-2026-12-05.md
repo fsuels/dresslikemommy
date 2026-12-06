@@ -1,0 +1,105 @@
+# Maternity night queue — 2026-12-05
+
+Owner: Experto Maternity. Source data: 30-day ShopifyQL sessions by landing page (read 2026-12-05), Admin product readback of the 31 active listings, saved maker data in `ops/sourcing/state/recipes/` and `ops/sourcing/state/skus/`. No 1688 browsing.
+
+## Unit 1 — raise the listings (photos and descriptions)
+
+Ranking by 30-day sessions (sessions / sessions with add-to-cart): tiered ruffle off-shoulder 98/3 (+16/1 on /es), dotted tulle 47/2, pleated V-neck 38/0, ruffled tulle nude blush 31/4, strapless mermaid 24/1, tiered sweetheart 22/1 (+4/1 on /es), ruffle-trim V-neck 19/0, white lace halter set 18/0, ivory pleated rosette 17/0 (+6/1 on /es), bloom fishtail 16/1, cloud-sleeve 15/1, deep-V tiered 15/0.
+
+Photos:
+- First photo: full-length studio shot on all 31 (checked earlier today; the puff-sleeve gown fixed today).
+- Every colour is shown on a model: every extra colour has its own on-model photo linked to its variants. Swatch-only colours: 0.
+- Photos 2 to 4 today: outdoor golden hour (movement), dress form (detail), couple. No gown has a back view.
+- Back view is NOT buildable truthfully: the maker photos saved for the top 6 gowns show no back (checked desc/main images). A generated back would invent the closure (zip or lace-up). Next 1688 turn: read the back photo and closure on the offer pages (lead 2).
+
+Description gaps (English descriptions on live listings are out of my scope; proposed text for the description owner and Calidad):
+- Weeks of pregnancy: missing on 31/31.
+- Stretch: missing on 31/31.
+- Lining: missing on 30/31.
+- Transparency: missing on 12 gowns.
+- Train: missing on 7 listings (mostly the one-size sets, which have no train).
+- Size guide: present on all 31.
+- Made-to-order time: on all gowns (the 5 one-size sets ship normally).
+- Proposed line, only after lining and stretch are read from the maker: "Fabric: polyester tulle with a [lined / unlined] bodice; the tulle does not stretch, so choose by your bust today. The empire waist and full skirt leave room for the bump through the third trimester."
+- Do not publish the weeks or stretch claim before the maker data confirms it.
+
+## Unit 2 — new colours on gowns that sell (saved maker data only)
+
+- Tiered ruffle tulle off-shoulder (most sessions, 3 carts): the maker offers 28 colours at one price (¥330 for every colour and size); we list 6. One more fits under the 100-variant cap (78 → 91). Chosen: **Red**. Bright red, distinct from our Burgundy, and it makes the top gown Valentine-ready.
+  - Same cost, so price and margin are the same as the live colours.
+  - Stock 500 per size in the saved data.
+  - Photo is being generated now. Variants are added only after the Calidad photo-truth pass.
+- Dotted tulle (2 orders): the only unused maker colour is Ivory (象牙白), too close to our White. Skipped.
+- Pleated V-neck and the sheer ruffle robe: every saved maker colour is already listed.
+- Ruffled tulle nude blush (4 carts), strapless mermaid, tiered sweetheart, bloom fishtail, cloud-sleeve: the saved data has only one colour ("image colour"), so there is nothing to add without 1688 (lead 2).
+
+## Unit 3 — Valentine collection (7 maternity gowns)
+
+- Gowns: feather-trim deep-V robe, ruffle-slit off-shoulder, sheer tiered ruffle robe, deep-V tiered ruffle, tiered ruffle off-shoulder, dotted tulle, puff-sleeve ruffle cloud.
+- All 7 carry the "Valentine's Day" tag and offer a red, burgundy or pink colour with its own on-model photo. All 7 have a couple photo (image 4).
+- Gap: the 4 dusty-blue or sky-blue heroes show blue cards on the Valentine collection, and no description mentions a couple or Valentine shoot.
+- In my scope: a red couple photo for the top 2 (dotted tulle now, tiered ruffle after its Red colour), added after Calidad photo-truth as an extra gallery photo. The first photo is unchanged.
+- Proposed closing line for the description owner: "Perfect for maternity photoshoots, Valentine's and couple shoots, gender reveals and baby showers." English title unchanged.
+
+## Unit 4 — occasions for the SEO expert's guides (handles)
+
+- **Baby shower** (walkable, light train, or sets):
+  - `one-shoulder-rosette-cape-chiffon-maternity-gown`
+  - `lavender-halter-mesh-maternity-gown`
+  - `ivory-pleated-off-shoulder-rosette-maternity-photoshoot-dress`
+  - `white-lace-halter-crop-top-flowing-skirt-maternity-photoshoot-set`
+  - `ivory-floral-lace-top-tiered-ruffle-skirt-maternity-photoshoot-set`
+  - `cream-sheer-top-bustier-skirt-maternity-photoshoot-set`
+  - `boho-lace-off-shoulder-2-piece-maternity-photoshoot-set`
+  - `ruffle-slit-off-shoulder-maternity-gown`
+  - `floral-tulle-cape-slit-maternity-gown`
+- **Studio photoshoot, dramatic volume**:
+  - `tiered-ruffle-tulle-off-shoulder-maternity-gown`
+  - `puff-sleeve-ruffle-cloud-high-slit-maternity-gown`
+  - `deep-v-tiered-ruffle-tulle-maternity-gown`
+  - `pleated-ruffle-tulle-v-neck-maternity-gown`
+  - `ruffle-cloud-3d-bodice-tulle-maternity-gown`
+  - `cloud-sleeve-ruffle-tulle-slit-maternity-gown`
+  - `strapless-ruffle-tulle-mermaid-maternity-gown`
+  - `satin-statement-puff-sleeve-ruffle-train-maternity-gown`
+  - `tiered-tulle-sweetheart-sheer-waist-maternity-gown`
+- **Outdoor, beach or golden hour** (flowing sheer):
+  - `dotted-tulle-off-shoulder-maternity-gown`
+  - `off-shoulder-sheer-tiered-ruffle-maternity-robe-gown`
+  - `ruffled-tulle-off-shoulder-maternity-gown`
+  - `sheer-tulle-ruffle-collar-maternity-gown`
+  - `ruffle-tulle-v-neck-tie-waist-maternity-gown`
+  - `champagne-tulle-puff-sleeve-bow-maternity-gown`
+  - `rose-hem-tulle-off-shoulder-maternity-gown`
+  - `organza-puff-sleeve-off-shoulder-maternity-gown`
+  - `ruffle-collar-organza-off-shoulder-maternity-gown`
+  - `bloom-puff-sleeve-fishtail-maternity-gown`
+  - `ruffle-trim-v-neck-tiered-train-maternity-gown`
+  - `chocolate-bandeau-draped-skirt-maternity-photoshoot-set`
+- **Couple or Valentine shoot**: the 7 Valentine gowns in Unit 3.
+- **Gender reveal** (pink and blue offered on the same gown):
+  - `dotted-tulle-off-shoulder-maternity-gown`
+  - `deep-v-tiered-ruffle-tulle-maternity-gown`
+  - `tiered-ruffle-tulle-off-shoulder-maternity-gown`
+  - `off-shoulder-sheer-tiered-ruffle-maternity-robe-gown`
+  - `ruffle-slit-off-shoulder-maternity-gown`
+  - `puff-sleeve-ruffle-cloud-high-slit-maternity-gown`
+  - `one-shoulder-rosette-cape-chiffon-maternity-gown`
+  - `sheer-tulle-ruffle-collar-maternity-gown`
+- **Winter or long sleeve**:
+  - `dotted-tulle-off-shoulder-maternity-gown`
+  - `ruffled-tulle-off-shoulder-maternity-gown`
+  - `ruffle-tulle-v-neck-tie-waist-maternity-gown`
+  - `feather-trim-deep-v-maternity-robe-gown`
+  - `boho-lace-off-shoulder-2-piece-maternity-photoshoot-set`
+- Honest note for every guide: gowns are made to order (about 7–15 days before dispatch), so photoshoot buyers should order early.
+
+## Unit 5 — five leads for the next 1688 turn
+
+1. **Nursing knit maxi dress via AlphaShop in Chrome** (test profile). Makers 曹县孕味研发服装厂, then 曹县弯月服饰. Must ship within 48 h, store at least 5 years, pickup at least 95%. Fills the only everyday or nursing gap in the category.
+2. **Fanke offer pages for our top sellers** (no search, open from the shop's saved offers):
+   - Read the lining (里料/内衬), stretch (弹力) and closure, plus any back photo, for the tiered ruffle, dotted tulle, pleated V-neck and ruffled nude blush gowns. This unblocks the description gaps and back views.
+   - Save the full colour list of the ruffled nude blush gown (4 carts, 1 colour) and of the strapless mermaid.
+3. **Long-sleeve winter gown from Fanke**: a velvet or satin long-sleeve maternity gown with a train, newest first. Search 孕妇 丝绒 长袖 拖尾 礼服 欧美. Only Fanke or a maker that passes every rule.
+4. **Satin off-shoulder wrap gown with train**: 东莞泳顺 first, then Fanke. Satin search today found nothing qualifying. Retry with 孕妇 缎面 一字肩 礼服 拖尾.
+5. **Red Valentine gown with long sleeves** from Fanke (e.g. the dotted-tulle shape in red velvet) to deepen the Valentine collection. Check that it does not cannibalise the dotted tulle in Red.
