@@ -15,6 +15,12 @@ unchanged with its own arguments:
 Only throttle errors are retried; every other error still stops the run, and
 the target script's exit code is returned. For image alts use
 translate_image_alts_patient.py (same idea, alt tool only).
+
+Tools that start their phases as subprocesses (finalize_shopify_listing_localization.py,
+including its source-binding step) need the shim as their Python instead:
+
+  /usr/bin/python3 ops/scripts/finalize_shopify_listing_localization.py --handles H \
+      --python ops/scripts/python_throttle_retry.sh --report-json R
 """
 
 from __future__ import annotations
