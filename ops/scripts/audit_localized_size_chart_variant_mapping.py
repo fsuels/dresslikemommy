@@ -663,6 +663,114 @@ def row_order_issues(source_html: str, translated_html: str) -> list[str]:
     return issues
 
 
+RANGE_DASH_RE = re.compile(r"(?<=\d)\s*[\u2013\u2014\u2212~\uff5e\u301c]\s*(?=\d)")
+LABEL_EDGE_STRIP = " ,.;:()（）[]、，"
+
+
+def option_value_translations_query(locales: list[str]) -> str:
+    aliases = "\n".join(
+        f'          t{index}: translations(locale: "{locale}") {{ key value }}' for index, locale in enumerate(locales)
+    )
+    return (
+        "query OptionValueTranslations($id: ID!) {\n"
+        "  product(id: $id) {\n"
+        "    options {\n"
+        "      name\n"
+        "      optionValues {\n"
+        "        name\n"
+        f"{aliases}\n"
+        "      }\n"
+        "    }\n"
+        "  }\n"
+        "}\n"
+    )
+
+
+def localized_size_buttons(client: Any, product_gid: str, size_name: str, locales: list[str]) -> dict[str, set[str]]:
+    """Size-button labels the storefront shows per locale (translation, else the English value).
+
+    Empty when the client cannot run GraphQL (unit-test fakes), so the label check is skipped.
+    """
+    graphql = getattr(client, "graphql", None)
+    if not callable(graphql) or not locales:
+        return {}
+    data = graphql(option_value_translations_query(locales), {"id": product_gid})
+    buttons: dict[str, set[str]] = {locale: set() for locale in locales}
+    for option in ((data or {}).get("product") or {}).get("options") or []:
+        if option.get("name") != size_name:
+            continue
+        for value in option.get("optionValues") or []:
+            for index, locale in enumerate(locales):
+                translated = next(
+                    (clean(item.get("value")) for item in value.get(f"t{index}") or [] if item.get("key") == "name" and clean(item.get("value"))),
+                    "",
+                )
+                buttons[locale].add(" ".join((translated or clean(value.get("name"))).split()))
+    return buttons
+
+
+def _label_parts(label: str) -> tuple[str, str]:
+    """(word before the first digit, first word after the last digit), case-folded, punctuation trimmed."""
+    digits = [index for index, char in enumerate(label) if char.isdigit()]
+    if not digits:
+        return "", ""
+    head = norm(label[: digits[0]]).strip(LABEL_EDGE_STRIP)
+    tail_words = norm(label[digits[-1] + 1 :]).strip(LABEL_EDGE_STRIP).split()
+    return head, (tail_words[0].strip(LABEL_EDGE_STRIP) if tail_words else "")
+
+
+def _known_role_words() -> set[str]:
+    words: set[str] = set()
+    for role in ["mother", "father", "girl", "boy", "child", "baby", "adult"]:
+        words.update(norm(alias) for alias in role_candidates(role))
+    return words
+
+
+def label_mismatch_issues(translated_html: str, buttons: set[str]) -> list[str]:
+    """Chart row labels the PDP size hint cannot join to the size button with the same numbers.
+
+    The hint joins the selected button to a chart row by its text; the token audit above
+    is more lenient than the storefront. Three failures seen live on 2026-12-06:
+    - dash: «Dziecko 9–10 lat» / «2～3 歳» against the button «Dziecko 9-10 lat» / «2-3歳»;
+    - unit: «Dziecko 1-2 lata» / «1-2 roky» against «… 1-2 lat» / «… 1-2 let»;
+    - role_word: «Kinder, 1-2 Jahre» / «Lasten koko, 1-2 vuotta» / «Kinderen 1-2 jaar»,
+      a lead word that is neither the button's word nor a role word the parser knows.
+    Labels without digits (adult S–XL) are skipped; a known role word that differs from the
+    button (a shared «Kind» row for «Mädchen» buttons) is left to the role check above.
+    """
+    if not buttons:
+        return []
+    by_numbers: dict[tuple[str, ...], list[str]] = {}
+    for button in sorted(buttons):
+        numbers = tuple(row_numbers(button))
+        if numbers:
+            by_numbers.setdefault(numbers, []).append(button)
+    known = _known_role_words() | {_label_parts(button)[0] for button in buttons}
+    issues: list[str] = []
+    soup = BeautifulSoup(translated_html or "", "html.parser")
+    for table_index, table in enumerate(soup.select('table[id*="size-chart"], table.size-chart')):
+        for row_index, row in enumerate(table_rows(table), start=1):
+            label = " ".join((row[0] if row else "").split())
+            if not label or label in buttons:
+                continue
+            candidates = by_numbers.get(tuple(row_numbers(label)))
+            if not candidates:
+                continue
+            where = f"table{table_index}:row{row_index}"
+            if RANGE_DASH_RE.search(label) and not any(RANGE_DASH_RE.search(candidate) for candidate in candidates):
+                issues.append(f"{where}:dash:{label}=>{candidates[0]}")
+                continue
+            head, unit = _label_parts(label)
+            button_parts = [_label_parts(candidate) for candidate in candidates]
+            if unit and all(unit != button_unit for _, button_unit in button_parts if button_unit):
+                if any(button_unit for _, button_unit in button_parts):
+                    issues.append(f"{where}:unit:{label}=>{candidates[0]}")
+                    continue
+            if head and head not in known and all(head != button_head for button_head, _ in button_parts):
+                issues.append(f"{where}:role_word:{label}=>{candidates[0]}")
+    return issues
+
+
 FALLBACK_MARKER = "<!-- DLM localized size-chart fallback from source -->"
 
 
@@ -736,11 +844,14 @@ def audit_product(client: ShopifyClient, product: dict[str, Any], locales: list[
         "row_order_issues": [],
         "chart_loss_count": 0,
         "chart_loss": [],
+        "label_mismatch_count": 0,
+        "label_mismatch": [],
     }
     if not row["source_has_size_chart"] or not size_name:
         return row
     snapshot = client.fetch_resource(clean(product.get("id")), locales, 1)
     item = body_item(snapshot)
+    buttons_by_locale = localized_size_buttons(client, clean(product.get("id")), size_name, locales)
     for locale in locales:
         existing = snapshot.existing_translations.get((locale, "body_html"))
         html = existing.value if existing and clean(existing.value) else (item or {}).get("value", source_html)
@@ -755,6 +866,11 @@ def audit_product(client: ShopifyClient, product: dict[str, Any], locales: list[
                 row["chart_loss_count"] += 1
                 if len(row["chart_loss"]) < 20:
                     row["chart_loss"].append({"locale": locale, "issue": loss})
+            mismatches = label_mismatch_issues(existing.value, buttons_by_locale.get(locale) or set())
+            if mismatches:
+                row["label_mismatch_count"] += 1
+                if len(row["label_mismatch"]) < 20:
+                    row["label_mismatch"].append({"locale": locale, "first": mismatches[0], "count": len(mismatches)})
         for variant in variants:
             ok, reason = variant_matches_table(variant, size_name, type_name, html)
             row["variant_locale_checks"] += 1
@@ -785,6 +901,8 @@ def write_reports(rows: list[dict[str, Any]], report_json: Path, report_csv: Pat
         "row_order_issue_locale_count": sum(int(row.get("row_order_issue_count") or 0) for row in rows),
         "products_with_chart_loss": sum(1 for row in rows if row.get("chart_loss_count")),
         "chart_loss_locale_count": sum(int(row.get("chart_loss_count") or 0) for row in rows),
+        "products_with_label_mismatch": sum(1 for row in rows if row.get("label_mismatch_count")),
+        "label_mismatch_locale_count": sum(int(row.get("label_mismatch_count") or 0) for row in rows),
     }
     report_json.parent.mkdir(parents=True, exist_ok=True)
     report_json.write_text(json.dumps({"summary": summary, "rows": rows}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -792,7 +910,7 @@ def write_reports(rows: list[dict[str, Any]], report_json: Path, report_csv: Pat
     with report_csv.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(
             handle,
-            fieldnames=["product_id", "handle", "source_has_size_chart", "available_variants", "variants_checked", "variant_locale_checks", "unmatched_count", "unmatched", "row_order_issue_count", "row_order_issues", "chart_loss_count", "chart_loss"],
+            fieldnames=["product_id", "handle", "source_has_size_chart", "available_variants", "variants_checked", "variant_locale_checks", "unmatched_count", "unmatched", "row_order_issue_count", "row_order_issues", "chart_loss_count", "chart_loss", "label_mismatch_count", "label_mismatch"],
         )
         writer.writeheader()
         for row in rows:
@@ -810,6 +928,8 @@ def write_reports(rows: list[dict[str, Any]], report_json: Path, report_csv: Pat
                     "row_order_issues": json.dumps(row.get("row_order_issues", []), ensure_ascii=False),
                     "chart_loss_count": row.get("chart_loss_count", 0),
                     "chart_loss": json.dumps(row.get("chart_loss", []), ensure_ascii=False),
+                    "label_mismatch_count": row.get("label_mismatch_count", 0),
+                    "label_mismatch": json.dumps(row.get("label_mismatch", []), ensure_ascii=False),
                 }
             )
     return summary
@@ -824,6 +944,7 @@ def main() -> None:
     parser.add_argument("--page-size", type=int, default=25)
     parser.add_argument("--max-products", type=int, default=0)
     parser.add_argument("--fail-on-unmatched", action="store_true")
+    parser.add_argument("--fail-on-label-mismatch", action="store_true", help="exit 1 when a chart row label differs from its size button (dash or word)")
     parser.add_argument("--report-json", default="dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-05-10-localized-product-size-chart-variant-row-repair/lanes/admin-audit/variant_row_mapping_audit.json")
     parser.add_argument("--report-csv", default="dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-05-10-localized-product-size-chart-variant-row-repair/lanes/admin-audit/variant_row_mapping_audit.csv")
     args = parser.parse_args()
@@ -843,6 +964,8 @@ def main() -> None:
     summary = write_reports(rows, Path(args.report_json), Path(args.report_csv))
     print(json.dumps(summary, indent=2, ensure_ascii=False))
     if args.fail_on_unmatched and (summary["unmatched_variant_locale_count"] or summary["row_order_issue_locale_count"] or summary["chart_loss_locale_count"]):
+        raise SystemExit(1)
+    if args.fail_on_label_mismatch and summary["label_mismatch_locale_count"]:
         raise SystemExit(1)
 
 

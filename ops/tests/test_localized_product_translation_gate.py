@@ -23,6 +23,7 @@ from ops.scripts.install_shopify_product_translation_launchagent import (  # noq
 )
 from ops.scripts.audit_localized_size_chart_variant_mapping import (  # noqa: E402
     audit_product as audit_variant_mapping,
+    label_mismatch_issues,
 )
 from ops.scripts.poll_shopify_product_translations import (  # noqa: E402
     ExistingTranslation,
@@ -245,6 +246,24 @@ def main() -> None:
     assert draft_mapping_row["variants_checked"] == 1
     assert draft_mapping_row["variant_locale_checks"] == 1
     assert draft_mapping_row["unmatched_count"] == 0
+    assert draft_mapping_row["label_mismatch_count"] == 0  # fake client has no graphql: check skipped
+
+    def chart(*labels: str) -> str:
+        rows = "".join(f"<tr><td>{label}</td><td>40 cm</td></tr>" for label in labels)
+        return f'<table id="size-chart"><tr><th>Rozmiar</th><th>Długość</th></tr>{rows}</table>'
+
+    pl_buttons = {"Dziecko 9-10 lat", "Chłopiec 3-4 lat", "Mama S"}
+    assert label_mismatch_issues(chart("Dziecko 9-10 lat", "Mama S"), pl_buttons) == []
+    assert label_mismatch_issues(chart("Dziecko 9–10 lat"), pl_buttons) == ["table0:row1:dash:Dziecko 9–10 lat=>Dziecko 9-10 lat"]
+    assert label_mismatch_issues(chart("Dziecko 9-10 lata"), pl_buttons) == ["table0:row1:unit:Dziecko 9-10 lata=>Dziecko 9-10 lat"]
+    assert label_mismatch_issues(chart("3-4 lat"), pl_buttons) == []  # header-grouped label
+    de_buttons = {"Kind 1-2 Jahre", "Mädchen 2-3 Jahre"}
+    assert label_mismatch_issues(chart("Kinder, 1-2 Jahre"), de_buttons) == ["table0:row1:role_word:Kinder, 1-2 Jahre=>Kind 1-2 Jahre"]
+    assert label_mismatch_issues(chart("Kind 2-3 Jahre", "Kind 4 Jahre", "XL"), de_buttons) == []  # known role word; no button for 4
+    es_buttons = {"Infantil 1-2 años"}
+    assert label_mismatch_issues(chart("Infantil, 1-2 años"), es_buttons) == []  # works live
+    ja_buttons = {"女の子 2-3歳"}
+    assert label_mismatch_issues(chart("2～3 歳の女の子"), ja_buttons) == ["table0:row1:dash:2～3 歳の女の子=>女の子 2-3歳"]
 
     launch_args = build_program_arguments(
         SimpleNamespace(
