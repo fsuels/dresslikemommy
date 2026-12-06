@@ -36,14 +36,14 @@ Kept: es «estilo bata» (normal Spanish photo-robe term), pt-BR «estilo robe»
 |---|---|---|
 | pl | 10 | suknia-szlafrok → suknia-peleryna; sukni-szlafroku → sukni-pelerynie; Suknia-szlafrok → Suknia-peleryna; sukni w stylu szlafroka → sukni-peleryny |
 | it | 10 | abito vestaglia / Abito vestaglia / dell'abito vestaglia → abito a mantella / Abito a mantella / dell'abito a mantella |
-| cs | 10 | šatech-županu → šatech s pláštěm; šaty-župan / Šaty-župan → šaty s pláštěm / Šaty s pláštěm; šatů ve stylu županu → šatů s pláštěm |
+| cs | 10 | šatech-županu → šatech v plášťovém střihu; šaty-župan / Šaty-župan → šaty v plášťovém střihu / Šaty v plášťovém střihu; šatů ve stylu županu → šatů v plášťovém střihu (matches the body since 2026-12-06 d53df24; «s pláštěm» read as a separate cape) |
 | ro | 10 | rochie-halat / Rochie-halat / rochia-halat → rochie-pelerină / Rochie-pelerină / rochia-pelerină |
 | fr | 10 | robe peignoir / robe-peignoir / Robe peignoir → robe-cape / Robe-cape; «de grossesse peignoir» → «-cape de grossesse» (check each sentence) |
 | sv | 10 | klänning i morgonrocksmodell / i morgonrocksstil → capeklänning |
 | ru | 10 | платье-халат / Платье-халат / платье-халате / платья-халата → платье-накидка / Платье-накидка / платье-накидке / платья-накидки |
 | el | 10 | τύπου ρόμπας → τύπου κάπας; φορέματος-ρόμπας → φορέματος-κάπας |
 | he | 10 | שמלת חלוק / בשמלת חלוק → שמלת גלימה / בשמלת גלימה; החלוק → הגלימה |
-| no | 1 | kjolen i morgenkåpestil → kåpekjolen |
+| no | 1 | kjolen i morgenkåpestil → kjolen i kappestil (matches the body since 2026-12-06 ccfd9ad; «kåpekjole» reads as a coat dress) |
 | fi | 1 | aamutakkimallisesta mekosta → viittamallisesta mekosta |
 
 Kept: es «bata vestido», and the hi/ja/ko/ar robe loanwords.
