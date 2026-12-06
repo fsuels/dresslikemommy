@@ -18,7 +18,7 @@
   assign seo_lang = request.locale.iso_code | default: localization.language.iso_code | default: 'en' | downcase | split: '-' | first
   assign head_guide = ''
   case collection_handle
-    when 'mommy-and-me', 'christmas-pajamas', 'daddy-me', 'swimsuits', 'family-pajamas', 'maternity'
+    when 'mommy-and-me', 'christmas-pajamas', 'daddy-me', 'swimsuits', 'family-pajamas', 'maternity', 'siblings-matching-outfits'
       assign head_guide = collection_handle
     when 'daddy-and-me'
       assign head_guide = 'daddy-me'
@@ -729,6 +729,18 @@
           if field == 'body_description'
             capture head_guide_html
               render 'collection-guide-maternity', field: 'guide'
+            endcapture
+          endif
+        when 'siblings-matching-outfits'
+          comment
+            Spanish only (SEO 2026-12-06): blank elsewhere, so other languages keep their current intro.
+          endcomment
+          capture head_lead
+            render 'collection-guide-siblings', field: 'lead'
+          endcapture
+          if field == 'body_description'
+            capture head_guide_html
+              render 'collection-guide-siblings', field: 'guide'
             endcapture
           endif
       endcase

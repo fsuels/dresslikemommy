@@ -123,7 +123,8 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 - Matching-outfits winter unit — Re-measure 2027-01-03 and 2027-01-17: collection impressions/position for both queries (US), and the homepage/summer-guide share
 - Winter guide January refresh — Re-measure 2027-01-03 and 2027-01-17: clicks/CTR on the 4 winter queries, page position
 
-## 2027-01-31 (6 units)
+## 2027-01-31 (7 units)
+- Siblings collection guide en + es — Re-measure 2027-01-31 and 2027-04-01: /collections/siblings-matching-outfits and /es/ variant, 28d vs the 28d to 2026-12-06
 - it/pl/ro maternity + swim collection guides — Re-measure 2027-01-31 and 2027-04-01 (90d): impressions, clicks, position on /it /pl /ro collections/swimsuits and collections/maternity vs the 2026-12-06 baseline
 - English sweaters collection guide (collection-guide-sweaters below the grid) — Re-measure 2027-01-31 and 2027-04-01: 'mother daughter matching sweaters' group on /collections/sweaters vs 317/13/11.2 (28d to 2026-12-06)
 - Maternity es/de/fr collection guide (same snippet, native copy; replaces the one-sentence es/de/fr intro and generic block) — Re-measure 2027-01-31 and 2027-03-31 with the English unit: es/de/fr /collections/maternity impressions/position and maternity-query clicks per locale vs the 2026-12-06 90d table
@@ -131,7 +132,8 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 - Swim landing release (en intro mother-daughter + UK mum/swimwear, he title/description + family intro line, ro title) — Re-measure 2027-01-31 and 2027-03-31: /collections/swimsuits US and UK impressions/position for mother-daughter swim queries; /he/collections/swimsuits position for בגדי ים תואמים למשפחה (Israel)
 - CANDIDATE (CEO hold, decide on this date): English search title of /collections/swimsuits -> "Mommy and Me Swimsuits – Mother Daughter Matching Swimsuits" (57), description unchanged; decide from the 01-31 read of the swim release (US/UK mother-daughter swim queries)
 
-## 2027-04-01 (3 units)
+## 2027-04-01 (4 units)
+- Siblings collection guide en + es — second read
 - it/pl/ro maternity + swim collection guides — season-start read (90d)
 - English sweaters collection guide — second read (90d), same query group
 - Daddy & Me swim/shirt es/de/fr search pairs — Re-measure spring 2027 (2027-04-01), same 90-day GSC window, es/de/fr impressions/position per page

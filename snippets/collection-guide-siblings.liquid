@@ -1,0 +1,28 @@
+{%- comment -%}
+  Buyer guide for /collections/siblings-matching-outfits, Spanish (Experto SEO, 2026-12-06,
+  CEO order; input: Experto Siblings proposal). English keeps its guide in
+  collection-guide-english-terms (product links added the same day). Every other
+  language renders blank and keeps its current intro and lower block.
+  Fields: lead (plain text, above the grid), heading (plain text), guide (HTML, below the grid).
+  Truth rules: every linked product is ACTIVE with all variants sellable; colours and
+  size ranges are live option values (Admin read 2026-12-06). No pajama listing linked
+  (sleepwear hold); Christmas via the published guide. Store word: suéter (never jersey).
+  No stock, delivery-date, shipping, review or bestseller claims. Spanish tú.
+  Usage: {% render 'collection-guide-siblings', field: 'guide' %}
+{%- endcomment -%}
+{%- liquid
+  assign cg_lang = request.locale.iso_code | default: localization.language.iso_code | default: 'en' | downcase | split: '-' | first
+  assign cg_p = routes.root_url | append: '/products/' | replace: '//', '/'
+  assign cg_guide_url = routes.root_url | append: '/blogs/news/sibling-christmas-sweaters-guide' | replace: '//', '/'
+-%}
+{%- case cg_lang -%}
+  {%- when 'es' -%}
+    {%- case field -%}
+      {%- when 'lead' -%}Ropa a juego para hermanos y hermanas: suéteres de punto y sudaderas con el mismo diseño, que se venden por prenda y en tallas infantiles. Consulta los colores y la tabla de tallas en cada página de producto.
+      {%- when 'heading' -%}Cómo elegir ropa a juego para hermano y hermana
+      {%- when 'guide' -%}
+        <p><strong>Elige el estilo:</strong> si buscas suéteres a juego para hermano y hermana con un toque de San Valentín, los <a href="{{ cg_p }}burgundy-heart-knit-siblings-matching-sweaters">suéteres burdeos de punto con corazón</a> llevan un pequeño corazón en el pecho, y los <a href="{{ cg_p }}red-diamond-knit-siblings-matching-sweaters">suéteres rojos de punto con rombos</a>, una franja de rombos en el pecho. Para el colegio y las fotos en familia, los <a href="{{ cg_p }}cable-knit-siblings-matching-sweaters">suéteres de punto de ochos</a> vienen en marfil, camel, rosa, rojo y moca, así que tus hijos pueden llevar el mismo color o uno cada uno. Las <a href="{{ cg_p }}navy-raglan-siblings-matching-sweatshirts">sudaderas con mangas raglán azul marino</a> combinan el cuerpo color crema con mangas azul marino y no llevan estampado. Para las fotos de otoño, los <a href="{{ cg_p }}pumpkin-patch-siblings-matching-sweaters">suéteres de punto con calabaza</a> vienen en naranja, crema, burdeos y gris.</p>
+        <p><strong>Elige las tallas:</strong> cada prenda se vende por separado, así que elige una talla para cada niño. La mayoría de los modelos van de 1-2 a 11-12 años; el suéter de ochos llega hasta 13-14 años, y el de calabaza va de 2 a 7-8 años. Compara la tabla de cada página de producto con una prenda que le quede bien ahora a tu peque.</p>
+        <p><strong>Para las fiestas:</strong> consulta nuestra guía de <a href="{{ cg_guide_url }}">suéteres navideños para hermanos</a>.</p>
+    {%- endcase -%}
+{%- endcase -%}

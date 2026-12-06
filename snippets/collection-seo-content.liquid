@@ -201,6 +201,20 @@
             echo swt_guide
             echo '</div>'
           endif
+        when 'siblings-matching-outfits'
+          comment
+            Spanish buyer guide (SEO 2026-12-06); English renders collection-guide-english-terms below; other languages keep their block.
+          endcomment
+          capture sib_guide
+            render 'collection-guide-siblings', field: 'guide'
+          endcapture
+          if sib_guide != blank
+            echo '<div class="collection-seo-rich__intro"><h2>'
+            render 'collection-guide-siblings', field: 'heading'
+            echo '</h2></div><div class="collection-seo-rich__copy">'
+            echo sib_guide
+            echo '</div>'
+          endif
       endcase
       endcapture
 
