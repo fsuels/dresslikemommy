@@ -1,4 +1,4 @@
-# Maternity: search title + description proposals (en, es, de, fr), 2026-12-06, PROPOSAL ONLY (nothing written)
+# Maternity: search title + description proposals (en, es, de, fr), 2026-12-06, APPLIED 2026-12-06 with the CEO yes; see maternity-night section I
 
 **Which 5 listings:** chosen from Shopify search-referred sessions, 28 days, plus the Search Console figures Merchant and SEO sent earlier today:
 - ivory-pleated: 239 web impressions, position 2.6.

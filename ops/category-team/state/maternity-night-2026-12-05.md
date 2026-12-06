@@ -823,3 +823,21 @@ So 3 of the top 5 sold: tiered-ruffle 1, dotted 2, ivory-pleated 1. Only **ruffl
 - On the 15-day gowns the gap should be bigger still. Not added to a cart; the method was limited to the CEO's 2 extra checks.
 - The drawer shows "+ Add another family member's size" on all three maternity items.
 - Theme issue: SEO has a patch ready, waiting for Frank.
+
+### I. Search title + description: 5 listings APPLIED (CEO yes, 2026-12-06; LIVE_VERIFIED)
+**What was written:** the exact text in `maternity-seo-title-proposals-2026-12-06.md`.
+- **tiered-ruffle and dotted:** English title and description, plus all 20 languages, in one send. Dotted's "including red" was checked first: Red is one of its 6 colours.
+- **ivory-pleated:** es title and description, de title, fr title. English untouched.
+- **white-lace:** English title and description, plus 20 languages. Where the old de/fr descriptions were kept in substance, they were rewritten so they no longer say "high-neck, off-shoulder".
+- **pleated-ruffle:** English title, 20 language titles, and the new es description.
+
+**Incident, fixed in the same run:** `productUpdate` with only `seo.title` cleared pleated-ruffle's English search description. The previous English text was restored, and the 20 description translations were re-registered: es with the approved new text, the others with their previous text.
+- **Lesson:** always send `seo.title` and `seo.description` together.
+
+**Readback:**
+- **Admin:** 5/5 English values as intended, 0 outdated and 0 missing across 200 slots.
+- **Live:** title and meta description on /en, /es and /de for all 5, plus /fr, /ja and /pt for tiered-ruffle and dotted.
+
+**Receipt:** before-values in all 21 languages, after-values, and the fix: `receipts/maternity-2026-12-06/seo-title-description-5-listings.json`.
+
+**Re-measure:** 2026-12-27 to 2027-01-03, same 28-day Search Console window per page (impressions, clicks, CTR, position). Experto SEO pulls the numbers.
