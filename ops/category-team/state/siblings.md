@@ -78,6 +78,21 @@ PARKED (owner rule 2026-12-06, TEAM.md db3d81d: nothing is added, moved or repea
 
 Follow-up (CEO 2026-12-06): (a) no FAMILY version of the teddy-bear, nordic-hearts or red-truck designs exists in the catalog (Admin search: only the three siblings listings; nordic-heart-reindeer-family is a different navy jacquard), so there is no family link to put first. The visible "You may also like" row on these pages is built by the theme from a collection, not from the related_products metafield, and the cart's row already shows family Christmas knits (christmas-reindeer, nordic-yoke). (b) The size range is already in the buy area as five size buttons (2 Years to 7-8 Years) right under price and delivery; the body's "Sizes: Five kids' sizes from 2 to 7-8 years" bullet sits behind "Show more". Adding it to the chart note would edit body_html and leave 20 body translations outdated on each of the 3 listings, so it was held for the CEO's call. CEO 2026-12-06: no change to (a) or (b).
 
+## TURN ORDER (exact, CEO 2026-12-06 PM16; replaces older order lists below where they differ)
+Start only on the CEO's words 'TURN de 1688'. In-app browser pane only; SOURCING_LOCK on; one page at a time about 30 s apart (in-page JS wait); cap 4 pages unless the CEO says more; stop at any login, slider or CAPTCHA and report. Offer ids and links go only to the private notes.
+1. 腾云鸽 shop all-products list, 1 page: confirm the nordic-hearts and red-truck offers are still listed; note any 2026 winter knit with no Christmas motif (star, bobble, check). No offer page opened.
+2. 中山新江服装 (Zhongshan, 10 y, fulfilment 100%): factory card + catalogue. Look for kids sweatshirt sets or knits, 2026 a/w, MOQ 1, 48 h, boy+girl same print; also any star/bobble/check knit (pom-pom/plaid replacement) or rainbow-heart sweatshirt (scribble alternative).
+3. Scribble-heart GOOD-maker alternative: 拍立淘 image search with notes/siblings-search-inputs/scribble-heart-search-1-white-front.jpg (close-up only if the first gives nothing). Gate checklist in the private notes. Never 合肥野狼魅力.
+4. Winter knit without a Christmas motif + pom-pom/plaid replacement, ONE search page: `儿童 星星 针织毛衣 2026秋冬`; if empty, `儿童 格子 提花 针织毛衣 2026冬季`. Brief: siblings-pompom-plaid-replacement-brief-2026-12-06.md.
+Then: `sourcing_rotation.py result --role siblings --found N`, delete the lock, report to the CEO (found N, reasons per page).
+
+DO NOT REPEAT (already read and failed or decided; shop names only):
+- CEO 2026-12-06 decisions: 四喜 (no new build until it has a track record), 牧绒 (no orders of ours), 红旺博凯 hearts (no for now), Nordic Yoke siblings copy (not built; family listing goes to #4 on 12-26).
+- Failed shops/offers: 珠海久格 smiley set (Autumn 2024, 73-110 cm, brand); 东莞聚鑫盛 (pickup 78.6%, 15 days, MOQ 2); 中山邦业制衣厂 (27kids brand); 潮州麦咔田心 (3 years, 0 sold); 湖州宥简 (MOQ 2, summer); 湖州佑屿 (fulfilment 96%); 拓茵 (fulfilment 95.71%); Langfeng (women's plus only); a Huzhou shop at pickup 81.4%; 森大 NEW 2026-11 knits (7-day promise).
+- Never as a source: 合肥野狼魅力 (UNPROVEN, median 83 h); BLOCKED in VENDOR_TRACK_RECORD (玺召, 艾莉雅, 陈东弟, 昱宝贝, 千程) and its never-used avoid list.
+- 腾云鸽 offers already seen on its list (do not open): construction-truck jacquard (2025), reindeer jacquard (2025), cartoon car jacquard, 2026 baby deer (Christmas), 2026 reindeer/snowman pullover (Christmas), girls' mink heart cardigan (girls only).
+- Searches already run: company search 兄妹装 (all + Guangdong); factory search 儿童卫衣套装 兄妹装.
+
 ## Next: 1688 TURN (start only when the CEO sends the word TURN)
 Sharpened 2026-12-06 on the CEO's order: the 3 searches go only to what can activate. Offer ids and makers stay in the private notes.
 
@@ -154,6 +169,7 @@ Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/wint
 - 2026-12-06 PM13 (CEO ask): sold-out re-read 18/18 rows last, 0 pending. it/nl/pt-BR translation polish on the same 6 listings (decimal comma, pumpkin titles, pt-BR 'Dia dos Namorados' -> São Valentim, 2 wording fixes): 18/18 read back, 0 outdated; receipts/siblings-translation-polish-it-nl-ptbr-2026-12-06.json. Christmas trio nl/pt-BR say 'pruning trees' for tree trimming (+ nl altitude for height): NOT applied (freeze; write refused), CEO decision asked. Replacement brief for pom-pom-star/red-plaid: siblings-pompom-plaid-replacement-brief-2026-12-06.md.
 - 2026-12-06 PM14 (CEO ask): sv/da polish on the 6 non-frozen listings (decimal comma, pumpkin titles, sv flätstickade, sv rombmönster, cozy-fleece search description '2T' -> '2' sent with its title): 12/12 read back, 0 outdated; receipts/siblings-translation-polish-sv-da-2026-12-06.json. CEO: Christmas-trio sentence waits for 12-20 (DATED TASK below); never retry that write before then.
 - 2026-12-06 PM15 (CEO ask): photo alt texts on the 6 non-frozen listings: 43 photos x 20 languages read; 0 generic ('Title in Colour') alts, 0 missing, 0 over 140 characters, 0 identical to English -> 0 changed (all already describe the photo). Reusable approved-offer list added under '## Reusable approved offers'.
+- 2026-12-06 PM16 (CEO): Nordic Yoke siblings-only copy NOT built (family listing already sells all 9 child sizes and is in this collection); 牧绒 not built. 12-26 plan: nordic-yoke-family-matching-sweaters moved to #4 (dry run OK 24/24). Phrase 'brother and sister Nordic sweater' sent to SEO (writer: Family). Exact TURN order + do-not-repeat list written above. Found: a DRAFT nordic-yoke-siblings-matching-sweaters created 2026-12-06T15:14Z by another session (not mine, untouched); reported to the CEO.
 
 ## Assortment gaps for January-February (CEO, 2026-12-06; Google autocomplete read 2026-12-06)
 Rules for all three: kids 90/100-140 cm or wider in a unisex or boy+girl cut of the same design, no sleepwear wording or 家居服/睡衣 cut, no brand, licensed character, logo or big lettering, release 2026, 48 h, MOQ 1, photo per colour. Skip if the same design is already a Family or Siblings listing.
