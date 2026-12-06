@@ -58245,3 +58245,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T16:04Z family-matching part 44: colour/pattern metafields on 5 summer sets (+ sunset-ombre Google colour) and 4 fr/es warmth wording fixes; admin 9/9, live 4/4; Merchant notified before/after. Rollback: summer_color_and_warmth_text_part44.json.
 
 - 2026-12-06T16:08Z family-matching part 45: nordic-half-zip search title+description (EN + 20 locales, live checked; re-measure 2027-01-03); sunset-ombre Google colour translations fixed in 20 locales; es/de/fr mobile collection check 0 defects. Rollback: halfzip_seo_and_sunset_color_tr_part45.json.
+
+- 2026-12-06T17:45Z maternity expert on Family (CEO ask, read-only): source rescue for the 40 unsold Family listings without a source. Found 27 (16 high, 11 medium; 26 written to the private index with backup, 1 already added by Mommy & Me), not found 13 (11 built in 2026 from links Frank supplied and never stored; yellow-beach and floral-shorts). Summary without links or ids: ops/category-team/state/family-source-rescue-rest-2026-12-06.md. Family and Siblings told before starting. No Shopify change.
