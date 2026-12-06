@@ -57907,3 +57907,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - Spanish size labels: Daddy & Me's scan found 29 neutral "Child" sizes shown as "Niño … Años" on teddy-bear, red-truck, nordic-hearts, pumpkin-patch and cozy-fleece. I registered the store standard "Infantil N años" (readback 29/29; the /es storefront shows "Infantil 2 años …"). Receipt: `ops/category-team/receipts/siblings-es-neutral-size-labels-2026-12-06.json`.
 
 - 2026-12-06T02:24Z Mommy & Me: height-based child size labels on 3 dresses (closeout PASS), hero variant links on 3 listings, winter-first mommy-and-me collection order, chart-fix approval packet ops/category-team/state/mommy-chart-fixes-approval-2026-12-06.md.
+
+- 2026-12-06T02:26Z Mommy & Me: 6 product categories corrected (5 Cardigans, 1 Nightgowns), attributes preserved; scarlet-ruffle Tank Tops confirmed.
