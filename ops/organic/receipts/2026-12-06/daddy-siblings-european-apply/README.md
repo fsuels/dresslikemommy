@@ -36,3 +36,12 @@ These are in ru, el and no. They were sent to the CEO for a yes or no.
 
 ## Notices
 Merchant was told before and after. Calidad received the full row list for sampling.
+
+## Addendum: CEO yes on the tag-crossing rows, and Merchant cleared the pl row
+- **red-striped-cuff pl «Komplet» → «Dopasowanie»: applied.** Merchant confirmed body_html is not part of the en title test.
+- **ru spacing after </strong>: 4 fixes on 3 shirts, applied.** The shirts are navy-tropical, family tropical-palm (2 fixes) and gray-paisley. Only spaces were added outside the tags; the tags are identical.
+- **el hawaiian, second «τυπωτό τριαντάφυλλο»: nothing left to do.** The only instance was the one fixed in #31.
+- **el family tropical-palm «μπροστά</strong> στυλ»: not changed.** It is word order, not spacing, and it matches the English "Short-sleeve, button-front style".
+- **no black-rose «voksen + småbarn sett»: not changed.** It is a faithful translation of the English "adult + toddler set", which is waiting on Frank's B2.
+- All 5 writes were digest-guarded and read back identical, and all 5 are live.
+- Per-row before/after is in writes.json (listing, locale, field, before, after).
