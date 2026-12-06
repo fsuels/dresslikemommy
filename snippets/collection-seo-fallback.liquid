@@ -951,6 +951,73 @@
     endif
   endif
 
+  comment
+    Experto SEO 2026-12-06 (CEO): the six category hubs link the Valentine collection from Dec 1 to Feb 14
+    (it had 7 views in 14 days and was reachable only from the menu and the home page).
+  endcomment
+  assign val_md = 'now' | date: '%m%d' | plus: 0
+  if val_md >= 1201 or val_md <= 214
+    case collection_handle
+      when 'mommy-and-me', 'daddy-me', 'matching-outfits', 'siblings-matching-outfits', 'couples', 'maternity'
+        assign val_lang = seo_lang
+        if val_lang == 'nb'
+          assign val_lang = 'no'
+        endif
+        assign val_str = ''
+        case val_lang
+          when 'en'
+            assign val_str = "Planning for Valentine's Day? See our {link}.|matching Valentine's Day outfits"
+          when 'es'
+            assign val_str = "¿Preparando San Valentín? Mira nuestros {link}.|conjuntos a juego para San Valentín"
+          when 'fr'
+            assign val_str = "Vous préparez la Saint-Valentin ? Découvrez nos {link}.|tenues assorties pour la Saint-Valentin"
+          when 'de'
+            assign val_str = "Schon an den Valentinstag gedacht? Entdecken Sie unsere {link}.|passenden Outfits zum Valentinstag"
+          when 'it'
+            assign val_str = "State pensando a San Valentino? Scoprite i nostri {link}.|look coordinati per San Valentino"
+          when 'nl'
+            assign val_str = "Al aan Valentijnsdag gedacht? Bekijk onze {link}.|bijpassende Valentijnsoutfits"
+          when 'pt'
+            assign val_str = "Pensando no Dia dos Namorados? Veja nossos {link}.|looks combinando para o Dia dos Namorados"
+          when 'da'
+            assign val_str = "Planlægger I valentinsdag? Se vores {link}.|matchende valentinsoutfits"
+          when 'sv'
+            assign val_str = "Planerar ni alla hjärtans dag? Se våra {link}.|matchande outfits för alla hjärtans dag"
+          when 'no'
+            assign val_str = "Planlegger dere valentinsdagen? Se våre {link}.|matchende antrekk til valentinsdagen"
+          when 'pl'
+            assign val_str = "Planujecie walentynki? Zobaczcie nasze {link}.|pasujące stylizacje na walentynki"
+          when 'cs'
+            assign val_str = "Chystáte se na Valentýna? Podívejte se na naše {link}.|sladěné outfity na Valentýna"
+          when 'fi'
+            assign val_str = "Joko ystävänpäivä on mielessä? Katso {link}.|samanlaiset ystävänpäiväasut"
+          when 'el'
+            assign val_str = "Σχεδιάζετε για του Αγίου Βαλεντίνου; Δείτε τα {link}.|ταιριαστά σύνολα για του Αγίου Βαλεντίνου"
+          when 'ro'
+            assign val_str = "Vă pregătiți de Ziua Îndrăgostiților? Vedeți {link}.|ținutele asortate de Ziua Îndrăgostiților"
+          when 'ru'
+            assign val_str = "Готовитесь ко Дню святого Валентина? Посмотрите {link}.|одинаковые образы ко Дню святого Валентина"
+          when 'ja'
+            assign val_str = "バレンタインの準備はお済みですか？{link}をご覧ください。|おそろいのバレンタインコーデ"
+          when 'ko'
+            assign val_str = "밸런타인데이를 준비 중이신가요? {link} 보기.|밸런타인데이 커플·가족 맞춤 의상"
+          when 'ar'
+            assign val_str = "تستعدون لعيد الحب؟ اطّلعوا على {link}.|إطلالات عيد الحب المتطابقة"
+          when 'he'
+            assign val_str = "מתכננים לוולנטיין? ראו את {link}.|הלוקים התואמים לוולנטיין"
+          when 'hi'
+            assign val_str = "वैलेंटाइन डे की तैयारी कर रहे हैं? हमारे {link} देखें।|मैचिंग वैलेंटाइन डे आउटफिट"
+        endcase
+        if val_str != '' and generated_hero_summary != blank
+          assign val_parts = val_str | split: '|'
+          assign val_href = routes.collections_url | append: '/valentines-day-matching-outfits-1'
+          assign val_anchor = '<a href="' | append: val_href | append: '">' | append: val_parts[1] | append: '</a>'
+          assign val_sentence = val_parts[0] | replace: '{link}', val_anchor
+          assign generated_hero_summary = generated_hero_summary | append: '<p>' | append: val_sentence | append: '</p>'
+        endif
+    endcase
+  endif
+
   # SEO 2026-12-06: sweaters hero links the siblings collection and the mommy and me sweaters guide (all languages).
   comment
     Experto SEO 2026-12-06 (CEO): one descriptive link from the family-matching hub to the shirts page
