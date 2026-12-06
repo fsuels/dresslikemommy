@@ -58103,3 +58103,6 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - One generated photo (standard Codex workflow, refs = live hero, flat lay, close-up): the same brother and sister head to shoes on a snowy path. First try rejected by me (cream cuffs; the flat lay has navy cuffs). Calidad PASS on the second.
 - Placed at #2 on navy-raglan-siblings-matching-sweatshirts; autumn park #2 -> #6; hero and variant links unchanged. Alt in 20 locales through ChatGPT-app Codex (no Google), registered directly; readback 20/20 current; live /es checked. Receipt ops/category-team/receipts/siblings-navy-raglan-winter-photo-2026-12-06.json.
 - Open: the CEO's yes on making it the hero (sweatshirt, outside the knit rule).
+
+## 2026-12-06T08:45Z - Siblings: navy-raglan winter hero (siblings expert, Opus)
+- CEO option A at 2026-12-06T04:52:31+00:00: the Calidad-passed snowy photo is hero #1, the autumn hero #2. All 7 size variants were linked to the old hero; they now link to the new one (Dawn opens the product page on the selected variant's photo). Before order and links in ops/category-team/receipts/siblings-navy-raglan-winter-hero-2026-12-06.json (rollback). Phone read: product page opens on the winter photo; collection card #4 shows it. Merchant told the time.
