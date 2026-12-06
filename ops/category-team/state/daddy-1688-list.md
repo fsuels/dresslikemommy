@@ -6,8 +6,11 @@ Rules for the turn: side browser (in-app pane) on 1688; Chrome test profile only
 
 ## 0. NEW makers first (owner priority 2026-12-06, via CEO: "crear nuevos listings, buscar nuevos vendedores")
 Gates for a new maker: on 1688 for 5 years or more, 48 h pickup rate 97% or higher, promise to ship within 48 h, landed cost 50% of price or less, net 35% or more, release year 2026, MOQ 1, child and adult sizes on one offer, no logos, characters or brand look-alikes (the 3 senda college knits failed on a polo-rider emblem). Already used or rejected: senda (WATCH), 四喜 (UNPROVEN, used for navy raglan), 三只羊, 大朗棉羊, laimengde, 左嘉; skip them. Start with the Copilot pre-screen. Result: up to 3 shortlisted offers in the private file (ids only there), then winter father + son/daughter DRAFTs.
-1. **Winter knit, father + son or daughter:** 亲子装 父子 毛衣 2026 冬 新款, then 父女 亲子 毛衣 冬. Keep a design that is not one of our 7 live dad knits (no red cable / burgundy trim / navy cable / charcoal / red stripe / red diamond / navy raglan look-alikes).
-2. **Fleece-lined sweatshirt, father + child (winter and Valentine):** 亲子装 加绒卫衣 父子 2026 冬, then 情人节 亲子 卫衣 爸爸. Plain colours or a small non-brand motif; no slogans in Chinese or English.
+Sales signal (CEO, 2026-12-06): in 2 days, 2 dad t-shirt + baby onesie phrase sets sold (Top Dad/Top Son, Big Trouble/Little Trouble), plus red-cable-crew and red-striped-cuff knits. Search order changed to follow it.
+Pace (TEAM.md): pre-screen on the result list first; at most 4 offer pages per turn, one at a time, about 30 s apart; start from makers before keywords; no photo downloads.
+1. **Dad t-shirt + baby onesie or child t-shirt with an original phrase (NEW search 1):** first the makers of our selling tee sets if the shop can be found from the result list (same print style, 2026 designs); then 亲子装 父子 T恤 婴儿 连体衣 字母 2026, then 爸爸 宝宝 亲子T恤 印字. Original English phrase only: no brands, characters, team or film names, no Chinese text. Sizes on one offer: baby 0-24 months onesie (or child 2-8 years tee) plus adult S-3XL. Not a copy of our 10 live tee sets (Top Dad, Big Trouble, Ctrl C/Ctrl V, Mr Fix It, Bestie heart, pizza slice and the others).
+2. **Fleece-lined sweatshirt, father + child (winter and Valentine, now search 2):** 亲子装 加绒卫衣 父子 2026 冬, then 情人节 亲子 卫衣 爸爸. Plain colours or a small non-brand motif; no slogans in Chinese or English.
+Done 2026-12-06: winter knit father + son/daughter (亲子装 父子 毛衣 2026 冬 新款 / 父女 亲子 毛衣 冬): 0 new makers (senda dominates; others 15 d or 72 h; wool Fair Isle kids-only too costly). Do not repeat.
 Block A re-reads below come after these two searches, in the same visit if the turn has time.
 
 ## A. Re-read the sources of live listings
