@@ -169,3 +169,107 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Matching cream crewneck sweatshirts with navy raglan sleeves and a red collar, for an easy everyday couples look. Women's S–2XL, men's M–XL.
 - Board: OWNER_PICK (suggest a matching couples outfits board)
 - Status: READY_FOR_OWNER
+
+## Pin 22: tiered-ruffle-tulle-off-shoulder-maternity-gown — READY_FOR_OWNER (queued 2026-12-06T02:09Z, maternity expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/tiered-ruffle-tulle-off-shoulder-maternity-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-tiered-ruffle-tulle-off-shoulder-maternity-gown (product ACTIVE by Admin readback 2026-12-06; Red in stock in all 13 sizes)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/color_RED_9f95cbdb-5b0b-4b94-b4f7-558ca13ecac9.png?v=1796517298 (pregnant woman in a red off-shoulder gown with a cloud of ruffled tulle, a train and a high front slit; the listing's first photo, Red; downloaded and viewed OK; vertical 927x1648)
+- Title: Red Ruffled Tulle Maternity Gown for a Valentine's Photoshoot
+- Description: A red off-shoulder maternity gown with a sweetheart bodice, sheer puffed sleeves and a full skirt of ruffled tulle with a train and a front slit. Also in burgundy and blush pink. Made to order: about 7 days to make before it ships; delivery time after that depends on your country, and the product page shows the estimate. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest a Valentine's maternity photoshoot board)
+- Status: READY_FOR_OWNER
+
+## Pin 23: puff-sleeve-ruffle-cloud-high-slit-maternity-gown — READY_FOR_OWNER (queued 2026-12-06T02:09Z, maternity expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/puff-sleeve-ruffle-cloud-high-slit-maternity-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-puff-sleeve-ruffle-cloud-high-slit-maternity-gown (product ACTIVE by Admin readback 2026-12-06; Red in stock in all 14 sizes)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_ae74cc60-613f-4180-baf8-4644c7b16465.png?v=1796478570 (pregnant woman in a red tulle gown with big puffed sleeves, a wrap bodice and a high-slit ruffled skirt; the listing's first photo, Red; downloaded and viewed OK; vertical 828x1472)
+- Title: Red Puff-Sleeve Maternity Gown for Valentine's Day Photos
+- Description: A red maternity gown with big puffed tulle sleeves, a wrap bodice over the bump and a ruffled cloud skirt that opens with a high slit. Also in burgundy, blush pink and light pink. Made to order: about 15 days to make before it ships; delivery time after that depends on your country, and the product page shows the estimate. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest a Valentine's maternity photoshoot board)
+- Status: READY_FOR_OWNER
+
+## Pin 24: dotted-tulle-off-shoulder-maternity-gown — READY_FOR_OWNER (queued 2026-12-06T02:09Z, maternity expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/dotted-tulle-off-shoulder-maternity-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-dotted-tulle-off-shoulder-maternity-gown (product ACTIVE by Admin readback 2026-12-06; Red in stock in all 13 sizes)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/color_RED.png?v=1790890254 (pregnant woman in a red dotted tulle off-shoulder gown with long sheer balloon sleeves; the listing's first photo, Red; downloaded and viewed OK; vertical 936x1664)
+- Title: Red Dotted Tulle Maternity Gown With Long Sheer Sleeves
+- Description: A red off-shoulder maternity gown in dotted tulle with long sheer balloon sleeves and an empire waist above the bump. The long sleeves suit a winter Valentine's session. Also in pink. Made to order: about 10 days to make before it ships; delivery time after that depends on your country, and the product page shows the estimate. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest a Valentine's maternity photoshoot board)
+- Status: READY_FOR_OWNER
+
+## Pin 25: deep-v-tiered-ruffle-tulle-maternity-gown — READY_FOR_OWNER (queued 2026-12-06T02:09Z, maternity expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/deep-v-tiered-ruffle-tulle-maternity-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-deep-v-tiered-ruffle-tulle-maternity-gown (product ACTIVE by Admin readback 2026-12-06; Red in stock in all 13 sizes)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/color_RED_f3160adc-86da-4f1b-bb74-9c545c8902f0.png?v=1796519436 (pregnant woman in side profile in a red sleeveless deep-V gown with a full skirt of tulle tiers; the listing's first photo, Red; downloaded and viewed OK; vertical 936x1664)
+- Title: Red Deep-V Tulle Maternity Gown for a Valentine's Shoot
+- Description: A red sleeveless maternity gown with a deep V neckline, a waistband above the bump and a full ball-gown skirt of tulle tiers. Also in burgundy and blush pink. Made to order: about 7 days to make before it ships; delivery time after that depends on your country, and the product page shows the estimate. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest a Valentine's maternity photoshoot board)
+- Status: READY_FOR_OWNER
+
+## Pin 26: ruffle-slit-off-shoulder-maternity-gown — READY_FOR_OWNER (queued 2026-12-06T02:09Z, maternity expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/ruffle-slit-off-shoulder-maternity-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-ruffle-slit-off-shoulder-maternity-gown (product ACTIVE by Admin readback 2026-12-06; Fuchsia Pink in stock in all 13 sizes)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/color_FUC.png?v=1796519455 (pregnant woman in a fuchsia pink off-shoulder gown with flutter sleeves and a ruffled front slit; the listing's first photo, Fuchsia Pink; downloaded and viewed OK; vertical 936x1664)
+- Title: Fuchsia Pink Maternity Gown With a Ruffled Slit
+- Description: A fuchsia pink off-shoulder maternity gown in light flowing fabric, with flutter sleeves, a high waist and a ruffle-edged slit. Easy to walk in. Also in burgundy and dusty pink. Made to order: about 7 days to make before it ships; delivery time after that depends on your country, and the product page shows the estimate. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest a Valentine's maternity photoshoot board)
+- Status: READY_FOR_OWNER
+
+## Pin 27: off-shoulder-sheer-tiered-ruffle-maternity-robe-gown — READY_FOR_OWNER (queued 2026-12-06T02:09Z, maternity expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/off-shoulder-sheer-tiered-ruffle-maternity-robe-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-off-shoulder-sheer-tiered-ruffle-maternity-robe-gown (product ACTIVE by Admin readback 2026-12-06; Burgundy in stock in all 13 sizes)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/color_BUR_1e67dd45-c2e9-42f5-acc2-cc6e51be4fcb.png?v=1790931186 (pregnant woman in a burgundy sheer open-front robe gown with tiered tulle ruffles; the listing's first photo, Burgundy; downloaded and viewed OK; vertical 936x1664)
+- Title: Burgundy Sheer Ruffle Maternity Robe for Valentine's Photos
+- Description: A burgundy sheer tulle maternity robe gown with off-shoulder ruffle sleeves and tiered ruffles, worn open over the bump. Also in dusty rose. Made to order: about 7 days to make before it ships; delivery time after that depends on your country, and the product page shows the estimate. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest a Valentine's maternity photoshoot board)
+- Status: READY_FOR_OWNER
+
+## Pin 28: one-shoulder-rosette-cape-chiffon-maternity-gown — READY_FOR_OWNER (queued 2026-12-06T02:09Z, maternity expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/one-shoulder-rosette-cape-chiffon-maternity-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-one-shoulder-rosette-cape-chiffon-maternity-gown (product ACTIVE by Admin readback 2026-12-06; Dusty Rose in stock in all 11 sizes)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_d019ccfe-971f-4d05-812e-3e7baeefea98.png?v=1796143545 (pregnant woman in a dusty rose one-shoulder chiffon gown with a floor-length cape and fabric rosettes; the listing's first photo, Dusty Rose; downloaded and viewed OK; vertical 936x1664)
+- Title: Dusty Rose One-Shoulder Maternity Gown With a Cape
+- Description: A dusty rose chiffon maternity gown with one shoulder, fabric rosettes and a floor-length cape. Soft for a Valentine's or baby shower photo. Also in burgundy. Made to order: about 15 days to make before it ships; delivery time after that depends on your country, and the product page shows the estimate. Sizes US 2 to US 20W.
+- Board: OWNER_PICK (suggest a Valentine's maternity photoshoot board)
+- Status: READY_FOR_OWNER
+
+## Pin 29: rose-hem-tulle-off-shoulder-maternity-gown — READY_FOR_OWNER (queued 2026-12-06T02:09Z, maternity expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/rose-hem-tulle-off-shoulder-maternity-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-rose-hem-tulle-off-shoulder-maternity-gown (product ACTIVE by Admin readback 2026-12-06; Blush Pink in stock in all 14 sizes)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_b4ec3d8b-7b12-4db0-a12e-22a31ca5bbc8.png?v=1796144816 (pregnant woman in a blush pink off-shoulder tulle gown with roses along the train; the listing's first photo, Blush Pink; downloaded and viewed OK; vertical 936x1664)
+- Title: Blush Pink Maternity Gown With Roses on the Train
+- Description: A blush pink off-shoulder tulle maternity gown with sheer sleeves, a front slit and 3D roses along a long train. A romantic pick for a Valentine's maternity shoot. Made to order: about 15 days to make before it ships; delivery time after that depends on your country, and the product page shows the estimate. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest a Valentine's maternity photoshoot board)
+- Status: READY_FOR_OWNER
+
+## Pin 30: floral-tulle-cape-slit-maternity-gown — READY_FOR_OWNER (queued 2026-12-06T02:09Z, maternity expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/floral-tulle-cape-slit-maternity-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-floral-tulle-cape-slit-maternity-gown (product ACTIVE by Admin readback 2026-12-06; Dusty Pink in stock in all 13 sizes)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_1b2a7c85-02e7-4c74-8fed-c12a711d3f43.png?v=1790923954 (pregnant woman in a dusty pink gown with a sheer tulle cape trimmed with tulle flowers; the listing's first photo, Dusty Pink; downloaded and viewed OK; vertical 936x1664)
+- Title: Dusty Pink Maternity Gown With a Floral Tulle Cape
+- Description: A dusty pink maternity gown with a wrap bodice, a front slit and a sheer tulle cape edged with tulle flowers and a sweeping train. Made to order: about 7 days to make before it ships; delivery time after that depends on your country, and the product page shows the estimate. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest a Valentine's maternity photoshoot board)
+- Status: READY_FOR_OWNER
+
+## Pin 31: ruffle-trim-v-neck-tiered-train-maternity-gown — READY_FOR_OWNER (queued 2026-12-06T02:09Z, maternity expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/ruffle-trim-v-neck-tiered-train-maternity-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-ruffle-trim-v-neck-tiered-train-maternity-gown (product ACTIVE by Admin readback 2026-12-06; Dusty Rose in stock in all 13 sizes)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_0c29dc69-8b56-45aa-a0fc-7051f1b9aa1e.png?v=1790930132 (pregnant woman in a dusty rose ruffle V-neck tulle gown with a long tiered train; the listing's first photo, Dusty Rose; downloaded and viewed OK; vertical 936x1664)
+- Title: Dusty Rose Ruffle V-Neck Maternity Gown With a Long Train
+- Description: A dusty rose tulle maternity gown with a ruffled V neckline, short ruffle sleeves and a long tiered train for standing and walking shots. Made to order: about 7 days to make before it ships; delivery time after that depends on your country, and the product page shows the estimate. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest a Valentine's maternity photoshoot board)
+- Status: READY_FOR_OWNER
+
+## Pin 32: organza-puff-sleeve-off-shoulder-maternity-gown — READY_FOR_OWNER (queued 2026-12-06T02:09Z, maternity expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/organza-puff-sleeve-off-shoulder-maternity-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-organza-puff-sleeve-off-shoulder-maternity-gown (product ACTIVE by Admin readback 2026-12-06; Dusty Rose in stock in all 4 sizes)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_fbc53ca8-2d1a-4261-b0c1-382376554873.png?v=1790896858 (pregnant woman in a dusty rose organza off-shoulder gown with big puffed sleeves on a dark backdrop; the listing's first photo, Dusty Rose; downloaded and viewed OK; vertical 936x1664)
+- Title: Dusty Rose Organza Maternity Gown With Puff Sleeves
+- Description: A dusty rose off-shoulder maternity gown in pearlescent organza with big puffed sleeves and a short train. US 4 to 16. Made to order: about 10 days to make before it ships; delivery time after that depends on your country, and the product page shows the estimate. Sizes US 4 to US 16.
+- Board: OWNER_PICK (suggest a Valentine's maternity photoshoot board)
+- Status: READY_FOR_OWNER
+
+## Pin 33: sheer-tulle-ruffle-collar-maternity-gown — READY_FOR_OWNER (queued 2026-12-06T02:09Z, maternity expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/sheer-tulle-ruffle-collar-maternity-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-sheer-tulle-ruffle-collar-maternity-gown (product ACTIVE by Admin readback 2026-12-06; Fuchsia Pink in stock in all 13 sizes)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/color_FUS.png?v=1790895436 (pregnant woman in a fuchsia pink sheer tulle robe-style gown with a ruffle collar and a tie at the waist; the listing's first photo, Fuchsia Pink; downloaded and viewed OK; vertical 936x1664)
+- Title: Fuchsia Pink Sheer Tulle Maternity Gown With a Ruffle Collar
+- Description: A fuchsia pink sheer tulle maternity gown with a ruffle collar, ruffled sleeves, a tie above the bump and a long ruffle-edged train. Made to order: about 5 days to make before it ships; delivery time after that depends on your country, and the product page shows the estimate. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest a Valentine's maternity photoshoot board)
+- Status: READY_FOR_OWNER
+
+## Pin 34: feather-trim-deep-v-maternity-robe-gown — HOLD (queued 2026-12-06T02:09Z, maternity expert, Valentine set)
+- Destination: https://www.dresslikemommy.com/products/feather-trim-deep-v-maternity-robe-gown?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-feather-trim-deep-v-maternity-robe-gown (product ACTIVE by Admin readback 2026-12-06; Blush Pink in stock in all 13 sizes)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_d644ee73-5a24-4381-b877-68471f04f422.png?v=1790912968 (pregnant woman in a blush pink satin-look robe gown with feather trim on the bell sleeves and hem; the listing's first photo, Blush Pink; downloaded and viewed OK; vertical 936x1664)
+- Title: Blush Pink Feather Trim Maternity Robe Gown
+- Description: A blush pink satin-look maternity robe gown with a deep V, a tie belt above the bump and soft feather trim on the bell sleeves. Also in white. Made to order: about 10 days to make before it ships; delivery time after that depends on your country, and the product page shows the estimate. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest a Valentine's maternity photoshoot board)
+- Status: HOLD (feather robe colour check pending; post only after Experto Maternity clears it)
