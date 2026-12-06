@@ -258,3 +258,18 @@ Before-states and rollback: `media_changes_part5.json`.
 - A close-up of the knit motif, cropped from the listing's own flat lay, was added as photo #5 of 5 at 2026-12-06T05:40:34Z. It is not linked to any variant. Alt text in EN + 20 languages, 20/20 read back.
 - The hero and the variant links are unchanged. Live readback (theme role main): 5 photos, the close-up last, Spanish alt live.
 - Receipt: `santa_tree_topper_closeup_part23.json`.
+
+## Part 24: two photo removals and Calidad sweep 14 (CEO)
+
+- **Removed (CEO yes, reversible) at 2026-12-06T05:42:13Z:**
+  - The santa-tree-topper close-up, #5, added at 05:40:34Z. Calidad and the CEO found the flat lay it was cropped from is in the store's generated-photo format and not on record as a maker photo.
+  - sunlit-floral #4, a back view with no origin record, in the generated format (Calidad FAIL).
+  - Neither was the main photo or linked to a variant. The other photos keep their order.
+  - The files, all 21 alts and the positions are kept for undo. The image files are in the private rollback folder `2026-12-06-fm-photo-removals`.
+- **Compare-at scan:** 23 ACTIVE listings have variants with a compare-at above price + $10. They are listed in `ops/category-team/state/family-matching-proposals-for-frank-2026-12-06.md`; no price was changed.
+- **Proposals:**
+  - vibrant-rainbow: rename the option "Color" to "Type".
+  - tropical-floral: size-step gaps. Read the maker chart first; there is no source on record.
+- **Seasonal order:** no change. family-sets is summer by content: of its 46 active items, only 2 are not summer (denim-blue #30, vibrant-rainbow #42). The tees in family-tops and Valentine are year-round tops in an approved order. trunks and swimsuits are summer collections, not mine. The before-order of family-sets is recorded.
+- **Source-check queue:** the 5 sweep-14 listings were added. No close-ups until a real maker photo exists.
+- Receipt: `sweep14_part24.json`.

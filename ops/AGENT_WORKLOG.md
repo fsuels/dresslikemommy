@@ -58147,3 +58147,9 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 ## 2026-12-06T05:41Z - Family Matching part 23: santa-tree-topper close-up (family-matching expert, Opus)
 
 - A close-up cropped from the listing's own flat lay was added as photo #5 (Calidad PASS). Alts 20/20; hero and variant links unchanged; read live. Receipt: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/santa_tree_topper_closeup_part23.json`.
+
+## 2026-12-06T05:45Z - Family Matching part 24: photo removals and sweep 14 (family-matching expert, Opus)
+
+- Removed, with the CEO's yes, the santa-tree-topper close-up (it was cropped from a generated-format flat lay) and sunlit-floral's generated back view. Neither was linked; files and alts kept for undo.
+- Sweep 14: compare-at scan (23 listings over price + $10) and option and size proposals in `ops/category-team/state/family-matching-proposals-for-frank-2026-12-06.md`. Seasonal check: no change (family-sets has no winter sets to lift). Receipt: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/sweep14_part24.json`.
+- Lesson: never crop a close-up from a 941x1672 store photo. That is the generated format, and only real or maker photos may be cropped.
