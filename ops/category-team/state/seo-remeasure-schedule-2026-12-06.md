@@ -62,7 +62,9 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 - Valentine internal links — re-measure 2026-12-27 views and GSC impressions for the collection
 - UK "matching family outfits" -> winter hub — Re-measure 2026-12-27 and 2027-01-10: GSC country=GBR, query "matching family outfits", landing page split (target: /collections/matching-outfits or the winter
 
-## 2027-01-03 (11 units)
+## 2027-01-03 (13 units)
+- es/de/fr guides 17-21 native read — Re-measure 2027-01-03 (28d): main-URL clicks, CTR, impressions per locale vs the 2026-12-06 baseline
+- pl/ro guide search pairs — Re-measure 2027-01-03 (28d): pl/ro clicks, CTR, impressions on the 4 guides vs the 2026-12-06 baseline
 - es/de/fr guides 12-16 native read — Re-measure 2027-01-03 (28d): main-URL clicks, CTR, impressions per locale vs the 2026-12-06 baseline
 - es/de/fr guides 7-11 native read — Re-measure 2027-01-03 (28d): main-URL clicks, CTR, impressions per locale vs the 2026-12-06 baseline
 - es/de/fr guides native read (6 guides) — Re-measure 2027-01-03 (28d): main-URL clicks, CTR, impressions per locale vs the 2026-12-06 baseline in organic-remeasure.md
@@ -106,6 +108,9 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 ## 2027-01-17 (2 units)
 - Matching-outfits winter unit — Re-measure 2027-01-03 and 2027-01-17: collection impressions/position for both queries (US), and the homepage/summer-guide share
 - Winter guide January refresh — Re-measure 2027-01-03 and 2027-01-17: clicks/CTR on the 4 winter queries, page position
+
+## 2027-01-31 (1 units)
+- CANDIDATE (CEO hold, decide on this date): English search title of /collections/swimsuits -> "Mommy and Me Swimsuits – Mother Daughter Matching Swimsuits" (57), description unchanged; decide from the 01-31 read of the swim release (US/UK mother-daughter swim queries)
 
 ## 2027-04-01 (1 units)
 - Daddy & Me swim/shirt es/de/fr search pairs — Re-measure spring 2027 (2027-04-01), same 90-day GSC window, es/de/fr impressions/position per page
