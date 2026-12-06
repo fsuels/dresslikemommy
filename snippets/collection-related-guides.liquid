@@ -48,7 +48,13 @@
     when 'family-tops'
       assign crg_handles = 'matching-family-shirts-for-pictures,matching-family-christmas-shirts'
     when 'matching-family-christmas-outfits'
-      assign crg_handles = 'family-christmas-photo-outfits-2026,matching-family-christmas-sweatshirts-guide,babys-first-christmas-matching-family-outfits'
+      # Experto SEO 2026-12-06 (CEO): 1 Nov - 25 Dec the third guide is the summer guide, which carries the
+      # "Christmas in summer" section for Australia ("matching family christmas outfits summer", AU).
+      if crg_mmdd >= 1101 and crg_mmdd <= 1225
+        assign crg_handles = 'family-christmas-photo-outfits-2026,matching-family-christmas-sweatshirts-guide,summer-matching-family-outfits'
+      else
+        assign crg_handles = 'family-christmas-photo-outfits-2026,matching-family-christmas-sweatshirts-guide,babys-first-christmas-matching-family-outfits'
+      endif
     when 'mommy-and-me'
       assign crg_handles = 'mommy-and-me-christmas-outfits-guide,mommy-and-me-sweaters-guide,mommy-and-me-matching-outfit-ideas'
     when 'daddy-me-t-shirts', 'daddy-me-shirts'
