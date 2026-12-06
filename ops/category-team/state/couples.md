@@ -242,3 +242,4 @@ Family knit body native read (ru el ar hi he ja ko, 30 Family knits/sweatshirts)
 2026-12-06 22:00Z Double Heart DRAFT fixes from Siblings read: pt-BR São Valentim (body ×2 + label), address forms unified (es ustedes, de Sie, it voi, pt-BR vocês); 14 writes, readback ok. «fleece-lined» kept: the offer has a fleece-lined option and the family listing sells it; fulfilment note added.
 2026-12-06 22:15Z Calidad §57 PASS on Double Heart draft; its fixes written (ar fleece not wool, ko 커플룩, fi kaksoissydän + te form); ar header dry run on 8 listings + draft: class A 0, class E 0 (receipt ar-header-dryrun-2026-12-06.json).
 2026-12-06 22:30Z cs body second read, 8 couples listings: 8 fixes on 7 listings, readback ok, live ok.
+2026-12-06 22:30Z fi body second read, 8 couples listings: 11 fixes on 8 listings, readback ok, live ok.
