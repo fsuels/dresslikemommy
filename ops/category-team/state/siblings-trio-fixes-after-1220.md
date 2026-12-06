@@ -71,3 +71,7 @@ Write each row's title and description together; replace '2T' with the local '2 
 | nordic-hearts | ro | mt 78 | Pulovere de Crăciun pentru frați și surori cu inimi nordice | Dress Like Mommy | 136 |
 | nordic-hearts | ru | mt 91 | Рождественские свитера со скандинавскими сердечками для братьев и сестёр | Dress Like Mommy | 146 |
 | nordic-hearts | sv | 2T | Jultröjor för syskon med nordiska hjärtan | Dress Like Mommy | 150 |
+
+## Size-hint labels (added 2026-12-06 PM24, CEO; do NOT write before 12-20)
+- Romanian: on the three trio listings the size hint already shows for every size (read 2026-12-06), so no Romanian label change is needed.
+- Polish 3-4 years: the size hint is missing on teddy-bear, nordic-hearts and red-truck. The labels match the selector exactly. Experto Calidad is diagnosing it (notes: siblings-pl-size-hint-strings-2026-12-06.md); apply whatever data fix Calidad finds, if any, after 12-20.
