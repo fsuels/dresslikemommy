@@ -404,3 +404,4 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
 - 2026-12-06 night: Calidad passed the 5 rows next to <strong> tags (§94). hi hawaiian plural «पत्तों» applied (2 places), live.
 - 2026-12-06 night: Siblings European cross-read applied, 46/60 rows (40 writes, live 40/40). 14 held (cow-print, top-dad, red-striped-cuff until 03:30Z). 7 rows that run across tags are waiting on the CEO.
 - 2026-12-06 night: receipts now carry per-row before/after (writes.json). red-striped-cuff pl and 4 ru spacing rows applied, live.
+- 2026-12-06 night: Calidad §97 passed the 46 European rows. The 5 later rows are waiting on Calidad.
