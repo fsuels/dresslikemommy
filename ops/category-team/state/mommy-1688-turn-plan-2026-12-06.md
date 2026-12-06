@@ -2,11 +2,21 @@
 
 Starts only on the CEO's «TURN de 1688». Chrome test profile / in-app pane, one page at a time, at most 4 offer pages. Copilot pre-screen first. Stop at any login, CAPTCHA or slider and write one line in _OWNER.md. No offer ids, links or shop URLs in the repo; they go to `~/.config/dresslikemommy/source-index.tsv` only.
 
-## Order
+## Order (CEO 2026-12-06, after Merchant batch 34: knitwear click rate 1.55% vs 0.59% for dresses and sets, on only 11 knit listings)
 
-1. **依曼 (廉江市城北依曼, GOOD history: 45 orders, 0 returned, lead 2.6 d): red or pink LONG-SLEEVE mother-daughter dress for Valentine.** Open the shop's own catalog, newest first; read at most 2 offers.
-2. **Winter knit dress (sweater dress), mother + daughter: 依曼 first, then 涟可 (绍兴市越城区涟可服装厂, GOOD history, slow tail p90 10.3 d).** Read at most 2 offers total. The 涟可 shop page showed a CAPTCHA on 2026-12-05: if it shows again, stop and use only the reserve search below.
-3. **Reserve, only if 1–2 give no pass and pages are left:** one search `母女 针织连衣裙 冬` (mother-daughter winter knit dress), filter Guangdong + 48 h, pre-screen first. Not used yet today.
+1. **Mother-daughter knit sweaters and cardigans first.** Fine-gauge (细针), light parcel (≤ 400 g per child piece). Non-Christmas winter, or Valentine red or pink.
+   - Makers: GOOD makers, or makers that pass the strict gate. 四喜 is on probation: a new 四喜 design stays DRAFT.
+   - Searches, Copilot pre-screen first, filter Guangdong + 48 h:
+     - `母女装 针织开衫 粉色` (mother-daughter knit cardigan, pink);
+     - `亲子装 母女 细针织毛衣` (parent-child fine-knit sweater).
+   - Read at most 2 offers.
+2. **依曼 (廉江市城北依曼, GOOD history: 45 orders, 0 returned, lead 2.6 d): red or pink LONG-SLEEVE mother-daughter dress for Valentine.** Open the shop's own catalog, newest first. Read at most 1 offer.
+3. **Backup, only if pages are left: winter knit dress (sweater dress).**
+   - 涟可 (绍兴市越城区涟可服装厂, GOOD history, slow tail p90 10.3 d). Its shop page showed a CAPTCHA on 2026-12-05: if it shows again, stop.
+   - Or one search `母女 针织连衣裙 冬` (mother-daughter winter knit dress), filter Guangdong + 48 h, pre-screen first.
+   - Read at most 1 offer.
+
+No pajamas (hold).
 
 **No senda at all.** No search terms already used on 12-05/12-06: 母女装 毛衣 2026冬, 母女装 红色 爱心 毛衣, heart knit, red knit dress, 2026 knit dress.
 
