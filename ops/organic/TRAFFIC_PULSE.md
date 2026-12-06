@@ -52,6 +52,10 @@ That's **+53%** (final 12-05 numbers), not the +80% the unfiltered count shows. 
 - **Cart loss:** zero-cart pages with real volume: swimsuits (41), IT pajamas (33), sweaters (29), family-sweaters (18/1), pajamas (15/0), sv/no dresses and homes (about 80). Carts that never reach checkout: cs and ro Christmas collections (17 carts, 0 checkouts), IT mommy-and-me and matching-outfits (13 carts, 0).
 - **Gap:** 10-14 → 11-08 rows backfilled from ShopifyQL only (no google/other split, no all-source orders). GSC not pulled yet.
 
+## Repeat buyers (scoreboard)
+
+- 2026-12-06 (ShopifyQL sales, new vs returning, Oct 7 → Dec 5): 8 of 133 orders (6%) came from returning customers, $554 of $13.8K gross. They bought sweaters (4), family pajamas (2) and family sets (2). Last 7 days (Nov 29 → Dec 5): 0 of 30 orders were repeat. Experto Merchant.
+
 ## Daily rows (newest last)
 
 Columns: date | search sessions | google | bing+ddg+yahoo | carts from search | checkouts from search | orders (search / all) | 7d avg search/day | vs prev 7d | note
