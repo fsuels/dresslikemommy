@@ -41,6 +41,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -286,17 +287,26 @@ def cmd_commit(args) -> int:
     return 0
 
 
+def commit_on_main(sha: str) -> bool:
+    """True only when the commit is reachable from origin/main (a parked branch is deleted only then)."""
+    if not sha:
+        return False
+    return run(["git", "merge-base", "--is-ancestor", sha, "origin/main"], REPO, check=False).returncode == 0
+
+
 def cmd_push_pending(args) -> int:
     branches = [b.strip() for b in run(["git", "branch", "--list", "ceo-pending/*", "--format=%(refname:short)"], REPO).stdout.splitlines() if b.strip()]
     if not branches:
         print("no pending commits")
         return 0
-    name = "pending-push"
+    # One work copy per run: two sessions running push-pending at once used to share
+    # "pending-push"; the second run removed the first run's copy, the first then pushed
+    # the fresh (empty) copy "successfully" and deleted a branch that never reached main.
+    name = f"pending-push-{os.getpid()}"
     path = tree(name)
-    if path.exists():
-        cmd_finish(argparse.Namespace(name=name))
     cmd_start(argparse.Namespace(name=name))
     pushed = []
+    picked = {}
     base = run(["git", "rev-parse", "HEAD"], path).stdout.strip()
     try:
         for branch in branches:
@@ -306,9 +316,16 @@ def cmd_push_pending(args) -> int:
                 print(f"skip {branch}: conflicts with main (resolve by hand)")
                 continue
             pushed.append(branch)
+            picked[branch] = run(["git", "rev-parse", "HEAD"], path).stdout.strip()
         if pushed and push_main(path):
-            for branch in pushed:
+            run(["git", "fetch", "-q", "origin", "main"], REPO, check=False)
+            landed = [b for b in pushed if commit_on_main(picked[b])]
+            for branch in landed:
                 run(["git", "branch", "-D", branch], REPO, check=False)
+            if len(landed) != len(pushed):
+                kept = [b for b in pushed if b not in landed]
+                print(json.dumps({"pushed": None, "branches": landed, "kept_not_on_main": kept}))
+                return 1
             out = {"pushed": run(["git", "rev-parse", "--short", "HEAD"], path).stdout.strip(), "branches": pushed}
             out.update(locale_release_note(pushed_files(path, base)))
             print(json.dumps(out))
