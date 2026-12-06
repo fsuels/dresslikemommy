@@ -70,11 +70,23 @@
       {%- when 'lead' -%}Matching family sweatshirts for mom, dad and kids: crewnecks and pullover hoodies in kids’ and adult sizes, so everyone can wear the same print.
     {%- endcase -%}
   {%- when 'matching-outfits' -%}
+    {%- comment -%}
+      SEO 2026-12-06 (CEO unit): "matching family outfits" (2,566 impr) and "family matching outfits" (1,389) land on the
+      homepage and summer guide while this hub sits far lower. 1 Nov - 28 Feb the search title, description and lead
+      name winter sweaters and sweatshirts first (the grid already opens with them); the rest of the year, the
+      all-season copy. Pajama mentions kept as before (sleepwear hold: add none, remove none until Frank decides).
+    {%- endcomment -%}
+    {%- liquid
+      assign cg_winter = false
+      if cg_mmdd >= 1101 or cg_mmdd <= 228
+        assign cg_winter = true
+      endif
+    -%}
     {%- case field -%}
       {%- when 'display_title' -%}Family Matching Outfits
-      {%- when 'meta_title' -%}Family Matching Outfits | Matching Clothes for Family
-      {%- when 'meta_description' -%}Matching clothes for the family: coordinated outfits for mom, dad, kids and baby, including dresses, tees, sets, sweaters and pajamas.
-      {%- when 'lead' -%}Matching clothes for the family: coordinated outfits for mom, dad, kids and baby, from sweaters and tees to dresses and sets. Each person is sized separately.
+      {%- when 'meta_title' -%}{%- if cg_winter -%}Matching Family Outfits: Winter Sweaters & Sweatshirts{%- else -%}Family Matching Outfits | Matching Clothes for Family{%- endif -%}
+      {%- when 'meta_description' -%}{%- if cg_winter -%}Matching family outfits for winter: sweaters and sweatshirts for mom, dad, kids and baby, plus dresses, tees, sets and pajamas, sized per person.{%- else -%}Matching clothes for the family: coordinated outfits for mom, dad, kids and baby, including dresses, tees, sets, sweaters and pajamas.{%- endif -%}
+      {%- when 'lead' -%}{%- if cg_winter -%}Matching family outfits for winter: sweaters and sweatshirts for mom, dad, kids and baby come first, then dresses, tees and sets for the rest of the year. Each person is sized separately.{%- else -%}Matching clothes for the family: coordinated outfits for mom, dad, kids and baby, from sweaters and tees to dresses and sets. Each person is sized separately.{%- endif -%}
     {%- endcase -%}
   {%- when 'family-sets' -%}
     {%- case field -%}
@@ -232,7 +244,8 @@
     {%- case field -%}
       {%- when 'display_title' -%}Mommy and Me Dresses
       {%- when 'meta_title' -%}Mommy and Me Dresses – Mother Daughter Matching Dresses
-      {%- when 'meta_description' -%}Mommy and me dresses: matching maxi dresses, sundresses and ruffle styles for mom and daughter, for photos, birthdays and holidays, sized per person.
-      {%- when 'lead' -%}Mommy and me dresses let mom and daughter match for photos, birthdays and holiday parties: maxi dresses, sundresses and ruffle styles, with a size chosen for each of you.
+      {%- comment -%} SEO 2026-12-06 (CEO unit "mommy and me dresses"): 1 Nov - 28 Feb the description and lead name the dress-and-cardigan sets first. {%- endcomment -%}
+      {%- when 'meta_description' -%}{%- if cg_mmdd >= 1101 or cg_mmdd <= 228 -%}Mommy and me dresses: matching dress-and-cardigan sets for winter, plus maxi dresses, sundresses and ruffle styles for mom and daughter, sized per person.{%- else -%}Mommy and me dresses: matching maxi dresses, sundresses and ruffle styles for mom and daughter, for photos, birthdays and holidays, sized per person.{%- endif -%}
+      {%- when 'lead' -%}{%- if cg_mmdd >= 1101 or cg_mmdd <= 228 -%}Mommy and me dresses let mom and daughter match for photos, birthdays and holiday parties: dress-and-cardigan sets for winter, plus maxi dresses, sundresses and ruffle styles, with a size chosen for each of you.{%- else -%}Mommy and me dresses let mom and daughter match for photos, birthdays and holiday parties: maxi dresses, sundresses and ruffle styles, with a size chosen for each of you.{%- endif -%}
     {%- endcase -%}
 {%- endcase -%}
