@@ -24,12 +24,12 @@
 
 ## Size decision
 - The maker's unisex adult crewneck table (圆领 S–4XL, weight guide in jin halved to kg; the 开衫 cardigan rows are a different garment and are not used).
-- By the maker weight ranges: Woman S=S (40-50 kg, chest 96), M=M, L=L, XL=XL, 2XL=2XL (75-85 kg, chest 112). Man S=L (57.5-67.5 kg, chest 104), M=XL, L=2XL. Maker 3XL/4XL left out to keep the shared Man S-L sentence.
+- By the maker weight ranges: Woman S=S (40-50 kg, chest 96), M=M, L=L, XL=XL, 2XL=2XL (75-85 kg, chest 112). Man S=L (57.5-67.5 kg, chest 104), M=XL, L=2XL. Man XL=3XL (85-92.5 kg), Man 2XL=4XL (92.5-105 kg), added 2026-12-06 (CEO yes) with a Man S-2XL size sentence.
 
 ## Title and SEO
 - Title: Red Striped Cuff Couples Sweaters — His and Hers Knits
 - SEO title: Red Striped Cuff Couples Sweaters | Dress Like Mommy
-- SEO description: Red Striped Cuff: matching his and hers red knit sweaters with cream striped cuffs. Woman S–2XL, Man S–L.
+- SEO description: Red Striped Cuff: matching his and hers red knit sweaters with cream striped cuffs. Woman S–2XL, Man S–2XL.
 - Copy written for couples: intro, matching-look text, closing line, title and SEO, hand-translated in 20 locales. Fabric, print, design, care, labels and chart heading reuse the Daddy & Me listing's English sentences and their published translations; size range, chart note and men's note reuse nordic-yoke-couples-sweaters.
 - Tags: Valentine's Day (red knit) and dlm-design-repeat (the Daddy & Me version is ACTIVE).
 
@@ -48,8 +48,17 @@
 | Man S | L | DLM-RSCC-MAN-S-RED | 54.99 | 64.99 | 27.50 | 100 |
 | Man M | XL | DLM-RSCC-MAN-M-RED | 54.99 | 64.99 | 27.50 | 100 |
 | Man L | 2XL | DLM-RSCC-MAN-L-RED | 54.99 | 64.99 | 27.50 | 100 |
+| Man XL | 3XL | DLM-RSCC-MAN-XL-RED | 54.99 | 64.99 | 27.50 | 100 |
+| Man 2XL | 4XL | DLM-RSCC-MAN-2XL-RED | 54.99 | 64.99 | 27.50 | 100 |
 - Fulfilment: order the maker crewneck (圆领) size in the second column.
 
 ## Images
 - 4 Codex photos (ChatGPT app, first try), checked against the Daddy & Me references (red crewneck knit with thin cream stripes at the cuffs and hem): snowy cafe-square hero, park walk, flat lay, sofa. Adults only, no logo or extra text.
 - One colour: the hero is linked to all 8 variants. Alts translated into 20 locales with translate_image_alts.py.
+
+
+## Larger men's sizes (2026-12-06, CEO yes)
+- Added Man XL (maker 3XL, 85–92.5 kg, chest 120) and Man 2XL (maker 4XL, 92.5–105 kg, chest 124), rows from the Daddy & Me chart; both linked to the hero photo, 100 each, $54.99.
+- Size range and men's note now say Man S–2XL in English and 20 locales; SEO description updated.
+- Landed at an assumed 600 g: 47.6% (at 700 g: 50.0%). Confirm the per-size weight and that maker 3XL/4XL are in stock at the 1688 turn (activation condition).
+- Rollback: delete the two variants and restore body/SEO/tags from the scratch receipt (before-state captured).

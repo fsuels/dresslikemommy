@@ -87,7 +87,8 @@ def family_segments() -> tuple[dict, dict]:
     seg = {"intro": CFG["intro"], "look_label": "Matching look:", "look_text": CFG["look_text"],
            "fab_label": li[0][0], "fab_text": li[0][1], "print_label": li[2][0], "print_text": CFG.get("print_text") or li[2][1],
            "design_label": li[3][0], "design_text": li[3][1], "care_label": li[4][0], "care_text": li[4][1],
-           "size_label": li[5][0], "h3_chart": h3[0], "th": cols, "cta": CFG["cta"], **SHARED}
+           "size_label": li[5][0], "h3_chart": h3[0], "th": cols, "cta": CFG["cta"], **SHARED,
+           **CFG.get("shared_override", {})}  # e.g. Man S-2XL listings replace the size range and men's note
     mfs = {(m["namespace"], m["key"]): m["value"] for m in fam["metafields"]["nodes"]}
     return seg, {"color-pattern": mfs.get(("shopify", "color-pattern")), "fabric": mfs.get(("shopify", "fabric"))}
 
