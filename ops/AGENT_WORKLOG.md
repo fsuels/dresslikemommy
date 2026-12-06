@@ -57899,3 +57899,9 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - cozy-fleece skipped: it already has 9 photos, is not a knit, and the sleepwear hold applies.
   - Live child age ranges for all 21 listings sent to SEO for the by-age guide. Private 1688 queue reordered for the next TURN.
   - Receipt: `ops/category-team/receipts/siblings-photo-depth-round2-2026-12-06.json`.
+
+- 2026-12-06T09:40Z siblings (Claude): photo depth round 3 on five Family Matching Christmas listings. CEO order, gallery only; Family Matching was notified. Calidad PASS 10/10.
+  - Photo counts: christmas-reindeer 4→6, nordic-heart-reindeer 4→6, doodle-christmas-tree 6→8, santa-and-friends 7→9, jingle-bells-santa 5→7.
+  - Each gets a generated head-to-shoes family photo on a snowy path at #2 (same family and colour split as the hero) and a print close-up cropped from its own flat lay at #3. The hero and variant links are unchanged (readback). 200 alt translations registered. On mobile, jingle-bells shows the new photo at 2/7.
+  - Receipt: `ops/category-team/receipts/family-christmas-photo-depth-2026-12-06.json`.
+  - Spanish size labels: Daddy & Me's scan found 29 neutral "Child" sizes shown as "Niño … Años" on teddy-bear, red-truck, nordic-hearts, pumpkin-patch and cozy-fleece. I registered the store standard "Infantil N años" (readback 29/29; the /es storefront shows "Infantil 2 años …"). Receipt: `ops/category-team/receipts/siblings-es-neutral-size-labels-2026-12-06.json`.
