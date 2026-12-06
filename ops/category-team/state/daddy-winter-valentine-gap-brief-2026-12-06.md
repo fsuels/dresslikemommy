@@ -70,3 +70,6 @@ Next 1688 turn, in order (4 pages max, one at a time, side browser, SOURCING_LOC
 3. One big-trouble offer page, to confirm by photo (it sold this week with no confirmed source).
 4. Green-stripe swim image search, if a page is left.
 Also decided: dynamic-duo stays untouched; no Valentine build; the archived blue-white paisley trunks are not reactivated (owner yes needed, CEO asks with the January items).
+
+## 8. Addendum (2026-12-06): dress shirts
+"father and son matching dress shirts" gets 174 impressions at position 25.6, and "father son matching button up shirts" 113 at 17.4. All 23 shirts in daddy-me-shirts are short-sleeve summer prints at 19.99–24.99: there is no long-sleeve, solid, oxford, dress, plaid or flannel shirt. A dad + son long-sleeve dress shirt (solid or fine check) fits this query family all year, plus weddings and holidays, and pairs with gap 2 (plaid flannel). Rank it with gap 2 at the 涟可 page, under the same 48 h gate.
