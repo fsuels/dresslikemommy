@@ -244,3 +244,11 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
   - Not applied until Calidad gives a PASS.
 - **Pins 42-47:** Valentine maternity photoshoot set built from the winter-field photo 2 of 6 gowns, READY_FOR_OWNER. Nothing is posted.
 - Receipt: `ops/category-team/receipts/maternity-2026-12-06/listings-11-25-and-pins.json`.
+
+## Close-ups at photo 3 applied (2026-12-06)
+- **Applied (8), Calidad PASS:** readback shows photo 3 correct on all 8, hero unchanged, 0 variants without a photo, and live fetch confirms.
+  - **New crops:** ivory-pleated, white-lace, bloom, ruffle-trim.
+  - **Moved the dusty blue close-up from 5 to 3:** tiered-ruffle, dotted, deep-V, ruffle-slit.
+- **ivory-floral-lace:** no new photo 3. All the maker photos are soft.
+- **floral-tulle-cape:** v1 FAIL. The v2 front crop is with Calidad and not applied.
+- Receipt: `ops/category-team/receipts/maternity-2026-12-06/closeups-position3.json`.
