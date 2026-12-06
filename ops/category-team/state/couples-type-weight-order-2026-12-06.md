@@ -3,7 +3,7 @@
 Costs and thresholds are private (~/.config/dresslikemommy/sourcing-private/couples-type-weight-formula-2026-12-06.md). This file has names and percentages only.
 
 ## Finding
-At the owner's formula price there is no "highest cost that passes". The formula price rises with unit cost about four times faster than landed cost does, while freight is a fixed amount per weight. So a CHEAP, HEAVY item fails and a dearer, light item passes: each weight has a LOWEST unit cost that passes. In every anchor the failing gate is landed ≤ 50%; net stays ≥ 35%.
+At the owner's formula price there is no "highest cost that passes". The formula price rises with unit cost about four times faster than landed cost does, while freight is a fixed amount per weight. So a CHEAP, HEAVY item fails and a dearer, light item passes: each weight has a LOWEST unit cost that passes. Landed ≤ 50% fails in every failing anchor; navy-raglan and red-striped also miss net ≥ 35% (34.9% and 33.4%).
 
 Anchors at the formula price (live prices are above the formula):
 
