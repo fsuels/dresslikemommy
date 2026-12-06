@@ -223,6 +223,28 @@
         endif
       endif
 
+      comment
+        SEO 2026-12-06: winter and Valentine copy for ro, cs, nl, it, el, pl and de (title, intro, FAQ,
+        links), plus an "after Christmas" link line on the Christmas hubs, so January traffic has a next page.
+      endcomment
+      assign seo_eu_key = ',' | append: seo_copy_lang | append: ','
+      if ',ro,cs,nl,it,el,pl,de,' contains seo_eu_key
+        capture seo_eu_html
+          render 'collection-guide-eu-winter', handle: collection_handle, field: 'block'
+        endcapture
+        assign seo_eu_html = seo_eu_html | strip
+        if seo_eu_html != blank
+          assign seo_rich_output = seo_eu_html
+        endif
+        case collection_handle
+          when 'christmas-sweaters', 'matching-family-christmas-outfits', 'christmas-pajamas'
+            capture seo_eu_next
+              render 'collection-guide-eu-winter', handle: collection_handle, field: 'next'
+            endcapture
+            assign seo_rich_output = seo_rich_output | strip | append: seo_eu_next
+        endcase
+      endif
+
       if seo_rich_output contains 'collection-seo-rich__eyebrow'
         assign seo_eyebrow_open = '<p class="collection-seo-rich__eyebrow">'
         assign seo_rich_segments = seo_rich_output | split: seo_eyebrow_open

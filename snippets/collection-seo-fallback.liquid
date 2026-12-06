@@ -290,6 +290,15 @@
   if effective_meta_title_key != blank
     assign effective_meta_title = effective_meta_title_key | t | replace: '&#39;', "'"
   endif
+  if seo_lang == 'ro' or seo_lang == 'cs' or seo_lang == 'nl' or seo_lang == 'it' or seo_lang == 'el' or seo_lang == 'pl' or seo_lang == 'de'
+    capture seo_eu_title
+      render 'collection-guide-eu-winter', handle: collection_handle, field: 'title'
+    endcapture
+    assign seo_eu_title = seo_eu_title | strip
+    if seo_eu_title != blank
+      assign effective_meta_title = seo_eu_title
+    endif
+  endif
 
   if seo_lang == 'en'
     case collection_handle
