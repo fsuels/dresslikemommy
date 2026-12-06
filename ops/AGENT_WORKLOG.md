@@ -58443,6 +58443,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T23:29Z maternity (Experto Maternity, Opus): maternity-christmas-family-photo-outfits no: inserted the 3 missing picks captions (as in the English; body otherwise identical, alts untouched) 23:29-23:29Z; readback OK, live 3/3; receipt mgcap5-no.json.
 - 2026-12-06T23:29Z maternity (Experto Maternity, Opus): maternity-christmas-family-photo-outfits fi: inserted the 3 missing picks captions (as in the English; body otherwise identical, alts untouched) 23:29-23:29Z; readback OK, live 3/3; receipt mgcap5-fi.json.
 - 2026-12-06T23:32Z maternity (Experto Maternity, Opus): robe gown el: title + search pair cape -> robe/open gown (CEO yes, SEO OK) 23:32-23:32Z; readback OK, live OK; receipt rbt5-title-seo-el.json.
+- 2026-12-06T23:32Z maternity (Experto Maternity, Opus): robe gown fr: title + search pair cape -> robe/open gown (CEO yes, SEO OK) 23:32-23:32Z; readback OK, live OK; receipt rbt5-title-seo-fr.json.
   - Mommy & Me search descriptions: the 7 flagged plus 3 more in my claim (green-botanical, pink-blue-tulle, french-halter). pastel-watercolor was rewritten to 149 characters.
   - Maternity: titles on 2 listings, search pairs on 3, bodies on 4 (tables identical). Merchant was told first.
   - 19/19 admin readback; 5 pages checked live, no bare «i lager» left in the visible text.
