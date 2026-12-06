@@ -345,3 +345,11 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
   - Calidad §47 nits: pl floral-smocked strap phrase fixed; de ruffle-hem «Tüllüberlage» → «Tülllage» (3 places). Tables and digits unchanged.
   - The other 4 knits wait for the 01-06 read. Merchant told before and after. Receipts: ops/organic/receipts/2026-12-06/mm-knit-pairs/.
 - 2026-12-06 21:18:05Z, Siblings sample FAIL on 7fcbbad fixed: pl pink-halter body «bez rękawów i a sukienka» → «bez rękawów, a sukienka». Readback matches; Merchant told before and after. Receipt: ops/organic/receipts/2026-12-06/mm-knit-pairs/pl-pink-halter.json.
+- 2026-12-06 21:20:59Z–21:21:05Z, native es/de/fr read of the next 20 by 60-day traffic (swimsuits, dresses and sets). 18 body fixes written on 10 listings (es 13, de 2, fr 3); the other 10 were clean. Readback matches, tables and digits unchanged.
+  - Dropped 2 proposals: de «Orangefarben» on ring-accent matches its colour button (buttons frozen); es «niño» on black-floral matches the English "Child".
+  - Receipts: ops/organic/receipts/2026-12-06/mm-edf-next20c/.
+- 2026-12-06 21:22:36Z–21:22:51Z, Calidad §49 (24 writes, readback clean):
+  - scarlet-ruffle: the internal "supplied measurements… not estimated" note was replaced with the English sentence in ar, da, el, fi, he, hi, nl, no, pl, pt-BR, ru and sv.
+  - black-bow fi: «mukana toimitetuissa kuvissa näkyvän» removed.
+  - Stray «.» between list items removed on ivory-ruffle (he/no/sv), ivory-dot (he/sv), ivory-tiered-ruffle (he/no/sv) and blush-garden swimsuits (da/no/sv).
+  - Merchant told before and after. Receipts: ops/organic/receipts/2026-12-06/mm-q49/.
