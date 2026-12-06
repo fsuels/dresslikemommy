@@ -199,3 +199,4 @@ Elsewhere: ro locale-file keys («Caută», slideshow, ~55) go to the theme agen
 - 2026-12-06 (Experto SEO): 2 new red couples knits linked from the couples Valentine guide (21 languages, live). Collection order left to Couples.
 - 2026-12-06 unit: "family sweatshirts" cluster (US 323 impr, best pos 7.0–11.1; collection pos 19.9) -> /collections/matching-family-sweatshirts English title/description/intro; re-measure 2026-12-20 and 2027-01-09.
 - 2026-12-06 unit: "mother daughter matching sweaters" cluster (US 101 impr, 0 clicks, pos 8.6–10.2) -> /collections/sweaters English description/intro; re-measure 2026-12-20 and 2027-01-10.
+- 2026-12-06 CEO batch: (1) /collections/sweaters "mother daughter" wording (7cf82e3); (2) mommy-and-me Valentine guide 2027 knit section + meta, 21 languages; (3) family Valentine blog links the 2 red couples knits, red-heart sizes fixed, pajama line removed, 21 languages. Re-measure 2026-12-20 / 2027-01-10.
