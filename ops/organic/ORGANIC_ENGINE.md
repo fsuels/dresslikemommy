@@ -8,6 +8,29 @@ The scheduled task `organic-traffic-engine` runs this playbook every hour on Son
 
 More **qualified** organic sessions that buy: rankings and clicks for matching-family shopping queries (Mommy & Me, family matching, Daddy & Me, couples, siblings, maternity, family pajamas, seasonal). Judge work by the queries it can rank for and whether the page leads to a live collection with real products. Quality beats volume: Google's helpful-content systems demote sites that mass-publish thin AI pages, so every page must be the best answer on the web for its query.
 
+## Traffic pulse: count humans only (bot filter, 2026-12-06)
+
+`TRAFFIC_PULSE.md` must count human organic sessions only.
+
+**Why:** bot sessions on `referrer_source = 'search'` jumped from 229 (11-22 → 11-28) to 850 (11-29 → 12-05), mostly US desktop. Without the bot filter the week reads +80%; humans only, +52%.
+
+**How:** run this ShopifyQL through the Shopify connector (`shopifyqlQuery`); it was verified on 2026-12-06:
+
+```
+FROM sessions SHOW sessions, sessions_with_cart_additions, sessions_that_reached_checkout, sessions_that_completed_checkout WHERE referrer_source = 'search' AND human_or_bot_session = 'human' AND utm_medium != 'cpc' AND landing_page_url NOT CONTAINS 'gclid' AND landing_page_url NOT CONTAINS 'gad_' AND landing_page_url NOT CONTAINS 'gbraid' AND landing_page_url NOT CONTAINS 'wbraid' AND landing_page_url NOT CONTAINS 'msclkid' TIMESERIES day SINCE <start> UNTIL <end>
+```
+
+**Steps:**
+1. Run the query for the last 14 full days (store timezone).
+2. Each row of `TRAFFIC_PULSE.md` uses that day's numbers:
+   - search = sessions
+   - carts = sessions_with_cart_additions
+   - checkouts = sessions_that_reached_checkout
+   - orders s = sessions_that_completed_checkout
+3. Compute the 7d avg as the mean of the last 7 days. "vs prev 7d" compares it with the 7 days before.
+4. Mark the row's note "HUMAN ONLY". Rows before 2026-12-05 are not marked and include bots, so don't compare across the two.
+5. Optional: a bot check with the same query and `GROUP BY human_or_bot_session` instead of the human filter.
+
 ## Authority for unattended runs
 
 Allowed live writes (standing CEO authority + owner request above), each reversible and logged:

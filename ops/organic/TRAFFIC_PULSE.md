@@ -8,6 +8,21 @@ This file is the scoreboard for every organic lane: engine articles, SEO rewrite
 
 **Method correction (2026-11-26):** paid Google Ads kept spending after 09-28, so `referrer_source = 'search'` includes ad clicks. Rows from 11-23 on subtract sessions whose landing URL carries gad_, gclid, gbraid, wbraid or msclkid, or utm_medium cpc. Earlier rows include ad sessions and are not comparable.
 
+**Method correction (2026-12-06): humans only.** Bot sessions are inside `referrer_source = 'search'`:
+- 11-22 → 11-28: 229 bot sessions.
+- 11-29 → 12-05: 850, mostly US desktop (884 of 1,204 US organic desktop sessions over 14 days).
+
+Rows from 2026-12-05 on add `human_or_bot_session = 'human'` and are marked "HUMAN ONLY". The exact query and steps are in `ORGANIC_ENGINE.md` → "Traffic pulse: count humans only".
+
+Humans only, all ad markers removed, the last two weeks were:
+
+| Week | Sessions | Carts | Reached checkout | Completed |
+|---|---|---|---|---|
+| 11-29 → 12-05 | 1,999 | 164 | 28 | 11 |
+| 11-22 → 11-28 | 1,316 | 115 | 15 | 5 |
+
+That's **+52%**, not the +80% the unfiltered count shows. Earlier rows include bots.
+
 **Read it like this:**
 - **Headline:** the 7-day average of organic search sessions per day, against the previous 7 days and the same week last year.
 - **Money:** search sessions → add-to-cart → completed checkout, and orders whose referrer is search.
@@ -102,6 +117,7 @@ Columns: date | search sessions | google | bing+ddg+yahoo | carts from search | 
 | 2026-11-24 | 226 | 220 | 6 | 21 | 2 | 1 / 4 | 220.6 | +23% | ORGÁNICO REAL (sin gad_/gclid/gbraid/wbraid/msclkid/cpc); compras en sesión 1; anuncios aparte: 12 sesiones, 0 carritos |
 | 2026-11-25 | 174 | 166 | 8 | 17 | 2 | 0 / 2 | 214.6 | +14% | ORGÁNICO REAL (sin gad_/gclid/gbraid/wbraid/msclkid/cpc); compras en sesión 0; anuncios aparte: 8 sesiones, 1 carritos |
 | 2026-11-26 | 129 | 124 | 5 | 9 | 0 | 0 / 4 |  |  | ORGÁNICO REAL (sin gad_/gclid/gbraid/wbraid/msclkid/cpc); compras en sesión 0; anuncios aparte: 13 sesiones, 0 carritos; DÍA PARCIAL hasta ~19:30 hora de la tienda, sin media 7d; primer día de los cambios del 26-nov |
+| 2026-12-05 | 270 | | | 20 | 4 | 1 / n/a | 285.6 | +52% | HUMAN ONLY (human_or_bot_session = human; no gad_/gclid/gbraid/wbraid/msclkid/cpc); week 11-29 → 12-05 = 1,999 sessions / 164 carts / 28 reached checkout / 11 completed vs 11-22 → 11-28 = 1,316 / 115 / 15 / 5; google/other split and all-source orders not pulled; added by Experto Merchant 2026-12-06 |
 
 ## Weekly Search Console rows (Mondays)
 
