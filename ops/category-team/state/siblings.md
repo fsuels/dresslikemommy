@@ -16,6 +16,36 @@ Verified 2026-12-06 (Admin and storefront readback; receipts under `ops/category
 - Owner hold: children's loose sleepwear (cozy-fleece, plaid-reindeer pajamas) is not promoted or linked from guides.
 - Open fabric issues sit with Family Matching: sky-blue-stripe is contradicted, doodle is unsupported.
 
+## Source table (9 ACTIVE listings, 2026-12-06; makers by shop name only, ids in the private notes)
+Unknown or oldest re-read first. "Re-read" = the date someone last opened the source offer page.
+| listing | maker recorded | maker status (VENDOR_TRACK_RECORD) | source last re-read |
+|---|---|---|---|
+| nordic-hearts-siblings-christmas-sweaters | no (source offer not on record; built 2026-09-28) | unknown | never since build |
+| red-truck-siblings-christmas-sweaters | no (source offer not on record; built 2026-09-28) | unknown | never since build |
+| cozy-fleece-siblings-matching-pajamas | yes (台州 梦婕) | not tracked (0 orders) | 2026-12-01 (owner sleepwear hold) |
+| pumpkin-patch-siblings-matching-sweaters | yes (台州 亦晗, trading company, 6 years) | not tracked (0 orders) | 2026-12-01 |
+| teddy-bear-siblings-christmas-sweaters | yes (腾云鸽, 14 years, pickup 99.8%) | not tracked | 2026-12-06 |
+| navy-raglan-siblings-matching-sweatshirts | yes (四喜) | UNPROVEN | 2026-12-05 |
+| cable-knit-siblings-matching-sweaters | yes (牧绒) | UNPROVEN | 2026-12-05 |
+| red-diamond-knit-siblings-matching-sweaters | yes (四喜, shared with couples/daddy) | UNPROVEN | 2026-12-05 (couples/daddy builds) |
+| burgundy-heart-knit-siblings-matching-sweaters | yes (四喜, shared with mommy-and-me) | UNPROVEN | 2026-12-05 (mommy-and-me build) |
+None of the 9 has sold in the last 90 days (ShopifyQL, 2026-12-06), so no maker here has a track record yet.
+
+## Valentine siblings facts for SEO (Admin readback 2026-12-06; theme role main)
+All three are ACTIVE and kids-only. Each is one unisex design: the same sweater is sold per child, so a brother and a sister wear the same item (there are no separate boy and girl versions). Prices are the lowest variant price. No stock, shipping-speed, review or bestseller claims.
+| listing | child sizes | colours | boy + girl | photos with two children (position: scene) |
+|---|---|---|---|---|
+| burgundy-heart-knit-siblings-matching-sweaters ($52.99) | Child 1-2, 2-3, 4, 5-6, 7-8, 9-10, 11-12 Years | Burgundy with a small white heart | one design for both | #1 standing at home with paper hearts (cover); #2 winter street; #4 making Valentine cards |
+| red-diamond-knit-siblings-matching-sweaters ($39.99) | Child 1-2 to 11-12 Years (7 sizes) | Red with a white diamond band; no Christmas motif | one design for both | #1 standing at home (cover); #2 snowy path; #5 on a sofa |
+| cable-knit-siblings-matching-sweaters ($37.99) | Child 1-2 to 13-14 Years (8 sizes) | Ivory, Camel, Pink, Red, Mocha (Pink and Red for Valentine's Day) | one design for both; colours can be mixed | #1 ivory at home (cover); #2 ivory on a snowy path; #9 on a sofa. Pink and Red have single-sweater colour photos only (#5, #6) |
+Not linkable: scribble-heart siblings and love-you sweatsuit (both DRAFT); cozy-fleece pajamas (owner sleepwear hold); the three Christmas knits after December 25.
+Family listings with kids' sizes for the same section are in the shared note siblings-valentine-guide-picks-2026-12-06.md (little-heart, together-heart, scribble-heart, smiley-heart family).
+
+## January-February cover check (2026-12-06; proposals, nothing changed)
+- No change needed: burgundy-heart (Valentine room with paper hearts), red-diamond and cable-knit (winter room, no tree), navy-raglan (snowy path since 2026-12-06), cozy-fleece (indoor; on the sleepwear hold anyway).
+- PROPOSAL 1 (Christmas tree covers): teddy-bear, nordic-hearts and red-truck covers show the Christmas tree. On 2026-12-26 move each listing's snowy-path photo (#2, already live and reviewed in the photo-depth rounds) to #1, the tree photo to #2, and re-link the 5 size variants to the new cover; receipt with before/after media ids. Keep the tree covers until Christmas because they sell the Christmas search. No new photo is needed. None of the 9 siblings listings sold in the last 90 days, so none is a top seller under the rule; I still ask the CEO's yes because it touches 3 listings at once.
+- PROPOSAL 2 (pumpkin-patch): the cover is indoors (no leaves, tree or summer) but the pumpkin print itself is autumn. A new photo would not fix that. Keep it near the end of the collection (it is already behind every winter card) and no Pins or guide links in January-February.
+
 ## Next: 1688 TURN (start only when the CEO sends the word TURN)
 Sharpened 2026-12-06 on the CEO's order: the 3 searches go only to what can activate. Offer ids and makers stay in the private notes.
 
@@ -34,6 +64,12 @@ Then the money gates on the survivors only: landed cost 50% or less, net 35% or 
 A new maker gets ONE active probation listing; it turns GOOD after 3 of our orders shipped within 48 h with no incident.
 
 Rules: lock `state/SOURCING_LOCK` first; `ops/sourcing/COPILOT_PRESCREEN.md` first; at most 3 keyword searches and 10 offers, 8-10 s apart; AlphaShop last; never Inquiry; stop at any login, slider or CAPTCHA (`sourcing_rotation.py pause` plus one line in `state/_OWNER.md`); end with `sourcing_rotation.py result --role siblings --found N` and delete the lock.
+
+FIRST, before any search (offer and shop pages only, no search; they count toward the 10-offer cap):
+A. nordic-hearts and red-truck: open the teddy-bear maker's shop (腾云鸽) and look for the same reindeer/hearts and red-truck jacquards; if found, record the offer ids in the private notes and confirm the offers are live. If not found, one image search with each listing's flat lay (this uses search budget; then searches 3 below waits).
+B. pumpkin-patch: re-open its source offer; confirm it is live and still 48 h.
+C. cozy-fleece: re-open its source offer only if pages are left (listing is on the owner's sleepwear hold).
+A delisted source = incident: tell the CEO at once; the listing goes to 0 stock by the CEO's call.
 
 The 3 searches (Valentine 2027 and the rest of winter):
 1. Valentine heart sweatshirt or sweatsuit set, boy + girl. `兄妹装 爱心 卫衣套装 加绒 2026` (if 0 usable: `儿童 爱心刺绣 卫衣 卫裤 两件套 加绒`). Keep: top + joggers as one set or a single crewneck; heart or plain embroidery; a non-red colour (cream, pink, gray, light blue) so it does not duplicate burgundy-heart.

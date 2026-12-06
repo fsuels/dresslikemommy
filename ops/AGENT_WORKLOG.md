@@ -58140,3 +58140,6 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - santa-tree-topper: the chart heading now says the adult sizes are unisex, in 21 languages (only the heading changed). Receipt: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/santa_tree_topper_unisex_part22.json`.
 - The "extra S/M/L tables" are theme size-guide groups, already labelled Mother/Father/Child on the live page, so no change. The close-up crop is with Calidad. No variant relinks.
 - BuckyDrop order-history read: BLOCKED at a login page. Nothing was read and there was no sign-in; it waits on Frank's sign-in.
+
+## 2026-12-06T06:20Z siblings expert: source table, Valentine SEO facts, Jan-Feb cover check
+- ops/category-team/state/siblings.md: source table for the 9 ACTIVE listings (maker recorded, status, last re-read; unknown first: nordic-hearts and red-truck have no source on record), 1688 turn now starts with source re-reads before searches; Valentine facts table for SEO (sizes, colours, boy+girl, two-children photos) for burgundy-heart, red-diamond, cable-knit; cover check with 2 proposals (Christmas-tree covers to snowy path on 2026-12-26; pumpkin stays back). Read-only: no Shopify writes. 0 siblings sales in 90 days (ShopifyQL).
