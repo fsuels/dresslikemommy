@@ -386,3 +386,5 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
     - he pastel-bloom/red-tropical «ילד בנות» and «אמא מ'»;
     - hi red-tropical «मदर … 2एक्सएल»/«माँ XL».
   - Receipts: ops/organic/receipts/2026-12-06/mm-13lang-next20c/.
+
+- 2026-12-06 21:45Z title package (CEO yes; SEO: no measure on these pages until 12-20): 19 translated fields: green-botanical sv/da/no/fi, ivory-cascade sv/da, floral-smocked da capital, fi cream-chiffon and coral-blossom titles. Each changed meta_title has its meta_description re-registered in the same pass. Search-title cores are ≤46 characters. Readback ok. English untouched. Merchant told before and after. Receipt: ops/organic/receipts/2026-12-06/mm-title-package/. Frank list: pink-halter English «Maxi».
