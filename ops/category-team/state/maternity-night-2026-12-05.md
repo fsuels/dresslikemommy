@@ -553,11 +553,12 @@ Source: `ops/sourcing/state/skus/` and the recipes. The maker charges the same p
 **Next turn:** start from makers instead, using AlphaShop's merchant table and the followed-suppliers feed, not a keyword search.
 
 ### NEXT MATERNITY 1688 TURN (CEO, 2026-12-06)
-1. **The two 4-year stores from search A** (ids in the private list).
-   - Open at most 2 offer pages, one at a time, about 30 s apart.
-   - Judge each under the CEO's 3–4-year allowance: 48 h pickup ≥97%, high fulfilment, low returns, and a 48 h promise on the offer.
-   - If one passes, build ONE DRAFT of the better one, with a photo per colour. It stays the maker's single active listing while on probation.
-   - **Condition:** when this note was written, TEAM.md's probation path still said "5+ years". On 2026-12-04 Frank refused an exception for a 4-year maker (that one had 95% pickup). Do this step only if TEAM.md on main carries the 3–4-year allowance when the turn opens. If it does not, skip to step 2.
+1. **Offer pages, at most 4 for the whole turn, one at a time, about 30 s apart.** Ids are in the private list.
+   - **The two 4-year stores from search A:** CONTINUOUS-EXPANSION-WORKFLOW.md rule 3 and table line 97 (owner 2026-09-28). Pass only with all of: 48 h pickup ≥97%, fulfilment ≥97%, quality returns ≤1%, disputes ≈0, service ≥4.0, 500+ orders in 30 days, and a 24/48 h promise on the offer. This is not the 12-04 refusal, which was a 95% store.
+   - **Three gown offers from 7–8-year stores that I wrongly dropped on 48 h data:** workflow rule 15 (owner 2026-10-02) says made-to-order Western photoshoot gowns skip the 48 h stats. They may promise up to 10 days and set custom.made_to_order_days. They still need ≥5 years, service ≥4.0, returns ≤1% and disputes ≈0. All three were listed in July 2026, so each passes only with a Fall/Winter 2026 tag.
+   - **Order:** strongest first.
+   - **Build:** ONE DRAFT of the best that passes, with a photo per colour.
+   - **Rule 15 has no 3–4-year option.** Made-to-order gown stores need 5 years or more.
 2. **Makers, not keywords.**
    - AlphaShop merchant table: "孕妇礼服 欧美", short requests, one filter at a time.
    - Then the followed-suppliers feed.
