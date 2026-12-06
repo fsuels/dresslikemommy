@@ -38,7 +38,7 @@ Source: Shopify Admin API. Checked on Google for 5 listings (en-US item pages).
 
 | Attribute | What Google gets | Listings | Fix (proposal only) |
 |---|---|---|---|
-| **Age group** | child sizes sent as **Adult** | **19 listings, 419 child variants**: Family 14, Mommy 3, Daddy 2 | **All 19 are already in the staged age-group fix** (merchant-age-group-plan-2026-12-06.json) waiting for Frank's yes |
+| **Age group** | child sizes sent as **Adult** | **19 knit listings** (Family 14, Mommy 3, Daddy 2). Corrected in batch 44: the script counts **365 variants on 21 listings** across all categories; 419 came from a looser heuristic | **All 19 are already in the staged age-group fix** (merchant-age-group-plan-2026-12-06.json) waiting for Frank's yes |
 | Age group | toddler sizes (1–4 years) sent as Kids | **Siblings 8**: teddy-bear, red-truck, nordic-hearts, pumpkin-patch, cable-knit, navy-raglan, red-diamond, burgundy-heart (3–15 variants each) | Siblings sets variant `mm-google-shopping.age_group` = toddler on Child 1-2 through 4 Years. Small; owner's call |
 | **Material** | **blank** (checked: cable-knit heart, striped cardigans) | **11**. Family 8: striped cardigans, cable-knit heart, red-cable heart cardigans, oversized heart patch, cable-horse, together-heart, sky-blue-stripe, doodle-christmas-tree. Mommy 3: cream-heart cardigans, navy-gingham-bow, argyle-wool | Owner fills `shopify.fabric` with the **real full blend** from the supplier page (truth rule: never guess) |
 | **Pattern** | **"Solid" on 78 of 80**, including Nordic, fair-isle, argyle, stripe, cable and print knits (checked: striped cardigans, Nordic half-zip, cable-knit heart) | 78 | Pattern comes from the colour reference: every plain-colour reference carries "Solid". A real fix needs colour entries that carry a pattern (Striped and Checkered exist; Nordic, argyle and fair isle don't). **Hypothesis, low priority:** test on 1 striped listing before any wider change |
@@ -72,5 +72,5 @@ The 13–14 Years sizes go as Adult on nordic-half-zip and red-heart. That's cor
 ## Recommendation (pick first)
 1. **Mexican Spanish native read of the 12 Family Christmas knits' es search titles**, plus a check of the Mexico offer (price, currency, title) in Merchant. It's the largest low-click block.
 2. **Material on 11 knits** (Family 8, Mommy 3), with real blends from the supplier pages. It's a cheap fix that fills a blank Google field.
-3. **The age-group yes** still covers 19 of the 80 knits (419 variants). It's waiting on Frank.
+3. **The age-group yes** still covers 19 of the 80 knits (365 variants on 21 listings in all; see batch 44). It's waiting on Frank.
 4. **Pattern:** hold; it's a hypothesis, with a one-listing test later.

@@ -317,3 +317,12 @@ Then classify each issue: fixable in Shopify product data vs feed/Worker vs Merc
   - Australia: AU feed, A$67 sale (+20% price list), A$0 shipping from the feed. The Australian Google view hit a CAPTCHA: BLOCKED, not bypassed.
   - Pick: no Spanish rewrite. Leave both and add them to Frank's January price review.
   - File: merchant-batch43-mexico-australia-knit-offers-2026-12-06.md.
+- 2026-12-06 20:13Z Couples BEFORE: bodies on its 8 couples knits in 17 languages, one commit per language. Body only; no feed effect. red-striped-cuff-couples is not the suffix-test handle (that one is red-striped-cuff-daddy). No hold.
+- 2026-12-06 20:06:12–20:06:42Z Maternity AFTER: bodies in fi (5), cs (7), el (8), ru (4), ja (7), ko (14). Body only; the ja/ko material lines changed punctuation only.
+- 2026-12-06 ~20:30Z Batch 44, no writes:
+  - Age-group dry run against today's catalogue: 365 variants on 21 listings (Family 14/317, Mommy 5/34, Daddy 2/14). Identical to the staged plan; no new listing needs it. Batch 42's "419" corrected to 365.
+  - Proposals for the 12-26 list:
+    - (c) Siblings toddler: 61 variants on 10 listings, kids→toddler, needs a one-off script.
+    - (d) Pattern test: add Striped 130283765857 to matching-family-striped-cardigans.
+  - 03:30Z checklist: added the maternity cs/fi titles (ko/ru storefront only) and SEO collection copy (no feed effect).
+  - File: merchant-batch44-age-group-dryrun-proposals-2026-12-06.md.
