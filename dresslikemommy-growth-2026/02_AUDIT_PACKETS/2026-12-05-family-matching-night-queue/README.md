@@ -228,3 +228,10 @@ Before-states and rollback: `media_changes_part5.json`.
 - **Fix:** the 83 English alts were translated into the 20 languages with the ChatGPT app's codex (text printed on the garment kept in English; max 190 characters). They were applied with `ops/scripts/translate_image_alts_patient.py apply --execute`: 1,658 planned and written, 0 rejected, 0 user errors, 0 readback mismatches. `--force` was not needed, so no other owner's image was touched.
 - **After:** the queue shows 0 Family Matching rows. The 16 rows left in the store belong to other owners.
 - Receipts: `image_alt_retranslation_part19.json` (summary, per-listing counts, en/es/de per image) and `image_alt_retranslation_part19_writes.json` (every write with its before value, for undo).
+
+## Part 20: family-tops shirt-first order (SEO list, CEO-approved)
+
+- /collections/family-tops (MANUAL, 110 products) now opens with 15 shirts, tees and sweatshirts, from blue-stripe to black-white-spelling, at 2026-12-06T05:27:48Z. The minimalist-heart tee set is #2. The sweaters follow, in their old order.
+- red-plaid tops (SEO's #1) was held back: its maker offer returns 404 (delisted), and the CEO is deciding its stock. Its position is unchanged.
+- Readback: the API shows the first 15 in order, the rest in their old order, 110/110. The live phone page (theme role main) shows the same order.
+- Receipt with the full before-order for undo: `family_tops_order_part20.json`.
