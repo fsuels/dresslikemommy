@@ -7,3 +7,6 @@
   - 1 el white-rosette size-line row (Greek «Μ» → Latin «M»). It changes a size letter, so it is held as an aside for the CEO.
 - Guards: drift against the live snapshot, each find unique outside tables, digits and tables unchanged, no titles touched.
 - `writes.json`: each write with its applied rows (find/replace).
+
+## Follow-up 2026-12-06 22:52:49Z (`writes_el_white_rosette_M.json`)
+- CEO yes: in the el white-rosette size-range line, the Greek «Μ» became a Latin «M» to match the button «Μητέρα M». Readback ok. The role word «μαμά» still differs from the button «Μητέρα»; it was not changed.
