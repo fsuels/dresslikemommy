@@ -1,0 +1,50 @@
+{
+ "unit": "CEO order: ar size-chart header leftovers on 3 own listings via repair_ar_table_header_row (main 29c3285), tables paired by index; header cells only",
+ "written": "2026-12-06T21:42:51Z..21:42:54Z",
+ "listings": [
+  {
+   "handle": "dynamic-duo-father-and-son-matching-swim-trunks-family-beachwear-set",
+   "changes": [
+    {
+     "table": 0,
+     "col": 3,
+     "old": "الطول (سم / إنش)",
+     "new": "طول القطعة (سم / إنش)"
+    }
+   ],
+   "readback_equal": true
+  },
+  {
+   "handle": "father-and-son-matching-swim-trunks-bold-cow-print-family-beachwear",
+   "changes": [
+    {
+     "table": 0,
+     "col": 3,
+     "old": "الطول (سم / إنش)",
+     "new": "طول القطعة (سم / إنش)"
+    }
+   ],
+   "readback_equal": true
+  },
+  {
+   "handle": "top-dad-and-top-son-matching-t-shirt-onesie-set-inspired-family-outfit",
+   "changes": [
+    {
+     "table": 0,
+     "col": 0,
+     "old": "الحجم",
+     "new": "المقاس"
+    },
+    {
+     "table": 0,
+     "col": 1,
+     "old": "الطول (سم/بوصة)",
+     "new": "طول القطعة (سم/بوصة)"
+    }
+   ],
+   "readback_equal": true
+  }
+ ],
+ "parity": "0: body with header rows blanked identical before/after; digits identical",
+ "live": "3/3: trunks heightCol=5 «نطاق الطول», tip «طول القطعة 50 سم», rows 9; top-dad header «المقاس|طول القطعة|…» sizeLike true, heightCol null, rows 14"
+}
