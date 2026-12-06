@@ -58018,3 +58018,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 80 image alts on 37 active family listings had no translation; they are now in 20 locales.
   - Readback: 80/80; live /es checked.
   - Receipt: `alt_translations_part10.json`.
+
+- 2026-12-06T03:32Z Mommy & Me: winter-first order on mommy-and-me, pajamas and mother-daughter dresses collections; french-halter height dash; receipts 2026-12-06/mm-collections-winter-2, mm-french-halter-height-dash.
