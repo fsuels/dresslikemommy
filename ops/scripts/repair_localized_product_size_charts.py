@@ -62,6 +62,12 @@ query ActiveProducts($first: Int!, $after: String, $query: String!) {
 """
 
 
+# Calidad 2026-12-06: a dry run overwrote the committed audit-packet CSV, so default reports go to a log folder.
+DEFAULT_REPORT_DIR = Path.home() / "Library" / "Logs" / "dresslikemommy" / "size-chart-repair"
+DEFAULT_REPORT_JSON = DEFAULT_REPORT_DIR / "size_chart_translation_audit.json"
+DEFAULT_REPORT_CSV = DEFAULT_REPORT_DIR / "size_chart_translation_audit.csv"
+
+
 def active_products(client: ShopifyClient, *, page_size: int, max_products: int, handles: list[str]) -> list[dict[str, Any]]:
     if handles:
         rows: list[dict[str, Any]] = []
@@ -311,11 +317,12 @@ def main() -> None:
     )
     parser.add_argument(
         "--report-json",
-        default="dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-05-10-localized-product-size-chart-repair/lanes/admin-audit/size_chart_translation_audit.json",
+        default=str(DEFAULT_REPORT_JSON),
+        help="Defaults outside the repo; pass a packet path explicitly to update a committed audit packet.",
     )
     parser.add_argument(
         "--report-csv",
-        default="dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-05-10-localized-product-size-chart-repair/lanes/admin-audit/size_chart_translation_audit.csv",
+        default=str(DEFAULT_REPORT_CSV),
     )
     args = parser.parse_args()
 

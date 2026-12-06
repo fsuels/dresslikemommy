@@ -182,6 +182,13 @@ OPTION_NAME_TRANSLATIONS = {
 }
 
 ROLE_TRANSLATIONS = {
+    "baby": {
+        "ar": "رضيع", "cs": "Miminko", "da": "Baby", "de": "Baby", "el": "Βρέφος",
+        "es": "Bebé", "fi": "Vauva", "fr": "Bébé", "he": "תינוק", "hi": "शिशु",
+        "it": "Neonato", "ja": "ベビー", "ko": "아기", "nl": "Baby", "no": "Baby",
+        "pl": "Niemowlę", "pt": "Bebê", "ro": "Bebeluș", "ru": "Малыш", "sv": "Baby",
+        "zh": "婴儿",
+    },
     "child": {
         "ar": "للأطفال عمر",
         "cs": "Dítě",
@@ -322,7 +329,7 @@ ROLE_TRANSLATIONS = {
     },
 }
 
-SIZE_ROLE_RE = re.compile(r"^(Child|Girl|Boy|Mother|Father|Adult)\s+(.+)$", flags=re.I)
+SIZE_ROLE_RE = re.compile(r"^(Baby|Child|Girl|Boy|Mother|Father|Adult)\s+(.+)$", flags=re.I)
 AGE_SUFFIX_RE = re.compile(r"^(\d+(?:\s*[-–]\s*\d+)?)\s+Years?$", flags=re.I)
 MONTH_SUFFIX_RE = re.compile(r"^(\d+(?:\s*[-–]\s*\d+)?)\s+Months?$", flags=re.I)
 SIZE_CHART_TABLE_RE = re.compile(
@@ -583,6 +590,8 @@ TABLE_HEADER_TRANSLATIONS = {
     "pant/short or — (cm/in)": {"es": "Pantalón/short o — (cm/in)", "ja": "パンツ/ショーツまたは — (cm/in)", "ar": "بنطال/شورت أو — (سم/بوصة)", "cs": "Kalhoty/šortky nebo — (cm/in)", "da": "Bukser/shorts eller — (cm/in)", "de": "Hose/Shorts oder — (cm/in)", "el": "Παντελόνι/σορτς ή — (cm/in)", "fi": "Housut/shortsit tai — (cm/in)", "fr": "Pantalon/short ou — (cm/in)", "he": "מכנסיים/שורט או — (סמ/אינץ')", "hi": "पैंट/शॉर्ट्स या — (cm/in)", "it": "Pantaloni/shorts o — (cm/in)", "ko": "팬츠/쇼츠 또는 — (cm/in)", "nl": "Broek/short of — (cm/in)", "no": "Bukse/shorts eller — (cm/in)", "pl": "Spodnie/szorty lub — (cm/in)", "pt": "Calça/short ou — (cm/in)", "ro": "Pantaloni/șorturi sau — (cm/in)", "ru": "Брюки/шорты или — (см/дюйм)", "sv": "Byxa/shorts eller — (cm/in)", "zh": "裤长/短裤或 — (cm/in)"},
     "hip (cm/in)": {"es": "Cadera (cm/in)", "ja": "ヒップ (cm/in)", "ar": "الورك (سم/بوصة)", "cs": "Boky (cm/in)", "da": "Hofte (cm/in)", "de": "Hüfte (cm/in)", "el": "Γοφοί (cm/in)", "fi": "Lantio (cm/in)", "fr": "Hanches (cm/in)", "he": "ירכיים (סמ/אינץ')", "hi": "कूल्हे (cm/in)", "it": "Fianchi (cm/in)", "ko": "힙 (cm/in)", "nl": "Heup (cm/in)", "no": "Hofte (cm/in)", "pl": "Biodra (cm/in)", "pt": "Quadril (cm/in)", "ro": "Șold (cm/in)", "ru": "Бедра (см/дюйм)", "sv": "Höft (cm/in)", "zh": "臀围 (cm/in)"},
     "waist (cm/in)": {"es": "Cintura (cm/in)", "ja": "ウエスト (cm/in)", "ar": "الخصر (سم/بوصة)", "cs": "Pas (cm/in)", "da": "Talje (cm/in)", "de": "Taille (cm/in)", "el": "Μέση (cm/in)", "fi": "Vyötärö (cm/in)", "fr": "Taille (cm/in)", "he": "מותן (סמ/אינץ')", "hi": "कमर (cm/in)", "it": "Vita (cm/in)", "ko": "허리 (cm/in)", "nl": "Taille (cm/in)", "no": "Midje (cm/in)", "pl": "Talia (cm/in)", "pt": "Cintura (cm/in)", "ro": "Talie (cm/in)", "ru": "Талия (см/дюйм)", "sv": "Midja (cm/in)", "zh": "腰围 (cm/in)"},
+    "length (cm / in)": {"es": "Largo (cm / in)", "ja": "着丈 (cm / in)", "ar": "الطول (سم / بوصة)", "cs": "Délka (cm / in)", "da": "Længde (cm / in)", "de": "Länge (cm / in)", "el": "Μήκος (cm / in)", "fi": "Pituus (cm / in)", "fr": "Longueur (cm / in)", "he": "אורך (סמ / אינץ')", "hi": "लंबाई (cm / in)", "it": "Lunghezza (cm / in)", "ko": "길이 (cm / in)", "nl": "Lengte (cm / in)", "no": "Lengde (cm / in)", "pl": "Długość (cm / in)", "pt": "Comprimento (cm / in)", "ro": "Lungime (cm / in)", "ru": "Длина (см / дюйм)", "sv": "Längd (cm / in)", "zh": "长度 (cm / in)"},
+    "length (cm/in)": {"es": "Largo (cm/in)", "ja": "着丈 (cm/in)", "ar": "الطول (سم/بوصة)", "cs": "Délka (cm/in)", "da": "Længde (cm/in)", "de": "Länge (cm/in)", "el": "Μήκος (cm/in)", "fi": "Pituus (cm/in)", "fr": "Longueur (cm/in)", "he": "אורך (סמ/אינץ')", "hi": "लंबाई (cm/in)", "it": "Lunghezza (cm/in)", "ko": "길이 (cm/in)", "nl": "Lengte (cm/in)", "no": "Lengde (cm/in)", "pl": "Długość (cm/in)", "pt": "Comprimento (cm/in)", "ro": "Lungime (cm/in)", "ru": "Длина (см/дюйм)", "sv": "Längd (cm/in)", "zh": "长度 (cm/in)"},
     "garment length (cm/in)": {"es": "Largo de prenda (cm/in)", "ja": "着丈 (cm/in)", "ar": "طول القطعة (سم/بوصة)", "cs": "Délka oděvu (cm/in)", "da": "Tøjlængde (cm/in)", "de": "Kleidungsstücklänge (cm/in)", "el": "Μήκος ρούχου (cm/in)", "fi": "Vaatteen pituus (cm/in)", "fr": "Longueur du vêtement (cm/in)", "he": "אורך הבגד (סמ/אינץ')", "hi": "परिधान लंबाई (cm/in)", "it": "Lunghezza capo (cm/in)", "ko": "의류 길이 (cm/in)", "nl": "Kledinglengte (cm/in)", "no": "Plagglengde (cm/in)", "pl": "Długość ubrania (cm/in)", "pt": "Comprimento da peça (cm/in)", "ro": "Lungime articol (cm/in)", "ru": "Длина изделия (см/дюйм)", "sv": "Plagglängd (cm/in)", "zh": "衣长 (cm/in)"},
 }
 
@@ -1236,6 +1245,7 @@ def infer_product_context(product: RecentProduct | None, snapshots: list[Resourc
         "ambiguous_child_role": child_role,
         "has_girl_context": bool(girl_score),
         "has_boy_context": bool(boy_score),
+        "neutral_child_context": bool(neutral and not explicit),
     }
 
 
@@ -1246,9 +1256,11 @@ def child_role_for_table(source_prefix: str, source_table: str, product_context:
     def word(pattern: str) -> bool:  # whole words: "season"/"person" are not "son"
         return re.search(r"(?<![a-z])(?:" + pattern + r")(?![a-z])", context_text) is not None
 
-    if word("dress(?:es)?") and product_context.get("has_girl_context") and not product_context.get("has_boy_context"):
+    # A neutral "father and child" listing stays neutral even when its chart says "shirts" (Calidad 2026-12-06).
+    neutral = bool(product_context.get("neutral_child_context"))
+    if not neutral and word("dress(?:es)?") and product_context.get("has_girl_context") and not product_context.get("has_boy_context"):
         return "girl"
-    if word("shirts?") and product_context.get("has_boy_context") and not product_context.get("has_girl_context"):
+    if not neutral and word("shirts?") and product_context.get("has_boy_context") and not product_context.get("has_girl_context"):
         return "boy"
     if word("girls?|daughters?"):
         return "girl"
@@ -1312,10 +1324,10 @@ def translated_role_size_label(
             resolved_role = "child"
 
     age_match = AGE_SUFFIX_RE.match(suffix)
-    if resolved_role in {"child", "girl", "boy"} and age_match:
+    if resolved_role in {"baby", "child", "girl", "boy"} and age_match:
         return translated_age_label(resolved_role, age_match.group(1), locale)
     month_match = MONTH_SUFFIX_RE.match(suffix)
-    if resolved_role in {"child", "girl", "boy"} and month_match and locale_root(locale) in MONTH_UNITS:
+    if resolved_role in {"baby", "child", "girl", "boy"} and month_match and locale_root(locale) in MONTH_UNITS:
         unit, joiner = MONTH_UNITS[locale_root(locale)]
         role_label = locale_lookup(ROLE_TRANSLATIONS[resolved_role], locale, resolved_role.title())
         return f"{role_label} {clean(month_match.group(1)).replace('–', '-')}{joiner}{unit}"
@@ -1460,6 +1472,11 @@ def repair_product_html_size_labels(
                 table_child_role=table_child_role,
             )
             if not repaired_label:
+                # Keep rows aligned by index: this source row still owns the next labelled translated row.
+                while next_row_index < len(translated_rows):
+                    next_row_index += 1
+                    if first_body_cell_text(translated_rows[next_row_index - 1].group(0)):
+                        break
                 continue
             replacement_labels.append((source_label, repaired_label))
             all_replacement_labels.append((source_label, repaired_label))
