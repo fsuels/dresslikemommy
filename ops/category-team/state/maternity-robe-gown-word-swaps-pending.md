@@ -69,6 +69,11 @@ The English says «robe gown»; only the house-robe words change.
 - ko swaps: 만삭 가운 → 만삭 드레스; 튤/오간자/새틴/메쉬/케이프/피시테일/오프숄더/러플 가운 → … 드레스; colour + 가운 → colour + 드레스.
 - Keep the ball-gown terms ボールガウン and 볼 가운.
 
+### E. sv bare «i lager» in alts (reads as "in stock"; same fix as the text, 2026-12-06)
+
+- 17 alts on 4 maternity listings: deep-v-tiered-ruffle-tulle 8, off-shoulder-sheer-tiered-ruffle 6, ruffle-trim-v-neck-tiered-train 2, tiered-tulle-sweetheart-sheer-waist 1.
+- Swap: a bare « i lager» becomes « i flera lager». Leave «i lager av» and «lager på lager».
+
 ## How to apply (when approved)
 
 1. Re-scan the alts with the same storefront read.
