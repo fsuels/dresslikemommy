@@ -1,5 +1,7 @@
 # Red Striped Cuff Couples Sweaters — His and Hers Knits
 
+> SKU note (2026-12-06, CEO yes): new DLM-RSCC-WMN-M3XL-RED = Woman 3XL (maker 3XL, 85–92.5 kg) and DLM-RSCC-WMN-M4XL-RED = Woman 4XL (maker 4XL, 92.5–105 kg); the same maker sizes also ship as Man XL / Man 2XL. Map by the maker size column, never by SKU text.
+
 ## Status and links
 - Status: DRAFT (built by Experto Couples 2026-12-06, CEO batch "reuse approved Daddy & Me / Family offers for couples"; sent to Calidad)
 - Admin: https://admin.shopify.com/store/dresslikemommy/products/9609874276449
@@ -65,3 +67,6 @@
 
 ## Activation condition (CEO 2026-12-06, tightened)
 Stays DRAFT until ALL three hold: (1) Calidad PASS (photos/text PASS 2026-12-06; the 10-size chart is with Calidad); (2) the couples 1688 turn confirms the senda offer is still listed with the red adult sizes (S-4XL) in stock and a 48 h promise; (3) senda is back to GOOD in ops/sourcing/VENDOR_TRACK_RECORD.md with 5 clean orders picked up within 48 h (median order time with us was 64 h, which fails the ship-within-48-h rule). If the offer is gone, delete this DRAFT.
+
+## 2026-12-06 women's 3XL/4XL (CEO yes)
+- Added Woman 3XL = maker 3XL and Woman 4XL = maker 4XL (same price/compare-at/cost as Man XL / Man 2XL, 100 + DENY, hero linked). 2 chart rows + option values EN + 20 locales; only the size-range sentence (Woman S through Woman 4XL) and the meta (Woman S–4XL) changed. Variants now 12. Still DRAFT: activation waits for Calidad PASS + the senda offer check at the next 1688 turn. Before-state: ops/category-team/state/receipts-couples/senda-drafts-women-4xl-before-2026-12-06.json.
