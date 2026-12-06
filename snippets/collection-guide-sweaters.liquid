@@ -1,0 +1,28 @@
+{%- comment -%}
+  Buyer guide for /collections/sweaters (Experto SEO, 2026-12-06, CEO-approved
+  copy-only gap (b): "mother daughter matching sweaters", GSC 28d 317 impr / pos 11.2).
+  English first; every other language renders blank, so those pages keep their
+  current lower block. Rendered below the grid only (collection-seo-content);
+  the intro above the grid is unchanged.
+  Fields: heading (plain text), guide (HTML).
+  Truth rules: every linked sweater is ACTIVE with all variants sellable and every
+  colour named is a live variant of the linked product (Admin read 2026-12-06).
+  Each size is one piece (the Heart Button set is the full cardigan + dress set).
+  No stock, delivery-date, shipping, review or bestseller claims. No pajama links.
+  Usage: {% render 'collection-guide-sweaters', field: 'guide' %}
+{%- endcomment -%}
+{%- liquid
+  assign cg_lang = request.locale.iso_code | default: localization.language.iso_code | default: 'en' | downcase | split: '-' | first
+  assign cg_p = routes.root_url | append: '/products/' | replace: '//', '/'
+  assign cg_guide_url = routes.root_url | append: '/blogs/news/mommy-and-me-sweaters-guide' | replace: '//', '/'
+-%}
+{%- case cg_lang -%}
+  {%- when 'en' -%}
+    {%- case field -%}
+      {%- when 'heading' -%}How to choose mother daughter matching sweaters
+      {%- when 'guide' -%}
+        <p><strong>Pick the knit.</strong> For a cardigan you can wear open over a dress, look at the <a href="{{ cg_p }}red-cable-cardigan-mommy-and-me-sweaters">red cable mommy and me cardigans</a>, the <a href="{{ cg_p }}argyle-wool-mommy-and-me-cardigans">argyle cardigans</a> in gray, red or navy, or the <a href="{{ cg_p }}cream-heart-mommy-and-me-cardigans">cream heart cardigans</a> with black trim. For a pullover, the <a href="{{ cg_p }}red-lace-bow-mommy-and-me-sweaters">red lace bow sweaters</a>, the <a href="{{ cg_p }}charcoal-cream-collar-mommy-and-me-sweaters">charcoal sweaters with a cream collar</a> and the <a href="{{ cg_p }}black-and-white-stripe-mommy-and-me-sweaters">black and white stripe sweaters</a> pair easily with jeans or leggings. If you want a dress for her too, the <a href="{{ cg_p }}heart-button-mommy-and-me-cardigan-dress-sets">heart button cardigan and dress set</a> comes as a full set in every size.</p>
+        <p><strong>Pick the color.</strong> Red and burgundy suit Christmas cards and Valentine's Day: try the <a href="{{ cg_p }}red-diamond-knit-mommy-and-me-sweaters">red diamond knit</a>, the <a href="{{ cg_p }}burgundy-heart-knit-mommy-and-me-sweaters">burgundy heart knit</a> or the <a href="{{ cg_p }}burgundy-ruffle-mommy-and-me-sweaters">burgundy ruffle cardigans</a>. Navy, gray and charcoal work for school days and winter outings, like the <a href="{{ cg_p }}navy-pearl-gingham-mommy-and-me-sweaters">navy pearl gingham cardigans</a>. Cream and black and white work well after the holidays too.</p>
+        <p><strong>Pick a size for each of you.</strong> Each size is ordered on its own, so mom and daughter each choose their own size. Open the size chart on the product page and compare chest/bust and length with a sweater that fits well today. Some designs start at 6-12 months, so a baby sister can match too. More ideas: <a href="{{ cg_guide_url }}">how to choose mommy and me sweaters</a>.</p>
+    {%- endcase -%}
+{%- endcase -%}
