@@ -58542,3 +58542,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T22:00Z Experto Couples: fi body «Yhteensopiva tyyli» → «Samanlainen tyyli» on all 9 couples listings (tables/digits unchanged, readback 9/9, live ok); receipt receipts-couples/fi-body-samanlainen-2026-12-06.json. The two Couples anchors above had clock-ahead stamps (23:20Z/23:45Z) and are corrected to the receipt times.
 
 - 2026-12-06 Family part 109: Opus wrong-word read of the 46 decoded bodies found 118; 4 already fixed by 107, 7 held (would add shorts to ivory-linen/green-palm-safari, no Shorts option), 107 applied in 38 bodies (ru 25, sv 25, pl 21, el 20, da 5, pt-BR 5, no 4, fi 2; pilot 3 then rest), readback OK, parity 0; receipt 02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/part109-wrongword-107.json
+
+- 2026-12-06 Family part 110: swept all 146x20 bodies for the part-109 patterns (ru «усилителя», pt-BR/es «Padre», el «;» size separators); 3 hits outside the decoded set fixed (pink-horizon pt-BR/el, fresh-blue-plaid pt-BR), readback OK, parity 0; receipt 02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/part110-sizeline-3.json
