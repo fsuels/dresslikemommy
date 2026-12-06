@@ -53,7 +53,8 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 ## 2026-12-26 (1 units)
 - Daddy & Me red-striped-cuff meta description — re-read 2026-12-18 to 2026-12-26
 
-## 2026-12-27 (6 units)
+## 2026-12-27 (7 units)
+- UK "jumpers" on /collections/matching-outfits (released 8e6a04d) — Re-measure 2026-12-27: GSC country=GBR, collection impressions/position and queries containing "jumper"
 - Swedish daddy-me title — sv dad+son queries position/CTR
 - Mommy & Me round 7 es/de/fr titles — receipts mm-round7-titles
 - Shirts page + siblings lead + Mommy & Me winter tile — re-measure 2026-12-27 GSC US family-tops for "matching family shirts" (599 impr, pos 12
@@ -82,7 +83,8 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 - Winter guide search snippet — Re-measure 2026-12-20 and 2027-01-09 (CTR and position for the cluster)
 - Sweatshirts head term — Re-measure 2026-12-20 and 2027-01-09: collection impressions/position for the cluster
 
-## 2027-01-10 (15 units)
+## 2027-01-10 (16 units)
+- UK "jumpers" on /collections/matching-outfits (released 8e6a04d) — Re-measure 2027-01-10: GSC country=GBR, collection impressions/position and queries containing "jumper"
 - Valentine collection 4 guides — sessions from the Valentine collection to the mommy-and-me Valentine guide
 - Europe winter/Valentine collection copy — Re-measure 2026-12-20 (GSC impressions/position per page per country) and 2027-01-10 (clicks into these pages after Christmas)
 - Valentine page work — re-measure 2027-01-10 (CEO date) GSC US: "valentine s day family matching kids adults" (blog pos 23
