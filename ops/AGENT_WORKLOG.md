@@ -57802,3 +57802,10 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Night queue (b): 13 colour photos on cable-knit, cozy-fleece and pumpkin-patch siblings had the product title as alt text. Each now names its colour (receipt ops/category-team/receipts/siblings-colour-photo-alts-2026-12-05.json; readback 0 generic). Pumpkin, Nordic Hearts, Red Truck and Teddy Bear lack a fit line, but English bodies are frozen, so the wording went to the CEO.
 - Night queue (c): ops/category-team/siblings-buying-guide-points-2026-12-05.md, for the collection copy owner (theme snippet, not edited).
 - 2026-12-05T22:45Z mommy-and-me (Claude): night queue units 1-2: 415 outdated product translations (6 dresses, 10 knits) re-registered via codex_fill_missing_translations --include-outdated, readback 415/415 current; receipts ops/organic/receipts/2026-12-05/mm-{dresses,knits}-outdated-translations/.
+
+## 2026-12-05T23:30Z - Family Matching night queue, part 1 (family-matching expert, Opus)
+- CEO night queue: 60 targets ranked (30 with carts and no order, 30 with sessions and no cart); packet `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/`.
+- Winter non-Christmas collections: no change needed. No family build from approved offers (burgundy heart is covered by the mommy-and-me listing).
+- christmas-knit-family-matching-hats: per-style photos appended, 8/8 variants linked.
+- 6 new family heroes and 11 tropical close-up photos (plus 1 hero candidate) appended, waiting for Calidad photo-truth; no first photo changed yet.
+- Outdated translations: Codex-updated, validated and registered; happy-faces done, 23 listings queued.
