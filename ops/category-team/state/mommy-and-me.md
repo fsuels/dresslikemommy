@@ -412,3 +412,5 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
 - 2026-12-06 22:25Z CEO yes: wrote ru 60 (9 listings) + el 111 (20) body fixes on top 40, and Daddy ar/he/hi/ja/ko 56 of 63 (orange-print = fruit per photo, kept; navy-gingham-bow dropped); 81 writes, all readback ok. Receipts mm-body-ru-el-top40/ and mm-body-daddy-ar-he-hi-ja-ko-top20/. pink-resort body only.
 
 - 2026-12-06 22:29Z Siblings sv/da/no/fi ranks 21-60: applied 177 (175 rows + 2 manual fi Tulosta), dropped 18 (4 table, 13 size-range lines, 1 wrong da phrase); cs 4 on released Maternity listings; el meta_title pairs x5 (coral-blossom, green-botanical-ruffle, ivory-cascade, navy-sprig, pink-blue-tulle) SEO-cleared, desc re-sent. All readback ok. ja polka-dot missing </li> is pre-existing.
+
+- 2026-12-06 22:32Z Daddy ar/he/hi/ja/ko ranks 21-60: 255 of 257 findings applied as 260 replacements in 62 writes, all readback ok; dropped 2, adjusted 2 (he address form). Receipt mm-body-daddy-ar-he-hi-ja-ko-21-60/.
