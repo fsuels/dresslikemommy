@@ -101,7 +101,7 @@ The existing list stays:
 | Family fabric on doodle-christmas-tree and sky-blue-stripe (20:14–20:15Z); Mommy fabric Wool 100% on argyle-wool | en-US US offers | Material = cotton/polyester (Family 2) or wool (argyle-wool); Approved; no new issue |
 | Maternity es search pairs on feather (20:35:30Z) and ruffle-trim (20:35:42Z), bb7310d | USD_544866401 offers | new es title on the offer; Approved; no new issue |
 | Mommy sv search title on red-gingham (20:30:31Z) | SEK_544800865 offer | new sv title on the offer; Approved |
-| Maternity es product_type on 30 listings (after ~20:45Z) | USD_544866401 offer of dotted-tulle-off-shoulder gown | Product type shows «Vestidos de embarazada»; Approved; no new issue |
+| Maternity es product_type on 31 listings (20:43:47–20:51:58Z) | USD_544866401 offer of dotted-tulle-off-shoulder gown | Product type shows «Vestidos de embarazada»; Approved; no new issue |
 | Daddy ro navy-raglan search pair («Bluze sport», 20:46:34Z) | RON_544800865 offer | new ro title on the offer; Approved |
 | Daddy navy-raglan sv and it search titles (after ~20:49Z) | SEK_544800865 and EUR_544800865 offers | new titles on the offers; Approved |
 | SEO's collection-copy changes | **no feed effect**: collection H1, intro and guide come from theme snippets, not product data | spot-check 1 changed collection page live (cache-busted) for the new copy; no Merchant read |

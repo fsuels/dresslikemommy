@@ -145,7 +145,7 @@ Read-only (Shopify Admin API). No Chrome: the rotation said BUSY (Mommy & Me had
 - Never fill from body words like "soft knit" or "breathable".
 - If no source record exists, the listing stays blank. A blank field is better than a wrong one.
 
-## (b) and (c): pending
+## (b) pending; (c) feed readback done (~21:21–21:23Z)
 - **(b)** The title-test read is at **2026-12-07 03:30Z**: nordic-reindeer and polar-bear, against the controls jingle-bells and stocking. It's on the batch 44 checklist.
 - **(c)** The feed readback of the approved pairs waits for the owners' write times:
   - 4 en pairs: embroidered-heart and pom-pom-star (Family); burgundy-ruffle and red-lace-bow (Mommy & Me);
@@ -173,3 +173,37 @@ Read-only (Shopify Admin API). No Chrome: the rotation said BUSY (Mommy & Me had
 - This session's permission check refused the store write (auto-mode classifier, "destructive or unwanted actions").
 - I did not route it through another tool, and I did not ask a peer to do it.
 - It needs the user's permission in this session, or a decision on who should do it.
+
+## (c) Feed readback of the new search pairs (~21:21–21:23Z)
+
+Merchant item pages in the Chrome test profile (testhqfinds, verified), while the rotation said WAIT. One tab, closed afterwards. Each Google title and description was compared character for character with the store's current value.
+
+**Result: 13 of 13 offers show the new text exactly, all Approved, 0 issues.**
+
+| Listing (owner) | Offer | Written | Google title and description = store now | Status |
+|---|---|---|---|---|
+| burgundy-ruffle (Mommy) | en US | 20:53:30Z | yes | Approved, 0 issues; Material Viscose |
+| burgundy-ruffle (Mommy) | es USD_544866401 | 20:53:30Z | yes | Approved, 0 |
+| burgundy-ruffle (Mommy) | de EUR | 20:53:30Z | yes | Approved, 0 |
+| red-lace-bow (Mommy) | en US | 20:53:36Z | yes | Approved, 0 |
+| red-lace-bow (Mommy) | es USD (trimmed description) | 20:58:21Z | yes | Approved, 0 |
+| red-lace-bow (Mommy) | sv SEK | 20:53:36Z | yes | Approved, 0 |
+| burgundy-heart-knit (Mommy) | es USD («Suéter burdeos») | 20:53:42Z | yes | Approved, 0 |
+| embroidered-heart (Family) | en US | 20:56Z | yes | Approved, 0 |
+| embroidered-heart (Family) | es USD (trimmed) | 21:07Z | yes | Approved, 0 |
+| pom-pom-star (Family) | en US | 20:56Z | yes | Approved, 0 |
+| pom-pom-star (Family) | es USD («Suéteres», trimmed) | 21:07Z | yes | Approved, 0 |
+| tropical-cotton shirt (Daddy pilot) | en US | 21:05:44Z | yes | Approved, 0 |
+| tropical-cotton shirt (Daddy pilot) | es USD | 21:05:44Z | yes | Approved, 0 |
+
+- **Sync time:** every change was on Google within 15–25 minutes of the write.
+- **Still waiting on Family:** red-heart and little-heart «Jerséis» stay until the title test ends on 12-20.
+- **Read from here:** en-US and es US clicks over 14 days against the batch 46 baselines (embroidered-heart 615/2, pom-pom 485/2, burgundy 303/0, red-lace 283/2).
+
+**Second read (~21:30Z), Mommy's 21:14:35–21:15:14Z writes:** 3 of 3 offers match the store exactly, all Approved, 0 issues.
+
+| Listing | Offer | Matches store | Note |
+|---|---|---|---|
+| cream-heart cardigans | en US | yes | Material still blank (on the batch 47 list) |
+| cream-heart cardigans | es USD | yes | no Valentine wording |
+| navy-gingham-bow cardigans | en US | yes | description without "cable" and "brooch"; **the en title is 71 characters**, over the house limit of 65 (titles were not part of this write) |
