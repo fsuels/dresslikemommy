@@ -252,3 +252,10 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
 - **ivory-floral-lace:** no new photo 3. All the maker photos are soft.
 - **floral-tulle-cape:** closed with no new photo 3. A clean 4:5 crop cannot be taken because of the maker watermark; Calidad agreed. The batch is closed.
 - Receipt: `ops/category-team/receipts/maternity-2026-12-06/closeups-position3.json`.
+
+## Guide link check and translations (CEO, 2026-12-06)
+- **Items 1-3 of the CEO batch were already done:** listings 11-25 in 215be08; #2 is the full-length photo in the hero colour on all 10; Pins 42-47 in 215be08.
+- **SEO guides:** checked the gowns linked from the baby-shower and gown-with-train guides, 26 of 26. All are ACTIVE and published, and the first colour is in stock in every size. Nothing to report to SEO.
+- **Option values:** all translated in de/fr/es/it/nl.
+- **Photo alts:** 78 maternity alts had no translation. I wrote 388 translations by hand and applied them with 0 errors and 0 readback mismatches. Live, 0 English alts remain on 5 pages, one per language.
+- Receipt: `ops/category-team/receipts/maternity-2026-12-06/guide-links-and-alt-translations.json`.
