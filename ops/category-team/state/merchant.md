@@ -265,3 +265,4 @@ Then classify each issue: fixable in Shopify product data vs feed/Worker vs Merc
   - Family es/de/fr T-shirt bodies are being written now.
   - Mommy sv bodies at 19:3xZ on charcoal-cream-collar, cow-print, cream-chiffon and scarlet-ruffle; charcoal search description ~19:58Z.
   - Couples pt-BR/da/no/fi/cs bodies on Family's 30 everyday sweaters: no feed hold, since body edits don't change feed text.
+- 2026-12-06 19:38Z Daddy notice: English search description changed on 9 tees (Bestie, Daddysaurus, Beer Monster, Daddy + Me, Ctrl+C/V, Big Trouble, Mr. Fix It, Player 1/2, Striped tie), size phrase only, commit 191f4fe; 20 translations re-registered. None is in the suffix test or a baseline I track. Read one en-US and one sv offer at the 03:30Z pass.
