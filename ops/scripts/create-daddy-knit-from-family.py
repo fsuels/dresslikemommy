@@ -7,7 +7,7 @@ picker labels). Father S/M/L = the couples listing's Man S/M/L rows (maker L / X
 accepted on the couples listing). Shared sentences (fabric, print, design details, care, chart heading, chart note)
 are copied from the family listing so their published translations can be reused.
 
-Usage: create-daddy-knit-from-family.py yoke|halfzip [--dry-run]
+Usage: create-daddy-knit-from-family.py yoke|halfzip|heart [--dry-run]
 """
 from __future__ import annotations
 
@@ -64,6 +64,25 @@ CONFIGS = {
                  "Nordic band gives father and child an easy matching look for winter outings and photos together.",
         "match": "The same knit sweater in child and men's sizes, in one dark red colourway.",
         "extra_tags": ["Half Zip", "Polo Sweater", "Nordic", "Dark Red", "Red"],
+    },
+    "heart": {
+        "handle": "red-heart-daddy-and-me-sweaters", "short": "RHDS", "pattern": "Red Heart",
+        "family": "red-heart-family-matching-sweaters", "couples": "red-heart-couples-sweaters",
+        "title": "Red Heart Daddy and Me Sweaters — Matching Knits",
+        "seo_title": "Red Heart Daddy & Me Sweaters | Dress Like Mommy",
+        "seo_description": "Red Heart: matching cream knit sweaters for dad and child with red collar and cuffs and a "
+                           "small red heart. Child 6-12 Months to 13-14 Years, Father S–XL.",
+        "colors": ["Cream"], "color_codes": {"Cream": "CRM"},
+        # Same prices as the live family listing (child 45.99) and couples listing (men 51.99), cost 50% of price.
+        "child_price": "45.99", "father_price": "51.99",
+        "style": "Crewneck Sweater", "garment": "Sweater",
+        "intro": "One cozy knit for dad and his little one. Father and child wear the same cream crewneck with red "
+                 "collar and cuffs and a small red heart on the chest, an easy matching look for winter days, "
+                 "Valentine's Day and photos together.",
+        "match": "The same knit sweater in child and men's sizes, in one cream colourway.",
+        "print": "A cream knit crewneck with red ribbed collar and cuffs and one small red heart embroidered on the "
+                 "chest, the same look for dad and child.",
+        "extra_tags": ["Crewneck Sweater", "Heart", "Valentine's Day", "Cream", "Red"],
     },
 }
 
@@ -134,7 +153,7 @@ def build_body(cfg: dict, rows: list[dict], family_body: str) -> str:
         raise SystemExit("family chart note not found")
     items = [("Matching look:", cfg["match"]),
              ("Fabric:", family_sentence(family_body, "Fabric:")),
-             ("Print:", family_sentence(family_body, "Print:")),
+             ("Print:", cfg.get("print") or family_sentence(family_body, "Print:")),
              ("Design details:", family_sentence(family_body, "Design details:")),
              ("Care:", family_sentence(family_body, "Care:")),
              ("Size range:", f"{rows[0]['label']} through {[r for r in rows if r['role'] == 'KID'][-1]['label']}, "
