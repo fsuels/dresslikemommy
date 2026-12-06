@@ -1,0 +1,83 @@
+{
+ "at": "2026-12-06T22:10:00Z",
+ "locale": "he",
+ "key": "body_html",
+ "guards": "tables byte-identical, digits outside tables unchanged, fail-closed on changed value/digest",
+ "listings": [
+  {
+   "handle": "red-heart-couples-sweaters",
+   "fixes": [
+    {
+     "old": "אם המשקל שלך נמצא בין שני טווחים בטבלה, יש לבחור",
+     "new": "אם המשקל שלכם נמצא בין שתי שורות בטבלה, בחרו",
+     "why": "Singular address (שלך) breaks the plural אתם used everywhere else; align with plural imperative"
+    }
+   ],
+   "readback": true
+  },
+  {
+   "handle": "nordic-yoke-couples-sweaters",
+   "fixes": [
+    {
+     "old": "אם המשקל שלך נמצא בין שני טווחים בטבלה, יש לבחור",
+     "new": "אם המשקל שלכם נמצא בין שתי שורות בטבלה, בחרו",
+     "why": "Singular address (שלך) breaks the plural אתם used everywhere else"
+    },
+    {
+     "old": "לבשו אותו צבע או צבע אחד לכל אחד.",
+     "new": "לבשו את אותו צבע או כל אחד בצבע אחר.",
+     "why": "'one of each' was rendered as 'one colour for each', which does not say the colours can differ"
+    }
+   ],
+   "readback": true
+  },
+  {
+   "handle": "nordic-half-zip-couples-sweaters",
+   "fixes": [
+    {
+     "old": "אם המשקל שלך נמצא בין שני טווחים בטבלה, יש לבחור",
+     "new": "אם המשקל שלכם נמצא בין שתי שורות בטבלה, בחרו",
+     "why": "Singular address (שלך) breaks the plural אתם used everywhere else"
+    }
+   ],
+   "readback": true
+  },
+  {
+   "handle": "navy-raglan-couples-sweatshirts",
+   "fixes": [
+    {
+     "old": "בד פוטר רך עם צד פנימי מוברש,",
+     "new": "בד סווטשירט רך עם צד פנימי מוברש,",
+     "why": "פוטר is a jersey term; sweatshirt fabric with a brushed inside (CEO: no separate fleece lining wording)"
+    },
+    {
+     "old": "הג'ינסים",
+     "new": "הג'ינס",
+     "why": "ג'ינס is invariant in Hebrew; הג'ינסים is non-native"
+    }
+   ],
+   "readback": true
+  },
+  {
+   "handle": "double-heart-couples-sweatshirts",
+   "fixes": [
+    {
+     "old": "הג'ינסים",
+     "new": "הג'ינס",
+     "why": "ג'ינס is invariant in Hebrew; הג'ינסים is non-native"
+    },
+    {
+     "old": "בסנטימטרים (cm). היקף",
+     "new": "בסנטימטרים. היקף",
+     "why": "Latin unit in Hebrew prose; sibling listings use ס\"מ only"
+    },
+    {
+     "old": "סטייה של 1-3 cm.",
+     "new": "סטייה של 1-3 ס\"מ.",
+     "why": "Latin unit in Hebrew prose; use ס\"מ as in all sibling listings (digits unchanged)"
+    }
+   ],
+   "readback": true
+  }
+ ]
+}
