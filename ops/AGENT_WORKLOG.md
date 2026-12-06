@@ -58025,3 +58025,8 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Palm-tree beach set alts #2-#5: the summer "HOLIDAY" tees were translated as Christmas or festive in 17 locales; they now keep the literal slogan.
 - together-heart: EN alts #1, #2, #3 and #5 changed from sweatshirt to sweater, matching the title and description, with all 20 locales re-registered; es/no #4 were reworded.
 - Readback: 0 outdated; live /es checked. Receipt: night-queue `alt_fixes_part11.json`.
+
+## 2026-12-06T05:20Z - Siblings: scribble-heart siblings DRAFT from an approved family offer (siblings expert, Opus)
+- Reuse review (CEO order): of 5 Family Matching heart sweatshirts, no maker is GOOD. The CEO allowed UNPROVEN only where the maker's own gate numbers pass and our order had no incident. Scribble-heart YES; double-heart NO (our one order took 206 h); little-heart and smiley-heart NO (maker WATCH); sky-blue-stripe NO.
+- DRAFT scribble-heart-siblings-matching-sweatshirts: 4 colours x 7 child sizes from the family listing's own chart, with no row added (the 120-130 cm row is labelled Child 7-8 Years per the CEO height table). Price 27.99/37.99 from 300 g provisional. Tags dlm-design-repeat and Valentine's Day. 9 photos (generated brother and sister, the reused approved close-up, 4 colour photos linked to their variants). Packet: `ops/listings/scribble-heart-siblings-matching-sweatshirts-draft-packet.json`. Sent to Calidad.
+- Open: the gram weight and size run on the next full siblings 1688 turn, re-price, translations, Calidad, CEO.
