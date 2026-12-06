@@ -169,3 +169,23 @@
 - **Alts:** all describe the photos, so no changes.
 - **12-26 list:** + navy-orange #3 has a pastel bunny backdrop; floral-smocked #3 has a pastel egg prop.
 - **Next-round candidate:** red-gingham es search title "Separados a cuadros rojos Mamá y yo" reads machine-made.
+
+## Round 7 (2026-12-06 late): machine-sounding es/de/fr product titles + next 5
+
+**Part 1, title sweep.** Swept all 87 of my non-pajama listings: 57 had a machine-like es/de/fr product title or search title ("mamá y yo", "maman et moi", Title Case word order, leftover English names such as Blush Garden / Blue Daisy / Scarlet Ruffle, "Häkeln Sie", "encubrimiento", "Sépare", "Vístete como mami" in the brand slot, search titles over 65).
+- 103 (listing, locale) fixes, readback 103/103, 0 outdated. Receipt: `ops/organic/receipts/2026-12-06/mm-round7-titles/titles-apply.json` (before + after).
+- Rule used: the product title translation = the search title without " | Dress Like Mommy".
+- Where the search title was itself machine-like or over 65, I wrote a new pair (search title ≤65 with the brand, description kept or rewritten ≤155) and the product title copies it. Example: blue-baroque es description rewritten because it said "mamá y yo".
+- English titles untouched. Product titles in es/fr only, plus de on 3 listings: hollow-out, white-crochet ("Häkeln Sie" fixed) and blue-daisy ("Blaues Daisy" fixed).
+- abstract-print and vibrant-rainbow: search title fixed, product title kept (it already read fine).
+- Live 5/5: H1 and `<title>` show the new wording on es blue-baroque, fr green-botanical, es white-crochet, de blue-daisy and fr pink-halter.
+
+**Part 2, next 5 by GSC impressions** (28 days, read 2026-12-06): chic cover-up swimsuit set 5, white-lace 4, ivory-bow-back 4, orange-print swimsuit 3, red-tropical-leaf 3.
+- 12 pairs, readback 12/12, 0 outdated. Receipt: `pairs-apply.json`.
+- red-tropical-leaf de/fr search titles were cut off mid-phrase ("…mit roten | Dress Like Mommy"); now fixed.
+- orange-print: the pairs were already clean, so no change.
+- Alts: translated on all 5 (es/de/fr/ja/it/nl checked); no changes.
+
+**Not in scope, left for later:**
+- ja product titles still say 「ママと私」 (e.g. red-gingham). A literal "Mom and me" that reads machine-made in Japanese. Same sweep for ja/it/nl would be a next round.
+- ivory-bow-back EN alts say "lace shift dress"; the listing is a bow-back embroidered sundress. Check against the photos before any alt edit.
