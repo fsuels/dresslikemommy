@@ -374,3 +374,13 @@ Then classify each issue: fixable in Shopify product data vs feed/Worker vs Merc
   - Maternity es product_type on 30 listings, 20:43:47–20:44:09Z (6b02206). Read at 03:30Z.
   - Mommy late notice: he meta_title on red-gingham, white-crochet and blue-daisy-skirted at 20:43:26–27Z. No he feed, so no effect. Accepted.
 - 2026-12-06 ~20:55Z Batch 47 (a): 94 of 357 active listings have Material blank (shopify.fabric empty; no Google-app material field either): Family 46, Mommy 38, Daddy 10, Maternity/Siblings/Couples 0. In-season first: 6 Family knits and 2 Mommy cardigans. (b) at 03:30Z; (c) waits for owner write times. File: merchant-batch47-material-blank-by-owner-2026-12-06.md.
+- 2026-12-06 20:43–20:44:11Z Daddy AFTER: 13 ja/ko/ar/he description fixes (0b69ded). No feed languages, no feed effect.
+- 2026-12-06 20:34–20:46Z notices:
+  - Couples AFTER: Family's 30 knits, bodies in ru/el/ar/hi/he/ja/ko, 502 fixes. No feed effect. Couples notes the striped cardigans' ar subcategory metafield reads «سترات صوفية» (woollen) without a wool claim. ar has no feed offers, so it's a storefront truth item for Family; FYI sent.
+  - Mommy AFTER: es/de/fr bodies on 15 top listings, 20:45:48–57Z (999fc6b). Body only.
+  - Daddy BEFORE: ro navy-raglan title and search pair («Hanorace»→«Bluze sport»; reaches the RON_544800865 feed, read at 03:30Z). pt-BR red-diamond-knit body drops «Dia dos Namorados». No hold.
+- 2026-12-06 20:46:34Z Daddy AFTER: ro navy-raglan title and search pair «Bluze sport» (RON feed; read at 03:30Z); pt-BR red-diamond-knit body. The ro product_type still says «Hanorace» pending the CEO's yes.
+- 2026-12-06 ~20:48Z Couples BEFORE: one es body sentence on 5 couples sweaters («vayan a juego»→«combinen»). Body only, no feed effect, no hold.
+- 2026-12-06 ~20:49Z Daddy BEFORE (CEO yes): navy-raglan ro product_type «Bluze sport» (ads/reporting attribute); sv title and search title (SEK feed); it title and search title «papà e bimbo» (EUR feed); red-diamond-knit nl body. No hold. navy-raglan is also in the staged age-group fix (different field, no clash). Read sv and it at 03:30Z.
+- 2026-12-06 20:47Z Couples AFTER: es body «combinen» on 5 couples sweaters (9e9f02f). Body only. Couples confirms batch 46 «red-heart» = Family's red-heart-family-matching-sweaters (couples red-heart already says «Suéteres»). Family owns that write.
+- 2026-12-06 ~20:55Z Batch 47 (d): ro subcategory «Hanorace» is on exactly 3 listings, all crew neck, no hood: navy-raglan Daddy, Siblings and Couples. It's a per-listing text field, not shared. My write («Bluze sport», ro only) was BLOCKED by this session's permission check. Nothing written; reported to the CEO.

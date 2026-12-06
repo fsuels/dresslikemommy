@@ -150,3 +150,26 @@ Read-only (Shopify Admin API). No Chrome: the rotation said BUSY (Mommy & Me had
 - **(c)** The feed readback of the approved pairs waits for the owners' write times:
   - 4 en pairs: embroidered-heart and pom-pom-star (Family); burgundy-ruffle and red-lace-bow (Mommy & Me);
   - 4 «Suéteres» es search titles: pom-pom-star, red-lace-bow, burgundy-heart-knit, red-heart.
+
+## (d) Romanian subcategory «Hanorace» on sweatshirts (CEO add-on, 2026-12-06 ~20:55Z)
+
+**Finding:** `custom.subcategory` is a text field on each listing, not one shared value. The Romanian translation lives on each listing's own field.
+- 357 active listings were checked.
+- **Exactly 3** have English «Sweatshirts» translated to ro **«Hanorace»**.
+- The 23 «Family Sweatshirts» listings already read «Bluze de trening pentru familie» (19) or «Bluze sport pentru întreaga familie» (4).
+
+| Listing | Owner | Hood? | ro subcategory now |
+|---|---|---|---|
+| navy-raglan-daddy-and-me-sweatshirts | Daddy & Me | **No**: "red ribbed crew neck", "Matching Crewnecks" | Hanorace |
+| navy-raglan-siblings-matching-sweatshirts | Siblings | **No**: red ribbed crew neck | Hanorace |
+| navy-raglan-couples-sweatshirts | Couples | **No**: "His and Hers Crewnecks" | Hanorace |
+
+**None is hooded**, so the CEO's condition for the write was met. The planned write:
+- ro translation of the 3 subcategory values: «Hanorace» → «Bluze sport»;
+- English untouched;
+- one listing first, then a readback.
+
+**Status: BLOCKED. Nothing was written.**
+- This session's permission check refused the store write (auto-mode classifier, "destructive or unwanted actions").
+- I did not route it through another tool, and I did not ask a peer to do it.
+- It needs the user's permission in this session, or a decision on who should do it.
