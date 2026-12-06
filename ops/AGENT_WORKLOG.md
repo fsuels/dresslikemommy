@@ -58682,3 +58682,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - family-christmas-photo-outfits-2026: Admin read of 20 locales after 23:30Z shows no 12-19/19-29; closed by the delegated retranslations (Mommy pt-BR/hi/pl/ar 9fecfa8, Family fi/ro/nl/el, Couples ja/de/fr, Maternity sv/da/no). Calidad §106 answered.
 - Delegation per CEO: he blog writing -> Daddy (all he); fi/ro -> Family; pl/ar -> Mommy, each under SEO claim with the measure filter sent (all-language list, pl/ro pairs, native-read windows to 2027-01-06).
 - Dated: christmas-sweaters guide 2026 delivery sentence switches EN + all languages to the allowed wording on 2026-12-21, all at once (CEO yes).
+
+- 2026-12-06T23:30Z Family: family-christmas-photo-outfits-2026 retranslations written in fi/ro/nl/el (4 fields each; title unchanged; nl/el from Siblings files). Admin readback outdated:false, live pages show no old day figures in the article. Receipt fcp-retranslation-fi-ro-nl-el-2026-12-07.json; rollback in ~/.config/dresslikemommy/rollback.
