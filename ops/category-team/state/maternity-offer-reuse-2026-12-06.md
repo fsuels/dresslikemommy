@@ -200,3 +200,22 @@ These two metafields render in JSON-LD, meta tags and the dataLayer.
 English, prices, photos and the product page are untouched.
 
 **Receipts:** seo-pl-ro-listings-21-30.json, body-pl-ro-top10-native-read-fixes.json and size-chart-audit-top10-pl-ro.json.
+
+## Page text: pl/ro on listings 11–20 and it on the top 10 (2026-12-06)
+**pl/ro, listings 11–20 by visits: 4 edits on 3 listing-languages, readback 4/4 OK.**
+- **Ivory-floral set, ro:** "Perfectă" became "Perfect", to agree with "set".
+- **Ruffle-slit, pl:** the neck-to-floor note said the same thing twice. It is now one sentence.
+- **Robe gown, ro, 2 places:** "rochie tip robă" became "rochie-pelerină", matching its style field and alt texts.
+- The rest of the 20 bodies read natively correct and stay as they are. That includes the bloom "flower-shaped ruffle" sleeves, kept by the earlier decision.
+
+**it, top 10 by visits (page text only; it titles untouched): 2 edits, readback 2/2 OK.**
+- **Ivory-pleated dress and white-lace set:** the one-size note said "torace" (a men's chest word). It now says "seno".
+- The other 8 read natively correct.
+
+**Size tables** byte-identical. `check_size_chart_tables.py`: 10 listings × pl/ro and 10 × it, 0 findings. **Live:** the new wording shows and the old wording is gone.
+
+**Note:** the ro product title of the robe gown still reads "Rochie tip robă pentru gravide…". "Robă" is a gown or robe word, not a housecoat word, so it was not part of Calidad batch 21. It is left for the CEO to decide; it was not in this batch's scope.
+
+English, prices, photos and the product page are untouched.
+
+**Receipts:** body-pl-ro-listings-11-20-fixes.json, size-chart-audit-11-20-pl-ro.json, body-it-top10-fixes.json and size-chart-audit-top10-it.json.
