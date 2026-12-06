@@ -289,3 +289,16 @@ Measure each change 21 days later, against the same 28-day impressions, clicks a
   - pleated-ruffle: title 66 characters.
   - tiered-sweetheart: title 70 characters (top-5 page).
   - dotted: description 160 characters (top-5 page).
+
+## Batch 7: APPLIED 2026-12-06 — pt-BR pairs on 4 listings (SEO found demand, CEO yes)
+- **Listings:** tiered-sweetheart, deep-V, dotted and the white lace set. SEO's Search Console data for /pt maternity pages (28 days, web): 437 impressions and 7 clicks. The white lace set is the top /pt page, with 176 impressions at position 4.6.
+- **Wording:** each title uses "gestante" plus "ensaio", from SEO's real queries ("conjunto branco gestante", "vestidos gestante ensaio fotografico"). Same rule as before: title ≤65 characters including the brand, description ≤155. English untouched.
+- **pt-PT:** not a store language. Only pt-BR exists, and /pt serves it, so no pt-PT pair was written.
+- **Not done:**
+  - Italian: weak, CEO said skip.
+  - Dutch: the queries land on the guide, which is SEO's job.
+  - Ruffle-trim: the CEO left it out.
+- **Readback:**
+  - Admin: 0 outdated, 0 missing.
+  - Live /pt, 4 pages: lang pt-BR, no redirect, all within the limits.
+- **Receipt:** ops/category-team/receipts/maternity-2026-12-06/seo-pt-br-4-listings.json
