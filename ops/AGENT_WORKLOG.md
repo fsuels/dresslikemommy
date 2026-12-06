@@ -58007,3 +58007,14 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Phone read (375 px) of /blogs/news/siblings-matching-outfits-by-age and the siblings collection intro and guide block, plus the two linked Christmas guides: no pajama links, every linked product is available. No fix needed.
 
 - 2026-12-06T03:29Z Mommy & Me: paused ring-accent 3-4 and navy-orange 6-7 (no chart rows); pink-wrap and blue-bow maker size codes relabelled in EN + 20 locales (readback audits PASS, closeout throttled); swirl-print flat-lay alt text corrected.
+
+## 2026-12-06T07:00Z - Family Matching part 10: fall-winter manual order, alt fixes and 80 alt translations (family-matching expert, Opus)
+- fall-winter (CEO job): sort order BEST_SELLING -> MANUAL; rules and tags are unchanged.
+  - The first 24 are in-stock knits and sweatshirts across all five categories, best sellers first.
+  - Pajamas start at #80; sold-out items are last.
+  - Admin and phone readbacks match; Calidad VERIFIED 24/24.
+  - Undo: sortOrder BEST_SELLING. Receipt: night-queue `fall_winter_manual_order_part10.json`.
+- reindeer-string-lights #2 alt now says full-length family, in EN plus 20 locales (Calidad VERIFIED).
+- 80 image alts on 37 active family listings had no translation; they are now in 20 locales.
+  - Readback: 80/80; live /es checked.
+  - Receipt: `alt_translations_part10.json`.

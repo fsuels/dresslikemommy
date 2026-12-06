@@ -154,3 +154,16 @@ Before-states and rollback: `media_changes_part5.json`.
    - #3 is a new print close-up.
    - The hero and variant links are unchanged, and the alts are in 20 locales.
    - Receipt: `photo_depth_part9.json`.
+
+## Part 10 (2026-12-06T07:00Z)
+
+1. **fall-winter manual order** (CEO job, Calidad VERIFIED 24/24 live):
+   - Sort order changed from BEST_SELLING to MANUAL; rules and tags are unchanged.
+   - The first 24 are in-stock knits and sweatshirts, best sellers first, mixing family, mommy-and-me, daddy-and-me, couples and siblings.
+   - Pajamas start at #80, and sold-out pom-pom is last.
+   - Undo: set sortOrder to BEST_SELLING. Before-state: `fall_winter_manual_order_part10.json`.
+2. **reindeer-string-lights #2 alt** is now "Family of four, full length: …" in EN plus 20 locales (Calidad VERIFIED). Receipt: `rsl_alt_part10.json`.
+3. **Alt translations:** 80 image alts on 37 active family listings had no translation in any locale. They are now translated into 20 locales.
+   - Readback: 80/80 in 20 locales; the live /es page was checked.
+   - Receipt: `alt_translations_part10.json`.
+   - Follow-up: older /es alts on the palm-tree HOLIDAY beach set say "navideñas" (Christmas) for the summer HOLIDAY tees.
