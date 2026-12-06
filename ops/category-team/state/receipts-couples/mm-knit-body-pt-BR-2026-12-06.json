@@ -1,0 +1,104 @@
+{
+ "locale": "pt-BR",
+ "date": "2026-12-06",
+ "writer": "Experto Couples (CEO claim: body native read, Mommy & Me 14 knits)",
+ "field": "body_html (outside tables)",
+ "bodies": 4,
+ "fixes": 11,
+ "guards": "tables byte-identical, digits identical, banned words absent; checked before write",
+ "readback_ok": 4,
+ "live_check": "live /pt 4/4",
+ "before_copies": "private, not in repo",
+ "items": [
+  {
+   "handle": "cream-heart-mommy-and-me-cardigans",
+   "fixes": [
+    {
+     "old": "com estes cardigans de tricô combinando com coração.",
+     "new": "com estes cardigãs de tricô combinando, com corações.",
+     "why": "ambiguous \"combinando com coração\"; cardigã as elsewhere",
+     "n": 1
+    },
+    {
+     "old": "esses cardigans creme apresentam",
+     "new": "esses cardigãs creme têm",
+     "why": "calque \"feature\"; cardigã",
+     "n": 1
+    },
+    {
+     "old": "esses cardigans combinando são uma forma charmosa e aconchegante de mostrar seu vínculo com estilo!",
+     "new": "esses cardigãs combinando são uma forma charmosa e aconchegante de mostrar o vínculo de vocês com estilo!",
+     "why": "cardigã; plural address",
+     "n": 1
+    },
+    {
+     "old": "Cardigans de tricô com coração combinando, fofos para mães e filhas",
+     "new": "Cardigãs fofos de tricô com corações, combinando para mães e filhas",
+     "why": "word order",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "black-and-white-stripe-mommy-and-me-sweaters",
+   "fixes": [
+    {
+     "old": "Perfeitos para passeios casuais, fotos em família ou encontros para um café, este conjunto de suéteres",
+     "new": "Perfeito para passeios casuais, fotos em família ou um café, este conjunto de suéteres",
+     "why": "agreement with \"conjunto\"",
+     "n": 1
+    },
+    {
+     "old": "Possui mangas oversized com detalhes nos punhos",
+     "new": "Mangas oversized com detalhes nos punhos",
+     "why": "calque \"features\"",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "burgundy-heart-knit-mommy-and-me-sweaters",
+   "fixes": [
+    {
+     "old": "33.7% de poliéster, 23.4% de acrílico, 23% de viscose e 19.9% de náilon",
+     "new": "33,7% de poliéster, 23,4% de acrílico, 23% de viscose e 19,9% de náilon",
+     "why": "Brazilian decimal comma; same digits",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "navy-gingham-bow-mommy-and-me-cardigans",
+   "fixes": [
+    {
+     "old": "Apresentando um tecido de malha azul marinho aconchegante com delicado acabamento de babados xadrez na gola, punhos e barra, este conjunto",
+     "new": "Com malha azul-marinho aconchegante e delicados babados xadrez na gola, nos punhos e na barra, este conjunto",
+     "why": "calque \"featuring\"; hyphen",
+     "n": 1
+    },
+    {
+     "old": "Seja combinado com saias, vestidos,</p>\n<p>ou calças, este conjunto fará você e sua pequena se sentirem elegantemente coordenadas e com estilo sem esforço.",
+     "new": "Seja com saias, vestidos ou calças, este conjunto deixa você e sua pequena elegantemente coordenadas e estilosas sem esforço.",
+     "why": "one sentence split into two paragraphs",
+     "n": 1
+    },
+    {
+     "old": "Conjunto elegante de cardigã de malha azul marinho com acabamento de babados xadrez",
+     "new": "Conjunto elegante de cardigã de malha azul-marinho com acabamento de babados xadrez",
+     "why": "hyphen",
+     "n": 1
+    },
+    {
+     "old": "Perfeitamente coordenado com saia ou vestido para um visual chique e preppy",
+     "new": "Combina perfeitamente com saia ou vestido para um visual chique e preppy",
+     "why": "calque",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  }
+ ]
+}
