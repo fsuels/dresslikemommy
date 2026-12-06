@@ -338,3 +338,9 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
   - Bestie went first with a live check (en/de/sv). Final sweep: 0 outdated, 0 over 155, 0 old phrase left.
   - Pizza tee unchanged: its description was already true.
   - Receipt ops/organic/receipts/2026-12-06/daddy-tees9-size-phrase.
+- 2026-12-06T19:45Z correction to the 9-tee line above: 129 translations were corrected, not 120 (9 each in 13 languages, plus ro 8, ru 3, cs 1); the receipt plan9.json has the exact rows.
+- 2026-12-06T19:45Z image alt scan, report only (CEO order: no image-field writes before the 12-26 Merchant read). 48 listings, 239 images, 4,780 translated alts.
+  - 84 hits on 24 listings. To fix (62): pt-BR «sungas» on trunks 22 (all need a full-sentence agreement rewrite), pt-BR «macacão» for onesie 12, da «heldragt» 12, de «Strampler» 11, sv «tröja/tröjor» on tees 5.
+  - Optional (22): nl «shirt» for button-up 16, cs «plavky» 6.
+  - 0 translated slogans, 0 stock wording.
+  - Exact swaps are prepared in alt-scan.json; I write after the CEO approves the list. Receipt ops/organic/receipts/2026-12-06/daddy-alt-scan.
