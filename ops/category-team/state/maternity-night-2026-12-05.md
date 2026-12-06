@@ -250,5 +250,5 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
   - **New crops:** ivory-pleated, white-lace, bloom, ruffle-trim.
   - **Moved the dusty blue close-up from 5 to 3:** tiered-ruffle, dotted, deep-V, ruffle-slit.
 - **ivory-floral-lace:** no new photo 3. All the maker photos are soft.
-- **floral-tulle-cape:** v1 FAIL. The v2 front crop is with Calidad and not applied.
+- **floral-tulle-cape:** closed with no new photo 3. A clean 4:5 crop cannot be taken because of the maker watermark; Calidad agreed. The batch is closed.
 - Receipt: `ops/category-team/receipts/maternity-2026-12-06/closeups-position3.json`.
