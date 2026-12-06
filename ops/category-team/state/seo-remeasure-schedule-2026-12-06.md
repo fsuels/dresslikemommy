@@ -1,0 +1,101 @@
+# SEO re-measure schedule for 2026-12-06 units (one pass per date)
+
+Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps the full before numbers, receipts and rollback). On each date, run one Search Console pass (28 days, same filters as the line says) for every unit listed, then write the result under the unit in organic-remeasure.md. Experto SEO, 2026-12-06.
+
+## 2026-12-07 (1 units)
+- Internal links + indexing — re-measure 2026-12-20: indexed status of 15 URLs
+
+## 2026-12-18 (1 units)
+- Daddy & Me red-striped-cuff meta description — re-read 2026-12-18 to 2026-12-26
+
+## 2026-12-20 (36 units)
+- Europe winter/Valentine collection copy — Re-measure 2026-12-20 (GSC impressions/position per page per country) and 2027-01-10 (clicks into these pages after Christmas)
+- Merchant SEO-title test — Re-measure 2026-12-20 with Merchant
+- Sleepwear-hold correction — Re-measure siblings guide 2026-12-20
+- Valentine maternity photoshoot guide + section in family Valentine guide — Re-measure 2026-12-20
+- Plus size maternity guide — Re-measure 2026-12-20 and 2027-01-06 (impr/pos for "plus size maternity photoshoot dress" cluster)
+- PDP bottom row — Re-measure 2026-12-20 (add-to-cart rate on red-diamond/navy-raglan/burgundy siblings PDPs)
+- Calidad sweep 4 fixes — re-measure needed beyond the existing 2026-12-20 checks
+- EU product SEO titles — Re-measure 2026-12-20 with Merchant (EU offer titles, clicks per country) and GSC per country
+- After-Christmas line
+- Pajama SEO tails
+- "Matching Family Outfits – …" English SEO titles on 10 non-holiday family listings — Re-read GSC queries/CTR per product 2026-12-20
+- Home winter swap — Re-measure 2026-12-20: home sessions-to-cart, sessions on /collections/sweaters and /collections/fall-winter
+- Heart meta, suffix test, sibling guide, couples retitle, baby shower fix — re-measure 2026-12-20 GSC impressions/CTR for the 5 suffix products, couples Valentine queries, sibling Valentine queries
+- Sibling Christmas feed titles — Re-measure 2026-12-20 GSC query+page CTR
+- Internal links + indexing — re-measure 2026-12-20: indexed status of 15 URLs
+- German siblings Christmas titles — Re-measure 2026-12-20 GSC DE query+page CTR
+- Valentine maternity swap — re-measure 2026-12-20 sessions on /blogs/news/valentines-day-maternity-photoshoot-gowns and clicks to the ruffle-collar gown
+- Release b86a05a — re-measure 2026-12-20 sessions/clicks to /blogs/news/couples-matching-sweaters-valentines-guide from the 2 couples PDPs
+- Photo-outfits link — Re-measure 2026-12-20 and 2027-01-09: collection position/impressions for the query
+- Family-sweaters head term — Re-measure 2026-12-20 and 2027-01-09: collection impressions/position for the query
+- Photo guide 5 locales — Re-measure 2026-12-20: CTR per locale page (target above 2%) and clicks
+- Photo guide English — Re-measure 2026-12-20 with the 5 languages: English position (hold near 5
+- Winter guide search snippet — Re-measure 2026-12-20 and 2027-01-09 (CTR and position for the cluster)
+- Sweatshirts head term — Re-measure 2026-12-20 and 2027-01-09: collection impressions/position for the cluster
+- Sweaters mother-daughter wording — Re-measure 2026-12-20 and 2027-01-10: clicks/CTR for the "mother daughter" variants (target >0) and position of /collections/sweaters
+- Siblings Christmas guides pajama removal — re-check at 2026-12-20 that GSC clicks on the guides held
+- Siblings search pairs — Re-measure 2027-01-03 (28d): GSC impressions/CTR per query and page for "brother and sister matching", "matching sibling outfits", "ropa a juego para hermanos",
+- Mommy & Me guide related cards — Re-check 2026-12-20: clicks from the guide to the three M&M guides
+- "family christmas sweaters" unit A — re-measure 12-12), so no snippet change now
+- Couples phrases RELEASED f0d671d — Re-measure 2026-12-20 and 2027-01-10: impressions/CTR for "matching couples sweaters", "his and hers sweaters", "suéteres para parejas", "partner pullover", "pu
+- Fall-winter winter wording — Re-measure 2026-12-20 and 2027-01-10: collection impressions/position for "matching winter outfits", "winter family matching sweaters", "family matching outfits
+- Jingle Bells Santa search fields — Re-measure 2026-12-20 (CTR on the product page)
+- Matching-outfits + mother-daughter dresses winter fields RELEASED cda7af3 — Re-measure 2026-12-20 and 2027-01-10: matching-outfits impressions/CTR for "matching family outfits winter", "family matching winter outfits"
+- "mommy and me outfits" anchors — Re-measure 2026-12-20 and 2027-01-10: collection position for the query (target <30) and whether it replaces home
+- Couples copy his and hers / pull couple — Re-measure 2026-12-20 and 2027-01-10 with the couples phrases line above
+- Christmas sweaters guide links RELEASED 4ae168f — Re-measure 2026-12-20 with unit A: guide position for "family christmas sweaters" (before 2,420 impr / pos 8
+
+## 2026-12-22 (1 units)
+- Valentine order-by
+
+## 2026-12-26 (1 units)
+- Daddy & Me red-striped-cuff meta description — re-read 2026-12-18 to 2026-12-26
+
+## 2026-12-27 (4 units)
+- Shirts page + siblings lead + Mommy & Me winter tile — re-measure 2026-12-27 GSC US family-tops for "matching family shirts" (599 impr, pos 12
+- Plus-size maternity guide cover swap — re-measure 2026-12-27 GSC clicks/CTR on /blogs/news/plus-size-maternity-photoshoot-dresses and image-search impressions
+- Valentine internal links — re-measure 2026-12-27 views and GSC impressions for the collection
+- UK "matching family outfits" -> winter hub — Re-measure 2026-12-27 and 2027-01-10: GSC country=GBR, query "matching family outfits", landing page split (target: /collections/matching-outfits or the winter
+
+## 2027-01-03 (7 units)
+- Winter guide translation pass — Re-measure 2027-01-03 with the English unit: non-US impressions/position for winter matching outfit queries in es/de/fr
+- Nordic half-zip search pair — Re-measure 2027-01-03 vs before 28d 361 impr / 10 clicks / pos 4
+- Siblings search pairs — Re-measure 2027-01-03 (28d): GSC impressions/CTR per query and page for "brother and sister matching", "matching sibling outfits", "ropa a juego para hermanos",
+- Matching-outfits winter unit — Re-measure 2027-01-03 and 2027-01-17: collection impressions/position for both queries (US), and the homepage/summer-guide share
+- AU Christmas in summer — Re-measure 2027-01-03 (28 days): AU impressions/clicks/position for the query and AU sessions from the guide to the 7 sets
+- Winter guide January refresh — Re-measure 2027-01-03 and 2027-01-17: clicks/CTR on the 4 winter queries, page position
+- es/de/fr collection intros RELEASED aa498e9 — Re-measure 2027-01-03: es/de/fr impressions/position on the 9 pages
+
+## 2027-01-06 (2 units)
+- Plus size maternity guide — Re-measure 2026-12-20 and 2027-01-06 (impr/pos for "plus size maternity photoshoot dress" cluster)
+- Valentine order-by
+
+## 2027-01-09 (4 units)
+- Photo-outfits link — Re-measure 2026-12-20 and 2027-01-09: collection position/impressions for the query
+- Family-sweaters head term — Re-measure 2026-12-20 and 2027-01-09: collection impressions/position for the query
+- Winter guide search snippet — Re-measure 2026-12-20 and 2027-01-09 (CTR and position for the cluster)
+- Sweatshirts head term — Re-measure 2026-12-20 and 2027-01-09: collection impressions/position for the cluster
+
+## 2027-01-10 (14 units)
+- Europe winter/Valentine collection copy — Re-measure 2026-12-20 (GSC impressions/position per page per country) and 2027-01-10 (clicks into these pages after Christmas)
+- Valentine page work — re-measure 2027-01-10 (CEO date) GSC US: "valentine s day family matching kids adults" (blog pos 23
+- Valentine blog dad section — re-measure 2027-01-10 with the other Valentine units: blog clicks/impressions for dad + Valentine queries, sessions from the blog to the 7 daddy-and-me product
+- Couples guide final sizes + photo — Re-measure with the couples Valentine units 2027-01-10 (guide clicks to the 6 couples product pages
+- New couples knits linked — Re-measure 2027-01-10 with the couples Valentine units (sessions from the guide to the two products)
+- Sweaters mother-daughter wording — Re-measure 2026-12-20 and 2027-01-10: clicks/CTR for the "mother daughter" variants (target >0) and position of /collections/sweaters
+- Mommy & Me Valentine guide 2027 — Re-measure 2027-01-10 with the Valentine units (impressions/position for mommy and me Valentine queries
+- Family Valentine blog couples + pajama line — Re-measure 2027-01-10 (sessions from the blog to the two red couples knits)
+- Couples phrases RELEASED f0d671d — Re-measure 2026-12-20 and 2027-01-10: impressions/CTR for "matching couples sweaters", "his and hers sweaters", "suéteres para parejas", "partner pullover", "pu
+- Fall-winter winter wording — Re-measure 2026-12-20 and 2027-01-10: collection impressions/position for "matching winter outfits", "winter family matching sweaters", "family matching outfits
+- Matching-outfits + mother-daughter dresses winter fields RELEASED cda7af3 — Re-measure 2026-12-20 and 2027-01-10: matching-outfits impressions/CTR for "matching family outfits winter", "family matching winter outfits"
+- "mommy and me outfits" anchors — Re-measure 2026-12-20 and 2027-01-10: collection position for the query (target <30) and whether it replaces home
+- Couples copy his and hers / pull couple — Re-measure 2026-12-20 and 2027-01-10 with the couples phrases line above
+- UK "matching family outfits" -> winter hub — Re-measure 2026-12-27 and 2027-01-10: GSC country=GBR, query "matching family outfits", landing page split (target: /collections/matching-outfits or the winter
+
+## 2027-01-17 (2 units)
+- Matching-outfits winter unit — Re-measure 2027-01-03 and 2027-01-17: collection impressions/position for both queries (US), and the homepage/summer-guide share
+- Winter guide January refresh — Re-measure 2027-01-03 and 2027-01-17: clicks/CTR on the 4 winter queries, page position
+
+## 2027-04-01 (1 units)
+- Daddy & Me swim/shirt es/de/fr search pairs — Re-measure spring 2027 (2027-04-01), same 90-day GSC window, es/de/fr impressions/position per page
