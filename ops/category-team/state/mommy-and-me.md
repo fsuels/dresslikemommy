@@ -359,3 +359,6 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
   - pl: «stanik» (bra) → «góra»; «Bezrękawnik»; 3 English «Mommy & Me» removed.
   - Calidad §50 passed 8fdd267 and §51 passed 67d9f36. Two English search titles over 65 characters (navy-gingham-bow, navy-pearl-gingham) were sent to the CEO.
   - Merchant told before and after. Receipts: ops/organic/receipts/2026-12-06/mm-ipnp-next20c/.
+- CHECKPOINT (CEO 2026-12-06): two English search titles are over 65 characters; do not write them now.
+  - navy-gingham-bow (71): untouched until it has a source.
+  - navy-pearl-gingham (67): waits for the 2027-01-06 knit read. It will be fixed as a full search pair with all 20 translations, never as a title alone.
