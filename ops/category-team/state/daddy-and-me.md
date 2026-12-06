@@ -332,3 +332,9 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
   - Still wrong: the pt image alt texts on the trunks say «sungas»; alt texts were not in this pass.
   - Pizza tee: its English description is already true («baby 6 months to dad 3XL»), so nothing was written. The «Baby 6 months to 12 years» phrase is on 9 other tees; I sent the CEO a packet and am waiting for a yes.
   - Receipt ops/organic/receipts/2026-12-06/daddy-native-pt-da-no-fi-cs.
+- 2026-12-06T19:38Z 9 tees (Bestie, Daddysaurus, Beer Monster, Daddy + Me, Ctrl+C/V, Big Trouble, Mr. Fix It, Player 1/2, Striped tie), on CEO yes:
+  - English search description: only the size phrase changed, «Baby 6 months to 12 years» → «Sizes baby 6 months to kids 12 years». Titles written unchanged with it. Bestie (115) and Mr. Fix It (114) are now inside 110–155.
+  - All 20 languages re-registered against the new digest: 120 corrected where they had copied the baby phrase, the rest the same text (ar, hi, it, pl and most cs/ru already said child). Also sv «Matchande tröjor» → «T-shirts» on Bestie and Striped tie.
+  - Bestie went first with a live check (en/de/sv). Final sweep: 0 outdated, 0 over 155, 0 old phrase left.
+  - Pizza tee unchanged: its description was already true.
+  - Receipt ops/organic/receipts/2026-12-06/daddy-tees9-size-phrase.
