@@ -45,8 +45,9 @@
 
 ## Title and SEO
 - Title: Double Heart Couples Sweatshirts — His and Hers Crewnecks
-- SEO title: Double Heart Couples Sweatshirts | Dress Like Mommy
-- SEO description: Double Heart: matching his and hers fleece-lined crewneck sweatshirts with a small red double heart. Woman S–3XL, Man M–XL.
+- SEO title (2026-12-06 CEO search-pair pass): Matching Couple Sweatshirts – Double Heart | Dress Like Mommy
+- SEO description: Matching couple sweatshirts for him and her: fleece-lined crewnecks with a small red double heart, in White or Red Raglan. Woman S–3XL, Man M–XL.
+- All 20 locales set with the local «matching couple sweatshirts» phrase; receipt ops/category-team/state/receipts-couples/dhcs-search-pairs-2026-12-06.json. Calidad §57 PASS; its fixes written (receipt dhcs-calidad57-2026-12-06.json).
 - The copy has no lettering, stock, shipping-speed, review or bestseller claims.
 
 ## Pricing
