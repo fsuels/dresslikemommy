@@ -204,3 +204,7 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
   - Photo-checked dad/mom same-line links: red cable, burgundy, charcoal.
   - Live mobile check (cache-busted) on plaid-reindeer pajamas and red-cable-crew Daddy & Me: the list shows first and in order. The first read was a stale cached page.
   - Receipt: `receipts/christmas-related-products-cross-category-2026-12-06.json`.
+
+## Sleepwear correction and winter tops cross-links (CEO, 2026-12-06)
+- Sleepwear hold: 20 lists on non-pajama pages rebuilt with no pajama targets (readback 20/20); 14 pajama-page lists now recommend 6 sweaters/sweatshirts only, so the theme no longer fills slot 6 with a pajama set (readback 14/14; live read on buffalo-plaid-tree shows 6 knits). Receipt: `ops/category-team/receipts/christmas-related-products-sleepwear-correction-2026-12-06.json`.
+- Winter tops with no list: 15 written (10 family, 5 Mommy & Me), readback 15/15, before empty on all. Same design first where a photo matched: nordic-half-zip and vintage-argyle family -> couples versions; charcoal-cream-collar Mommy & Me -> charcoal-layered Daddy & Me. Then in-stock winter tops of the same category by 90-day orders, mixing knit and sweatshirt. No sleepwear, nothing sold out, no pom-pom-star. Live read OK on nordic-half-zip family and cream-heart cardigans. Receipt: `ops/category-team/receipts/winter-tops-related-products-cross-category-2026-12-06.json`.
