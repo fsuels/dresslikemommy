@@ -114,3 +114,17 @@ Before-states and rollback: `media_changes_part5.json`.
    - Before links are in `media_changes_part6.json` (`before_links`).
    - Merchant was told the handles and the time.
 3. **senda:** set to WATCH by CEO ruling, because a delisted offer on an active listing counts as an incident. Couples was told.
+
+## Part 7 (2026-12-06T03:30Z)
+
+1. **Tropical size relabel (CEO decision b, Calidad table and rulings):** on 4 sets, the maker "T" codes are now Boy/Girl N Years, mapped from each chart row's height. A height given alone, or as "X and below", maps to the band that ends at that height; 150-160 cm maps to 13-14 Years. Father XXL is now Father 2XL.
+   - What changed: option values (variant IDs kept), the matching chart cells in the English body (the rest is byte-identical, checked against the saved original), the option-value translations, and the body translations in 20 languages. 0 outdated.
+   - The Japanese chart error "少年 2 年生" is corrected.
+   - On the beach set, Boy 12T and Girl 11-12T repeat the 11-12 rows. They are left unrenamed; the CEO decides (my pick: 0 available).
+   - Before-state and mapping: `tropical_relabel_part7.json`.
+2. **Google product category** (product_type and shopify.* attributes unchanged, readback):
+   - Outfit Sets: sky-blue-family-matching-set, the light-blue halter set, gradient-ombre.
+   - Cardigans: the striped heart cardigans and the red cable heart cardigans.
+   - Before: `category_before_part7.json`. Merchant was told.
+3. **Hero alts:** 13 alts (batch 4, colorful-i-love, together-heart winter) translated into 20 languages. Print text stays in English. Source and translations: `hero_alt_translations_part7.json`.
+4. **Open:** older gallery alts lack translations (for example the together-heart beach and couple photos), so a family-wide alt-translation sweep is needed. 5 Halloween pajama pages are still active in December (reported by Maternity). The beanie-ghost hero alt mentions a Christmas tree.

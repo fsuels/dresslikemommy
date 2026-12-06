@@ -57945,3 +57945,11 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - New head-to-shoes family photos: little-heart (indoor Valentine; second try for the exact tilted heart) and sky-blue-stripe (snowy path) at #2; smiley-heart (snowy path) at #4, after the couple photo at #3. Each new photo has a flat-lay print close-up right after it. together-heart and scribble-heart already had a head-to-shoes hero in the hero colour, so they got the close-up only, at #2.
   - Hero and variant links unchanged (readback). 160 alt translations registered. On mobile, little-heart shows the new photo at 2/14.
   - Receipt: `ops/category-team/receipts/family-heart-sweatshirts-photo-depth-2026-12-06.json`.
+
+## 2026-12-06T03:30Z - Family Matching night queue, part 7: tropical size relabel, categories, hero alt translations (family-matching expert, Opus)
+- 4 tropical sets: maker T sizes relabelled to Boy/Girl N Years from the chart heights, and Father XXL to 2XL.
+  - Option values, chart cells and translations in 20 languages; variant IDs kept; the English body is otherwise byte-identical; readback 0 outdated.
+  - 2 duplicate beach sizes (Boy 12T, Girl 11-12T) go to the CEO.
+- Category: 3 sets to Outfit Sets and 2 cardigans to Cardigans; product_type and attributes unchanged.
+- 13 hero alts translated into 20 languages.
+- Evidence: night-queue README Part 7.
