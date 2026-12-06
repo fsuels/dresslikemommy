@@ -513,3 +513,25 @@ Source: `ops/sourcing/state/skus/` and the recipes. The maker charges the same p
   - Alts in 20 languages were registered before attaching (20/20 each). Hero and variant links unchanged. Live check on EN, /fr and /ja is 10/10.
   - Photo counts: ruffled, strapless, sweetheart and cloud-sleeve are back to 5; pleated-ruffle keeps 8.
   - Receipt: `receipts/maternity-2026-12-06/closeup-maker-replacements-applied.json`.
+
+## Data check: top sessions with no sales (CEO unit, 2026-12-06)
+**Scope:** read-only. Six listings: the top 5 by 28-day landing sessions, all languages added up, with 0 completed checkouts, plus ivory-pleated, which the CEO named. Dotted is left out because it had 2 completed checkouts.
+
+| Listing | Sessions (28 d) |
+|---|---|
+| tiered-ruffle | 99 |
+| pleated-ruffle | 38 |
+| ruffled | 30 |
+| sweetheart | 26 |
+| white-lace | 24 |
+| ivory-pleated | 22 |
+
+**Checked on all six:**
+- SEO title and meta description filled.
+- Title, SEO title, meta description and description translated and current in all 20 languages.
+- No empty photo alts.
+- Every size and colour for sale, with stock.
+
+**Result:** nothing to fix. Nothing written.
+
+**Ivory-pleated SEO title:** it reads "Ivory Pleated Rosette Maternity Dress". It is not empty, and the page already sits about #2 for "maternity photoshoot dress" in GB and AU. Left as is, so it does not risk the ranking.
