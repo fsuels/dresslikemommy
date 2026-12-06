@@ -320,3 +320,15 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
   - Other locales: ro «hanorac» → «bluză» on the raglan (it has no hood); sv «rutmönster» → «rombmönster» on the diamond knit; nl «Verdubbel de moeite», «matchend», and «veilige pasvorm» (calque of "secure fit"); it/es «padre e figlio/hijo» → child where the English says child.
   - I dropped 3 sv proposals. The English says "snug fit", so «kroppsnära» is correct, and two others shifted the meaning.
   - Every write read back equal, tables byte-identical, 5 pages checked live. Receipt ops/organic/receipts/2026-12-06/daddy-native-rest24.
+- 2026-12-06T19:34Z sv «i lager» (reads as "in stock") fix, from Siblings' false-friend scan. The search descriptions I wrote in the SEO pass now say «fåll i flera lager» (burgundy-trim, 147 characters) and «nederkant i flera lager» (charcoal-layered, 141). Titles were re-registered unchanged; readback equal. Receipt …/daddy-native-pt-da-no-fi-cs/sv-meta-lager.
+- 2026-12-06T19:34Z native read pt-BR/da/no/fi/cs on all 48 in-scope listings, written in the order sweaters → shirts → rest (Merchant told first). 329 text-only fixes: pt-BR 63, da 84, no 70, fi 94, cs 18.
+  - Swim trunks had been called underwear or briefs: pt «sungas», da «badetrusser», no «badetruser», cs «plavky». All now say swim shorts.
+  - Onesies called a jumpsuit (da «heldragt») now say «body».
+  - Translated slogans are back to the English printed on the garment («Ølmonster», «Isä + Minä», «Monstro da Cerveja», «Papai + Eu»).
+  - Wrong meanings fixed: fi «miniäsi» (daughter-in-law), pt «uma mão na roda», no «sommerslitasje», cs «na svátky» (= vacation).
+  - The "top length" calque is fixed on the sweaters.
+  - I dropped the pt size-table heading change.
+  - Every write read back equal, tables byte-identical; live checks on da, fi, cs and pt pages.
+  - Still wrong: the pt image alt texts on the trunks say «sungas»; alt texts were not in this pass.
+  - Pizza tee: its English description is already true («baby 6 months to dad 3XL»), so nothing was written. The «Baby 6 months to 12 years» phrase is on 9 other tees; I sent the CEO a packet and am waiting for a yes.
+  - Receipt ops/organic/receipts/2026-12-06/daddy-native-pt-da-no-fi-cs.
