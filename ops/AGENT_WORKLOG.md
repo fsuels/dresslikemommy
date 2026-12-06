@@ -58173,3 +58173,6 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 ## 2026-12-06T06:01:37Z siblings expert: Calidad close-up follow-ups
 - Calidad VERIFIED/PASS the 8 maker close-ups. red-diamond close-up (390 px) moved to the end of the gallery; cable-knit close-up alt now names red, 20 translations. Receipt ops/category-team/receipts/siblings-closeup-calidad-fixes-2026-12-06.json.
+
+## 2026-12-06T06:40Z siblings expert: phone read of the 3 busiest siblings listings vs christmas-reindeer family
+- 375 px, theme role main; findings, 3 reasons and one buy-area test proposal in ops/category-team/state/siblings.md (read only; cart test item removed). CEO yes for the 2026-12-26 cover swap recorded as a dated task.
