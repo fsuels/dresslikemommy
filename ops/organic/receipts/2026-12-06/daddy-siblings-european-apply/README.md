@@ -46,3 +46,4 @@ Merchant was told before and after. Calidad received the full row list for sampl
 - All 5 writes were digest-guarded and read back identical, and all 5 are live.
 - Per-row before/after is in writes.json (listing, locale, field, before, after).
 - Calidad §97: all 46 European rows PASS, live. Calidad read the high row, 5 medium rows and about 12 low rows. The 5 later rows (the pl red-striped-cuff row and the 4 ru spacing rows) are waiting on Calidad's read of writes.json.
+- Calidad §99: 51/51 live, PASS, including the 5 later rows (pl and 4 ru spacing) read one by one.
