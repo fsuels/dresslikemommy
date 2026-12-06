@@ -58381,6 +58381,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T21:20Z maternity (Experto Maternity, Opus): 12-26 feather-robe alt swap targets for cs and no aligned with the new body cape words (cs «v plášťovém střihu», no «i kappestil»); da body now «capekjole», pt-BR «vestido-capa». No alt written.
 - 2026-12-06T21:22Z maternity (Experto Maternity, Opus): ruffle-slit-off-shoulder gown: added the offered colour Fuchsia Pink (shop option names) to the body colour line in es/ru/el/ar/hi/he/ja/ko, CEO order (truth); Red already listed on tiered/deep-v in all 8; written 21:22-21:22Z, readback ok; receipt g31-fuchsia-colour-line-es-ru-el-ar-hi-he-ja-ko.json.
 - 2026-12-06T21:27Z maternity (Experto Maternity, Opus): recorded claim «Mommy & Me next-20 body second native read in sv/da/no/fi/cs» (20 active knit and dress listings), CEO assignment; no writes yet.
+- 2026-12-06T21:32Z maternity (Experto Maternity, Opus): Mommy & Me next-20 sv body second native read: 42 fixes on 6 listings, written 21:32-21:32Z, readback 6/6, tables and digits unchanged, live sample ok; titles/search pairs/alts flagged to Mommy only (claim f5c26cf).
   - Mommy & Me search descriptions: the 7 flagged plus 3 more in my claim (green-botanical, pink-blue-tulle, french-halter). pastel-watercolor was rewritten to 149 characters.
   - Maternity: titles on 2 listings, search pairs on 3, bodies on 4 (tables identical). Merchant was told first.
   - 19/19 admin readback; 5 pages checked live, no bare «i lager» left in the visible text.
