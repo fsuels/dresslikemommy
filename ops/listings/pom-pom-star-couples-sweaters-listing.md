@@ -57,3 +57,6 @@
 
 ## Manual follow-ups
 - Next 1688 turn: re-read the dispatch promise, adult CNY and declared weight before the first order.
+
+## 2026-12-06 ARCHIVED (CEO)
+- Archived, not deleted: the source offer is delisted with no relist in senda's catalog, and Calidad FAILED the chart (weight bands skip). Do not reactivate unless a new offer of the same design is found and re-checked.
