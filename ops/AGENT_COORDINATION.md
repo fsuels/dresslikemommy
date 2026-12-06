@@ -1,5 +1,33 @@
 # Agent Coordination Registry
 
+## Hebrew blog-article translations (Experto Daddy & Me) — 2026-12-07
+
+Status: ACTIVE. CEO assignment (2026-12-07).
+
+**Scope:** Experto Daddy & Me is sole writer of the Hebrew (`he`) translations of blog articles (blog `news`): title, body_html, summary, meta_title and meta_description. English, every other locale, the theme and products are not touched.
+
+**Source:** the Couples he findings (couples-he-blog-guides-batch1…6 plus the two retranslations and the two sweeps, in the shared notes folder). Each row is reviewed by me before writing.
+
+**Order:**
+1. **Truth.** Measured guides too, but only the truth sentence, e.g. the 12–19 / 19–29 delivery days in family-christmas-photo-outfits-2026.
+2. **High wrong-word rows** in free guides.
+3. **The full retranslations** (Christmas photos 2026, summer) if free.
+4. **The remaining rows** in free guides.
+
+**Skipped:** guides in an Experto SEO measurement window (except truth rows), and any article Experto SEO says it is writing in he. Experto SEO was told before the first write. If Experto SEO is writing he, Daddy stops and tells the CEO.
+
+**Guards:**
+- tags and links identical;
+- product link text = the live he product title;
+- no pajamas, and no figures the English does not state;
+- write only if the current value and digest still match the earlier read;
+- read back, and live-check a sample;
+- before/after receipt (listing, locale, field, before, after) to Experto Calidad, which reads it.
+
+**Receipts:** ops/organic/receipts/2026-12-07/daddy-he-blog-*/writes.json.
+
+Yields at once on the CEO's «TURN de 1688».
+
 ## Maternity robe gown: title + search pair in el/fr/it/nl/sv (Experto Maternity) — 2026-12-06
 
 Status: ACTIVE (waiting SEO OK). CEO yes (2026-12-06) to make title, meta_title and meta_description of off-shoulder-sheer-tiered-ruffle-maternity-robe-gown say robe/open gown like the body (96af96d): el φόρεμα-ρόμπα, fr robe peignoir, it vestaglia, nl open tulen jurk, sv öppen tyllklänning (sv title only). English untouched, so no other locale goes outdated. Search title and description written together, <=65/<=155, digits unchanged, Merchant before and after, receipt to Calidad. Receipts: ops/category-team/receipts/maternity-2026-12-06/rbt5-title-seo-<locale>.json.
