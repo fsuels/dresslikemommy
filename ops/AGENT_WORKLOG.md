@@ -58691,3 +58691,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T23:30Z Family: family-christmas-photo-outfits-2026 retranslations written in fi/ro/nl/el (4 fields each; title unchanged; nl/el from Siblings files). Admin readback outdated:false, live pages show no old day figures in the article. Receipt fcp-retranslation-fi-ro-nl-el-2026-12-07.json; rollback in ~/.config/dresslikemommy/rollback.
 
 - 2026-12-06T23:5xZ Family: fi/ro guide fixes batches 1-5 written under SEO's claim with its measure filter: 300 rows, 87 fields, 54 guide-locale writes, Admin readback all match/outdated:false, live spot checks pass. 66 rows held (truth-only, superseded, length, adds-link). Rollback in ~/.config/dresslikemommy/rollback.
+
+- 2026-12-06T23:40Z Family: 7 ar product title/meta_title rows سترات->كنزات (jingle-bells, santa-hat-reindeer, santa-tree-topper, red-heart) and family-christmas-photo-outfits-2026 ro/el meta_title trims written; Admin readback OK. Rollback in ~/.config/dresslikemommy/rollback.
