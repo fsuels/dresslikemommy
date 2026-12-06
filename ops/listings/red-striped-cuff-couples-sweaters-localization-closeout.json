@@ -1,5 +1,5 @@
 {
-  "completed_at": "2026-12-06T03:44:43.786474+00:00",
+  "completed_at": "2026-12-06T07:48:37.253117+00:00",
   "failed_step": "",
   "handles": [
     "red-striped-cuff-couples-sweaters"
@@ -29,10 +29,10 @@
           "ru",
           "sv"
         ],
-        "observed_at": "2026-12-06T03:44:43.650955+00:00",
+        "observed_at": "2026-12-06T07:48:37.114711+00:00",
         "product_id": "gid://shopify/Product/9609874276449",
-        "source_sha256": "efce2e1da5c7706d736cfcf3a4444e004306aa59eb5eb194700eab960176bb89",
-        "updated_at": "2026-12-06T03:38:45Z"
+        "source_sha256": "6a834ecec8e6a75bd33a3fcbe857f0f489b74c471f9aae31d3032c579a99649d",
+        "updated_at": "2026-12-06T06:43:20Z"
       },
       "before": {
         "locales": [
@@ -57,10 +57,10 @@
           "ru",
           "sv"
         ],
-        "observed_at": "2026-12-06T03:42:01.784274+00:00",
+        "observed_at": "2026-12-06T07:45:52.976594+00:00",
         "product_id": "gid://shopify/Product/9609874276449",
-        "source_sha256": "efce2e1da5c7706d736cfcf3a4444e004306aa59eb5eb194700eab960176bb89",
-        "updated_at": "2026-12-06T03:38:45Z"
+        "source_sha256": "6a834ecec8e6a75bd33a3fcbe857f0f489b74c471f9aae31d3032c579a99649d",
+        "updated_at": "2026-12-06T06:43:20Z"
       },
       "status": "stable"
     }
@@ -69,7 +69,7 @@
   "steps": [
     {
       "command": [
-        "/usr/bin/python3",
+        "ops/scripts/python_throttle_retry.sh",
         "/Users/fsuels/Projects/dresslikemommy/ops/scripts/poll_shopify_product_translations.py",
         "--handles",
         "red-striped-cuff-couples-sweaters",
@@ -82,18 +82,18 @@
       "name": "translate_full_product",
       "report": null,
       "stderr_tail": "/Users/fsuels/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(",
-      "stdout_tail": "[progress] product=red-striped-cuff-couples-sweaters locale=ar batch=1/1 completed=2/2 cache=2609\n[progress] product=red-striped-cuff-couples-sweaters locale=cs batch=1/1 completed=2/2 cache=2600\n[progress] product=red-striped-cuff-couples-sweaters locale=da batch=1/1 completed=2/2 cache=2600\n[progress] product=red-striped-cuff-couples-sweaters locale=de batch=1/1 completed=2/2 cache=2603\n[progress] product=red-striped-cuff-couples-sweaters locale=el batch=1/1 completed=2/2 cache=2604\n[progress] product=red-striped-cuff-couples-sweaters locale=es batch=1/1 completed=2/2 cache=2911\n[progress] product=red-striped-cuff-couples-sweaters locale=fi batch=1/1 completed=2/2 cache=2599\n[progress] product=red-striped-cuff-couples-sweaters locale=fr batch=1/1 completed=2/2 cache=2595\n[progress] product=red-striped-cuff-couples-sweaters locale=he batch=1/1 completed=2/2 cache=2600\n[progress] product=red-striped-cuff-couples-sweaters locale=hi batch=1/1 completed=2/2 cache=2616\n[progress] product=red-striped-cuff-couples-sweaters locale=it batch=1/1 completed=2/2 cache=2588\n[progress] product=red-striped-cuff-couples-sweaters locale=ja batch=1/1 completed=2/2 cache=2599\n[progress] product=red-striped-cuff-couples-sweaters locale=ko batch=1/1 completed=2/2 cache=2608\n[progress] product=red-striped-cuff-couples-sweaters locale=nl batch=1/1 completed=2/2 cache=2582\n[progress] product=red-striped-cuff-couples-sweaters locale=no batch=1/1 completed=2/2 cache=2583\n[progress] product=red-striped-cuff-couples-sweaters locale=pl batch=1/1 completed=2/2 cache=2582\n[progress] product=red-striped-cuff-couples-sweaters locale=pt-BR batch=1/1 completed=2/2 cache=2587\n[progress] product=red-striped-cuff-couples-sweaters locale=ro batch=1/1 completed=2/2 cache=2580\n[progress] product=red-striped-cuff-couples-sweaters locale=ru batch=1/1 completed=2/2 cache=2589\n[progress] product=red-striped-cuff-couples-sweaters locale=sv batch=1/1 completed=2/2 cache=2533\n{\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"candidate_products\": 1,\n  \"processed_products\": 1,\n  \"finalized_product_ids\": [],\n  \"blocked_by_error\": false,\n  \"execute\": true,\n  \"option_resources_only\": false,\n  \"deterministic_repairs_only\": false,\n  \"state_path\": \"/Users/fsuels/.config/dresslikemommy/shopify-product-translation-state.json\",\n  \"cache_path\": \"/Users/fsuels/Projects/dresslikemommy/ops/content/shopify-product-translation-live-cache.json\"\n}"
+      "stdout_tail": "[progress] product=red-striped-cuff-couples-sweaters locale=ar batch=1/1 completed=4/4 cache=2639\n[progress] product=red-striped-cuff-couples-sweaters locale=cs batch=1/1 completed=4/4 cache=2630\n[progress] product=red-striped-cuff-couples-sweaters locale=da batch=1/1 completed=4/4 cache=2630\n[progress] product=red-striped-cuff-couples-sweaters locale=de batch=1/1 completed=4/4 cache=2633\n[progress] product=red-striped-cuff-couples-sweaters locale=el batch=1/1 completed=4/4 cache=2634\n[progress] product=red-striped-cuff-couples-sweaters locale=es batch=1/1 completed=4/4 cache=2941\n[progress] product=red-striped-cuff-couples-sweaters locale=fi batch=1/1 completed=4/4 cache=2629\n[progress] product=red-striped-cuff-couples-sweaters locale=fr batch=1/1 completed=4/4 cache=2625\n[progress] product=red-striped-cuff-couples-sweaters locale=he batch=1/1 completed=4/4 cache=2630\n[progress] product=red-striped-cuff-couples-sweaters locale=hi batch=1/1 completed=4/4 cache=2646\n[progress] product=red-striped-cuff-couples-sweaters locale=it batch=1/1 completed=4/4 cache=2618\n[progress] product=red-striped-cuff-couples-sweaters locale=ja batch=1/1 completed=4/4 cache=2629\n[progress] product=red-striped-cuff-couples-sweaters locale=ko batch=1/1 completed=4/4 cache=2638\n[progress] product=red-striped-cuff-couples-sweaters locale=nl batch=1/1 completed=4/4 cache=2612\n[progress] product=red-striped-cuff-couples-sweaters locale=no batch=1/1 completed=4/4 cache=2613\n[progress] product=red-striped-cuff-couples-sweaters locale=pl batch=1/1 completed=4/4 cache=2612\n[progress] product=red-striped-cuff-couples-sweaters locale=pt-BR batch=1/1 completed=4/4 cache=2616\n[progress] product=red-striped-cuff-couples-sweaters locale=ro batch=1/1 completed=4/4 cache=2609\n[progress] product=red-striped-cuff-couples-sweaters locale=ru batch=1/1 completed=4/4 cache=2616\n[progress] product=red-striped-cuff-couples-sweaters locale=sv batch=1/1 completed=4/4 cache=2560\n{\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"candidate_products\": 1,\n  \"processed_products\": 1,\n  \"finalized_product_ids\": [],\n  \"blocked_by_error\": false,\n  \"execute\": true,\n  \"option_resources_only\": false,\n  \"deterministic_repairs_only\": false,\n  \"state_path\": \"/Users/fsuels/.config/dresslikemommy/shopify-product-translation-state.json\",\n  \"cache_path\": \"/Users/fsuels/Projects/dresslikemommy/ops/content/shopify-product-translation-live-cache.json\"\n}"
     },
     {
       "command": [
-        "/usr/bin/python3",
+        "ops/scripts/python_throttle_retry.sh",
         "/Users/fsuels/Projects/dresslikemommy/ops/scripts/audit_shopify_product_translation_completeness.py",
         "--handles",
         "red-striped-cuff-couples-sweaters",
         "--report-json",
-        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-wbg3nguv/admin_translation_before_size_repair.json",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-nkpsfgfs/admin_translation_before_size_repair.json",
         "--report-csv",
-        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-wbg3nguv/admin_translation_before_size_repair.csv",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-nkpsfgfs/admin_translation_before_size_repair.csv",
         "--fail-on-issues"
       ],
       "exit_code": 0,
@@ -102,7 +102,7 @@
         "issues": [],
         "summary": {
           "body_language_issue_count": 0,
-          "eligible_translation_slots": 620,
+          "eligible_translation_slots": 660,
           "issue_count": 0,
           "locales": [
             "ar",
@@ -135,9 +135,9 @@
               "handle": "red-striped-cuff-couples-sweaters",
               "issue_count": 0,
               "product_id": "9609874276449",
-              "resource_count": 30,
+              "resource_count": 32,
               "status": "DRAFT",
-              "updated_at": "2026-12-06T03:38:45Z"
+              "updated_at": "2026-12-06T06:43:20Z"
             }
           ],
           "products_checked": 1,
@@ -147,19 +147,19 @@
         }
       },
       "stderr_tail": "/Users/fsuels/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(",
-      "stdout_tail": "{\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"products_checked\": 1,\n  \"locales_checked\": 20,\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"eligible_translation_slots\": 620,\n  \"missing_count\": 0,\n  \"outdated_count\": 0,\n  \"source_equal_count\": 0,\n  \"body_language_issue_count\": 0,\n  \"issue_count\": 0,\n  \"products_with_issues\": 0,\n  \"products\": [\n    {\n      \"product_id\": \"9609874276449\",\n      \"handle\": \"red-striped-cuff-couples-sweaters\",\n      \"status\": \"DRAFT\",\n      \"created_at\": \"2026-12-06T03:01:52Z\",\n      \"updated_at\": \"2026-12-06T03:38:45Z\",\n      \"resource_count\": 30,\n      \"issue_count\": 0\n    }\n  ]\n}"
+      "stdout_tail": "{\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"products_checked\": 1,\n  \"locales_checked\": 20,\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"eligible_translation_slots\": 660,\n  \"missing_count\": 0,\n  \"outdated_count\": 0,\n  \"source_equal_count\": 0,\n  \"body_language_issue_count\": 0,\n  \"issue_count\": 0,\n  \"products_with_issues\": 0,\n  \"products\": [\n    {\n      \"product_id\": \"9609874276449\",\n      \"handle\": \"red-striped-cuff-couples-sweaters\",\n      \"status\": \"DRAFT\",\n      \"created_at\": \"2026-12-06T03:01:52Z\",\n      \"updated_at\": \"2026-12-06T06:43:20Z\",\n      \"resource_count\": 32,\n      \"issue_count\": 0\n    }\n  ]\n}"
     },
     {
       "command": [
-        "/usr/bin/python3",
+        "ops/scripts/python_throttle_retry.sh",
         "/Users/fsuels/Projects/dresslikemommy/ops/scripts/repair_localized_product_size_charts.py",
         "--handles",
         "red-striped-cuff-couples-sweaters",
         "--execute",
         "--report-json",
-        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-wbg3nguv/size_chart_execute.json",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-nkpsfgfs/size_chart_execute.json",
         "--report-csv",
-        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-wbg3nguv/size_chart_execute.csv"
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-nkpsfgfs/size_chart_execute.csv"
       ],
       "exit_code": 0,
       "name": "repair_localized_size_charts",
@@ -197,12 +197,12 @@
             "product_gid": "gid://shopify/Product/9609874276449",
             "product_id": "9609874276449",
             "registered_translation_count": 0,
-            "source_body_length": 2342,
+            "source_body_length": 2535,
             "source_has_size_chart": true,
             "source_table_count": 1,
             "status": "DRAFT",
             "title": "Red Striped Cuff Couples Sweaters — His and Hers Knits",
-            "updated_at": "2026-12-06T03:38:45Z"
+            "updated_at": "2026-12-06T06:43:20Z"
           }
         ],
         "summary": {
@@ -215,18 +215,18 @@
         }
       },
       "stderr_tail": "/Users/fsuels/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(",
-      "stdout_tail": "[progress] 1/1 scanned planned=0 registered=0\n{\n  \"products_scanned\": 1,\n  \"products_with_source_size_chart\": 1,\n  \"products_with_missing_locale_size_chart\": 0,\n  \"planned_translation_count\": 0,\n  \"registered_translation_count\": 0,\n  \"error_count\": 0,\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"execute\": true,\n  \"report_json\": \"/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-wbg3nguv/size_chart_execute.json\",\n  \"report_csv\": \"/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-wbg3nguv/size_chart_execute.csv\"\n}"
+      "stdout_tail": "[progress] 1/1 scanned planned=0 registered=0\n{\n  \"products_scanned\": 1,\n  \"products_with_source_size_chart\": 1,\n  \"products_with_missing_locale_size_chart\": 0,\n  \"planned_translation_count\": 0,\n  \"registered_translation_count\": 0,\n  \"error_count\": 0,\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"execute\": true,\n  \"report_json\": \"/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-nkpsfgfs/size_chart_execute.json\",\n  \"report_csv\": \"/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-nkpsfgfs/size_chart_execute.csv\"\n}"
     },
     {
       "command": [
-        "/usr/bin/python3",
+        "ops/scripts/python_throttle_retry.sh",
         "/Users/fsuels/Projects/dresslikemommy/ops/scripts/audit_shopify_product_translation_completeness.py",
         "--handles",
         "red-striped-cuff-couples-sweaters",
         "--report-json",
-        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-wbg3nguv/admin_translation_after_size_repair.json",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-nkpsfgfs/admin_translation_after_size_repair.json",
         "--report-csv",
-        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-wbg3nguv/admin_translation_after_size_repair.csv",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-nkpsfgfs/admin_translation_after_size_repair.csv",
         "--fail-on-issues"
       ],
       "exit_code": 0,
@@ -235,7 +235,7 @@
         "issues": [],
         "summary": {
           "body_language_issue_count": 0,
-          "eligible_translation_slots": 620,
+          "eligible_translation_slots": 660,
           "issue_count": 0,
           "locales": [
             "ar",
@@ -268,9 +268,9 @@
               "handle": "red-striped-cuff-couples-sweaters",
               "issue_count": 0,
               "product_id": "9609874276449",
-              "resource_count": 30,
+              "resource_count": 32,
               "status": "DRAFT",
-              "updated_at": "2026-12-06T03:38:45Z"
+              "updated_at": "2026-12-06T06:43:20Z"
             }
           ],
           "products_checked": 1,
@@ -280,18 +280,18 @@
         }
       },
       "stderr_tail": "/Users/fsuels/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(",
-      "stdout_tail": "{\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"products_checked\": 1,\n  \"locales_checked\": 20,\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"eligible_translation_slots\": 620,\n  \"missing_count\": 0,\n  \"outdated_count\": 0,\n  \"source_equal_count\": 0,\n  \"body_language_issue_count\": 0,\n  \"issue_count\": 0,\n  \"products_with_issues\": 0,\n  \"products\": [\n    {\n      \"product_id\": \"9609874276449\",\n      \"handle\": \"red-striped-cuff-couples-sweaters\",\n      \"status\": \"DRAFT\",\n      \"created_at\": \"2026-12-06T03:01:52Z\",\n      \"updated_at\": \"2026-12-06T03:38:45Z\",\n      \"resource_count\": 30,\n      \"issue_count\": 0\n    }\n  ]\n}"
+      "stdout_tail": "{\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"products_checked\": 1,\n  \"locales_checked\": 20,\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"eligible_translation_slots\": 660,\n  \"missing_count\": 0,\n  \"outdated_count\": 0,\n  \"source_equal_count\": 0,\n  \"body_language_issue_count\": 0,\n  \"issue_count\": 0,\n  \"products_with_issues\": 0,\n  \"products\": [\n    {\n      \"product_id\": \"9609874276449\",\n      \"handle\": \"red-striped-cuff-couples-sweaters\",\n      \"status\": \"DRAFT\",\n      \"created_at\": \"2026-12-06T03:01:52Z\",\n      \"updated_at\": \"2026-12-06T06:43:20Z\",\n      \"resource_count\": 32,\n      \"issue_count\": 0\n    }\n  ]\n}"
     },
     {
       "command": [
-        "/usr/bin/python3",
+        "ops/scripts/python_throttle_retry.sh",
         "/Users/fsuels/Projects/dresslikemommy/ops/scripts/repair_localized_product_size_charts.py",
         "--handles",
         "red-striped-cuff-couples-sweaters",
         "--report-json",
-        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-wbg3nguv/size_chart_readback.json",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-nkpsfgfs/size_chart_readback.json",
         "--report-csv",
-        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-wbg3nguv/size_chart_readback.csv",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-nkpsfgfs/size_chart_readback.csv",
         "--fail-on-missing"
       ],
       "exit_code": 0,
@@ -330,12 +330,12 @@
             "product_gid": "gid://shopify/Product/9609874276449",
             "product_id": "9609874276449",
             "registered_translation_count": 0,
-            "source_body_length": 2342,
+            "source_body_length": 2535,
             "source_has_size_chart": true,
             "source_table_count": 1,
             "status": "DRAFT",
             "title": "Red Striped Cuff Couples Sweaters — His and Hers Knits",
-            "updated_at": "2026-12-06T03:38:45Z"
+            "updated_at": "2026-12-06T06:43:20Z"
           }
         ],
         "summary": {
@@ -348,18 +348,18 @@
         }
       },
       "stderr_tail": "/Users/fsuels/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(",
-      "stdout_tail": "[progress] 1/1 scanned planned=0 registered=0\n{\n  \"products_scanned\": 1,\n  \"products_with_source_size_chart\": 1,\n  \"products_with_missing_locale_size_chart\": 0,\n  \"planned_translation_count\": 0,\n  \"registered_translation_count\": 0,\n  \"error_count\": 0,\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"execute\": false,\n  \"report_json\": \"/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-wbg3nguv/size_chart_readback.json\",\n  \"report_csv\": \"/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-wbg3nguv/size_chart_readback.csv\"\n}"
+      "stdout_tail": "[progress] 1/1 scanned planned=0 registered=0\n{\n  \"products_scanned\": 1,\n  \"products_with_source_size_chart\": 1,\n  \"products_with_missing_locale_size_chart\": 0,\n  \"planned_translation_count\": 0,\n  \"registered_translation_count\": 0,\n  \"error_count\": 0,\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"execute\": false,\n  \"report_json\": \"/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-nkpsfgfs/size_chart_readback.json\",\n  \"report_csv\": \"/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-nkpsfgfs/size_chart_readback.csv\"\n}"
     },
     {
       "command": [
-        "/usr/bin/python3",
+        "ops/scripts/python_throttle_retry.sh",
         "/Users/fsuels/Projects/dresslikemommy/ops/scripts/audit_localized_size_chart_variant_mapping.py",
         "--handles",
         "red-striped-cuff-couples-sweaters",
         "--report-json",
-        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-wbg3nguv/variant_mapping_readback.json",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-nkpsfgfs/variant_mapping_readback.json",
         "--report-csv",
-        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-wbg3nguv/variant_mapping_readback.csv",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-nkpsfgfs/variant_mapping_readback.csv",
         "--fail-on-unmatched"
       ],
       "exit_code": 0,
@@ -367,15 +367,15 @@
       "report": {
         "rows": [
           {
-            "available_variants": 10,
+            "available_variants": 12,
             "handle": "red-striped-cuff-couples-sweaters",
             "product_id": "9609874276449",
             "source_has_size_chart": true,
             "title": "Red Striped Cuff Couples Sweaters — His and Hers Knits",
             "unmatched": [],
             "unmatched_count": 0,
-            "variant_locale_checks": 200,
-            "variants_checked": 10
+            "variant_locale_checks": 240,
+            "variants_checked": 12
           }
         ],
         "summary": {
@@ -383,12 +383,12 @@
           "products_with_source_size_chart": 1,
           "products_with_unmatched_variants": 0,
           "unmatched_variant_locale_count": 0,
-          "variant_locale_checks": 200,
-          "variants_checked": 10
+          "variant_locale_checks": 240,
+          "variants_checked": 12
         }
       },
       "stderr_tail": "/Users/fsuels/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(",
-      "stdout_tail": "[progress] 1/1 scanned\n{\n  \"products_scanned\": 1,\n  \"products_with_source_size_chart\": 1,\n  \"variants_checked\": 10,\n  \"variant_locale_checks\": 200,\n  \"products_with_unmatched_variants\": 0,\n  \"unmatched_variant_locale_count\": 0\n}"
+      "stdout_tail": "[progress] 1/1 scanned\n{\n  \"products_scanned\": 1,\n  \"products_with_source_size_chart\": 1,\n  \"variants_checked\": 12,\n  \"variant_locale_checks\": 240,\n  \"products_with_unmatched_variants\": 0,\n  \"unmatched_variant_locale_count\": 0\n}"
     }
   ]
 }
