@@ -377,3 +377,12 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
   - no navy-pearl: «rutor» → «ruter».
   - Parked: cream-heart fi search description (in the 2027-01-06 pair measure); navy-gingham-bow (no source).
   - To Frank: three English colour mismatches. cream-chiffon says cream but the option is White; navy-gingham-bow says navy but the option is Blue; floral-smocked's print list doesn't match its options. Receipts: ops/organic/receipts/2026-12-06/mm-nordic-title-truth/.
+- 2026-12-06 21:39:13Z–21:40:04Z, native read of my second 20 in the other 13 languages: 199 body fixes, 86 page writes. Readback clean; tables, digits and buttons unchanged.
+  - Count by language: ar 29, cs 2, da 18, el 21, fi 11, he 22, hi 25, ja 11, ko 12, no 26, ro 5, ru 13, sv 4.
+  - Truth fixes: ar red-tropical chiffon → chiffon-style; no ruffle-top «bukser» → bikini bottoms; ja sunflower "mom and dad" → mother and daughter; ro black-floral "crossed straps" removed; fi ruffle-top «hapsu» (fringe) → ruffle; ko shoe verb used for a dress.
+  - Dropped: cs «Modrý» (matches the colour button). Skipped: 1 cosmetic da heading (its «&» is stored HTML-escaped).
+  - Not touched (size lines frozen), for the CEO to decide:
+    - ru pastel-bloom «Мать М — Матери Л» and red-tropical «Мама/Мать» mixed;
+    - he pastel-bloom/red-tropical «ילד בנות» and «אמא מ'»;
+    - hi red-tropical «मदर … 2एक्सएल»/«माँ XL».
+  - Receipts: ops/organic/receipts/2026-12-06/mm-13lang-next20c/.
