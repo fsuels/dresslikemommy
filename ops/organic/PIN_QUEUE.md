@@ -823,9 +823,9 @@ Shared for all 8: board OWNER_PICK; status DRAFT; post only on Frank's yes and i
 - Destination (es): https://www.dresslikemommy.com/es/collections/valentines-day-matching-outfits-1/products/red-diamond-knit-couples-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=red-diamond-knit-couples-sweaters-valentine-es
 - Image: product photo 5 of red-diamond-knit-couples-sweaters, 936x1664: https://cdn.shopify.com/s/files/1/1557/1635/files/red-diamond-knit-couples-sweaters-new2.png?v=1796524955 (A couple in matching Red Diamond Knit sweaters at home on Valentine's evening.)
 - Title (en, 62): Valentine's Evening at Home: Red Diamond Knit Couples Sweaters
-- Description (en, 246): A Valentine's evening at home in matching red couples sweaters with a white diamond band. Same design for her and for him, women's S–3XL and men's S–XL. A warm, simple his and hers outfit idea for a dinner in or a Valentine's photo by the window.
+- Description (en, 246): A Valentine's evening at home in matching red couples sweaters with a white diamond band. Same design for her and for him, women's S–3XL and men's S–XL. A cosy, simple his and hers outfit idea for a dinner in or a Valentine's photo by the window.
 - Title (es, 57): San Valentín en casa: suéteres rojos de pareja con rombos
-- Description (es, 252): Una velada de San Valentín en casa con suéteres rojos a juego y una franja de rombos blancos. El mismo diseño para ella y para él, mujer S–3XL y hombre S–XL. Una idea de look de pareja sencilla y cálida para una cena en casa o una foto de San Valentín.
+- Description (es, 255): Una velada de San Valentín en casa con suéteres rojos a juego y una franja de rombos blancos. El mismo diseño para ella y para él, mujer S–3XL y hombre S–XL. Una idea de look de pareja sencilla y acogedora para una cena en casa o una foto de San Valentín.
 - Board: OWNER_PICK
 - Status: DRAFT
 
