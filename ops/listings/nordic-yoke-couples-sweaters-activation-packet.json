@@ -19,12 +19,14 @@
   "Woman S": "maker S",
   "Woman M": "maker M",
   "Woman L": "maker L",
-  "Woman XL": "maker 2XL",
-  "Woman 2XL": "maker 4XL",
+  "Woman XL": "maker XL (new, SKU WMN-MXL)",
+  "Woman 2XL": "maker 2XL (old Woman XL variant, SKU WMN-XL)",
   "Man S": "maker L",
   "Man M": "maker XL",
   "Man L": "maker 2XL",
-  "Man XL": "maker 3XL (old Man L variant, SKU unchanged)"
+  "Man XL": "maker 3XL (old Man L variant, SKU unchanged)",
+  "Woman 3XL": "maker 3XL (new, SKU WMN-M3XL)",
+  "Woman 4XL": "maker 4XL (old Woman 2XL variant, SKU WMN-2XL)"
  },
  "max_landed_pct": 46.9,
  "min_net_margin": 0.4599,
@@ -354,5 +356,6 @@
   "renamed": "Man L (maker 3XL) -> Man XL; variant ids, SKUs DLM-NYCS-MAN-L-* and fulfilment unchanged",
   "added": "Man L = maker 2XL (75-85 kg, chest 116, sleeve 75, length 70), SKU DLM-NYCS-MAN-L2XL-*, same price/compare/cost, 0 available + DENY until BuckyDrop ordering by maker 2XL is confirmed, linked to the same colour photo",
   "before_state": "ops/category-team/state/couples-men-mapping-fix-before-2026-12-06.json"
- }
+ },
+ "women_run_2026_12_06": "CEO approved: Woman S-4XL = maker S-4XL; renames 2XL->4XL then XL->2XL, adds XL and 3XL at the same price, 100 + DENY, colour photo linked; no orders on the renamed SKUs (searched right before). Before-state: ops/category-team/state/couples-women-run-before-2026-12-06.json."
 }

@@ -1,5 +1,7 @@
 # Red Heart Couples Sweaters — His and Hers Knits
 
+> SKU note (2026-12-06): DLM-RHCS-MAN-L-* now belongs to Man XL (maker 3XL); DLM-RHCS-MAN-L2XL-* belongs to Man L (maker 2XL). Map by the maker size column below, never by SKU text. Women (2026-12-06): DLM-RHCS-WMN-XL-* = Woman 2XL (maker 2XL), DLM-RHCS-WMN-2XL-* = Woman 4XL (maker 4XL), DLM-RHCS-WMN-MXL-* = Woman XL (maker XL), DLM-RHCS-WMN-M3XL-* = Woman 3XL (maker 3XL).
+
 ## Status and links
 - Status: DRAFT (built by Experto Couples 2026-12-06, CEO batch "couples versions from approved makers"; sent to Calidad)
 - Admin: https://admin.shopify.com/store/dresslikemommy/products/9609843966049
@@ -19,11 +21,11 @@
 | Product type | Couples Sweaters |
 | Taxonomy | Apparel & Accessories > Clothing > Clothing Tops > Sweaters |
 | Variant model | Size x Color; 8 sizes x 1 colour (Cream) = 8 |
-| Sizes | Woman S, M, L, XL, 2XL; Man S, M, L |
+| Sizes | Woman S, M, L, XL, 2XL, 3XL, 4XL; Man S, M, L |
 | Shortcode / colour token | RHCS / CRM |
 
 ## Size decision
-- Same maker adult table as Nordic Yoke (chest S 100 to 4XL 124 in 4 cm steps): Woman S=S, M=M, L=L, XL=2XL, 2XL=4XL (7-16 cm over the US bust); Man S=L, M=XL, L=2XL, XL=3XL. Mapping fix 2026-12-06 (CEO): the old Man L variants (maker 3XL) were renamed Man XL with SKU and fulfilment unchanged; a new Man L = maker 2XL (75-85 kg, chest 116) was added at 0 available + DENY until BuckyDrop ordering by maker 2XL is confirmed. Maker 4XL is not sold to men. Before-state: ops/category-team/state/couples-men-mapping-fix-before-2026-12-06.json.
+- Same maker adult table as Nordic Yoke (chest S 100 to 4XL 124 in 4 cm steps): Woman S=S, M=M, L=L, XL=XL, 2XL=2XL, 3XL=3XL, 4XL=4XL since 2026-12-06 (CEO, weight run with no gaps; was XL=2XL, 2XL=4XL); Man S=L, M=XL, L=2XL, XL=3XL. Mapping fix 2026-12-06 (CEO): the old Man L variants (maker 3XL) were renamed Man XL with SKU and fulfilment unchanged; a new Man L = maker 2XL (75-85 kg, chest 116) was added; stock set to 100 + DENY on 2026-12-06 (CEO yes), availableForSale read back true. Maker 4XL is not sold to men. Before-state: ops/category-team/state/couples-men-mapping-fix-before-2026-12-06.json.
 - Chart: the maker's own adult rows for each mapped size, as published on the family listing (weight guide kg, full chest, sleeve, garment length).
 
 ## Title and SEO
@@ -44,11 +46,13 @@
 | Woman S | S | DLM-RHCS-WMN-S-CRM | 51.99 | 61.99 | 26.00 | 100 |
 | Woman M | M | DLM-RHCS-WMN-M-CRM | 51.99 | 61.99 | 26.00 | 100 |
 | Woman L | L | DLM-RHCS-WMN-L-CRM | 51.99 | 61.99 | 26.00 | 100 |
-| Woman XL | 2XL | DLM-RHCS-WMN-XL-CRM | 51.99 | 61.99 | 26.00 | 100 |
-| Woman 2XL | 4XL | DLM-RHCS-WMN-2XL-CRM | 51.99 | 61.99 | 26.00 | 100 |
+| Woman XL | XL | DLM-RHCS-WMN-MXL-CRM | 51.99 | 61.99 | 26.00 | 100 (new 2026-12-06) |
+| Woman 2XL | 2XL | DLM-RHCS-WMN-XL-CRM | 51.99 | 61.99 | 26.00 | 100 |
+| Woman 3XL | 3XL | DLM-RHCS-WMN-M3XL-CRM | 51.99 | 61.99 | 26.00 | 100 (new 2026-12-06) |
+| Woman 4XL | 4XL | DLM-RHCS-WMN-2XL-CRM | 51.99 | 61.99 | 26.00 | 100 |
 | Man S | L | DLM-RHCS-MAN-S-CRM | 51.99 | 61.99 | 26.00 | 100 |
 | Man M | XL | DLM-RHCS-MAN-M-CRM | 51.99 | 61.99 | 26.00 | 100 |
-| Man L | 2XL | DLM-RHCS-MAN-L2XL-CRM | 51.99 | 61.99 | 26.00 | 0 (DENY until BuckyDrop maker-2XL ordering is confirmed) |
+| Man L | 2XL | DLM-RHCS-MAN-L2XL-CRM | 51.99 | 61.99 | 26.00 | 100 (2026-12-06 CEO yes; maker 2XL also ships as Woman 2XL from the same offer) |
 | Man XL | 3XL | DLM-RHCS-MAN-L-CRM | 51.99 | 61.99 | 26.00 | 100 |
 - Fulfilment note: order the maker size in the second column (Man L = maker 2XL; Man XL = maker 3XL keeps the old DLM-RHCS-MAN-L-* SKU).
 

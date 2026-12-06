@@ -74,7 +74,7 @@ EN = {
     "h3_chart": "Size Chart - Sweatshirt",
     "th": ["Size", "Height (cm)", "Weight (kg)", "Chest/Bust (cm)", "Sleeve (cm)", "Garment Length (cm)"],
     "note": "Garment measurements in cm; chest is the full chest around the sweatshirt. Height and weight are the recommended ranges for each size. Allow 1-3 cm difference.",
-    "men": "These sweatshirts run small, so women's sizes start at M and men's sizes are M and L, each with its own row in the chart. Each size is one sweatshirt; the pants in the photos are not included. Compare the chart with a sweatshirt that fits well today.",
+    "men": "These sweatshirts run small, so women's sizes start at M. Men's sizes are M and L only: Man L is the maker's largest size, so the men's run ends there. Each row in the chart gives the chest in cm. Each size is one sweatshirt; the pants in the photos are not included. Compare the chart with a sweatshirt that fits well today.",
     "cta": "Pick a size and a colour for each of you for a bright matching look.",
 }
 MEDIA_ALT = "A woman and a man in matching red crewneck sweatshirts with a big rainbow scribble heart on the chest."

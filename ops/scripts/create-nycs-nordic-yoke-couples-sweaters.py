@@ -56,8 +56,10 @@ ROWS = [
     ("Woman S", "S", "S", "WMN", "40–50", 100, 67, 62),
     ("Woman M", "M", "M", "WMN", "50–57.5", 104, 69, 64),
     ("Woman L", "L", "L", "WMN", "57.5–67.5", 108, 71, 66),
-    ("Woman XL", "2XL", "XL", "WMN", "75–85", 116, 75, 70),
-    ("Woman 2XL", "4XL", "2XL", "WMN", "92.5–105", 124, 79, 74),
+    ("Woman XL", "XL", "MXL", "WMN", "67.5–75", 112, 73, 68),  # 2026-12-06 women run
+    ("Woman 2XL", "2XL", "XL", "WMN", "75–85", 116, 75, 70),  # was Woman XL; SKU suffix XL kept
+    ("Woman 3XL", "3XL", "M3XL", "WMN", "85–92.5", 120, 77, 72),
+    ("Woman 4XL", "4XL", "2XL", "WMN", "92.5–105", 124, 79, 74),  # was Woman 2XL; SKU suffix 2XL kept
     ("Man S", "L", "S", "MAN", "57.5–67.5", 108, 71, 66),
     ("Man M", "XL", "M", "MAN", "67.5–75", 112, 73, 68),
     ("Man L", "2XL", "L2XL", "MAN", "75–85", 116, 75, 70),  # added 2026-12-06 (CEO mapping fix)
