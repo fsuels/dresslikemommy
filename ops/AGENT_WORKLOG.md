@@ -58251,3 +58251,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T16:36Z family-matching part 46: Google colour on 2 summer sets (+20 locales) after Merchant readback; localized size-chart fixes on 22 Family listings (87 locale bodies), row-order audit 0. Rollback: chart_units_and_google_color_part46.json + private before-bodies.
 
 - 2026-12-06T18:40Z maternity (Experto Maternity, Opus): es/de/fr search title+description pairs on 5 more maternity gowns (ruffled, deep-V, cloud-sleeve, strapless, bloom; ranked by Google sessions while SEO's GSC ranks are pending). English untouched. Readback 0 outdated/missing, live read. es/de/fr alts clean on all 31. Family rescue file: offer-still-active column (e9afe5e). 1688 gap shortlist (dffadac). Re-measure 2026-12-27..2027-01-03. Rollback: receipt seo-es-de-fr-batch3.json.
+
+- 2026-12-06T16:46Z family-matching part 47: 3 sold-out listings to last in all manual collections; es/de/fr search pairs on beach-floral + 5 Christmas listings (live 18/18); BuckyDrop read list kept private. Rollback: soldout_last_and_es_de_fr_pairs_part47.json.
