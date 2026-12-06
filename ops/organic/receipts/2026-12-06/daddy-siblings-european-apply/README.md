@@ -2,12 +2,12 @@
 
 Siblings read my 51 active listings in 15 European locales (765 bodies) and found 60 rows. I reviewed each row myself against the English before writing.
 
-## Applied: 46 rows, in 40 writes on 27 listings
+## Applied: 46 rows, in 40 writes on 26 listings
 By locale:
 
 | locale | rows |
 |---|---|
-| no | 7 |
+| no | 6 |
 | pl | 7 |
 | fi | 7 |
 | ru | 7 |
