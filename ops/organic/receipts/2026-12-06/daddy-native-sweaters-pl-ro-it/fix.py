@@ -15,6 +15,13 @@ R={
  ('Garnitură în dungi:','Margini în dungi:')],
 'it':[('e la lunghezza del capo è la lunghezza della parte superiore.','e la lunghezza del capo è quella del maglione.')],
 }
+R.update({
+'es':[('el largo de la prenda es el largo de la parte de arriba.','el largo de la prenda es el del suéter.')],
+'de':[('die Gesamtlänge ist die Länge des Oberteils.','die Gesamtlänge ist die Länge des Pullovers.'),('Weihnachtskarten und Weihnachtsfotos.','Weihnachtskarten und Festtagsfotos.')],
+'fr':[('la longueur du vêtement est la longueur du haut.','la longueur du vêtement est celle du pull.'),('les âges enfant sont','les âges des enfants sont')],
+'nl':[('de lengte van het bovenstuk.','de lengte van de trui.'),('Kies voor ieder een eigen maat, dan zijn jullie helemaal matchend.','Kies voor ieder een eigen maat voor jullie bijpassende look.')],
+'sv':[('plagglängden avser överdelens längd.','plagglängden är tröjans längd.')],
+})
 L=sys.argv[1]; W='--write' in sys.argv
 H=[h for h in sys.argv[2:] if not h.startswith('--')] or ['navy-cable-crew-daddy-and-me-sweaters','burgundy-trim-crew-daddy-and-me-sweaters','charcoal-layered-daddy-and-me-sweaters','red-cable-crew-daddy-and-me-sweaters','red-striped-cuff-daddy-and-me-sweaters']
 a=Admin(resolve_store_domain(), load_access_token())
