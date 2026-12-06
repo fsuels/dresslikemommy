@@ -48,6 +48,7 @@ EXISTING = image_arg[len("media:"):] if image_arg.startswith("media:") else None
 image = Path(image_arg)
 DRY = "--dry-run" in sys.argv
 LINK_ALL = "--link-all" in sys.argv
+EXPORT_1200 = "--export-1200" in sys.argv
 LINK_MATCH = sys.argv[sys.argv.index("--link-match") + 1] if "--link-match" in sys.argv else None
 Q = """query($h:String!){productByHandle(handle:$h){id status featuredMedia{id alt}
   media(first:50){nodes{id alt status}} variants(first:100){nodes{id title media(first:5){nodes{id}}}}}}"""
@@ -72,7 +73,20 @@ if EXISTING:
     new = EXISTING
 else:
     if alt not in [n["alt"] for n in p["media"]["nodes"]]:
-        # CEO 2026-12-06: 1200 px wide is a target, never reached by upscaling; upload the native file as is.
+        # CEO final rule 2026-12-06 (ops/category-team/TEAM.md "Photo width"): --export-1200 exports a NEW generated
+        # photo at 1200 px wide (max 1.5x, Lanczos, light sharpen) for Google large previews. Existing media is never
+        # resized; without the flag, or above 1.5x, the native file is uploaded as is.
+        if EXPORT_1200:
+            from PIL import Image, ImageFilter
+            import tempfile
+            im = Image.open(image)
+            if im.width < 1200 and 1200 / im.width <= 1.5:
+                big = Path(tempfile.gettempdir()) / f"{handle}-upload-1200.png"  # not in receipts: never commit images
+                im.convert("RGB").resize((1200, round(im.height * 1200 / im.width)), Image.LANCZOS).filter(
+                    ImageFilter.UnsharpMask(radius=1, percent=40, threshold=2)).save(big, optimize=True)
+                image = big
+            elif im.width < 1200:
+                print(f"export-1200 skipped: {im.width}px needs more than 1.5x; uploading native", file=sys.stderr)
         A.upload(pid, image, alt)
     for _ in range(40):
         nodes = A.media_nodes(pid)
