@@ -19,7 +19,9 @@ register_direct.py does. Then run finalize_shopify_listing_localization.py.
 """
 from __future__ import annotations
 
+import html
 import json
+import re
 import os
 import subprocess
 import sys
@@ -35,6 +37,24 @@ HANDLE = sys.argv[1]
 SEED = json.loads((ROOT / "ops/listings" / f"translation-seed-{HANDLE}.json").read_text(encoding="utf-8"))
 CACHE = ROOT / "ops/content/shopify-product-translation-live-cache.json"
 LOCALES = sorted(SEED)
+HEADERS = json.loads((ROOT / "ops/listings/couples-chart-headers.json").read_text(encoding="utf-8"))
+
+
+def check_chart_headers() -> None:
+    """Every translated chart header must be the agreed term for its English header (never copied by position
+    from a family chart, whose translated tables carry extra pants/hip/waist columns)."""
+    bad = []
+    for src in SEED[LOCALES[0]]:
+        if "<table" not in src:
+            continue
+        en = [html.unescape(x) for x in re.findall(r"<th>(.*?)</th>", src, re.S)]
+        for loc in LOCALES:
+            got = [html.unescape(x) for x in re.findall(r"<th(?:\s[^>]*)?>(.*?)</th>", SEED[loc][src], re.S)]
+            want = [HEADERS[loc][e] for e in en]
+            if got != want:
+                bad.append(f"{loc}: {got} != {want}")
+    if bad:
+        raise SystemExit("chart headers differ from couples-chart-headers.json:\n" + "\n".join(bad))
 
 
 def seed_cache() -> int:
@@ -50,7 +70,9 @@ def seed_cache() -> int:
     for loc, pairs in SEED.items():
         bucket = cache.setdefault(loc, {})
         for src, val in pairs.items():
-            if not bucket.get(src):
+            # a product's own long strings (body, title, SEO) are overwritten when the seed changed them,
+            # so a corrected seed can never be undone by a stale cache entry; short shared terms are only added
+            if not bucket.get(src) or (len(src) > 40 and bucket[src] != val):
                 bucket[src] = val
                 added += 1
     fd, tmp = tempfile.mkstemp(dir=str(CACHE.parent), suffix=".tmp")
@@ -95,7 +117,8 @@ def register() -> dict:
 
 
 if __name__ == "__main__":
-    print("cache keys added:", seed_cache())
+    check_chart_headers()
+    print("cache keys added or updated:", seed_cache())
     out = register()
     print(json.dumps(out, ensure_ascii=False, indent=1))
     if out["missing_required"]:
