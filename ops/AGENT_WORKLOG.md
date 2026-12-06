@@ -58229,3 +58229,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - CEO_TICK.md item 6 and store_health_check.py header: commit the health report after each run; counts older than 90 minutes are re-run before quoting.
 
 - 2026-12-06T15:39Z family-matching part 40: nordic-heart-reindeer (stock 0) swapped out of 34 related-product lists and moved below 24 visible cards in 13 manual collections; plaid-reindeer below #16 in matching-outfits; red-plaid tops below 24 in family-tops. Readback OK; store_health_check FAIL fully_unavailable=1 (Siblings' collection), bad_related_product=0. Rollback: nhr_related_and_collections_part40.json.
+
+- 2026-12-06T15:46Z family-matching part 41: christmas-reindeer 5 empty chart columns removed in da/fi/nl/no/pt-BR (row-order audit 0, live da read); Family source/SKU risk file; 5 search-field proposals (not written). Rollback: re-register the before body_html for the 5 locales (private rollback folder, christmas-reindeer-chart-5loc).
