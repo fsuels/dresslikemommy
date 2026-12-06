@@ -419,3 +419,4 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
 
 - 2026-12-06 22:40Z Daddy sv/da/no/fi ranks 21-60: 80 of 81 applied (30 writes, readback ok), 1 dropped. 12 Couples aside rows applied in 6cb29e6 sent to Calidad for a one-by-one check (CEO). Price floors (reused quote 500 g CNY 80.88, FX 6.6459): panda CNY 159 floor $76.99-78.99 vs quick $68.99-69.99; only candidate with a recorded cost.
 - 2026-12-06 22:47Z hi/ko title+meta_title calque «Mom and Me» → mother-daughter/child form, ranks 21+, 54 listings, 150 fields, readback 150/150; receipt ops/organic/receipts/2026-12-06/mm-hi-ko-title-align-21plus. 3 el/nl fields held for SEO.
+- 2026-12-06 22:50Z Siblings unread-cell findings applied: 112/128 body rows, 8 locales, 16 listings, readback ok; 15 orange rows dropped (fruit confirmed), 1 el size-letter row held for CEO. Plus 5 el/nl/ko search fields. Receipts mm-body-siblings-unread-cells-12loc, mm-hi-ko-title-align-21plus.
