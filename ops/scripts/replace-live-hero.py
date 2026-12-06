@@ -27,6 +27,22 @@ ROOT = Path("/Users/fsuels/Projects/dresslikemommy")
 sys.path.insert(0, str(ROOT / "dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-09-26-christmas-pajama-line/tools/ai_images"))
 import attach_images as A  # noqa: E402
 
+_raw_gql = A.gql
+
+
+def _gql_retry(*args, **kwargs):
+    # Other sessions share the store's rate limit; a THROTTLED reply must not stop a half-applied hero.
+    for attempt in range(8):
+        try:
+            return _raw_gql(*args, **kwargs)
+        except RuntimeError as exc:
+            if "THROTTLED" not in str(exc) or attempt == 7:
+                raise
+            time.sleep(5 * (attempt + 1))
+
+
+A.gql = _gql_retry
+
 handle, image_arg, alt, receipts = sys.argv[1], sys.argv[2], sys.argv[3], Path(sys.argv[4])
 EXISTING = image_arg[len("media:"):] if image_arg.startswith("media:") else None
 image = Path(image_arg)
