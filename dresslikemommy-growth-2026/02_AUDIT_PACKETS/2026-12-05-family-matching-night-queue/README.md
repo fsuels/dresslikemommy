@@ -211,3 +211,12 @@ Before-states and rollback: `media_changes_part5.json`.
   - The other 8 top pages already show family listings in cards 1-3, so they were left unchanged.
   - Both pages were read live after the change.
 - Receipt with before-states and undo: `merch_part17.json`.
+
+## Part 18: Nordic Yoke photo set (CEO + Calidad)
+
+- **Hero:** the snowy-path family photo is now #1. The CEO said yes as a measured change; the swap was at 2026-12-06T04:16Z, and Merchant reads Google clicks and add-to-cart for 7 days before and after (swap back if clicks per 100 impressions fall by a third or more). Variant links are unchanged; the hero is not linked to a single colour.
+- **Boardwalk** (summer light) moved after the flat lay.
+- **New adults photo** (man in Gray, woman in Cream, head to hip): generated in the ChatGPT app (Codex) from the store's own product photos, 1.25x Lanczos to 1400 px. Calidad gave PASS at 100%. It is at #5 after the flat lay, with alt text in EN + 20 languages (20/20). Calidad VERIFIED it live.
+- **Child-only photo:** first try FAILED (swirl texture on the body and jeans); being regenerated. **Back view:** not generated (it would invent the back); a real maker photo is on the 1688 list.
+- **Alt scan:** 147 active Family Matching listings, 20 languages, 0 images with a missing or outdated alt translation.
+- Receipt: `nordic_yoke_photos_part18.json`.

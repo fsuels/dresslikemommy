@@ -58021,6 +58021,12 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 - 2026-12-06T03:32Z Mommy & Me: winter-first order on mommy-and-me, pajamas and mother-daughter dresses collections; french-halter height dash; receipts 2026-12-06/mm-collections-winter-2, mm-french-halter-height-dash.
 
+## 2026-12-06T04:21Z - Family Matching part 18: Nordic Yoke hero swap and adult photo (family-matching expert, Opus)
+- nordic-yoke-family-matching-sweaters: snowy-path family photo made the hero at 2026-12-06T04:16Z (CEO yes, measured change; Merchant compares 7 days before and after). Variant links unchanged.
+- The boardwalk photo moved after the flat lay. A new adults-only photo (generated from the store's own product photos, Calidad PASS) is at #5, with alt text in 21 languages; Calidad VERIFIED it live. The child-only photo failed on texture and is being regenerated. No generated back view (Calidad); it is on the 1688 list.
+- Alt scan: 147 active Family Matching listings, 0 images with a missing or outdated alt translation.
+- Receipt: night-queue `nordic_yoke_photos_part18.json`.
+
 ## 2026-12-06T04:14Z - Family Matching part 17: Valentine knits, tops winter-first, related_products (family-matching expert, Opus)
 - Valentine collection: brush-heart and red-diamond-knit family moved to #24-25 (CEO yes).
 - "tops" collection: CREATED_DESC → MANUAL, winter first (CEO yes). New tops must now be placed by hand.
