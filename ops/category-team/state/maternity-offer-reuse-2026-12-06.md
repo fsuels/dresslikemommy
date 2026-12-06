@@ -136,3 +136,20 @@ These two metafields render in JSON-LD, meta tags and the dataLayer.
 - Page text: it, nl, cs, da, el, he, no, pl, ru and sv.
 - Alt texts: it, cs, el, he, pl, ro, ru and sv.
 - This is the next batch, with the size tables kept byte-identical.
+
+## Listings 11–20: es/de/fr page-text read, alt sweep and a dated Valentine task (2026-12-06)
+**Page text, es/de/fr, listings 11–20 by visits (feather robe excluded): 6 fixes on 4 listings, readback 6/6 OK.**
+- Ivory-floral set, es: "bajo la barriguita" → "bajo la barriga".
+- Floral-cape gown, fr: "Confection à la commande" → "Confection sur commande".
+- Robe gown, de (2): the housecoat wording → "eine transparente Tüll-Robe" and "offene Robe aus transparentem Tüll".
+- Robe gown, fr (2): "façon peignoir" → "robe-cape" wording.
+- Size tables byte-identical; `check_size_chart_tables.py` on 10 listings × es/de/fr: 0 findings, 0 outdated.
+- English, prices and photos untouched.
+
+**Alt texts:** the only generic alts left ("Title in Colour") are the feather robe's 5, which stays excluded until its photo review. Every other maternity alt describes the scene.
+
+**Dated task, CEO-approved 2026-12-06:** on **2027-01-14**, move the 3 fifteen-day red/pink gowns below the faster gowns in the Valentine collection order. Run the dry run that day and apply only after the CEO's yes. The before-order is saved in maternity-valentine-collection-order-dryrun-2026-12-06.md.
+
+**Next batch (proposed):** the robe gown's page text (it, nl, cs, da, el, he, no, pl, ru, sv) and alt texts (it, cs, el, he, pl, ro, ru, sv) still use the housecoat word.
+
+**Receipts:** receipts/maternity-2026-12-06/body-es-de-fr-listings-11-20-fixes.json and size-chart-audit-11-20-es-de-fr.json.
