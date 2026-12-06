@@ -1,0 +1,104 @@
+{
+ "locale": "he",
+ "date": "2026-12-06",
+ "writer": "Experto Couples (CEO claim: body native read, own couples listings)",
+ "field": "body_html (outside tables)",
+ "bodies": 5,
+ "fixes": 10,
+ "guards": "tables byte-identical, digits identical, banned words absent; checked before write",
+ "readback_ok": 5,
+ "live_check": "live /he 2/2",
+ "before_copies": "private, not in repo",
+ "items": [
+  {
+   "handle": "navy-raglan-couples-sweatshirts",
+   "fixes": [
+    {
+     "old": "מראה תואם קל",
+     "new": "מראה תואם פשוט",
+     "why": "\"קל\" reads as light/easy",
+     "n": 1
+    },
+    {
+     "old": "מראה תואם וקל",
+     "new": "מראה תואם ופשוט",
+     "why": "\"קל\" reads as light/easy",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "nordic-yoke-couples-sweaters",
+   "fixes": [
+    {
+     "old": "מראה תואם וקל",
+     "new": "מראה תואם ופשוט",
+     "why": "\"קל\" reads as light/easy",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "red-heart-couples-sweaters",
+   "fixes": [
+    {
+     "old": "סריג מתוק לשניכם",
+     "new": "סריג חמוד לשניכם",
+     "why": "calque \"sweet\"",
+     "n": 1
+    },
+    {
+     "old": "עם צווארון ושרוולים מצולעים באדום",
+     "new": "עם צווארון וחפתים מצולעים באדום",
+     "why": "English says cuffs, not sleeves",
+     "n": 1
+    },
+    {
+     "old": "עם צווארון עגול ושרוולים מצולעים באדום",
+     "new": "עם צווארון עגול וחפתים מצולעים באדום",
+     "why": "cuffs, not sleeves",
+     "n": 1
+    },
+    {
+     "old": "מראה תואם קל",
+     "new": "מראה תואם פשוט",
+     "why": "\"קל\" reads as light/easy",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "nordic-half-zip-couples-sweaters",
+   "fixes": [
+    {
+     "old": "מראה תואם קל",
+     "new": "מראה תואם פשוט",
+     "why": "\"קל\" reads as light/easy",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "vintage-argyle-couples-sweaters",
+   "fixes": [
+    {
+     "old": "עם צווארון, שרוולים ושוליים מצולעים בחום",
+     "new": "עם צווארון, חפתים ושוליים מצולעים בחום",
+     "why": "cuffs, not sleeves",
+     "n": 1
+    },
+    {
+     "old": "מראה תואם קל",
+     "new": "מראה תואם פשוט",
+     "why": "\"קל\" reads as light/easy",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  }
+ ]
+}
