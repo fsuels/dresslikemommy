@@ -172,7 +172,7 @@ Measure each change 21 days later, against the same 28-day impressions, clicks a
 - fr T: "Robe de grossesse à volants plissés et décolleté en V | Dress Like Mommy"
 - fr D: "Robe de grossesse en tulle à volants plissés et décolleté en V pour séance photo. 5 coloris, du US 2 au 26W, confectionnée sur commande."
 
-## Batch 2: PROPOSAL ONLY (nothing written), from Experto SEO's Search Console top 8 (web, 28 days, read 2026-12-06)
+## Batch 2: APPLIED 2026-12-06 for #6 and #8 (CEO yes; ivory-floral English left unchanged, es/de/fr only; tiered-sweetheart full, translated titles shortened for de/fr/it/pl/ro). Readback 0 outdated/missing; live en/es/ja/pt/de read. Receipt: ops/category-team/receipts/maternity-2026-12-06/seo-title-description-batch2.json. Re-measure 2026-12-27 to 2027-01-03. Original proposal below, from Experto SEO's Search Console top 8 (web, 28 days, read 2026-12-06)
 **Check of batch 1 against SEO's ranking:**
 - Batch 1 matches four of the top five by impressions:
   - tiered-ruffle: 409
