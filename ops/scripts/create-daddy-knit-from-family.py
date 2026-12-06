@@ -101,7 +101,7 @@ def family_sentence(family_body: str, label: str) -> str:
 
 FATHER_FROM_MAKER = {"Adult L": ("Father S", "S"), "Adult XL": ("Father M", "M"), "Adult 2XL": ("Father L", "L"),
                      "Adult 3XL": ("Father XL", "XL")}  # Calidad 2026-12-06: no gap at 75-85 kg
-CHILD_RELABEL = {"Child 6-7 Years": ("Child 7-8 Years", "KID78Y")}  # 120-130 cm is 7-8 by the age bands (Calidad)
+CHILD_RELABEL = {"Child 6-7 Years": ("Child 7-8 Years", "KID78Y", "7-8")}  # 120-130 cm is 7-8 by the age bands (Calidad)
 
 
 def rows_for(cfg: dict) -> list[dict]:
@@ -110,9 +110,9 @@ def rows_for(cfg: dict) -> list[dict]:
     rows = []
     for r in fam:
         if r.get("audience") == "child":
-            label, suffix = CHILD_RELABEL.get(r["picker_label"], (r["picker_label"], r["sku_suffix"]))
+            label, suffix, age = CHILD_RELABEL.get(r["picker_label"], (r["picker_label"], r["sku_suffix"], r["age"]))
             rows.append({"label": label, "role": "KID", "suffix": suffix, "maker": r["vendor_label"],
-                         "age": r["age"], "height": r["height"], "weight": r["weight"], "chest": r["chest_cm"],
+                         "age": age, "height": r["height"], "weight": r["weight"], "chest": r["chest_cm"],
                          "sleeve": r.get("sleeve_cm", "-"), "length": r["length_cm"], "price": cfg["child_price"]})
     for r in fam:
         if r.get("audience") == "adult" and r["vendor_label"] in FATHER_FROM_MAKER:

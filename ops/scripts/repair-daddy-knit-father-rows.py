@@ -63,7 +63,7 @@ def main() -> None:
                       "value": cfg["seo_description"]}]})
         B.no_errors(d["metafieldsSet"]["userErrors"])
         size_opt = next(o for o in before["options"] if o["name"] == "Size")
-        for old, (new, new_suffix) in B.CHILD_RELABEL.items():
+        for old, (new, new_suffix, _age) in B.CHILD_RELABEL.items():
             val = next((v for v in size_opt["optionValues"] if v["name"] == old), None)
             if not val:
                 continue
