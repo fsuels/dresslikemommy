@@ -58176,3 +58176,6 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 ## 2026-12-06T06:40Z siblings expert: phone read of the 3 busiest siblings listings vs christmas-reindeer family
 - 375 px, theme role main; findings, 3 reasons and one buy-area test proposal in ops/category-team/state/siblings.md (read only; cart test item removed). CEO yes for the 2026-12-26 cover swap recorded as a dated task.
+
+## 2026-12-06T06:20Z CEO: product page shows shipping once (owner order)
+- Owner (Frank, 2026-12-06, in chat): the product page repeated shipping/arrival three times and he had not asked for it. Removed the under-price value strip render and the sticky-bar "Standard shipping included" line in sections/main-product.liquid; the purchase-confidence card under Add to cart is the single place. snippets/dlm-pdp-value-strip.liquid kept, not rendered. Rule: no shipping/arrival/returns line is added to the product page outside that card without the owner's yes.

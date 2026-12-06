@@ -1127,12 +1127,11 @@
                   {%- endif -%}
                 </div>
                 {%- comment -%}
-                  Arrival window, "Standard shipping included" and returns right
-                  under the price (conversion lane fix #4). Kept outside
-                  the #price-<section id> div so variant re-renders do not replace it.
+                  Owner (2026-12-06): shipping, arrival and returns are shown once, in the
+                  purchase-confidence card under the Add to cart button. The under-price
+                  value strip (snippets/dlm-pdp-value-strip.liquid) is no longer rendered.
                 {%- endcomment -%}
                 {%- render 'dlm-pdp-piece-note', product: product, matching_context: has_matching_set_context -%}
-                {%- render 'dlm-pdp-value-strip', product: product -%}
                 {%- if product.quantity_price_breaks_configured? -%}
                   <div class="volume-pricing-note" id="Volume-Note-{{ section.id }}">
                     <span>{{ 'products.product.volume_pricing.note' | t }}</span>
@@ -1894,14 +1893,9 @@
         {{- product.selected_or_first_available_variant.price | money -}}
       </span>
       {%- comment -%}
-        CRO Step 6: standard-shipping reassurance on the sticky bar.
-        Visible by default (when size/color are unconfirmed) so the
-        shopper sees a benefit alongside the price. Hidden by JS once
-        selections complete (the size chip + ATC price take over).
+        Owner (2026-12-06): no shipping line on the sticky bar; shipping is shown
+        once, in the purchase-confidence card. The script tolerates its absence.
       {%- endcomment -%}
-      <span class="sticky-mobile-atc__shipping" data-sticky-mobile-atc-shipping>
-        <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-1px;margin-right:2px;"><polyline points="20 6 9 17 4 12"/></svg>{{ sticky_free_shipping_label }}
-      </span>
       <span class="sticky-mobile-atc__size" data-sticky-mobile-atc-size hidden></span>
     </div>
     <button type="button" class="sticky-mobile-atc__btn" data-sticky-mobile-atc-button>
