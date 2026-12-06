@@ -181,3 +181,22 @@ These two metafields render in JSON-LD, meta tags and the dataLayer.
 - English, prices, photos and the product page are untouched; it was not touched.
 
 **Receipt:** receipts/maternity-2026-12-06/seo-pl-ro-11-20-and-robe-title-length.json.
+
+## pl/ro search pairs on listings 21–30 and a pl/ro page-text read on the top 10 (2026-12-06)
+**Search pairs, listings 21–30 (feather robe excluded): 20 pairs, readback 20/20 OK.**
+- Every pair is now ≤65 characters with the brand and ≤155 for the description, and each title went with its description. Before, many descriptions ran 166–209.
+- Facts follow the English: colours, size range, and "made to order" only where the English says it.
+- **Live check:** ro satin and rose-hem, pl boho.
+
+**Page text pl/ro, top 10 by visits: 8 edits on 5 listing-languages, readback 8/8 OK.**
+- **White-lace set, pl:** the top said "high neck with bare shoulders". It now says halter, high neck, matching the English and Calidad batch 21.
+- **White-lace set, ro:** "Perfectă" became "Perfect", to agree with "set".
+- **pl, three listings** (tiered-ruffle, deep-V, strapless): the hollow-to-floor note said the same thing twice. Each is now one sentence.
+- **Deep-V, ro:** "bentiță" (a headband word) became "brâu lat" (wide waistband), 3 places.
+- Size tables byte-identical; `check_size_chart_tables.py` on 10 listings × pl/ro: 0 findings. **Live:** the new wording shows and the old wording is gone.
+
+**Measurement:** 2026-12-20, Search Console pl/ro on the 20 listings whose pairs changed. SEO was asked to put it on the single measurement calendar; listings 21–30 are offered as a separate group.
+
+English, prices, photos and the product page are untouched.
+
+**Receipts:** seo-pl-ro-listings-21-30.json, body-pl-ro-top10-native-read-fixes.json and size-chart-audit-top10-pl-ro.json.
