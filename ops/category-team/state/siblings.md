@@ -20,16 +20,16 @@ Rules:
 - Stop at any login or slider: `sourcing_rotation.py pause` plus one line in `state/_OWNER.md`.
 - End with `sourcing_rotation.py result --role siblings --found N` and delete the lock.
 
-Queue, in order:
-1. Image search (search 1 of 2): small scattered-hearts knit in red and cream, for brother and sister. Valentine's 2027.
-2. Together-heart fabric read on its existing source offer (no search).
-3. Age 9-12 chart rows on the source offers of teddy-bear, nordic-hearts and red-truck (3 offers, no search). Their sizes stop at 7-8 years today.
-4. Siblings sweatsuits / jogger sets (search 2 of 2). Winter 2026.
-5. Siblings hoodies, only if the 2-search cap is not used up; otherwise next turn.
+Queue, in order (after the 2026-12-06 03:00Z turn):
+1. Siblings hoodies (search 1 of 2). Winter 2026 / Valentine's 2027, same design for brother and sister.
+2. A second Valentine's search for heart knits or sweatshirts for brother and sister (search 2 of 2). The little-hearts image search found only girls' styles or makers that fail the gates.
+3. Together-heart fabric: needs the source offer id from Family Matching or the owner (the listing was built from owner images).
+4. Age 9-12 for teddy-bear: the maker sells 100-140 cm only, so the answer is no. nordic-hearts and red-truck have no source offer on record, and the same maker sells in 100-140 packs, so 9-12 years is very unlikely.
 
 Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/winter 2026 or 2027, landed cost 50% or less, net 35% or more, a photo for every colour. Calidad signs before activation.
 
 ## Requests
+- To the CEO: decision on the heart fleece sweatsuit set that passed the turn's numeric gates (brand-name question; details in the private turn notes).
 - To the CEO: pricing decision on siblings builds from best sellers (landed cost over 50%).
 
 ## Log
@@ -38,3 +38,4 @@ Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/wint
 - 2026-12-06: state file created; 1688 queue written for the next TURN.
 - 2026-12-06: related lists on teddy-bear, nordic-hearts, red-truck, cable-knit and cozy-fleece (Calidad FAILs); mobile check of collection cards 1-12 (none sold out, no adult-only hero; 5 family cards show parents with children).
 - 2026-12-06: collection reordered children-first (receipt siblings-collection-order-2026-12-06d).
+- 2026-12-06: 1688 turn (2 searches, 7 pages): 1 offer passes the numeric gates (heart fleece sweatsuit set) pending a brand check; teddy-bear has no 9-12 years.

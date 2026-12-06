@@ -57972,3 +57972,11 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - Reversible from the before list in `ops/category-team/receipts/siblings-collection-order-2026-12-06d.json`. The CEO compares clicks.
 
 - 2026-12-06T02:59Z Mommy & Me: size labels fixed on french-halter, cow-print, ring-accent, navy-orange (closeout PASS); ring-accent theme-fallback chart and navy-orange 6-7 row remain open.
+
+- 2026-12-06T03:07Z siblings (Claude): 1688 sourcing turn in the in-app pane, under the lock. 2 searches, 7 pages, no login or slider. Result: found 1, which waits for the CEO.
+  - The little-hearts image search found no maker that passes; the closest is a 2025 release with 89% fulfilment.
+  - The teddy-bear maker sells only up to 140 cm, so there is no 9-12 years option.
+  - The together-heart fabric could not be read: no source offer id is on record.
+  - The sweatsuits search found one unisex Winter 2026 fleece set with heart embroidery that passes every numeric gate (fulfilment 99.65%, 13 years on 1688, landed 48.5%). It waits for the CEO on a brand-name question.
+  - Two other sets failed (a game-character look; 86.9% pickup). Hoodies move to the next turn.
+  - Maker and offer details are only in the private notes. Lock removed; `sourcing_rotation.py result --role siblings --found 1`.
