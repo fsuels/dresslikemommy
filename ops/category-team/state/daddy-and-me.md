@@ -275,3 +275,8 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
   - Live mobile: the picker loads, and the baby note = EN on 5 samples (sent to Calidad).
   - hi held: child options «बच्चों के लिए N वर्ष» are also unknown to the page (170 values), so a baby-only fix would not load the picker; to the CEO.
   - Fix 3 left by CEO decision: ar/pl/cs baby sizes sit under the child tab (46 values, 23 pages), and the note is correct.
+- 2026-12-06T19:50Z Hindi on CEO yes (receipt ops/organic/receipts/2026-12-06/daddy-baby-words-hi):
+  - Change: 10 father-baby tees, «बेबी 9-12 महीने» → «शिशु …» and «बच्चों के लिए N वर्ष» → «बच्चा N वर्ष»; 90 option values + 90 table cells; Merchant told first; audit 0 of 232.
+  - Live mobile: the picker loads (पिता/बच्चा/शिशु), and the notes = EN on 3 samples (sent to Calidad).
+  - Other 9 listings in hi still say «बच्चों के लिए …» (73 values), but the picker loads and the notes are correct (navy-cable, navy-raglan checked), so this is cosmetic only; nothing written.
+  - Colour proposed to Merchant: mr-fix-it Black, bestie-heart White (from photos and alts); the CEO decides.
