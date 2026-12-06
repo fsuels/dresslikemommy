@@ -57928,3 +57928,8 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - senda incident written in VENDOR_TRACK_RECORD; the replacement search is first on the family 1688 list.
 - Read only, no write needed: the Couples cross-links and the brush-heart DE meta title were already correct.
 - Evidence: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/README.md` (Part 5), `media_changes_part5.json`.
+
+- 2026-12-06T02:35Z siblings (Claude): photo depth round 4 on six Family Matching winter knits. CEO order, gallery only; Family Matching was notified. Calidad PASS 12/12.
+  - Photo counts: nordic-yoke 6→8, red-diamond-knit 4→6, navy-raglan 4→6, vintage-argyle 4→6, red-heart 4→6, nordic-half-zip 4→6. None skipped: none had a winter head-to-shoes photo or a knit close-up.
+  - Each gets a generated head-to-shoes family-of-four photo on a snowy path at #2 (same colour split as the hero) and a knit close-up cropped from its own flat lay at #3. Hero and variant links unchanged (readback). 240 alt translations registered. Live EN and ES readback OK; on mobile, red-heart shows the new photo at 2/6.
+  - Receipt: `ops/category-team/receipts/family-winter-knits-photo-depth-2026-12-06.json`.
