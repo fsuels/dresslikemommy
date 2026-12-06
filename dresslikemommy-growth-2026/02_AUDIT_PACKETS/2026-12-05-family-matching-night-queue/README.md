@@ -244,3 +244,11 @@ Before-states and rollback: `media_changes_part5.json`.
   - Receipt: `red_plaid_stock0_part21.json`. Tracker: PROB-2026-12-06-FAMILY-SOURCE-OFFERS-DELISTED.
 - **Top-10 source check:** 8 of 10 have no source re-read in 30 days. The list and order to verify are in `ops/category-team/state/family-matching-source-check-2026-12-06.md`.
 - **together-heart fabric line:** proposal for Frank in `ops/category-team/state/family-matching-proposals-for-frank-2026-12-06.md` (not applied).
+
+## Part 22: Calidad sweep 12 (CEO)
+
+- **(a) santa-tree-topper:** the chart heading now reads "Size Chart - Sweater (adult sizes are unisex)" in EN + 20 languages (2026-12-06T05:35:50Z; EN match, 20/20 translations, 0 outdated). The "Adult S–XL" labels and SKUs are kept. Only the heading text changed. The maker gives one adult chart (chest 108-138 cm), which is why the sizes are unisex. Receipt with before-texts: `santa_tree_topper_unisex_part22.json`.
+- **(b) "extra S/M/L tables" (let-it-snow, buffalo-plaid-tree, santa-tree-topper):** no change. They are not in the listing text; the theme's size guide builds them from the one chart table. On the live page each is labelled for the shopper: choosing Mother shows a "Mother" heading over the S/M/L table, and the same for Father, Child and Adult (checked live on let-it-snow). No removal proposal is needed.
+  - Theme note for the CEO: the page code holds a blank-celled size-guide table marked visible. It was not seen on screen.
+- **(c) santa-tree-topper close-up:** cropped from its own flat lay (1.44x Lanczos, 749x1331) and sent to Calidad. It will be added at the end of the gallery on PASS. No new photos for the pajamas (sleepwear hold).
+- **(d)** Variant photo links not touched (Merchant is checking first).

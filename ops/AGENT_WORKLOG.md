@@ -58134,3 +58134,9 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Translation completeness + localized size-chart mapping audits on the 9 active siblings listings via run_with_throttle_retry.py: 0 gaps (receipt ops/category-team/receipts/siblings-translation-sizechart-audit-2026-12-06.json). No writes.
 - Pins 74-79 added to ops/organic/PIN_QUEUE.md as READY_FOR_OWNER drafts (navy-raglan winter, red-diamond Valentine, cable-knit, teddy-bear, nordic-hearts, red-truck); destinations read 200 on theme role main. Nothing published.
 - ops/category-team/state/siblings.md: 1688 turn list rewritten with reject-fast rules at the top (5+ years, 48 h pickup 97%+, two child sizes, boy+girl) and 3 searches (heart sweatshirt set, heart knit, winter set).
+
+## 2026-12-06T05:37Z - Family Matching part 22: sweep 12 items (family-matching expert, Opus)
+
+- santa-tree-topper: the chart heading now says the adult sizes are unisex, in 21 languages (only the heading changed). Receipt: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/santa_tree_topper_unisex_part22.json`.
+- The "extra S/M/L tables" are theme size-guide groups, already labelled Mother/Father/Child on the live page, so no change. The close-up crop is with Calidad. No variant relinks.
+- BuckyDrop order-history read: BLOCKED at a login page. Nothing was read and there was no sign-in; it waits on Frank's sign-in.
