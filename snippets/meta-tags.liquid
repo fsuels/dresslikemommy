@@ -306,6 +306,9 @@
 
 {%- if should_noindex -%}
   <meta name="robots" content="noindex,{% if noindex_follow %} follow{% else %} nofollow{% endif %}">
+{%- else -%}
+  {%- comment -%}Experto SEO 2026-12-05: allow large image previews in Google Images and Discover on indexable pages.{%- endcomment -%}
+  <meta name="robots" content="max-image-preview:large">
 {%- endif -%}
 
 <meta property="og:site_name" content="{{ shop.name }}">
