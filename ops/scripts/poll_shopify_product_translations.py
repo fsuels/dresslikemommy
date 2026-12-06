@@ -336,7 +336,7 @@ SIZE_ROLE_RE = re.compile(r"^(Baby|Child|Girl|Boy|Mother|Father|Adult)\s+(.+)$",
 AGE_SUFFIX_RE = re.compile(r"^(\d+(?:\s*[-–]\s*\d+)?)\s+Years?$", flags=re.I)
 MONTH_SUFFIX_RE = re.compile(r"^(\d+(?:\s*[-–]\s*\d+)?)\s+Months?$", flags=re.I)
 SIZE_CHART_TABLE_RE = re.compile(
-    r"(<table\b(?=[^>]*(?:id\s*=\s*[\"'][^\"']*size-chart|class\s*=\s*[\"'][^\"']*size-chart))[^>]*>)(.*?)(</table>)",
+    r"(<table\b(?=[^>]*(?:id=[\"'][^\"']*size-chart|class=[\"'][^\"']*size-chart))[^>]*>)(.*?)(</table>)",
     flags=re.I | re.S,
 )
 HEADING_RE = re.compile(r"<h[1-6]\b[^>]*>.*?</h[1-6]>", flags=re.I | re.S)
@@ -1453,7 +1453,10 @@ def repair_common_product_html_labels(translated_html: str, locale: str) -> str:
 # word the PDP size helper matches (HEIGHT_LABEL_TOKENS), so a garment-LENGTH column must not use
 # it, and the first column must read «المقاس», not «الحجم» ("volume"). Only the label word changes;
 # the cell's unit suffix stays as translated. Other locales are untouched.
-AR_HEADER_LENGTH_SOURCE_RE = re.compile(r"^(?:garment\s+)?length\b", flags=re.I)
+# EN header of a garment-length column: "Length", "Garment Length", "Total/Dress/Top/Body/Clothing Length".
+# Only fires when the ar cell starts with «الطول», so «طول الكم»/«طول البنطال» etc. are untouched.
+AR_HEADER_LENGTH_SOURCE_RE = re.compile(r"^(?:(?:garment|total|dress|top|body|clothing)\s+)?length\b", flags=re.I)
+ANY_TABLE_RE = re.compile(r"<table\b[^>]*>.*?</table>", flags=re.I | re.S)
 TABLE_HEADER_CELL_RE = re.compile(r"(<t[hd]\b[^>]*>)(.*?)(</t[hd]>)", flags=re.I | re.S)
 
 
@@ -1484,12 +1487,33 @@ def repair_ar_table_header_row(source_table_html: str, translated_table_html: st
     return translated_table_html[:start] + row_html + translated_table_html[end:]
 
 
+def repair_ar_header_rows_by_position(source_html: str, translated_html: str) -> str:
+    """ar only: header-row repair for tables SIZE_CHART_TABLE_RE cannot see (no id, or `id = "size-chart"`).
+
+    Pairs every <table> by position and runs only repair_ar_table_header_row, which already requires
+    the same column count and an EN "Size"/"…Length" header. Body rows are never touched. Skips when the
+    table counts differ, so a missing or extra table can never shift the pairing.
+    """
+    source_tables = ANY_TABLE_RE.findall(source_html or "")
+    translated_tables = list(ANY_TABLE_RE.finditer(translated_html or ""))
+    if not source_tables or len(source_tables) != len(translated_tables):
+        return translated_html
+    repaired = translated_html
+    for source_table_html, translated_match in reversed(list(zip(source_tables, translated_tables))):
+        fixed = repair_ar_table_header_row(source_table_html, translated_match.group(0))
+        if fixed != translated_match.group(0):
+            repaired = repaired[: translated_match.start()] + fixed + repaired[translated_match.end() :]
+    return repaired
+
+
 def repair_product_html_size_labels(
     source_html: str,
     translated_html: str,
     locale: str,
     product_context: dict[str, Any] | None = None,
 ) -> str:
+    if source_html and translated_html and locale_root(locale) == "ar":
+        translated_html = repair_ar_header_rows_by_position(source_html, translated_html)
     if not source_html or not translated_html or "size-chart" not in source_html:
         return translated_html
 
