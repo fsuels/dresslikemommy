@@ -53,7 +53,9 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 ## 2026-12-26 (1 units)
 - Daddy & Me red-striped-cuff meta description — re-read 2026-12-18 to 2026-12-26
 
-## 2026-12-27 (4 units)
+## 2026-12-27 (6 units)
+- Swedish daddy-me title — sv dad+son queries position/CTR
+- Mommy & Me round 7 es/de/fr titles — receipts mm-round7-titles
 - Shirts page + siblings lead + Mommy & Me winter tile — re-measure 2026-12-27 GSC US family-tops for "matching family shirts" (599 impr, pos 12
 - Plus-size maternity guide cover swap — re-measure 2026-12-27 GSC clicks/CTR on /blogs/news/plus-size-maternity-photoshoot-dresses and image-search impressions
 - Valentine internal links — re-measure 2026-12-27 views and GSC impressions for the collection
@@ -79,7 +81,8 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 - Winter guide search snippet — Re-measure 2026-12-20 and 2027-01-09 (CTR and position for the cluster)
 - Sweatshirts head term — Re-measure 2026-12-20 and 2027-01-09: collection impressions/position for the cluster
 
-## 2027-01-10 (14 units)
+## 2027-01-10 (15 units)
+- Valentine collection 4 guides — sessions from the Valentine collection to the mommy-and-me Valentine guide
 - Europe winter/Valentine collection copy — Re-measure 2026-12-20 (GSC impressions/position per page per country) and 2027-01-10 (clicks into these pages after Christmas)
 - Valentine page work — re-measure 2027-01-10 (CEO date) GSC US: "valentine s day family matching kids adults" (blog pos 23
 - Valentine blog dad section — re-measure 2027-01-10 with the other Valentine units: blog clicks/impressions for dad + Valentine queries, sessions from the blog to the 7 daddy-and-me product
