@@ -315,3 +315,6 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
 - **CEO redo (2026-12-06):**
   - **organza v2:** a clean crop from the maker's uncut studio photo, 640×800, sent to Calidad and not applied.
   - **Sheer burgundy robe and one-shoulder:** they need a 1688 read (1688 plan, step 2). A generated close-up would invent fabric detail, so none was made.
+- **organza v2 (Calidad PASS):** applied at #3. Hero unchanged, 4 variant links unchanged, alt in 20 languages (20/20), live on EN, /fr and /ko. Receipt: `receipts/maternity-2026-12-06/closeup-organza-v2.json`.
+- **Valentine guide:** SEO was told to swap the feather robe for sheer-tulle-ruffle-collar; the other 11 links match.
+- **Plus-size guide:** SEO swapped one-shoulder for rose-hem in 21 languages.
