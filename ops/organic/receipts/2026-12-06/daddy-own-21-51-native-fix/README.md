@@ -26,3 +26,12 @@ Checks:
 - **top-dad, ar and ja (2 findings):** the onesie is called "underwear" in ar (high) and a "mascot costume" in ja (medium). top-dad is excluded from my writes, so the CEO decides.
 - **cow-print trunks, ko and hi (2 low garbled):** this listing is also excluded from my writes; sent to the CEO.
 - **beer-monster, he (2):** dropped. The slogan is translated in hi, ja and ko too, so this is not an error.
+
+## Addendum: CEO-ordered truth fixes on the excluded listings (4 written)
+The CEO approved these as truth fixes only. The exclusion still covers everything else on these two listings.
+- top-dad, ar: onesie «ملابس داخلية» (underwear) → «بودي».
+- top-dad, ja: «着ぐるみ» (mascot costume) → «ロンパース».
+- cow-print trunks, hi: the garbled "make waves" line → «धूम मचाएं».
+- cow-print trunks, ko: the subjectless opening sentence was rewritten to match the English "Dive into fun…".
+
+All 4 were written only after the digest guard matched. Each read back as identical, the tables stayed byte-identical, and there were no userErrors. Live, all 4 pages show the new text and 0 copies of the old. Merchant was told before and after, and Calidad got the 2 top-dad items as a sample.

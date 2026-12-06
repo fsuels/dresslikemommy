@@ -396,3 +396,4 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
 - 2026-12-06 late: Arabic title opener «قمصان متطابقة للأب والطفل» plus aligned search titles (65/62/64) on big-trouble, mr-fix-it and player-1 (CEO yes; SEO: no pilot or measure). Readback 6/6, live confirmed. Receipt: ops/organic/receipts/2026-12-06/daddy-ar-titles-father-child/. The Family ar/he/cs/ro read was stopped on CEO order (Siblings owns it); nothing was output from it.
 
 - 2026-12-06 evening: native read of own ranks 21–51 in ar/he/hi/ja/ko found 13 findings. 7 fixed live on 6 listings (receipt daddy-own-21-51-native-fix). 4 on excluded top-dad and cow-print went to the CEO; 2 were dropped.
+- 2026-12-06 evening: CEO-ordered truth fixes, 4 written live: top-dad (ar, ja) and cow-print (hi, ko), body text only. The exclusion stays for everything else on those listings.
