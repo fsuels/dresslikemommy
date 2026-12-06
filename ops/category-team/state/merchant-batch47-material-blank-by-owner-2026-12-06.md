@@ -207,3 +207,7 @@ Merchant item pages in the Chrome test profile (testhqfinds, verified), while th
 | cream-heart cardigans | en US | yes | Material still blank (on the batch 47 list) |
 | cream-heart cardigans | es USD | yes | no Valentine wording |
 | navy-gingham-bow cardigans | en US | yes | description without "cable" and "brooch"; **the en title is 71 characters**, over the house limit of 65 (titles were not part of this write) |
+
+## Family update (~21:50Z)
+- Family checked its own records for all 46 of its listings: none gives a full blend. 33 say fibre unknown, 12 are legacy imports with no record, and together-heart lists only 55% cotton.
+- So there's no fabric write now; they wait for 1688 fabric reads. That's correct under the full-blend rule: a blank field is better than a wrong one.

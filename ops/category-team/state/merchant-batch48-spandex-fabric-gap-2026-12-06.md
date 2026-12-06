@@ -44,3 +44,27 @@ Polyester, Cotton, Denim, Faux leather, Silk, Viscose, Acrylic, Modal, Nylon, Wo
 - New fabric entry **Spandex**, ID 675423944801, linked to Lycra (TaxonomyValue/1007), which is the closest value Shopify has. The fabric list now has 11 entries.
 - Draft double-heart-couples-sweatshirts: fabric = Cotton + Spandex, status DRAFT. Not in the feed.
 - Open question for the first live read: does Google show Material as "spandex" (our label) or "lycra" (the linked value)?
+
+## First active listing (~21:42Z)
+- Family set double-heart-family-matching-sweatshirts (ACTIVE) to Cotton + Spandex. My readback confirms it.
+- Source: Family's sourced record (1688 round read 2026-11-26) says "Cotton 95 / spandex 5", so the CEO's condition is met.
+- Google read of Material on the en-US offer is pending (~22:00Z).
+
+## Google read (~22:03–22:08Z): a listing with two or more fabrics sends NO material to Google
+
+**Finding:** on Google, Material shows only when the fabric field holds exactly **one** fibre. With two or more, the Material line is missing from the offer entirely.
+
+| Listing (en-US offer) | Fabric field | Google Material |
+|---|---|---|
+| father-baby big-trouble tee | Cotton | **Cotton** |
+| argyle-wool cardigans | Wool | **Wool** |
+| burgundy-ruffle cardigans (batch 46) | Viscose | **Viscose** |
+| double-heart family sweatshirts | Cotton + Spandex | **none** |
+| navy-raglan couples sweatshirts | Cotton + Polyester | **none** |
+| doodle-christmas-tree sweatshirts | Cotton + Polyester | **none** |
+
+- So **double-heart most likely lost "Cotton" on Google** when Spandex was added (no before-read was taken, so that's inferred from the single-fibre offers). The spandex-or-lycra question can't be answered: Google receives neither.
+- **Scale:** 48 active listings hold 2–4 fibres (Family 19, Mommy & Me 16, Siblings 7, Couples 4, Daddy & Me 2), plus double-heart now. All of them likely show no Material, on top of the 94 with a blank field. Inferred from 3 multi-fibre reads, not read one by one.
+- **The truth rule stays.** The field must list every real fibre and is never trimmed to make Google show one.
+- **Option for the CEO/Frank (a Merchant-facing write, needs Frank's yes):** put the full blend as text in the Google app's own material field (`mm-google-shopping.material`, e.g. "cotton/spandex") on one listing, then read whether Google shows it. If it does, the multi-fibre listings get a true Material line without trimming anything.
+- Batch 44 checklist row "doodle-christmas-tree Material = cotton/polyester" is answered: **none shown**, for this reason.

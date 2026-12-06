@@ -41,6 +41,12 @@ So body text, where both of today's leaks sat, never reaches the feed. The hi li
 
 **Result: 0 leaks in any feed-facing field, and 0 left in any body.** Family's two fixes (sv playful-graphic, hi blue-stripe) were body-only, and neither field type reached Google.
 
+**Correction (~21:37Z): "0 left in any body" was wrong.**
+- The scan matched raw text without decoding HTML entities. Some translated bodies store whole sentences as entities (e.g. Greek `&omicron;`), so notes there were invisible to it. Family found one first: an internal fibre note in the Fabric bullets of skyfade, ivory-linen, ocean-dot (el, ru) and picnic-plaid (pl, ru).
+- Re-scan, decoded, live: 55 bodies contain entity-encoded text, mostly el/ru summer sets. Further finds, sent to Family: ocean-dot ru Print line says "in the supplied images" (note leak); the ru Print label is «Распечатать» ("print out") on 9 Family sets.
+- **The feed result stands:** no search title or search description in any language is entity-encoded, so nothing reached Google.
+- Future leak scans must decode entities (`html.unescape`) before matching.
+
 **Not scanned:**
 - custom labels (ads-only, not shown to shoppers);
 - image alt text.
