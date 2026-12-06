@@ -222,6 +222,9 @@ def cmd_check(args) -> int:
     return 0 if not problems else 1
 
 
+PUSH_BASE = {}  # worktree path -> origin/main the last successful push was based on
+
+
 def commit_and_push(path: Path, message: str) -> str:
     problems = do_check(path)
     if problems:
@@ -236,7 +239,9 @@ def commit_and_push(path: Path, message: str) -> str:
             if rebase.returncode:
                 run(["git", "rebase", "--abort"], path, check=False)
                 raise SystemExit("rebase conflict with a newer origin/main; nothing pushed")
+        base = run(["git", "rev-parse", "origin/main"], path).stdout.strip()
         if push_main(path):
+            PUSH_BASE[str(path)] = base
             return run(["git", "rev-parse", "--short", "HEAD"], path).stdout.strip()
         # A rejected push after a fresh fetch usually means SSH itself failed: park the commit.
         branch = f"ceo-pending/{path.name}-{time.strftime('%Y%m%dT%H%M%S', time.gmtime())}"
@@ -262,11 +267,20 @@ def locale_release_note(changed_files) -> dict:
     }
 
 
+def pushed_files(path: Path, base) -> list:
+    if base:
+        result = run(["git", "diff", "--name-only", base, "HEAD"], path, check=False)
+    else:
+        result = run(["git", "diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD"], path, check=False)
+    return result.stdout.splitlines()
+
+
 def cmd_commit(args) -> int:
     path = tree(args.name)
     sha = commit_and_push(path, Path(args.message_file).read_text(encoding="utf-8"))
     out = {"pushed": sha}
-    files = run(["git", "diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD"], path, check=False).stdout.split()
+    # Every commit this push added (a parked earlier commit included), not only HEAD.
+    files = pushed_files(path, PUSH_BASE.get(str(path)))
     out.update(locale_release_note(files))
     print(json.dumps(out))
     return 0
@@ -283,6 +297,7 @@ def cmd_push_pending(args) -> int:
         cmd_finish(argparse.Namespace(name=name))
     cmd_start(argparse.Namespace(name=name))
     pushed = []
+    base = run(["git", "rev-parse", "HEAD"], path).stdout.strip()
     try:
         for branch in branches:
             pick = run(["git", "cherry-pick", branch], path, check=False)
@@ -294,7 +309,9 @@ def cmd_push_pending(args) -> int:
         if pushed and push_main(path):
             for branch in pushed:
                 run(["git", "branch", "-D", branch], REPO, check=False)
-            print(json.dumps({"pushed": run(["git", "rev-parse", "--short", "HEAD"], path).stdout.strip(), "branches": pushed}))
+            out = {"pushed": run(["git", "rev-parse", "--short", "HEAD"], path).stdout.strip(), "branches": pushed}
+            out.update(locale_release_note(pushed_files(path, base)))
+            print(json.dumps(out))
             return 0
         print(json.dumps({"pushed": None, "branches": pushed}))
         return 1
