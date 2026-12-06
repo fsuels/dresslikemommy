@@ -99,3 +99,9 @@
 - 1688 re-read (next «TURN de 1688»): confirm 48 h dispatch, the adult size table, that the fleece-lined option is still offered, and whether the double heart is embroidered or printed (the body label says «Print»; sourcing notes say embroidered). Fix the label if needed before activation.
 - 2026-12-06 Siblings read (via CEO): pt-BR «Dia dos Namorados» → «Dia de São Valentim» (body ×2 + Valentine label); one address form per page: es ustedes, de Sie, it voi, pt-BR vocês. Receipt ops/category-team/state/receipts-couples/dhcs-address-forms-2026-12-06.json.
 - The maker is UNPROVEN in our record: watch first-order pickup.
+
+## Price options (2026-12-06, waiting for Frank; CEO: do not change the price until he answers)
+- A = keep $44.99 / compare-at $54.99 on all 18 variants (the live navy raglan price).
+- B = canonical `price(cost, grams)` from ops/sourcing/autosource.py at 300 g with the fleece SKU CNY: White $36.99 / $46.99, Red Raglan $39.99 / $49.99.
+- One write either way: `python3 ops/scripts/apply-dhcs-price-option.py --option A|B` (dry run), then add `--apply`. Rows: ops/listings/double-heart-couples-sweatshirts-price-options.json. The script stops on any unexpected live price and reads back after writing.
+- Colours in our record of the maker offer (read 2026-11-26): only White and Red-sleeve/apricot (Red Raglan), each as spring-autumn or fleece. No third colour is recorded; the 1688 turn checks whether the offer now shows more.
