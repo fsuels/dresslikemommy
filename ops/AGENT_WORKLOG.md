@@ -58227,3 +58227,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - TEAM.md: search title and search description are always written together (productUpdate replaces both; 8 listings had one blanked today, all restored and read back: 0 of 357 active with empty description).
 - audit_localized_size_chart_variant_mapping.py: positional row-order check (patch written by Calidad as reviewer, applied by CEO; new test, 5 cases pass). Catches charts whose labels slid rows.
 - CEO_TICK.md item 6 and store_health_check.py header: commit the health report after each run; counts older than 90 minutes are re-run before quoting.
+
+- 2026-12-06T15:39Z family-matching part 40: nordic-heart-reindeer (stock 0) swapped out of 34 related-product lists and moved below 24 visible cards in 13 manual collections; plaid-reindeer below #16 in matching-outfits; red-plaid tops below 24 in family-tops. Readback OK; store_health_check FAIL fully_unavailable=1 (Siblings' collection), bad_related_product=0. Rollback: nhr_related_and_collections_part40.json.
