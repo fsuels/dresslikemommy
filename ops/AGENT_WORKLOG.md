@@ -58219,3 +58219,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T15:11Z family-matching part 37: read-only audit of top 5 winter family listings (0 defects, no writes); next 1688 TURN checks written in the private list; burgundy-heart-knit family version not built (maker on probation, needs CEO waiver). No live change.
 
 - 2026-12-06T15:13Z family-matching part 38: read-only audit of family listings 6-15 (0 defects) and top-12 stock check of family-sweaters / matching-outfits (no stock-0); 26 Dec order and 3 Jan-Feb sourcing gaps proposed in state. No live change.
+
+- 2026-12-06T15:19Z family-matching part 39: 26 Dec covers+collection batch script prepared and dry-run OK (apply blocked until 2026-12-26); shipping-weight 0 g list (43 listings) with maker-based proposals; listings 16-30 audited read-only. No live change.
