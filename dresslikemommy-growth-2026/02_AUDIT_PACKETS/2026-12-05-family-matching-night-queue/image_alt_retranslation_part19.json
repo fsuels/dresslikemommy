@@ -1,0 +1,634 @@
+{
+ "part": 19,
+ "what": "Re-translated the 83 Family Matching image alts whose 20-language translations described an older English alt (Shopify had not flagged them outdated).",
+ "at": "2026-12-06T05:10Z",
+ "tool": "ops/scripts/translate_image_alts_patient.py apply --execute (no --force needed: 1658 planned = exactly these pairs)",
+ "translator": "ChatGPT app bundled codex CLI, 4 batches of 5 locales; printed garment text kept in English; max 190 chars",
+ "before": {
+  "my_rows": 83,
+  "my_pairs": 1658
+ },
+ "spot_check_before_es": [
+  "Happy flower tee: es lacked \"black\" and \"shown on hangers\"",
+  "Beautiful rainbow tee: es lacked \"black\"",
+  "red stripe LOVE close-up: es already matched"
+ ],
+ "apply": {
+  "planned": 1658,
+  "rejected": 0,
+  "user_errors": 0,
+  "readback_mismatches": 0
+ },
+ "after_queue": {
+  "my_rows": 0,
+  "store_rows_other_owners": 16
+ },
+ "per_handle": {
+  "family-matching-t-shirt-set-with-colorful-heart-brushstroke-design": 7,
+  "matching-family-love-balloon-t-shirt-set-heart-love-design-in-4-colors": 4,
+  "matching-family-minimalist-heart-t-shirt-set-simple-love-design-in-4-colors": 5,
+  "cute-family-matching-cartoon-t-shirts-sun-cloud-plant-design-in-5-colors": 5,
+  "colorful-family-matching-love-t-shirts-fun-bold-lettering-design-in-multiple-colors": 5,
+  "love-grows-family-matching-t-shirts-watering-can-plant-design": 5,
+  "happy-flower-family-matching-t-shirts-colorful-floral-print-for-parents-kids": 4,
+  "colorful-i-love-family-matching-t-shirts-set-for-the-whole-family": 4,
+  "cute-dinosaur-family-matching-t-shirts-what-are-you-doing-hug-design": 5,
+  "beautiful-rainbow-family-matching-t-shirts-colorful-sunshine-design": 5,
+  "eternal-love-family-matching-t-shirts-colorful-heart-design": 5,
+  "family-matching-cable-knit-sweaters-heart-embroidered-unisex-pullovers": 3,
+  "family-matching-red-cable-knit-cardigans-elegant-heart-button-design": 2,
+  "rainbow-stripe-family-matching-set": 2,
+  "summer-sky-stripe-family-matching-set": 4,
+  "ivory-linen-family-matching-set": 6,
+  "ocean-marble-family-matching-set": 2,
+  "summer-plaid-family-matching-set": 6,
+  "red-stripe-family-matching-tops": 1,
+  "christmas-reindeer-family-matching-sweaters": 1,
+  "reindeer-string-lights-family-matching-sweaters": 1,
+  "little-heart-family-matching-sweatshirts": 1
+ },
+ "images": [
+  {
+   "media": "gid://shopify/MediaImage/28152921456737",
+   "handle": "family-matching-t-shirt-set-with-colorful-heart-brushstroke-design",
+   "en": "Mother, father and daughter in white family matching T-shirts with a rainbow brushstroke heart",
+   "es": "Madre, padre e hija con camisetas blancas a juego con un corazón pintado a pincel en los colores del arcoíris",
+   "de": "Mutter, Vater und Tochter in weißen T-Shirts im Familienlook mit einem Herz aus Pinselstrichen in Regenbogenfarben"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28152921489505",
+   "handle": "family-matching-t-shirt-set-with-colorful-heart-brushstroke-design",
+   "en": "Red family matching T-shirts with a rainbow brushstroke heart",
+   "es": "Camisetas rojas a juego para la familia con un corazón pintado a pincel en los colores del arcoíris",
+   "de": "Rote T-Shirts im Familienlook mit einem Herz aus Pinselstrichen in Regenbogenfarben"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28152921522273",
+   "handle": "family-matching-t-shirt-set-with-colorful-heart-brushstroke-design",
+   "en": "Light blue family matching T-shirts with a rainbow brushstroke heart",
+   "es": "Camisetas azul claro a juego para la familia con un corazón pintado a pincel en los colores del arcoíris",
+   "de": "Hellblaue T-Shirts im Familienlook mit einem Herz aus Pinselstrichen in Regenbogenfarben"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28152921587809",
+   "handle": "family-matching-t-shirt-set-with-colorful-heart-brushstroke-design",
+   "en": "Lime green family matching T-shirts with a rainbow brushstroke heart",
+   "es": "Camisetas verde lima a juego para la familia con un corazón pintado a pincel en los colores del arcoíris",
+   "de": "Limettengrüne T-Shirts im Familienlook mit einem Herz aus Pinselstrichen in Regenbogenfarben"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28152921620577",
+   "handle": "family-matching-t-shirt-set-with-colorful-heart-brushstroke-design",
+   "en": "Lilac family matching T-shirts with a rainbow brushstroke heart",
+   "es": "Camisetas lila a juego para la familia con un corazón pintado a pincel en los colores del arcoíris",
+   "de": "Fliederfarbene T-Shirts im Familienlook mit einem Herz aus Pinselstrichen in Regenbogenfarben"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28152921653345",
+   "handle": "family-matching-t-shirt-set-with-colorful-heart-brushstroke-design",
+   "en": "Black family matching T-shirts with a rainbow brushstroke heart",
+   "es": "Camisetas negras a juego para la familia con un corazón pintado a pincel en los colores del arcoíris",
+   "de": "Schwarze T-Shirts im Familienlook mit einem Herz aus Pinselstrichen in Regenbogenfarben"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28152921686113",
+   "handle": "family-matching-t-shirt-set-with-colorful-heart-brushstroke-design",
+   "en": "Pink family matching T-shirts with a rainbow brushstroke heart",
+   "es": "Camisetas rosas a juego para la familia con un corazón pintado a pincel en los colores del arcoíris",
+   "de": "Rosafarbene T-Shirts im Familienlook mit einem Herz aus Pinselstrichen in Regenbogenfarben"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159594594401",
+   "handle": "matching-family-love-balloon-t-shirt-set-heart-love-design-in-4-colors",
+   "en": "White family matching T-shirts with a red heart balloon and Love script",
+   "es": "Camisetas blancas a juego para la familia con un globo rojo en forma de corazón y la palabra «Love» en cursiva",
+   "de": "Weiße T-Shirts im Familienlook mit einem roten Herzluftballon und „Love“ in Schreibschrift"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159594627169",
+   "handle": "matching-family-love-balloon-t-shirt-set-heart-love-design-in-4-colors",
+   "en": "Pink family matching T-shirts with a red heart balloon and Love script",
+   "es": "Camisetas rosas a juego para la familia con un globo rojo en forma de corazón y la palabra «Love» en cursiva",
+   "de": "Rosafarbene T-Shirts im Familienlook mit einem roten Herzluftballon und „Love“ in Schreibschrift"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159594659937",
+   "handle": "matching-family-love-balloon-t-shirt-set-heart-love-design-in-4-colors",
+   "en": "Light blue family matching T-shirts with a red heart balloon and Love script",
+   "es": "Camisetas azul claro a juego para la familia con un globo rojo en forma de corazón y la palabra «Love» en cursiva",
+   "de": "Hellblaue T-Shirts im Familienlook mit einem roten Herzluftballon und „Love“ in Schreibschrift"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159594692705",
+   "handle": "matching-family-love-balloon-t-shirt-set-heart-love-design-in-4-colors",
+   "en": "Yellow family matching T-shirts with a red heart balloon and Love script",
+   "es": "Camisetas amarillas a juego para la familia con un globo rojo en forma de corazón y la palabra «Love» en cursiva",
+   "de": "Gelbe T-Shirts im Familienlook mit einem roten Herzluftballon und „Love“ in Schreibschrift"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159648989281",
+   "handle": "matching-family-minimalist-heart-t-shirt-set-simple-love-design-in-4-colors",
+   "en": "Light blue family matching T-shirts with a small hand-drawn black heart on the chest",
+   "es": "Camisetas azul claro a juego para la familia con un pequeño corazón negro dibujado a mano en el pecho",
+   "de": "Hellblaue T-Shirts im Familienlook mit einem kleinen handgezeichneten schwarzen Herz auf der Brust"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159649022049",
+   "handle": "matching-family-minimalist-heart-t-shirt-set-simple-love-design-in-4-colors",
+   "en": "Pink family matching T-shirts with a small hand-drawn black heart on the chest",
+   "es": "Camisetas rosas a juego para la familia con un pequeño corazón negro dibujado a mano en el pecho",
+   "de": "Rosafarbene T-Shirts im Familienlook mit einem kleinen handgezeichneten schwarzen Herz auf der Brust"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159649054817",
+   "handle": "matching-family-minimalist-heart-t-shirt-set-simple-love-design-in-4-colors",
+   "en": "Black family matching T-shirts with a small hand-drawn white heart on the chest",
+   "es": "Camisetas negras a juego para la familia con un pequeño corazón blanco dibujado a mano en el pecho",
+   "de": "Schwarze T-Shirts im Familienlook mit einem kleinen handgezeichneten weißen Herz auf der Brust"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159649087585",
+   "handle": "matching-family-minimalist-heart-t-shirt-set-simple-love-design-in-4-colors",
+   "en": "White family matching T-shirts with a small hand-drawn black heart on the chest",
+   "es": "Camisetas blancas a juego para la familia con un pequeño corazón negro dibujado a mano en el pecho",
+   "de": "Weiße T-Shirts im Familienlook mit einem kleinen handgezeichneten schwarzen Herz auf der Brust"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159649120353",
+   "handle": "matching-family-minimalist-heart-t-shirt-set-simple-love-design-in-4-colors",
+   "en": "Red family matching T-shirts with a small hand-drawn white heart on the chest",
+   "es": "Camisetas rojas a juego para la familia con un pequeño corazón blanco dibujado a mano en el pecho",
+   "de": "Rote T-Shirts im Familienlook mit einem kleinen handgezeichneten weißen Herz auf der Brust"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159673991265",
+   "handle": "cute-family-matching-cartoon-t-shirts-sun-cloud-plant-design-in-5-colors",
+   "en": "Red family matching T-shirts with sun, cloud and potted sprout cartoon prints and I love family lettering",
+   "es": "Camisetas rojas a juego para la familia con dibujos de estilo animado de un sol, una nube y un brote en una maceta, y el texto «I love family»",
+   "de": "Rote T-Shirts im Familienlook mit Comic-Motiven von Sonne, Wolke und Keimling im Topf sowie dem Schriftzug „I love family“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159674024033",
+   "handle": "cute-family-matching-cartoon-t-shirts-sun-cloud-plant-design-in-5-colors",
+   "en": "Light blue family matching T-shirts with sun, cloud and potted sprout cartoon prints and I love family lettering",
+   "es": "Camisetas azul claro a juego para la familia con dibujos de estilo animado de un sol, una nube y un brote en una maceta, y el texto «I love family»",
+   "de": "Hellblaue T-Shirts im Familienlook mit Comic-Motiven von Sonne, Wolke und Keimling im Topf sowie dem Schriftzug „I love family“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159674056801",
+   "handle": "cute-family-matching-cartoon-t-shirts-sun-cloud-plant-design-in-5-colors",
+   "en": "Pink family matching T-shirts with sun, cloud and potted sprout cartoon prints and I love family lettering",
+   "es": "Camisetas rosas a juego para la familia con dibujos de estilo animado de un sol, una nube y un brote en una maceta, y el texto «I love family»",
+   "de": "Rosafarbene T-Shirts im Familienlook mit Comic-Motiven von Sonne, Wolke und Keimling im Topf sowie dem Schriftzug „I love family“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159674089569",
+   "handle": "cute-family-matching-cartoon-t-shirts-sun-cloud-plant-design-in-5-colors",
+   "en": "Black family matching T-shirts with sun, cloud and potted sprout cartoon prints and I love family lettering",
+   "es": "Camisetas negras a juego para la familia con dibujos de estilo animado de un sol, una nube y un brote en una maceta, y el texto «I love family»",
+   "de": "Schwarze T-Shirts im Familienlook mit Comic-Motiven von Sonne, Wolke und Keimling im Topf sowie dem Schriftzug „I love family“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159674122337",
+   "handle": "cute-family-matching-cartoon-t-shirts-sun-cloud-plant-design-in-5-colors",
+   "en": "White family matching T-shirts with sun, cloud and potted sprout cartoon prints and I love family lettering",
+   "es": "Camisetas blancas a juego para la familia con dibujos de estilo animado de un sol, una nube y un brote en una maceta, y el texto «I love family»",
+   "de": "Weiße T-Shirts im Familienlook mit Comic-Motiven von Sonne, Wolke und Keimling im Topf sowie dem Schriftzug „I love family“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159680217185",
+   "handle": "colorful-family-matching-love-t-shirts-fun-bold-lettering-design-in-multiple-colors",
+   "en": "Light blue family matching T-shirts with colorful LOVE lettering and a pink heart",
+   "es": "Camisetas azul claro a juego para la familia con la palabra «LOVE» en letras de colores y un corazón rosa",
+   "de": "Hellblaue T-Shirts im Familienlook mit buntem „LOVE“-Schriftzug und einem rosa Herz"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159680249953",
+   "handle": "colorful-family-matching-love-t-shirts-fun-bold-lettering-design-in-multiple-colors",
+   "en": "White family matching T-shirts with colorful LOVE lettering and a pink heart",
+   "es": "Camisetas blancas a juego para la familia con la palabra «LOVE» en letras de colores y un corazón rosa",
+   "de": "Weiße T-Shirts im Familienlook mit buntem „LOVE“-Schriftzug und einem rosa Herz"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159680282721",
+   "handle": "colorful-family-matching-love-t-shirts-fun-bold-lettering-design-in-multiple-colors",
+   "en": "Red family matching T-shirts with colorful LOVE lettering and a pink heart",
+   "es": "Camisetas rojas a juego para la familia con la palabra «LOVE» en letras de colores y un corazón rosa",
+   "de": "Rote T-Shirts im Familienlook mit buntem „LOVE“-Schriftzug und einem rosa Herz"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159680315489",
+   "handle": "colorful-family-matching-love-t-shirts-fun-bold-lettering-design-in-multiple-colors",
+   "en": "Black family matching T-shirts with colorful LOVE lettering and a pink heart",
+   "es": "Camisetas negras a juego para la familia con la palabra «LOVE» en letras de colores y un corazón rosa",
+   "de": "Schwarze T-Shirts im Familienlook mit buntem „LOVE“-Schriftzug und einem rosa Herz"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159680348257",
+   "handle": "colorful-family-matching-love-t-shirts-fun-bold-lettering-design-in-multiple-colors",
+   "en": "Pink family matching T-shirts with colorful LOVE lettering and a pink heart",
+   "es": "Camisetas rosas a juego para la familia con la palabra «LOVE» en letras de colores y un corazón rosa",
+   "de": "Rosafarbene T-Shirts im Familienlook mit buntem „LOVE“-Schriftzug und einem rosa Herz"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159714623585",
+   "handle": "love-grows-family-matching-t-shirts-watering-can-plant-design",
+   "en": "Light blue family matching T-shirts with Dad's Love and Mom's Love watering cans and a potted sprout",
+   "es": "Camisetas azul claro a juego para la familia con regaderas que llevan los textos «Dad's Love» y «Mom's Love» y un brote en una maceta",
+   "de": "Hellblaue T-Shirts im Familienlook mit einem Keimling im Topf und Gießkannen mit den Aufschriften „Dad's Love“ und „Mom's Love“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159714656353",
+   "handle": "love-grows-family-matching-t-shirts-watering-can-plant-design",
+   "en": "White family matching T-shirts with Dad's Love and Mom's Love watering cans and a potted sprout",
+   "es": "Camisetas blancas a juego para la familia con regaderas que llevan los textos «Dad's Love» y «Mom's Love» y un brote en una maceta",
+   "de": "Weiße T-Shirts im Familienlook mit einem Keimling im Topf und Gießkannen mit den Aufschriften „Dad's Love“ und „Mom's Love“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159714689121",
+   "handle": "love-grows-family-matching-t-shirts-watering-can-plant-design",
+   "en": "Pink family matching T-shirts with Dad's Love and Mom's Love watering cans and a potted sprout",
+   "es": "Camisetas rosas a juego para la familia con regaderas que llevan los textos «Dad's Love» y «Mom's Love» y un brote en una maceta",
+   "de": "Rosafarbene T-Shirts im Familienlook mit einem Keimling im Topf und Gießkannen mit den Aufschriften „Dad's Love“ und „Mom's Love“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159714721889",
+   "handle": "love-grows-family-matching-t-shirts-watering-can-plant-design",
+   "en": "Black family matching T-shirts with Dad's Love and Mom's Love watering cans and a potted sprout",
+   "es": "Camisetas negras a juego para la familia con regaderas que llevan los textos «Dad's Love» y «Mom's Love» y un brote en una maceta",
+   "de": "Schwarze T-Shirts im Familienlook mit einem Keimling im Topf und Gießkannen mit den Aufschriften „Dad's Love“ und „Mom's Love“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28159714754657",
+   "handle": "love-grows-family-matching-t-shirts-watering-can-plant-design",
+   "en": "Red family matching T-shirts with Dad's Love and Mom's Love watering cans and a potted sprout",
+   "es": "Camisetas rojas a juego para la familia con regaderas que llevan los textos «Dad's Love» y «Mom's Love» y un brote en una maceta",
+   "de": "Rote T-Shirts im Familienlook mit einem Keimling im Topf und Gießkannen mit den Aufschriften „Dad's Love“ und „Mom's Love“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160469041249",
+   "handle": "happy-flower-family-matching-t-shirts-colorful-floral-print-for-parents-kids",
+   "en": "Red family matching T-shirts with a Happy flower print, shown on hangers",
+   "es": "Camisetas rojas a juego para la familia con un estampado de flor y la palabra «Happy», colgadas en perchas",
+   "de": "Rote T-Shirts im Familienlook mit Blumenmotiv und der Aufschrift „Happy“, auf Kleiderbügeln gezeigt"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160472645729",
+   "handle": "happy-flower-family-matching-t-shirts-colorful-floral-print-for-parents-kids",
+   "en": "Black family matching T-shirts with a Happy flower print, shown on hangers",
+   "es": "Camisetas negras a juego para la familia con un estampado de flor y la palabra «Happy», colgadas en perchas",
+   "de": "Schwarze T-Shirts im Familienlook mit Blumenmotiv und der Aufschrift „Happy“, auf Kleiderbügeln gezeigt"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160472678497",
+   "handle": "happy-flower-family-matching-t-shirts-colorful-floral-print-for-parents-kids",
+   "en": "White family matching T-shirts with a Happy flower print, shown on hangers",
+   "es": "Camisetas blancas a juego para la familia con un estampado de flor y la palabra «Happy», colgadas en perchas",
+   "de": "Weiße T-Shirts im Familienlook mit Blumenmotiv und der Aufschrift „Happy“, auf Kleiderbügeln gezeigt"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160472711265",
+   "handle": "happy-flower-family-matching-t-shirts-colorful-floral-print-for-parents-kids",
+   "en": "Blue family matching T-shirts with a Happy flower print, shown on hangers",
+   "es": "Camisetas azules a juego para la familia con un estampado de flor y la palabra «Happy», colgadas en perchas",
+   "de": "Blaue T-Shirts im Familienlook mit Blumenmotiv und der Aufschrift „Happy“, auf Kleiderbügeln gezeigt"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160641597537",
+   "handle": "colorful-i-love-family-matching-t-shirts-set-for-the-whole-family",
+   "en": "Red family matching T-shirts with colorful LOVE lettering, a heart and I love family text",
+   "es": "Camisetas rojas a juego para la familia con la palabra «LOVE» en letras de colores, un corazón y el texto «I love family»",
+   "de": "Rote T-Shirts im Familienlook mit buntem „LOVE“-Schriftzug, einem Herz und dem Text „I love family“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160641630305",
+   "handle": "colorful-i-love-family-matching-t-shirts-set-for-the-whole-family",
+   "en": "Black family matching T-shirts with colorful LOVE lettering, a heart and I love family text",
+   "es": "Camisetas negras a juego para la familia con la palabra «LOVE» en letras de colores, un corazón y el texto «I love family»",
+   "de": "Schwarze T-Shirts im Familienlook mit buntem „LOVE“-Schriftzug, einem Herz und dem Text „I love family“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160641663073",
+   "handle": "colorful-i-love-family-matching-t-shirts-set-for-the-whole-family",
+   "en": "White family matching T-shirts with colorful LOVE lettering, a heart and I love family text",
+   "es": "Camisetas blancas a juego para la familia con la palabra «LOVE» en letras de colores, un corazón y el texto «I love family»",
+   "de": "Weiße T-Shirts im Familienlook mit buntem „LOVE“-Schriftzug, einem Herz und dem Text „I love family“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160641695841",
+   "handle": "colorful-i-love-family-matching-t-shirts-set-for-the-whole-family",
+   "en": "Light blue family matching T-shirts with colorful LOVE lettering, a heart and I love family text",
+   "es": "Camisetas azul claro a juego para la familia con la palabra «LOVE» en letras de colores, un corazón y el texto «I love family»",
+   "de": "Hellblaue T-Shirts im Familienlook mit buntem „LOVE“-Schriftzug, einem Herz und dem Text „I love family“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160688390241",
+   "handle": "cute-dinosaur-family-matching-t-shirts-what-are-you-doing-hug-design",
+   "en": "Red family matching T-shirts with cartoon dinosaurs and What are you doing? lettering",
+   "es": "Camisetas rojas a juego para la familia con dinosaurios de dibujos animados y el texto «What are you doing?»",
+   "de": "Rote T-Shirts im Familienlook mit Comic-Dinosauriern und dem Schriftzug „What are you doing?“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160688423009",
+   "handle": "cute-dinosaur-family-matching-t-shirts-what-are-you-doing-hug-design",
+   "en": "Pink family matching T-shirts with cartoon dinosaurs and What are you doing? lettering",
+   "es": "Camisetas rosas a juego para la familia con dinosaurios de dibujos animados y el texto «What are you doing?»",
+   "de": "Rosafarbene T-Shirts im Familienlook mit Comic-Dinosauriern und dem Schriftzug „What are you doing?“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160688455777",
+   "handle": "cute-dinosaur-family-matching-t-shirts-what-are-you-doing-hug-design",
+   "en": "Light blue family matching T-shirts with cartoon dinosaurs and What are you doing? lettering",
+   "es": "Camisetas azul claro a juego para la familia con dinosaurios de dibujos animados y el texto «What are you doing?»",
+   "de": "Hellblaue T-Shirts im Familienlook mit Comic-Dinosauriern und dem Schriftzug „What are you doing?“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160688488545",
+   "handle": "cute-dinosaur-family-matching-t-shirts-what-are-you-doing-hug-design",
+   "en": "Black family matching T-shirts with cartoon dinosaurs and What are you doing? lettering",
+   "es": "Camisetas negras a juego para la familia con dinosaurios de dibujos animados y el texto «What are you doing?»",
+   "de": "Schwarze T-Shirts im Familienlook mit Comic-Dinosauriern und dem Schriftzug „What are you doing?“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160688554081",
+   "handle": "cute-dinosaur-family-matching-t-shirts-what-are-you-doing-hug-design",
+   "en": "White family matching T-shirts with cartoon dinosaurs and What are you doing? lettering",
+   "es": "Camisetas blancas a juego para la familia con dinosaurios de dibujos animados y el texto «What are you doing?»",
+   "de": "Weiße T-Shirts im Familienlook mit Comic-Dinosauriern und dem Schriftzug „What are you doing?“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160727122017",
+   "handle": "beautiful-rainbow-family-matching-t-shirts-colorful-sunshine-design",
+   "en": "Red family matching T-shirts with a rainbow, sun and Beautiful lettering",
+   "es": "Camisetas rojas a juego para la familia con un arcoíris, un sol y la palabra «Beautiful»",
+   "de": "Rote T-Shirts im Familienlook mit Regenbogen, Sonne und dem Schriftzug „Beautiful“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160727154785",
+   "handle": "beautiful-rainbow-family-matching-t-shirts-colorful-sunshine-design",
+   "en": "Black family matching T-shirts with a rainbow, sun and Beautiful lettering",
+   "es": "Camisetas negras a juego para la familia con un arcoíris, un sol y la palabra «Beautiful»",
+   "de": "Schwarze T-Shirts im Familienlook mit Regenbogen, Sonne und dem Schriftzug „Beautiful“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160727187553",
+   "handle": "beautiful-rainbow-family-matching-t-shirts-colorful-sunshine-design",
+   "en": "White family matching T-shirts with a rainbow, sun and Beautiful lettering",
+   "es": "Camisetas blancas a juego para la familia con un arcoíris, un sol y la palabra «Beautiful»",
+   "de": "Weiße T-Shirts im Familienlook mit Regenbogen, Sonne und dem Schriftzug „Beautiful“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160727220321",
+   "handle": "beautiful-rainbow-family-matching-t-shirts-colorful-sunshine-design",
+   "en": "Pink family matching T-shirts with a rainbow, sun and Beautiful lettering",
+   "es": "Camisetas rosas a juego para la familia con un arcoíris, un sol y la palabra «Beautiful»",
+   "de": "Rosafarbene T-Shirts im Familienlook mit Regenbogen, Sonne und dem Schriftzug „Beautiful“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28160727253089",
+   "handle": "beautiful-rainbow-family-matching-t-shirts-colorful-sunshine-design",
+   "en": "Light blue family matching T-shirts with a rainbow, sun and Beautiful lettering",
+   "es": "Camisetas azul claro a juego para la familia con un arcoíris, un sol y la palabra «Beautiful»",
+   "de": "Hellblaue T-Shirts im Familienlook mit Regenbogen, Sonne und dem Schriftzug „Beautiful“"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28164059922529",
+   "handle": "eternal-love-family-matching-t-shirts-colorful-heart-design",
+   "en": "White family matching raglan T-shirts with Eternal lettering and a brushstroke heart, black sleeves",
+   "es": "Camisetas blancas a juego para la familia con mangas raglán negras, la palabra «Eternal» y un corazón pintado a pincel",
+   "de": "Weiße T-Shirts im Familienlook mit schwarzen Raglanärmeln, dem Schriftzug „Eternal“ und einem Herz aus Pinselstrichen"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28164059955297",
+   "handle": "eternal-love-family-matching-t-shirts-colorful-heart-design",
+   "en": "Pink family matching T-shirts with Eternal lettering and a brushstroke heart",
+   "es": "Camisetas rosas a juego para la familia con la palabra «Eternal» y un corazón pintado a pincel",
+   "de": "Rosafarbene T-Shirts im Familienlook mit dem Schriftzug „Eternal“ und einem Herz aus Pinselstrichen"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28164059988065",
+   "handle": "eternal-love-family-matching-t-shirts-colorful-heart-design",
+   "en": "White family matching raglan T-shirts with Eternal lettering and a brushstroke heart, red sleeves",
+   "es": "Camisetas blancas a juego para la familia con mangas raglán rojas, la palabra «Eternal» y un corazón pintado a pincel",
+   "de": "Weiße T-Shirts im Familienlook mit roten Raglanärmeln, dem Schriftzug „Eternal“ und einem Herz aus Pinselstrichen"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28164060020833",
+   "handle": "eternal-love-family-matching-t-shirts-colorful-heart-design",
+   "en": "White family matching T-shirts with Eternal lettering and a brushstroke heart",
+   "es": "Camisetas blancas a juego para la familia con la palabra «Eternal» y un corazón pintado a pincel",
+   "de": "Weiße T-Shirts im Familienlook mit dem Schriftzug „Eternal“ und einem Herz aus Pinselstrichen"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28164060676193",
+   "handle": "eternal-love-family-matching-t-shirts-colorful-heart-design",
+   "en": "Yellow family matching T-shirts with Eternal lettering and a brushstroke heart",
+   "es": "Camisetas amarillas a juego para la familia con la palabra «Eternal» y un corazón pintado a pincel",
+   "de": "Gelbe T-Shirts im Familienlook mit dem Schriftzug „Eternal“ und einem Herz aus Pinselstrichen"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28255670435937",
+   "handle": "family-matching-cable-knit-sweaters-heart-embroidered-unisex-pullovers",
+   "en": "Cream cable knit sweater with a small red heart patch, flat lay front view",
+   "es": "Jersey de punto trenzado color crema con un pequeño parche rojo en forma de corazón, extendido con el frente a la vista",
+   "de": "Cremefarbener Zopfmusterpullover mit kleinem roten Herzaufnäher, flach mit der Vorderseite nach oben ausgelegt"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28255670468705",
+   "handle": "family-matching-cable-knit-sweaters-heart-embroidered-unisex-pullovers",
+   "en": "Gray cable knit sweater with a small red heart patch, flat lay front view",
+   "es": "Jersey gris de punto trenzado con un pequeño parche rojo en forma de corazón, extendido con el frente a la vista",
+   "de": "Grauer Zopfmusterpullover mit kleinem roten Herzaufnäher, flach mit der Vorderseite nach oben ausgelegt"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28255670501473",
+   "handle": "family-matching-cable-knit-sweaters-heart-embroidered-unisex-pullovers",
+   "en": "Lilac cable knit sweater with a small red heart patch, flat lay front view",
+   "es": "Jersey lila de punto trenzado con un pequeño parche rojo en forma de corazón, extendido con el frente a la vista",
+   "de": "Fliederfarbener Zopfmusterpullover mit kleinem roten Herzaufnäher, flach mit der Vorderseite nach oben ausgelegt"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28256147406945",
+   "handle": "family-matching-red-cable-knit-cardigans-elegant-heart-button-design",
+   "en": "Red cable knit crew neck pullover without buttons, flat lay front view",
+   "es": "Jersey rojo de punto trenzado con cuello redondo y sin botones, extendido con el frente a la vista",
+   "de": "Roter Zopfmusterpullover mit Rundhalsausschnitt ohne Knöpfe, flach mit der Vorderseite nach oben ausgelegt"
+  },
+  {
+   "media": "gid://shopify/MediaImage/28256147439713",
+   "handle": "family-matching-red-cable-knit-cardigans-elegant-heart-button-design",
+   "en": "Red cable knit cardigan with gold heart buttons and a white ruffle collar layer, flat lay front view",
+   "es": "Cárdigan rojo de punto trenzado con botones dorados en forma de corazón y un cuello blanco superpuesto con volantes, extendido con el frente a la vista",
+   "de": "Rote Zopfmuster-Strickjacke mit goldfarbenen Herzknöpfen und einer Lage mit weißem Rüschenkragen, flach mit der Vorderseite nach oben ausgelegt"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31280353771617",
+   "handle": "rainbow-stripe-family-matching-set",
+   "en": "Family of four walking outdoors in matching rainbow stripe dresses and shorts (white t-shirts are styling only)",
+   "es": "Familia de cuatro caminando al aire libre con vestidos y pantalones cortos a juego de rayas arcoíris (las camisetas blancas solo se muestran para completar el conjunto)",
+   "de": "Vierköpfige Familie geht draußen in passenden Kleidern und Shorts mit Regenbogenstreifen spazieren (die weißen T-Shirts dienen nur dem Styling)"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31280353804385",
+   "handle": "rainbow-stripe-family-matching-set",
+   "en": "Family of four by a pool in matching rainbow stripe dresses and shorts (white t-shirts are styling only)",
+   "es": "Familia de cuatro junto a una piscina con vestidos y pantalones cortos a juego de rayas arcoíris (las camisetas blancas solo se muestran para completar el conjunto)",
+   "de": "Vierköpfige Familie am Pool in passenden Kleidern und Shorts mit Regenbogenstreifen (die weißen T-Shirts dienen nur dem Styling)"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31295190106209",
+   "handle": "summer-sky-stripe-family-matching-set",
+   "en": "Blue and pale yellow stripe tiered dress with a white lace hem for kids, flat lay on a beige background",
+   "es": "Vestido infantil de falda escalonada a rayas azules y amarillo pálido, con encaje blanco en el bajo, extendido sobre un fondo beige",
+   "de": "Kinder-Stufenkleid mit blauen und blassgelben Streifen und weißem Spitzenbesatz am Saum, flach auf beigem Untergrund ausgelegt"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31295190138977",
+   "handle": "summer-sky-stripe-family-matching-set",
+   "en": "Father, daughter, and mother holding hands and walking indoors in matching blue and pale yellow stripe outfits",
+   "es": "Padre, hija y madre caminando de la mano en un espacio interior con conjuntos a juego de rayas azules y amarillo pálido",
+   "de": "Vater, Tochter und Mutter gehen drinnen Hand in Hand in passenden Outfits mit blauen und blassgelben Streifen"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31295190204513",
+   "handle": "summer-sky-stripe-family-matching-set",
+   "en": "Father, daughter, and mother in matching blue and pale yellow stripe outfits; the white lace cardigans and white shorts are not included",
+   "es": "Padre, hija y madre con conjuntos a juego de rayas azules y amarillo pálido. Los cárdigans de encaje blanco y los pantalones cortos blancos no se incluyen",
+   "de": "Vater, Tochter und Mutter in passenden Outfits mit blauen und blassgelben Streifen. Die weißen Spitzenjäckchen und die weißen Shorts sind nicht enthalten"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31295190237281",
+   "handle": "summer-sky-stripe-family-matching-set",
+   "en": "Mother and daughter smiling in blue and pale yellow stripe dresses; the white lace cardigans are not included",
+   "es": "Madre e hija sonriendo con vestidos de rayas azules y amarillo pálido. Los cárdigans de encaje blanco no se incluyen",
+   "de": "Mutter und Tochter lächeln in Kleidern mit blauen und blassgelben Streifen. Die weißen Spitzenjäckchen sind nicht enthalten"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31308875563105",
+   "handle": "ivory-linen-family-matching-set",
+   "en": "Flat lay of a men's ivory linen-look popover shirt with a camp collar and short sleeves",
+   "es": "Camisa de hombre de color marfil y aspecto de lino, con abertura parcial delantera, cuello cubano y manga corta, extendida sobre una superficie",
+   "de": "Elfenbeinfarbenes Herrenschlupfhemd in Leinenoptik mit Reverskragen und kurzen Ärmeln, flach ausgelegt"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31308875628641",
+   "handle": "ivory-linen-family-matching-set",
+   "en": "Family of four walking a seaside village street in matching ivory linen-look outfits",
+   "es": "Familia de cuatro caminando por una calle de un pueblo costero con conjuntos a juego de color marfil y aspecto de lino",
+   "de": "Vierköpfige Familie geht in passenden elfenbeinfarbenen Outfits in Leinenoptik durch eine Straße in einem Küstendorf"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31308875661409",
+   "handle": "ivory-linen-family-matching-set",
+   "en": "Flat lay of four matching ivory linen-look outfits with vests, a popover shirt, and shorts for the family",
+   "es": "Cuatro conjuntos familiares a juego de color marfil y aspecto de lino, extendidos sobre una superficie, con chalecos, una camisa de abertura parcial y pantalones cortos",
+   "de": "Vier passende elfenbeinfarbene Outfits in Leinenoptik für die Familie, flach ausgelegt, mit Westen, einem Schlupfhemd und Shorts"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31308875694177",
+   "handle": "ivory-linen-family-matching-set",
+   "en": "Close-up of a family in matching ivory linen-look vests and shirts standing together outdoors",
+   "es": "Primer plano de una familia reunida de pie al aire libre, con chalecos y camisas a juego de color marfil y aspecto de lino",
+   "de": "Nahaufnahme einer Familie, die in passenden elfenbeinfarbenen Westen und Hemden in Leinenoptik zusammen im Freien steht"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31308875726945",
+   "handle": "ivory-linen-family-matching-set",
+   "en": "Flat lay of an ivory linen-look button-front vest with a V-neck and welt pockets",
+   "es": "Chaleco de color marfil y aspecto de lino, con botones delanteros, escote en V y bolsillos de vivo, extendido sobre una superficie",
+   "de": "Elfenbeinfarbene Weste in Leinenoptik mit vorderer Knopfleiste, V-Ausschnitt und Leistentaschen, flach ausgelegt"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31308875759713",
+   "handle": "ivory-linen-family-matching-set",
+   "en": "Family of four in matching ivory linen-look vest and shirt sets standing by the sea in a coastal village",
+   "es": "Familia de cuatro de pie junto al mar en un pueblo costero, con conjuntos a juego de chaleco y camisa de color marfil y aspecto de lino",
+   "de": "Vierköpfige Familie steht in einem Küstendorf am Meer und trägt passende elfenbeinfarbene Sets aus Westen und Hemden in Leinenoptik"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31309530759265",
+   "handle": "ocean-marble-family-matching-set",
+   "en": "Family of four standing on the beach in matching blue and white ocean marble print shirts and dresses (white shorts are styling only)",
+   "es": "Familia de cuatro de pie en la playa con camisas y vestidos a juego de estampado marino marmoleado en azul y blanco (los pantalones cortos blancos solo completan el conjunto)",
+   "de": "Vierköpfige Familie steht am Strand in passenden Hemden und Kleidern mit blau-weißem Marmormuster in Meeresoptik (die weißen Shorts dienen nur dem Styling)"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31309530792033",
+   "handle": "ocean-marble-family-matching-set",
+   "en": "Family of four walking along a palm-lined boardwalk in matching ocean marble print outfits (white shorts are styling only)",
+   "es": "Familia de cuatro caminando por una pasarela de madera bordeada de palmeras con conjuntos a juego de estampado marino marmoleado (los pantalones cortos blancos solo completan el conjunto)",
+   "de": "Vierköpfige Familie geht auf einer palmengesäumten Holzpromenade in passenden Outfits mit Marmormuster in Meeresoptik (die weißen Shorts dienen nur dem Styling)"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31338893443169",
+   "handle": "summer-plaid-family-matching-set",
+   "en": "Flat lay of a beige plaid hooded shirt and olive cargo shorts from a family matching set",
+   "es": "Camisa de cuadros beige con capucha y pantalones cortos cargo verde oliva de un conjunto familiar a juego, extendidos sobre una superficie",
+   "de": "Beige kariertes Kapuzenhemd und olivgrüne Cargoshorts aus einem Familienlook-Set, flach ausgelegt"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31338893475937",
+   "handle": "summer-plaid-family-matching-set",
+   "en": "Family of three walking outdoors in matching beige plaid hooded shirts and olive cargo shorts; the printed T-shirts are not included",
+   "es": "Familia de tres caminando al aire libre con camisas de cuadros beige con capucha y pantalones cortos cargo verde oliva a juego. Las camisetas estampadas no se incluyen",
+   "de": "Dreiköpfige Familie geht draußen in passenden beige karierten Kapuzenhemden und olivgrünen Cargoshorts spazieren. Die bedruckten T-Shirts sind nicht enthalten"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31338893508705",
+   "handle": "summer-plaid-family-matching-set",
+   "en": "Family of three smiling outdoors holding coffee cups in matching plaid hooded shirts and shorts",
+   "es": "Familia de tres sonriendo al aire libre con tazas de café en la mano, vestida con camisas de cuadros con capucha y pantalones cortos a juego",
+   "de": "Dreiköpfige Familie lächelt im Freien mit Kaffeetassen in den Händen und trägt passende karierte Kapuzenhemden und Shorts"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31338893541473",
+   "handle": "summer-plaid-family-matching-set",
+   "en": "Close-up of a father, mother and daughter in matching beige plaid hooded shirts over cream graphic T-shirts, which are not included",
+   "es": "Primer plano de padre, madre e hija con camisas a juego de cuadros beige con capucha sobre camisetas de color crema con estampado gráfico. Las camisetas no se incluyen",
+   "de": "Nahaufnahme von Vater, Mutter und Tochter in passenden beige karierten Kapuzenhemden über cremefarbenen T-Shirts mit Motiv. Die T-Shirts sind nicht enthalten"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31338893639777",
+   "handle": "summer-plaid-family-matching-set",
+   "en": "Family of three standing together at a doorway in matching plaid hooded shirts and olive shorts",
+   "es": "Los tres miembros de una familia, juntos de pie en una entrada, con camisas de cuadros con capucha y pantalones cortos verde oliva a juego",
+   "de": "Dreiköpfige Familie steht zusammen in einem Türrahmen und trägt passende karierte Kapuzenhemden und olivgrüne Shorts"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31338906320993",
+   "handle": "summer-plaid-family-matching-set",
+   "en": "Flat lay of a child's beige plaid hooded shirt with the hood up",
+   "es": "Camisa infantil de cuadros beige con capucha, extendida sobre una superficie con la capucha levantada",
+   "de": "Beige kariertes Kinder-Kapuzenhemd, flach mit aufgerichteter Kapuze ausgelegt"
+  },
+  {
+   "media": "gid://shopify/MediaImage/31340136792161",
+   "handle": "red-stripe-family-matching-tops",
+   "en": "Close-up of a family of four in matching red stripe tees with a red LOVE heart patch on the chest",
+   "es": "Primer plano de una familia de cuatro con camisetas a juego de rayas rojas y un parche rojo en forma de corazón con la palabra «LOVE» en el pecho",
+   "de": "Nahaufnahme einer vierköpfigen Familie in passenden rot gestreiften T-Shirts mit rotem Herzaufnäher und „LOVE“-Schriftzug auf der Brust"
+  },
+  {
+   "media": "gid://shopify/MediaImage/40682293035105",
+   "handle": "christmas-reindeer-family-matching-sweaters",
+   "en": "Flat lay of matching red jacquard reindeer knit sweaters in three sizes",
+   "es": "Jerséis de punto jacquard rojos a juego con motivos de renos, extendidos sobre una superficie en tres tallas",
+   "de": "Passende rote Jacquard-Strickpullover mit Rentiermotiv in drei Größen, flach ausgelegt"
+  },
+  {
+   "media": "gid://shopify/MediaImage/40682418503777",
+   "handle": "reindeer-string-lights-family-matching-sweaters",
+   "en": "Family of four, full length: matching navy reindeer string-lights knit sweaters.",
+   "es": "Foto de cuerpo entero de una familia de cuatro con jerséis de punto a juego en azul marino con motivos de renos y guirnaldas de luces.",
+   "de": "Ganzkörperaufnahme einer vierköpfigen Familie in passenden marineblauen Strickpullovern mit Rentier- und Lichterkettenmotiven."
+  },
+  {
+   "media": "gid://shopify/MediaImage/40695682498657",
+   "handle": "little-heart-family-matching-sweatshirts",
+   "en": "Family in matching burgundy and cream crewneck sweatshirts with a small heart on the chest.",
+   "es": "Familia con sudaderas a juego en burdeos y crema, de cuello redondo y con un pequeño corazón en el pecho.",
+   "de": "Familie in passenden bordeauxroten und cremefarbenen Sweatshirts mit Rundhalsausschnitt und kleinem Herz auf der Brust."
+  }
+ ],
+ "undo": "image_alt_retranslation_part19_writes.json lists every write with its \"before\" value; re-register those with translationsRegister to undo."
+}

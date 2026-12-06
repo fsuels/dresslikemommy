@@ -58108,3 +58108,9 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - CEO option A at 2026-12-06T04:52:31+00:00: the Calidad-passed snowy photo is hero #1, the autumn hero #2. All 7 size variants were linked to the old hero; they now link to the new one (Dawn opens the product page on the selected variant's photo). Before order and links in ops/category-team/receipts/siblings-navy-raglan-winter-hero-2026-12-06.json (rollback). Phone read: product page opens on the winter photo; collection card #4 shows it. Merchant told the time.
 - 2026-12-06T05:02Z Mommy & Me: b/w stripe picker+chart labels Girl N years -> Child N Years (CEO yes); SKUs unchanged (numeric), no open orders; 20 body + 120 picker translations re-registered (0 outdated); audits: completeness 0 issues, charts PASS, mapping 0 unmatched (closeout source-binding HOLD again); live en/es/de picker = chart. Sent to Calidad. 1688 turn list written to state.
 - 2026-12-06T05:14Z Mommy & Me: new shared ops/scripts/run_with_throttle_retry.py (runs any ops/scripts tool with patient throttle retries on both Admin clients; tested: completeness and mapping audits exit 0, bad-arg exit 2 propagates). 1688 probation rule noted in state.
+
+## 2026-12-06T05:15Z - Family Matching part 19: stale image alt translations re-done (family-matching expert, Opus)
+
+- Mommy & Me's digest scan (for the CEO) found 83 Family Matching images whose 20-language alts described an older English alt. This corrects the part 18 "0 gaps", which only read Shopify's `outdated` flag.
+- Translated with the ChatGPT app's codex. Applied with `translate_image_alts_patient.py apply --execute`: 1,658 written, 0 rejected, 0 user errors, 0 readback mismatches. The re-run queue shows 0 Family Matching rows.
+- Receipts: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/image_alt_retranslation_part19.json` and `image_alt_retranslation_part19_writes.json` (before values, for undo).

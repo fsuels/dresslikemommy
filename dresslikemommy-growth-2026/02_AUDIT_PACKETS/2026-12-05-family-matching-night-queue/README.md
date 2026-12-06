@@ -220,3 +220,11 @@ Before-states and rollback: `media_changes_part5.json`.
 - **Child-only photo:** first try FAILED (swirl texture on the body and jeans); being regenerated. **Back view:** not generated (it would invent the back); a real maker photo is on the 1688 list.
 - **Alt scan:** 147 active Family Matching listings, 20 languages, 0 images with a missing or outdated alt translation.
 - Receipt: `nordic_yoke_photos_part18.json`.
+
+## Part 19: Stale image alt translations re-done (Mommy & Me scan, for the CEO)
+
+- **Correction to part 18:** the part 18 alt scan said "0 gaps". It only checked Shopify's `outdated` flag, and Shopify does not set that flag when the English alt changes. Mommy & Me's digest-based scan found 83 Family Matching images (1,658 image × language pairs) whose translations still described the older English alt.
+  - Spot check (es) before the fix: 2 of 3 were stale. The Happy flower tee lacked "black" and "shown on hangers"; the Beautiful rainbow tee lacked "black".
+- **Fix:** the 83 English alts were translated into the 20 languages with the ChatGPT app's codex (text printed on the garment kept in English; max 190 characters). They were applied with `ops/scripts/translate_image_alts_patient.py apply --execute`: 1,658 planned and written, 0 rejected, 0 user errors, 0 readback mismatches. `--force` was not needed, so no other owner's image was touched.
+- **After:** the queue shows 0 Family Matching rows. The 16 rows left in the store belong to other owners.
+- Receipts: `image_alt_retranslation_part19.json` (summary, per-listing counts, en/es/de per image) and `image_alt_retranslation_part19_writes.json` (every write with its before value, for undo).

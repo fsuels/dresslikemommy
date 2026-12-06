@@ -7,3 +7,4 @@
 - 2026-12-06T04:11Z part 16: nordic-heart-reindeer full-length snowy-path hero to #1 (Calidad PASS, CEO yes; variant links intact). red-plaid children VERIFIED by Calidad.
 - 2026-12-06T04:14Z part 17: Valentine knits to #24-25; 'tops' collection now MANUAL winter-first (NEW TOPS MUST BE PLACED BY HAND); related_products set on nordic-yoke (family knits) and red-plaid (+red-diamond family), live cards read.
 - 2026-12-06T04:21Z part 18: Nordic Yoke hero = snowy family (04:16Z, Merchant measuring 7d), adults photo #5 (Calidad VERIFIED), child photo retrying, back view on 1688 list; alt scan 147 listings 0 gaps.
+- 2026-12-06T05:15Z part 19: 83 stale image alts re-translated (1,658 pairs, 0 errors, 0 readback mismatches); queue now 0 Family Matching rows. Corrects part 18's '0 gaps' (that scan only read the outdated flag).
