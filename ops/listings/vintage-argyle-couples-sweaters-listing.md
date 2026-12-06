@@ -1,5 +1,7 @@
 # Vintage Argyle Couples Sweaters — His and Hers Knits
 
+> SKU note (2026-12-06, CEO yes on the women's-gap fix): DLM-VACS-WMN-2XL-BRN now belongs to Woman 3XL (maker 3XL; option value renamed, variant id and SKU unchanged, 0 orders found right before the rename). New: DLM-VACS-WMN-M2XL-BRN = Woman 2XL (maker 2XL), DLM-VACS-MAN-M3XL-BRN = Man XL (maker 3XL). Map by the maker size column, never by SKU text.
+
 ## Status and links
 - Status: DRAFT (built by Experto Couples 2026-12-06, CEO batch "couples versions from approved makers"; sent to Calidad)
 - Admin: https://admin.shopify.com/store/dresslikemommy/products/9609851797601
@@ -18,8 +20,8 @@
 | Listing mode | Couples (adult woman + adult man, the same knit sweater) |
 | Product type | Couples Sweaters |
 | Taxonomy | Apparel & Accessories > Clothing > Clothing Tops > Sweaters |
-| Variant model | Size x Color; 8 sizes x 1 colour (Brown) = 8 |
-| Sizes | Woman S, M, L, XL, 2XL; Man S, M, L |
+| Variant model | Size x Color; 10 sizes x 1 colour (Brown) = 10 (8 until 2026-12-06) |
+| Sizes | Woman S, M, L, XL, 2XL, 3XL; Man S, M, L, XL (2026-12-06: Woman S-3XL = maker S-3XL, Man S/M/L/XL = maker L/XL/2XL/3XL, weight rule) |
 | Shortcode / colour token | VACS / BRN |
 
 ## Size decision
@@ -57,3 +59,6 @@
 
 ## Manual follow-ups
 - Next 1688 turn: re-read the dispatch promise, adult CNY and declared weight before the first order.
+
+## 2026-12-06 size fix (CEO yes)
+- Renamed Woman 2XL to Woman 3XL (maker 3XL), then added Woman 2XL = maker 2XL and Man XL = maker 3XL. Same price and compare-at, 100 + DENY, linked to the colour photo. Chart rows and option values in EN + 20 locales; only the size-range sentence, the men's-sizes sentence and the meta size fragment changed. Before-state: ops/category-team/state/receipts-couples/size-fix-3-knits-before-2026-12-06.json.

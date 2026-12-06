@@ -1,5 +1,7 @@
 # Red Diamond Knit Couples Sweaters — His and Hers Knits
 
+> SKU note (2026-12-06, CEO yes on the women's-gap fix): new DLM-RDKC-WMN-M3XL-RED = Woman 3XL (maker 3XL) and DLM-RDKC-MAN-ML-RED = Man S (maker L). Existing SKUs unchanged. Map by the maker size column, never by SKU text.
+
 ## Status and links
 - Status: DRAFT (built by Experto Couples 2026-12-05; waiting for Calidad)
 - Admin: https://admin.shopify.com/store/dresslikemommy/products/9609671180385
@@ -15,8 +17,8 @@
 | Listing mode | Couples (adult woman + adult man, one knit pullover per size) |
 | Product type | Couples Sweaters |
 | Taxonomy | Apparel & Accessories > Clothing > Clothing Tops > Sweaters |
-| Variant model | Size x Color; 8 sizes x 1 colour (Red) |
-| Sizes | Woman S, M, L, XL, 2XL; Man M, L, XL |
+| Variant model | Size x Color; 10 sizes x 1 colour (Red) (8 until 2026-12-06) |
+| Sizes | Woman S, M, L, XL, 2XL, 3XL; Man S, M, L, XL (2026-12-06: Woman 3XL = maker 3XL and Man S = maker L added by the weight rule, CEO yes) |
 | Shortcode / colour token | RDKC / RED |
 
 ## Size decision (fit check against the maker's adult table)
@@ -64,3 +66,6 @@ Maker table (unisex adult, garment cm, half chest doubled, jin to kg): S 104/60/
 ## Manual follow-ups
 - Maker UNPROVEN in our track record: watch first-order pickup.
 - Option name "Color" renders as "Color del vestido" in es from the shared cache (store-wide string, not changed here).
+
+## 2026-12-06 size fix (CEO yes)
+- Added Woman 3XL = maker 3XL and Man S = maker L. Same price and compare-at, 100 + DENY, linked to the colour photo. Chart rows and option values in EN + 20 locales; only the size-range sentence, the men's-sizes sentence, the size-count line and the meta size fragment changed. Before-state: ops/category-team/state/receipts-couples/size-fix-3-knits-before-2026-12-06.json.
