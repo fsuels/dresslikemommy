@@ -144,3 +144,28 @@
 - **Fixed:** es "Mamá y Bebé" on blue-watercolor (83 characters); fr "Maman et Moi" (74); es descriptions "Niños" → "Niñas" on three girls' dress listings.
 - **Alts:** all 5 already describe their photos, so no alt changes.
 - **12-26 list:** + pink-tropical #1 cover has a pastel Easter backdrop.
+
+## Unmatched chart rows (CEO yes: read first, fix only mine)
+- **red-gingham (mine):** the 24 unmatched were es "Niño/a" and it "Bambino/a" on a girls' set. Changed to "Niña" / "Bambina" inside the 2 tables only (12 cells each).
+  - Readback 2/2, 0 outdated.
+  - Audit across all 20 locales: unmatched 0, row_order 0, chart_loss 0 (280 checks).
+- **sunset-ombre, sky-blue and sunshine-daisy:** Family's (family sets with Father sizes, in Family's sweeps). Row list handed over in `mommy-to-family-chart-rows-2026-12-06.md`; nothing written.
+
+## Round 6 (length-checked before applying; pre-check passed first time)
+
+| Listing | Impressions 28d | Clicks |
+|---|---|---|
+| sunflower-print swimsuit | 8 (ja 7) | 2 |
+| navy-orange floral | 8 | 2 |
+| pastel-bloom | 8 | 1 |
+| blue-paisley swimsuits | 7 | 1 |
+| floral-smocked | 6 | 3 |
+
+- **Search pairs:** 15/15 in admin, 0 outdated; live 5/5.
+- **Fixed:**
+  - Titles of 74–77 characters on the sunflower swimsuit.
+  - navy-orange es/fr descriptions of 158/160 → ≤155.
+  - pastel-bloom es "Niños" → "Niñas".
+- **Alts:** all describe the photos, so no changes.
+- **12-26 list:** + navy-orange #3 has a pastel bunny backdrop; floral-smocked #3 has a pastel egg prop.
+- **Next-round candidate:** red-gingham es search title "Separados a cuadros rojos Mamá y yo" reads machine-made.

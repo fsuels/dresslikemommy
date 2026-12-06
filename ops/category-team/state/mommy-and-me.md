@@ -282,3 +282,4 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
   - Both listings are family listings; this went back to the CEO.
 - The CEO's private BuckyDrop match list for the 11 sellers without a source is in ~/.config/dresslikemommy/ (md + html with photos, variants and SKUs). Not in the repo.
 - 2026-12-06 evening: chart-loss audit 0 on my 5 two-chart listings; red-gingham Pants heading translated (14); round 5 SEO pairs done. Open: unmatched size rows on 4 two-chart listings (see mommy-next5-seo-alts).
+- 2026-12-06 evening: red-gingham es/it girl labels fixed (unmatched 0 on 280 checks); 3 family sets handed to Family (mommy-to-family-chart-rows-2026-12-06.md); round 6 SEO pairs done.
