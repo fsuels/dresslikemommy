@@ -15,7 +15,7 @@ category expert. No writes, no model calls, so it costs no tokens to run.
   5 bad_related_product        related_products entry that is not ACTIVE, fully unavailable, the product itself, or sleepwear
   6 design_repeat_untagged     Same design name ACTIVE in two categories and more than one version lacks dlm-design-repeat
   7 narrow_first_photo         First photo narrower than 500 px
-  8 paused_size_for_sale       Tracked variant with available <= 0 and inventory policy CONTINUE (still sells)
+  8 paused_size_for_sale       Tracked variant still for sale with total available (all locations) <= 0 and policy CONTINUE
 
 Usage: store_health_check.py [--json] [--report PATH] [--no-report]
 Writes ops/category-team/state/store-health-latest.md (handles only: no secrets, no vendor URLs).
@@ -177,7 +177,9 @@ def run_checks(data: dict) -> list[dict]:
                         "NOTE" if paused else level)
                     break
         oversell = [v["title"] for v in p.get("variants", [])
-                    if v.get("tracked") and (v.get("quantity") or 0) <= 0 and v.get("policy") == "CONTINUE"]
+                    # quantity = variant inventoryQuantity, already the sum over every location (CEO 2026-12-06).
+                    if v.get("tracked") and (v.get("quantity") or 0) <= 0 and v.get("policy") == "CONTINUE"
+                    and v.get("availableForSale")]
         if oversell:
             add("paused_size_for_sale", p, f"{len(oversell)} variant(s), e.g. {oversell[0]}")
         for ref in p.get("related", []):
