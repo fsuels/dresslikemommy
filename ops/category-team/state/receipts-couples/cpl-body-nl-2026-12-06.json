@@ -1,0 +1,26 @@
+{
+ "locale": "nl",
+ "date": "2026-12-06",
+ "writer": "Experto Couples (CEO claim: body native read, own couples listings)",
+ "field": "body_html (outside tables)",
+ "bodies": 1,
+ "fixes": 1,
+ "guards": "tables byte-identical, digits identical, banned words absent; checked before write",
+ "readback_ok": 1,
+ "live_check": "live /nl 1/1",
+ "before_copies": "private, not in repo",
+ "items": [
+  {
+   "handle": "red-diamond-knit-couples-sweaters",
+   "fixes": [
+    {
+     "old": "De hals, mouwen en onderkant zijn afgewerkt",
+     "new": "De hals, manchetten en onderkant zijn afgewerkt",
+     "why": "English says cuffs, not sleeves",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  }
+ ]
+}
