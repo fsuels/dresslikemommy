@@ -58569,3 +58569,10 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06 22:20Z Family part 115: applied 342 wrong-word fixes in 132 translated body_html (29 listings, 17 locales) after CEO go; slogans kept English, hi markup attributes restored to EN, ru ivory-stripe-cargo fabric nit (Calidad §77); 5 held stay held; parity bad 0; readback clean; rollback in ~/.config/dresslikemommy/rollback.
 
 - 2026-12-06 22:22Z Family part 116: applied 57 of Experto Siblings' 79 remainder findings (pt-BR/nl/da, 23 bodies) under CEO standing go; dropped 22 (15 da table column headers, 3 summer-plaid Hoodie headings that follow the English, 4 size-label tokens); pilot 3 first; parity bad 0; readback clean.
+
+## 2026-12-06T22:55Z - Couples: Double Heart price options rewritten to the floor rule (couples expert, Opus)
+
+- CEO correction: price() is only the quick price; the gate is ops/scripts/price_floor_check.py. Old option B ($36.99/$39.99) is withdrawn because it is below the floor.
+- Options for Frank: A = $44.99 / $54.99 both colours (as drafted; landed 45.4% / 48.8%); B = floor per colour, White $40.99 / $50.99, Red Raglan $43.99 / $53.99.
+- Floor is an ESTIMATE: freight 62.33 CNY interpolated at 300 g declared from the 2026-12-06 BuckyDrop YunExpress US clothing quote, FX 6.6459, domestic 8, services 13.5. A fresh quote for the real weight comes on the 1688 turn.
+- Dry runs: A changes 0 of 18 variants; B changes 18 of 18. Nothing written live; the product stays DRAFT.

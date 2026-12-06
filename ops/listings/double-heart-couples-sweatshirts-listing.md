@@ -102,6 +102,8 @@
 
 ## Price options (2026-12-06, waiting for Frank; CEO: do not change the price until he answers)
 - A = keep $44.99 / compare-at $54.99 on all 18 variants (the live navy raglan price).
-- B = canonical `price(cost, grams)` from ops/sourcing/autosource.py at 300 g with the fleece SKU CNY: White $36.99 / $46.99, Red Raglan $39.99 / $49.99.
+- B = price floor per colour from `ops/scripts/price_floor_check.py`: White $40.99 / compare-at $50.99, Red Raglan $43.99 / compare-at $53.99. The floor is an ESTIMATE: freight 62.33 CNY interpolated at 300 g declared, FX 6.6459, domestic 8, services 13.5. The 1688 turn reads a fresh freight quote for the real weight.
+- A at $44.99: White landed 45.4% / net 47.3%, Red Raglan landed 48.8% / net 44.0% (both above the floor).
+- The old B (quick `price()`, $36.99 / $39.99) is withdrawn (CEO 2026-12-06): it sits below the floor.
 - One write either way: `python3 ops/scripts/apply-dhcs-price-option.py --option A|B` (dry run), then add `--apply`. Rows: ops/listings/double-heart-couples-sweatshirts-price-options.json. The script stops on any unexpected live price and reads back after writing.
 - Colours in our record of the maker offer (read 2026-11-26): only White and Red-sleeve/apricot (Red Raglan), each as spring-autumn or fleece. No third colour is recorded; the 1688 turn checks whether the offer now shows more.

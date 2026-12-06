@@ -1,7 +1,7 @@
 {
  "handle": "double-heart-couples-sweatshirts",
  "product_id": "gid://shopify/Product/9610698588257",
- "decision_owner": "Frank (pending): A = keep $44.99 like the live navy raglan; B = canonical ops/sourcing/autosource.py price(cost, grams)",
+ "decision_owner": "Frank (pending): A = keep $44.99 both colours (as drafted, like the live navy raglan); B = price floor per colour from ops/scripts/price_floor_check.py. Old B (36.99/39.99) withdrawn by the CEO 2026-12-06: below the floor.",
  "canonical_inputs": "adult CNY fleece SKU (the one ordered): White 52, Red Raglan 62; 300 g declared on the offer; same for every adult size (Woman and Man)",
  "options": {
   "A": {
@@ -16,12 +16,12 @@
   },
   "B": {
    "White": {
-    "price": "36.99",
-    "compareAtPrice": "46.99"
+    "price": "40.99",
+    "compareAtPrice": "50.99"
    },
    "Red Raglan": {
-    "price": "39.99",
-    "compareAtPrice": "49.99"
+    "price": "43.99",
+    "compareAtPrice": "53.99"
    }
   }
  },
@@ -140,5 +140,6 @@
   "compareAtPrice": "54.99",
   "all_18": true
  },
- "rollback": "re-run the script with --option A --apply"
+ "rollback": "re-run the script with --option A --apply",
+ "floor_check": "price_floor_check.py --freight-cny 62.33 --fx 6.6459 --domestic-cny 8 --services-cny 13.5 (ESTIMATE: freight interpolated from the 2026-12-06 BuckyDrop YunExpress US clothing quote at 300 g declared; refresh with a fresh quote for the real weight on the 1688 turn). White floor 40.99; Red Raglan floor 43.99. At 44.99: White landed 45.41% net 47.34%; Red Raglan landed 48.77% net 43.99%."
 }
