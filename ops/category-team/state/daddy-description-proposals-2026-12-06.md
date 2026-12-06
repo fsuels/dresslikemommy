@@ -33,3 +33,12 @@ Listings: burgundy-trim-crew-daddy-and-me-sweaters, navy-cable-crew-daddy-and-me
 ## Also open (SEO meta, CEO yes like the earlier dad-and-child change)
 - red-striped-cuff-daddy-and-me-sweaters has NO meta description (seo.description and global.description_tag both empty), so Google writes its own snippet.
 - Proposed: `Matching red knit sweaters for dad and child with thin cream stripes at the cuffs and hem. Kids 6 months to 14 years, dad S-4XL.` (127 characters)
+
+## 5. Bestie Heart: which sizes are a bodysuit and which a t-shirt (added 2026-12-06, Calidad note)
+- Listing: daddy-baby-bestie-heart-matching-t-shirt-onesie-set-adorable-father-and-child-outfit (Valentine listing).
+- Evidence: there is no maker record in the repo. The size chart on the page itself shows Baby 6-9 months 41 cm and Baby 9-12 months 44 cm long, longer than Child 1 year at 37 cm. That fits a bodysuit for the Baby sizes and a t-shirt from Child 1 year. Confirm with the maker before applying, or keep the wording general.
+- Before: `Available in both t-shirt and onesie options for dad and baby`
+- After: `Baby 6-9 months and 9-12 months are bodysuits (onesies); Child 1 year to 10-12 years and all Father sizes are t-shirts.`
+- Before: `Sizes available for dads and infants for a snug and comfortable fit`
+- After: `Sizes from Baby 6-9 months to Child 10-12 years, and Father M to 2XL.`
+- Why: today a buyer of a 4-year size can't tell whether a t-shirt or a onesie arrives.
