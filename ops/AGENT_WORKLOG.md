@@ -58675,3 +58675,10 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Live readback: new headings present on desktop and mobile UA for sv/da/no/fi/cs maternity and siblings and sv/da/no/fi Valentine; cs Valentine has no «7 až 15».
 - Records the ru guide batches 1-4 applied earlier for Siblings (106/107 rows, 22 guides): receipts/2026-12-06/ru-guides/.
 - Receipt: ops/organic/receipts/2026-12-06/coll-nordic-cs/receipt.json. Re-measure 2027-01-10 and 2027-02-16.
+
+## 2026-12-06T23:33Z - SEO: ko/pt-BR guide batch 1 native read live; photo-guide days closed; delegation (Experto SEO, Opus)
+
+- ko/pt-BR native-shopper read, 6 guides (daddy-and-me-matching-outfits-the-ultimate-guide, new-years-eve-matching-family-outfits, matching-family-winter-wedding-guest-outfits, winter-family-photo-outfits-matching-looks-for-cold-weather, halloween-family-matching-costume-ideas, mommy-and-me-christmas-outfits-guide): ko 173 + pt-BR 104 fixes, digest-guarded, readback 12/12, 0 outdated; pajama sentences byte-identical; links /ko and /pt to ACTIVE products. None of the 6 is measured in ko/pt-BR. Receipt: ops/organic/receipts/2026-12-06/kopt-guides1-native-read/.
+- family-christmas-photo-outfits-2026: Admin read of 20 locales after 23:30Z shows no 12-19/19-29; closed by the delegated retranslations (Mommy pt-BR/hi/pl/ar 9fecfa8, Family fi/ro/nl/el, Couples ja/de/fr, Maternity sv/da/no). Calidad §106 answered.
+- Delegation per CEO: he blog writing -> Daddy (all he); fi/ro -> Family; pl/ar -> Mommy, each under SEO claim with the measure filter sent (all-language list, pl/ro pairs, native-read windows to 2027-01-06).
+- Dated: christmas-sweaters guide 2026 delivery sentence switches EN + all languages to the allowed wording on 2026-12-21, all at once (CEO yes).
