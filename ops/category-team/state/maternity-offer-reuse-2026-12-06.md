@@ -250,3 +250,9 @@ SEO got the 3 landing gaps (black, Easter, home at 10-13) with candidate listing
 
 ## Fanke turn prep
 Private gap list for the 24 Fanke listings written (fanke-24-gaps-2026-12-06.md in sourcing-private): 14 have no confirmed release year in the recipe; most list one vendor size we do not offer (US 16W); colour photos complete. The 3 one-size sets already name 曹县弯月 in their recipes, so the 1688 turn needs no page for them.
+
+## Feather robe pairs, Dutch remaining 21, de/fr/es check (2026-12-06 ~21:00Z)
+- Feather robe (CEO yes, this only): search pairs in pl/ro/it/da/no/fi/cs rewritten without house-robe words (szlafrok, robă, vestaglia, morgenkåbe/-kåpe, aamutakki, župan), titles ≤65, descriptions ≤155, both fields together; pl uses Calidad's title. Readback 7/7. English, photos, alts, options, stock pause and body untouched; the exclusion stays for everything else.
+- Dutch on the other 21 active listings: 19 over the limit, rewritten (readback 19/19). One description first went live at 157 characters (the apply ran after a failed length check); corrected to 152 minutes later and read back. Lesson: the apply step must stop when the plan check fails.
+- de/fr/es length check on 30 listings (feather robe excluded): only ruffle-trim-v-neck-tiered-train is over, title only (de 81, fr 71, es 82). Reported, not changed.
+- SEO's English maternity guide colours confirmed in Admin (all ACTIVE, 13/13 sizes per named colour).
