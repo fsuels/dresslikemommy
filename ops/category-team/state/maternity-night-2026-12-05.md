@@ -129,3 +129,19 @@ Description gaps (English descriptions on live listings are out of my scope; pro
 - Rollback: before-state saved privately.
 - Merchant re-measures in 28 days.
 - Open copy point from Calidad, for the CEO to decide: the maker's waistband sits at the natural waist, while our photos show it above the bump.
+
+## Valentine 2027 batch (CEO)
+
+- Tagged "Valentine's Day", now in the Valentine collection: floral cape, ruffle-trim V-neck, organza puff-sleeve, sheer ruffle collar, rose-hem, one-shoulder rosette cape.
+  - Receipt: `receipts/maternity-2026-12-05/valentine-tags.json`.
+  - 13 red or pink maternity gowns are now in the collection. Nude Blush was left out because it reads as beige.
+- SEO handle list (ordered): shared notes file `maternity-valentine-2027-handles-for-seo-2026-12-05.md`.
+- New colours from saved maker data, after Calidad PASS:
+  - Deep-V: Red.
+  - Ruffle-slit: Fuchsia Pink.
+  - 91 variants each, same price as the other colours.
+  - Readback: `quality-maternity-valentine-colours-2026-12-06.md`.
+  - No other gown has an unlisted maker red or pink that fits under the 100-variant cap. Exception: the feather robe's Red, skipped because the maker photo does not show the same robe.
+- Top 10 by 90-day sessions with no order. Checked on mobile and by Admin data: first photo, gallery order, variant photos, size chart labels, translations (no outdated or missing in 20 locales), option value translations, made-to-order line.
+  - Handles: ruffled tulle, strapless mermaid, tiered sweetheart, ruffle-slit, cloud-sleeve, feather robe, bloom fishtail, ruffle-trim V-neck, sheer ruffle robe, floral cape.
+  - No defect in my scope.
