@@ -10,3 +10,4 @@
 
 ## Follow-up 2026-12-06 22:52:49Z (`writes_el_white_rosette_M.json`)
 - CEO yes: in the el white-rosette size-range line, the Greek «Μ» became a Latin «M» to match the button «Μητέρα M». Readback ok. The role word «μαμά» still differs from the button «Μητέρα»; it was not changed.
+- 2026-12-06 22:57:11Z (CEO yes, rule b): role word «μαμά M» → «Μητέρα M» to match the button. Readback ok. `writes_el_white_rosette_role.json`.
