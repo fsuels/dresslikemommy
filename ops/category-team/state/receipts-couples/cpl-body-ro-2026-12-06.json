@@ -1,0 +1,104 @@
+{
+ "locale": "ro",
+ "date": "2026-12-06",
+ "writer": "Experto Couples (CEO claim: body native read, own couples listings)",
+ "field": "body_html (outside tables)",
+ "bodies": 6,
+ "fixes": 9,
+ "guards": "tables byte-identical, digits identical, banned words absent; checked before write",
+ "readback_ok": 6,
+ "live_check": "live /ro 2/2",
+ "before_copies": "private, not in repo",
+ "items": [
+  {
+   "handle": "navy-raglan-couples-sweatshirts",
+   "fixes": [
+    {
+     "old": "ținută asortată ușoară",
+     "new": "ținută asortată simplă",
+     "why": "\"ușoară\" reads as light-weight",
+     "n": 2
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "nordic-yoke-couples-sweaters",
+   "fixes": [
+    {
+     "old": "look asortat ușor",
+     "new": "look asortat simplu",
+     "why": "\"ușor\" reads as light-weight",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "red-heart-couples-sweaters",
+   "fixes": [
+    {
+     "old": "Un tricot dulce pentru voi doi",
+     "new": "Un pulover drăguț pentru voi doi",
+     "why": "calque \"sweet knit\"",
+     "n": 1
+    },
+    {
+     "old": "tricot rib",
+     "new": "tricot reiat",
+     "why": "English \"rib\"; reiat as elsewhere",
+     "n": 2
+    },
+    {
+     "old": "look asortat ușor",
+     "new": "look asortat simplu",
+     "why": "\"ușor\" reads as light-weight",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "nordic-half-zip-couples-sweaters",
+   "fixes": [
+    {
+     "old": "look asortat ușor",
+     "new": "look asortat simplu",
+     "why": "\"ușor\" reads as light-weight",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "vintage-argyle-couples-sweaters",
+   "fixes": [
+    {
+     "old": "tricot rib",
+     "new": "tricot reiat",
+     "why": "English \"rib\"; reiat as elsewhere",
+     "n": 1
+    },
+    {
+     "old": "look asortat ușor",
+     "new": "look asortat simplu",
+     "why": "\"ușor\" reads as light-weight",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "red-cable-crew-couples-sweaters",
+   "fixes": [
+    {
+     "old": "cu guler rotund și garnitură crem la decolteu",
+     "new": "cu guler rotund și borduri crem la decolteu",
+     "why": "\"garnitură\" is not trim",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  }
+ ]
+}
