@@ -399,3 +399,4 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
 - 2026-12-06 evening: CEO-ordered truth fixes, 4 written live: top-dad (ar, ja) and cow-print (hi, ko), body text only. The exclusion stays for everything else on those listings.
 - 2026-12-06 night: 2 Greek search titles on classic-paisley and tropical-flair trunks fixed (English "Daddy and Me" prefix removed; Calidad §86). Both live.
 - 2026-12-06 night: printed-slogan rule applied. 11 body fixes on 7 listings (ja/hi/he/ko) restore the English print text; sweep covered 9 slogan listings × 20 languages (receipt daddy-printed-slogans-english).
+- 2026-12-06 night: Couples cross-read applied, 71 of 82 fixes (52 body writes, ar/he/hi/ja/ko), incl. ar Christmas on 5 sweaters, pizza cotton blend, he top-dad onesie, ko couple wording. 11 not applied (top-dad style, cow-print), 6 aside held for CEO. Receipt daddy-couples-crossread-apply.
