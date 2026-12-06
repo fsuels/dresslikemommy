@@ -107,3 +107,29 @@
 - The old B (quick `price()`, $36.99 / $39.99) is withdrawn (CEO 2026-12-06): it sits below the floor.
 - One write either way: `python3 ops/scripts/apply-dhcs-price-option.py --option A|B` (dry run), then add `--apply`. Rows: ops/listings/double-heart-couples-sweatshirts-price-options.json. The script stops on any unexpected live price and reads back after writing.
 - Colours in our record of the maker offer (read 2026-11-26): only White and Red-sleeve/apricot (Red Raglan), each as spring-autumn or fleece. No third colour is recorded; the 1688 turn checks whether the offer now shows more.
+
+## Draft readiness pass (2026-12-06, CEO batch; nothing activated)
+- Translations: all 20 locales read against the English (title, SEO title and description, option labels, 4 alts, body; tables out of scope) under today's lessons (English lettering stays, body size labels identical to the size buttons, no stock or shipping claims, adult-only audience, fleece = inside lining, print vs embroidery). 14 fixes applied to the draft and read back 14/14, none outdated:
+  - ar: SEO description said the collar is fleece-lined (now the sweatshirt is lined inside); alts 1-2 singular/dual mismatch.
+  - fr title: missing «à». pt-BR body: «Dia de São Valentim» ×2 → «Dia dos Namorados» (store convention for couples).
+  - pl alts 1-2: «dopasowanych» (close-fitting) → «pasujących do siebie» (matching). fi alts 1-2: «yhteensopivissa» (compatible, devices) → «samanlaisissa».
+  - ru body: «cm» → «см» ×2. hi body: raglan spelling aligned with the colour button ×2.
+  - Clean: cs, da, de, el, es, he, it, ja, ko, nl, no, ro, sv. Body size lines match the buttons in all 20.
+  - Seed files updated to match: translation-seed-double-heart-couples-sweatshirts.json, alt-translations-double-heart-couples-sweatshirts.json.
+- Photo per colour: Red Raglan's 9 variants → image 1 (couple in Red Raglan); White's 9 variants → image 2 (couple in White). Images 3-4 are the flat lays. Alts present in English and 20 locales.
+
+## What changes after the maker re-read (exact list; nothing else moves)
+Our record of the offer (read 2026-11-26): small red EMBROIDERED double heart on the flat lay; colours White and Red-sleeve/apricot, each spring-autumn or fleece; adult S-4XL; 300 g declared on every SKU; dl 2. The body today says «Print:» and never says embroidered.
+
+| Re-read result | What changes |
+|---|---|
+| Heart is embroidered (record says so) | EN body «Print:» line: «A small double heart sits on the left chest» → «A small embroidered double heart sits on the left chest»; same sentence in 20 locales (body only); add tag «Embroidered». Title, SEO, alts, images: no change. |
+| Heart is printed | No change. |
+| Fleece SKU still offered with a fleece inside | No change; fulfilment orders the FLEECE SKU only (the spring-autumn SKU is thinner and cheaper; never substitute). |
+| Fleece SKU gone or not fleece inside | Remove «fleece-lined» from: EN body first line and «Print:» line, SEO description, and the same three places in 20 locales; ko meta wording (Calidad §79) goes with it. Price floor drops (unit cost falls), so recheck. |
+| Adult S-4XL still in stock, both colours | Option to add Man 2XL = maker 4XL (2 new variants, a chart row, «Man M through Man 2XL» size lines in 21 languages, option-value translations, shopify.size 2XL). Only if the CEO wants it; the build stays S-3XL / M-XL otherwise. |
+| A size below 4XL is out of stock in either colour | Delete those variants and chart rows; fix the size lines in 21 languages. |
+| A third colour with its own photo | New Color value + 9 variants, one couple photo (Codex), one adult flat lay, alts in 21 languages, tags; floor re-run at its SKU cost. |
+| Red-sleeve colour delisted | Delete 9 Red Raglan variants; image 1 (hero) must be replaced by the White couple photo; remove Red Raglan from title-free fields (SEO description, tags, alts). |
+| dl ≥ 3 (not 48 h) | Stays DRAFT; no activation (gate). |
+| Fresh freight quote for the real weight | Re-run price_floor_check.py with that quote and FX; if a floor moves above 44.99, the A/B options above are rewritten for Frank. Today's estimate is 300 g → CNY 62.33 (2026-12-06 quote, interpolated). |
