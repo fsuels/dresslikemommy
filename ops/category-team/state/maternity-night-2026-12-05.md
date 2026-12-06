@@ -113,3 +113,19 @@ Description gaps (English descriptions on live listings are out of my scope; pro
 - Red couple photos added as the last gallery photo on the tiered gown (11 photos) and the dotted gown (10 photos). The first photos are unchanged.
 - Live readback: 13/13 Red variants available with a photo; the other 78/78 are still linked.
 - Note: Red stock sits at the main location only (the other colours have 100 at two locations).
+
+## Deep-V first photo shows the bump (Merchant 765 impressions / 0 clicks in 28 days; Calidad PASS 2026-12-05)
+
+- `deep-v-tiered-ruffle-tulle-maternity-gown` is the only listing whose first photo hid the bump. The other 30 were checked from a contact sheet of first and second photos.
+- New studio side-profile photo is now photo 1, full length with the bump visible.
+- Photo order now:
+  1. New side profile
+  2. Outdoor
+  3. Old head-on photo, kept as the front view
+  4. Dress form
+  5. Couple
+  6–10. The 5 new side-profile colour photos, which replace the 5 head-on colour photos (deleted)
+- 78/78 variants are linked: each colour's 13 variants to its own new photo. The live storefront agrees.
+- Rollback: before-state saved privately.
+- Merchant re-measures in 28 days.
+- Open copy point from Calidad, for the CEO to decide: the maker's waistband sits at the natural waist, while our photos show it above the bump.
