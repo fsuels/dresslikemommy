@@ -302,3 +302,12 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
 - **Close-ups at #3 for 11-25:** 4 new crops sent to Calidad and not applied (ruffle-cloud, organza, sheer robe, one-shoulder borderline). Five listings have no clean crop possible.
 - **1688 turn plan:** written at the top of this file.
 - Receipt: `ops/category-team/receipts/maternity-2026-12-06/alts-15-locales-valentine-plus-closeups.json`.
+- **Close-ups 11-25 after Calidad:**
+  - **ruffle-cloud:** PASS, applied at #3. Hero unchanged, 14 variant links unchanged, alt in 20 languages (readback 20/20), live on EN, /de and /ja.
+  - **organza, sheer burgundy robe, one-shoulder:** FAIL, so they stay without a #3 until a sharper, uncut 1688 photo is available (1688 plan, step 2).
+  - Receipt: `receipts/maternity-2026-12-06/closeup-ruffle-cloud.json`.
+- **Merchant's weak pages (dotted tulle 4.3% add-to-cart, tiered-ruffle 2.1%, pleated V-neck 0%), read at 375 px:**
+  - **Delivery date:** already next to the price ("Estimated delivery: Jan 4 – Jan 11" plus the line about arriving after Christmas).
+  - **Bump sizing line:** "Choose by your bust today; the empire waist and full skirt leave room for the bump" exists, but sits far down in the description, below the fold.
+  - **First screen:** the photo only, at full width; this is an owner rule, so no change.
+  - **Cheapest test:** show that sizing sentence right under "2. CHOOSE SIZE". That is a theme change, owned by the theme owner. Proposed to the CEO; not mine to apply.
