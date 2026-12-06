@@ -353,3 +353,9 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
   - black-bow fi: «mukana toimitetuissa kuvissa näkyvän» removed.
   - Stray «.» between list items removed on ivory-ruffle (he/no/sv), ivory-dot (he/sv), ivory-tiered-ruffle (he/no/sv) and blush-garden swimsuits (da/no/sv).
   - Merchant told before and after. Receipts: ops/organic/receipts/2026-12-06/mm-q49/.
+- 2026-12-06 21:26:04Z–21:26:38Z, native it/pt-BR/nl/pl read of the same next 20: 80 body fixes (it 6, pt-BR 15, nl 29, pl 30). Readback matches, none outdated, tables, digits and fibres unchanged.
+  - pt-BR: «Mamãe & Eu» calques removed; «maiô» changed to «biquíni» where the English says two-piece.
+  - nl: English leftovers and title case fixed; «jumelage» and «gerimpeld» → «ruches».
+  - pl: «stanik» (bra) → «góra»; «Bezrękawnik»; 3 English «Mommy & Me» removed.
+  - Calidad §50 passed 8fdd267 and §51 passed 67d9f36. Two English search titles over 65 characters (navy-gingham-bow, navy-pearl-gingham) were sent to the CEO.
+  - Merchant told before and after. Receipts: ops/organic/receipts/2026-12-06/mm-ipnp-next20c/.
