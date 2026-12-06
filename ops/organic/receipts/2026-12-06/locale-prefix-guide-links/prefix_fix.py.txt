@@ -1,0 +1,67 @@
+# Add the missing locale prefix to internal links in article translations (body_html).
+# Guards: only /products/, /collections/, /blogs/, /pages/ hrefs; prefix-only change; skip hrefs inside
+# sentences with pajama words; product targets must be ACTIVE; readback exact. Dry run unless --apply.
+import sys,re,json,datetime; sys.path[:0]=["ops/scripts","."]; import organic_engine as oe; a=oe.Admin()
+g=lambda q,v:(lambda r:r.get("data",r))(a.gql(q,v))
+S="/private/tmp/claude-501/-Users-fsuels-Projects-dresslikemommy/0e19fe3a-a196-427a-8e33-559610f2e719/scratchpad"
+APPLY="--apply" in sys.argv
+ARG=dict(x.split("=",1) for x in sys.argv[1:] if "=" in x)
+OUT=ARG.get("out","locale-prefix-guide-links.json")
+PJ=re.compile(r'(?i)pyjama|pijama|pajama|schlafanz|pigiam|piżam|pyžam|πιτζάμ|пижам|パジャマ|잠옷|פיג|بيجام|पजाम|nattøy|pyjamas|pidžam')
+PFX={"pt-BR":"pt"}
+locs=[x["locale"] for x in g("query{shopLocales{locale published primary}}",{})["shopLocales"] if x["published"] and not x["primary"]]
+hm={};c=None
+while True:
+  r=g("query($c:String){articles(first:250,after:$c){nodes{id handle isPublished} pageInfo{hasNextPage endCursor}}}",{"c":c})["articles"]
+  for n in r["nodes"]: hm[n["id"]]=(n["handle"],n["isPublished"])
+  if not r["pageInfo"]["hasNextPage"]: break
+  c=r["pageInfo"]["endCursor"]
+st={}
+def active(h):
+  if h not in st:
+    p=g("query($h:String!){productByHandle(handle:$h){status}}",{"h":h})["productByHandle"]; st[h]=p and p["status"]
+  return st[h]=="ACTIVE"
+rec={"unit":"locale prefix on internal guide links, all locales","items":[]}; tot=0; skipped=[]
+for l in locs:
+  if "locale" in ARG and l!=ARG["locale"]: continue
+  p="/"+PFX.get(l,l.lower())+"/"
+  c=None
+  while True:
+    r=g("query($c:String,$l:String!){translatableResources(resourceType:ARTICLE,first:100,after:$c){nodes{resourceId translatableContent{key digest} translations(locale:$l){key value outdated}} pageInfo{hasNextPage endCursor}}}",{"c":c,"l":l})["translatableResources"]
+    for n in r["nodes"]:
+      h,pub=hm.get(n["resourceId"],("?",False))
+      if "handle" in ARG and h!=ARG["handle"]: continue
+      if not pub or "pajama" in h or h=="christmas-morning-matching-family-outfits": continue
+      tb=[t for t in n["translations"] if t["key"]=="body_html"]
+      if not tb: continue
+      v=tb[0]["value"]; segs=re.split(r'(?<=[.!?>])',v); out=[]; nfix=0
+      for s in segs:
+        def rep(m):
+          global nfix
+          u=m.group(1)
+          if not re.match(r'/(products|collections|blogs|pages)/',u): return m.group(0)
+          if PJ.search(s) or PJ.search(u): skipped.append((l,h,u,"pajama")); return m.group(0)
+          pm=re.match(r'/products/([^/?#"]+)',u)
+          if pm and not active(pm.group(1)): skipped.append((l,h,u,"not active")); return m.group(0)
+          nfix+=1; return 'href="'+p+u[1:]+'"'
+        out.append(re.sub(r'href="(/[^"]*)"',rep,s))
+      nv="".join(out)
+      if nv==v: continue
+      tot+=nfix; it={"locale":l,"handle":h,"links_fixed":nfix,"outdated_before":tb[0]["outdated"]}
+      if APPLY:
+        dg={x["key"]:x["digest"] for x in n["translatableContent"]}
+        res=g(oe.TRANSLATIONS_REGISTER_M,{"id":n["resourceId"],"t":[{"locale":l,"key":"body_html","value":nv,"translatableContentDigest":dg["body_html"]}]})
+        got=[x for x in g("query($id:ID!,$l:String!){translatableResource(resourceId:$id){translations(locale:$l){key value}}}",{"id":n["resourceId"],"l":l})["translatableResource"]["translations"] if x["key"]=="body_html"][0]["value"]
+        it["errors"]=res["translationsRegister"]["userErrors"]; it["readback_ok"]=got==nv
+        it["before"]=v; it["after"]=nv
+      rec["items"].append(it)
+    if not r["pageInfo"]["hasNextPage"]: break
+    c=r["pageInfo"]["endCursor"]
+print("links fixed",tot,"resources",len(rec["items"]),"skipped",len(skipped))
+print("by locale",{l:sum(i["links_fixed"] for i in rec["items"] if i["locale"]==l) for l in locs})
+print("outdated_before",sum(1 for i in rec["items"] if i["outdated_before"]))
+print("skipped sample",skipped[:8])
+if APPLY:
+  print("readback all ok",all(i.get("readback_ok") and not i.get("errors") for i in rec["items"]))
+  rec["skipped"]=skipped; rec["saved_at_utc"]=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+  json.dump(rec,open(S+"/"+OUT,"w"),ensure_ascii=False,indent=1)
