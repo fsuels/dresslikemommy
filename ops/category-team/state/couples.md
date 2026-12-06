@@ -221,3 +221,4 @@ Unbranded only (skip AMI/CDG/Kith).
 - 2026-12-06 Couples own-listing pt-BR body read: 5 bodies, 6 fixes («combinando fácil» → «combinando simples»); live /pt 2/2 at 20:21Z. Open question to CEO: pt-BR copy says «Dia dos Namorados» (Brazil = 12 June) for Valentine's.
 - 2026-12-06 Couples own-listing ja body read: 3 bodies, 7 fixes (half-width colons in labels → full-width); text native; live /ja 1/1 at 20:22Z.
 - 2026-12-06 Couples own-listing he body read: 5 bodies, 10 fixes («מראה תואם קל» → «פשוט», cuffs not sleeves, «מתוק» → «חמוד»); live /he 2/2 at 20:22Z.
+- 2026-12-06 Couples own-listing ko body read: 2 bodies, 2 fixes («밸런타인», «부담 없는 커플룩»); live /ko 1/1 at 20:22Z.
