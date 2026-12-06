@@ -298,3 +298,14 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
 - 2026-12-06 SEO length he: 19 title+description pairs rewritten together (title ≤65 incl. brand, search phrase first; description 110–155); readback OK; receipt ops/organic/receipts/2026-12-06/daddy-seo-length/he.
 - 2026-12-06 SEO length ja: 6 title+description pairs rewritten together (title ≤65 incl. brand, search phrase first; description 110–155); readback OK; receipt ops/organic/receipts/2026-12-06/daddy-seo-length/ja.
 - 2026-12-06 SEO length ko: 6 title+description pairs rewritten together (title ≤65 incl. brand, search phrase first; description 110–155); readback OK; receipt ops/organic/receipts/2026-12-06/daddy-seo-length/ko.
+- 2026-12-06T19:40Z SEO length pass done:
+  - 486 pairs over 17 languages; one commit per language, the search phrase first in each title.
+  - Rescan: 0 over in scope. Still over: the cow print (Frank's rename) and Family's cardigan (Family takes it).
+  - Slip: the cardigan was in my handle list (census = Family). Its ro/it pairs were written, then restored to the exact before-values minutes later (readback equal), and Family was told. The cardigan is now out of my lists.
+- Dash fixes (receipt ops/organic/receipts/2026-12-06/daddy-dash-topdad):
+  - Top Dad pl: 4 label cells «–» → «-» on CEO yes. Only those 4 characters changed; Top Dad stays frozen otherwise. All 4 notes = EN.
+  - fi: 6 cells on 2 Hawaiian shirts; audit 0.
+- Next 1688 turn (CEO 2026-12-06, after Merchant batch 34):
+  1-2) father-son knit sweaters (cable/crew/half-zip, non-Christmas winter colours, adult + kids in one offer, strict-gate makers, not 四喜/合肥野狼魅力);
+  3) 涟可 plaid shirt only if the card shows 48 h, else a 3rd sweater;
+  4) big-trouble source photo confirm; green-stripe moves to the next turn.
