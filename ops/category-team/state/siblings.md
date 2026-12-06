@@ -5,7 +5,7 @@ Brother and sister matching outfits. Dropshipping only: no stock, warehouse, shi
 ## State
 Verified 2026-12-06 (Admin and storefront readback; receipts under `ops/category-team/receipts/`):
 - Kids-only siblings listings live: red-diamond-knit, navy-raglan, burgundy-heart-knit, cable-knit, teddy-bear, nordic-hearts, red-truck, pumpkin-patch (sweaters/sweatshirts) and cozy-fleece pajamas. Every one has 5 or more photos.
-- The collection order is winter-first (receipts siblings-collection-order-2026-12-06b/c).
+- Collection order (2026-12-06d): 8 kids-only cards at 1-8, then 5 Family Matching cards at 9-13, the rest, pajamas last. CEO compares clicks; reversible from receipt 06d.
 - Photo depth: a snowy head-to-shoes photo plus a flat-lay close-up on siblings cards and on Family Matching rounds 3-5 (receipts siblings-photo-depth*, family-christmas-, family-winter-knits-, family-heart-sweatshirts-photo-depth-2026-12-06).
 - No siblings build from best sellers is eligible: landed cost is over 50% at current prices. The CEO took pricing to the owner.
 - Owner hold: children's loose sleepwear (cozy-fleece, plaid-reindeer pajamas) is not promoted or linked from guides.
@@ -37,3 +37,4 @@ Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/wint
 - 2026-12-06: photo depth rounds 1-5 (Calidad PASS 6, 5, 10, 12, 8).
 - 2026-12-06: state file created; 1688 queue written for the next TURN.
 - 2026-12-06: related lists on teddy-bear, nordic-hearts, red-truck, cable-knit and cozy-fleece (Calidad FAILs); mobile check of collection cards 1-12 (none sold out, no adult-only hero; 5 family cards show parents with children).
+- 2026-12-06: collection reordered children-first (receipt siblings-collection-order-2026-12-06d).

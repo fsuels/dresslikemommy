@@ -57966,3 +57966,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - Each now has 6 in-stock siblings knits and sweatshirts, with matching Christmas designs first; no pajamas and nothing sold out. No other active version of these designs exists.
   - Readback: Admin matches; live bottom row shows the same 6 in English and Spanish on all five pages.
   - Receipt: `ops/category-team/receipts/siblings-related-products-2-2026-12-06.json`.
+
+- 2026-12-06T02:56Z siblings (Claude): siblings collection now shows children first (CEO decision). The 8 kids-only cards are at 1-8 in their current relative order; the 5 Family Matching cards that were in the top 12 are at 9-13; the rest keep their order and pajamas stay last.
+  - Admin readback matches; phone readback (375 px) shows brother-and-sister photos at 1-8 and nothing sold out.
+  - Reversible from the before list in `ops/category-team/receipts/siblings-collection-order-2026-12-06d.json`. The CEO compares clicks.
