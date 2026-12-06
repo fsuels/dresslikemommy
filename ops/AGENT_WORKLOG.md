@@ -58212,3 +58212,6 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 ## 2026-12-06T13:25Z - Family Matching part 33: 1688 turn, found 0 (family-matching expert, Opus)
 - CEO TURN. Followed list + 1 sweatsuit search; 4 offer pages; no login or slider; lock written and removed; rotation result recorded (found 0).
 - Fails: 意雅贝贝 shop pickup 90%; 诺言 tracksuit 15-day dispatch; 汐小逗 shop 1 year; 洋泰 set is a 2025 design. New maker to watch: 东莞洋泰服饰 (13 y, 100% pickup, 48 h).
+
+## 2026-12-06T14:25Z - Family Matching part 35: 1688 turn 2, found 0, 1 HOLD (family-matching expert, Opus)
+- CEO TURN. 洋泰 list read: no 2026 sweatsuit set. HOLD on its Fall 2026 heart sweatshirt + sweatpants (no stated 48 h promise). Lock written and removed; rotation result recorded.
