@@ -280,3 +280,4 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
   - Live mobile: the picker loads (पिता/बच्चा/शिशु), and the notes = EN on 3 samples (sent to Calidad).
   - Other 9 listings in hi still say «बच्चों के लिए …» (73 values), but the picker loads and the notes are correct (navy-cable, navy-raglan checked), so this is cosmetic only; nothing written.
   - Colour proposed to Merchant: mr-fix-it Black, bestie-heart White (from photos and alts); the CEO decides.
+- 2026-12-06T18:43Z colour on CEO yes: shopify.color-pattern written on mr-fix-it = [Black], bestie-heart = [White] (both empty before; the same metaobjects as the other tees). Merchant told before and after. he palm shirt (Family's flag): «ילד בן שנה» → «ילד 1 שנה» in the table, to match the option value; audit 0; note = EN. Receipt ops/organic/receipts/2026-12-06/daddy-colour-he-palm.
