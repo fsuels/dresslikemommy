@@ -11,9 +11,8 @@
     the line is the listing's own first description bullet when its label says what is
     included ("What you get:" and its translations). If the description does not say it,
     nothing is shown (no guessing).
-  - Other listings: only with the builder AND both a child and an adult size group, the
-    existing locale key products.product.matching_set.copy ("Pick a size for each person.
-    Priced per piece."). Single-person items (for example maternity gowns) show nothing.
+  - Other listings: nothing. Owner (2026-12-06): the builder header already says "Pick a size
+    for each person. Priced per piece."; this line repeated it under the price.
   No totals, chips or lists.
 {%- endcomment -%}
 {%- liquid
@@ -37,37 +36,6 @@
       assign pn_first = pn_text | split: '. ' | first
       if pn_first != pn_text
         assign pn_text = pn_first | append: '.'
-      endif
-    endif
-  elsif matching_context
-    assign pn_child = false
-    assign pn_adult = false
-    for pn_variant in product.variants
-      for pn_option in pn_variant.options
-        capture pn_key
-          render 'dlm-facet-size-group', label: pn_option
-        endcapture
-        case pn_key
-          when 'girl', 'boy', 'child', 'baby'
-            assign pn_child = true
-            break
-          when 'mother', 'father', 'adult'
-            assign pn_adult = true
-            break
-        endcase
-      endfor
-    endfor
-    if pn_child and pn_adult
-      capture pn_multi
-        render 'dlm-multipiece-flag', product: product
-      endcapture
-      if pn_multi contains 'true'
-        assign pn_text = 'products.product.matching_set.copy_person' | t
-      else
-        assign pn_text = 'products.product.matching_set.copy' | t
-      endif
-      if pn_text contains 'translation missing'
-        assign pn_text = ''
       endif
     endif
   endif

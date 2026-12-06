@@ -58202,3 +58202,9 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Owner (chat, with screenshot): the "Size guide & fit" text link above the square "Size Chart" button in the matching-set builder is a duplicate; keep the button.
 - Changed: `sections/main-product.liquid` no longer loads `dlm-size-chart-link.css` / `dlm-size-chart-link.js` (added 2026-09-27, commit 24627d0). The asset files stay in the theme, unused. The square Size Chart button and the inline chart are untouched.
 - Rollback: restore the two include lines.
+
+## 2026-12-06T08:25Z CEO: "Priced per piece" shown once on the product page (owner order)
+
+- Owner (chat): "Pick a size for each person. Priced per piece." is duplicated on the product page.
+- Changed: `snippets/dlm-pdp-piece-note.liquid` no longer prints that line under the price on builder listings; the builder header keeps it. The "What you get" line for multi-piece set listings is unchanged.
+- Rollback: restore the `elsif matching_context` branch of the snippet.
