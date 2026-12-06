@@ -359,3 +359,7 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
   - Every write read back equal, tables byte-identical, 0 outdated; live: 3/3 es, 5/5 ja meta, 20/20 sampled 7-language fixes.
   - Not fixed (needs a decision): he/hi transliterate print slogans («Beer Monster», «Daddy + Me»); ru/el size notes use Latin "cm"; older tee/Hawaiian pages say plain "cotton" where some English versions say "cotton blend".
   - Receipts ops/organic/receipts/2026-12-06/daddy-es-vosotros-ja-tshirt and daddy-native-rest24-ru-el-ar-hi-he-ja-ko.
+- 2026-12-06 20:20Z (CEO): read-only fabric and structure-parity check, no writes.
+  - Fabric: 29/32 tee and shirt pages agree on cotton (field, English, 20 languages). The field and the English disagree on bestie-heart, ctrl-c-ctrl-v and pizza-slice (English "cotton blend", field Cotton only); listed for the CEO, not written.
+  - Parity: 960/960 pairs match in paragraphs, bullets, tables and rows. Only 48 pairs drop inline bold, which is cosmetic.
+  - Receipt ops/organic/receipts/2026-12-06/daddy-fabric-and-parity-check.
