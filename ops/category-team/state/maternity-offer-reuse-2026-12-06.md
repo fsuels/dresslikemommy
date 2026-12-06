@@ -37,3 +37,31 @@ The other 24 listings sell every colour their maker data shows. Most of these ma
 - **Translations:** I wrote the 20 languages by hand, reusing the store's existing colour translations, and re-registered all of them. 27 × 20 are OK, with none outdated.
 - **Live check:** English, /de and /ja show the new alts, and none of the old-style alts remain.
 - **Receipt:** ops/category-team/receipts/maternity-2026-12-06/alts-top10-colour-photos-rewrite.json (before values for rollback).
+
+## Alt check, the other 21 listings (2026-12-06)
+- **Found:** 24 generic alts. I fixed 19:
+  - sheer-collar: 3
+  - sheer robe gown: 4
+  - floral cape: 1 (White)
+  - cloud-ruffle: 6
+  - one-shoulder: 3
+  - tie-waist: 1 (Emerald Green)
+  - cream set: 1 (the photo with the hat)
+- **Method:** I looked at each photo and wrote what it shows, within 140 characters. The 20 languages are hand-written, with the store's colour names. 19 × 20 OK, none outdated.
+- **Left on purpose:** the feather robe's 5 colour-photo alts. Those photos are being checked and probably replaced in the 1688 turn, so the alts get written with the new photos.
+- The other 13 listings already had descriptive alts on every photo.
+- **Receipt:** ops/category-team/receipts/maternity-2026-12-06/alts-other21-colour-photos-rewrite.json
+
+## Native-shopper read of the es/de/fr product titles, all 31 (2026-12-06)
+- **Result:** 83 of 93 read naturally and match the product. I fixed 10:
+  - **Sheer robe gown:** de was ungrammatical ("Umstandsrobe und mehrlagigen Rüschen", now "mit"). fr said "robe de chambre", which means housecoat; it is now "robe-cape".
+  - **White lace set,** es/de/fr: the halter top was called "high neck and off-shoulder", which contradicts itself. It is now "top halter" / "Neckholder-Spitzentop" / "col américain".
+  - **Tiered-ruffle and pleated-ruffle,** de: the awkward compound "Umstands-Fotoshootingkleid" became "Umstandskleid fürs Fotoshooting".
+  - **Bloom fishtail,** es/de/fr: "mangas de flores" / "Blüten-Puffärmel" / "fleuries" described flowers the gown does not have. The sleeves are ruffled puffs, so it now says "de volantes" / "Rüschen-Puffärmel" / "à volants".
+- **Checks:** readback OK on all 10, and the live H1 was read on fr, de and es.
+- **Receipt:** ops/category-team/receipts/maternity-2026-12-06/titles-es-de-fr-native-read-fixes.json
+
+## Swedish search fields, Calidad batch 19 WATCH (2026-12-06)
+- **Fixed:** dotted, ruffle-slit, tiered-ruffle, deep-V, pleated-ruffle and tiered-sweetheart now have sv titles of 59–62 characters and descriptions of 143–159. The keyword is "gravidklänning för fotografering".
+- **Checks:** 0 outdated, 0 missing.
+- **Receipt:** ops/category-team/receipts/maternity-2026-12-06/seo-sv-6-length-fix.json
