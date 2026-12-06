@@ -544,15 +544,15 @@ One block per Pin: destination, image, title, description, board, status. See OF
 
 ## Pin 61: mommy-and-me-valentines-day-outfits — READY_FOR_OWNER (queued 2026-12-06T03:40Z)
 - Destination: https://www.dresslikemommy.com/blogs/news/mommy-and-me-valentines-day-outfits?utm_source=pinterest&utm_medium=organic&utm_campaign=mommy-and-me-valentines-day-outfits (page checked 200 on 2026-12-06)
-- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_3d604702-9cb8-49d6-bd0b-5a7e0f5df0c1.png?v=1795675160 (heart-button cardigan and dress set (mother and daughter in cream cardigans and burgundy skirts, indoors); hero photo of /products/heart-button-mommy-and-me-cardigan-dress-sets; downloaded and viewed OK; vertical 828x1472)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_3d604702-9cb8-49d6-bd0b-5a7e0f5df0c1.png?v=1795675160 (heart-button cardigan and dress set (mother and daughter in cream cropped cardigans over red knit dresses, indoors); hero photo of /products/heart-button-mommy-and-me-cardigan-dress-sets; downloaded and viewed OK; vertical 828x1472)
 - Title: Mommy and Me Valentine's Day Outfits: Matching Knits in Red and Cream
 - Description: Ideas for mommy and me Valentine's Day outfits: matching cardigans, knit dresses and heart details in red and cream, plus how to pick sizes for mom and daughter and style the look for a February photo.
 - Board: OWNER_PICK
 - Status: READY_FOR_OWNER
 
-## Pin 62: cozy-mommy-and-me-january — READY_FOR_OWNER (queued 2026-12-06T03:40Z)
+## Pin 62: cozy-mommy-and-me-january — READY_FOR_OWNER (queued 2026-12-06T03:40Z; image updated 2026-12-06)
 - Destination: https://www.dresslikemommy.com/blogs/news/how-to-style-cozy-mommy-and-me-looks-in-january?utm_source=pinterest&utm_medium=organic&utm_campaign=cozy-mommy-and-me-january (page checked 200 on 2026-12-06)
-- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/pomelli-image_38_f5f8fa8b-4db9-4f41-9a60-1b81124393e3.png?v=1772134893 (cream-heart cardigans (mother buttoning her daughter's cream cardigan with black hearts); hero photo of /products/cream-heart-mommy-and-me-cardigans; downloaded and viewed OK; vertical 768x1365)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/cream-heart-mommy-and-me-cardigans-winter-pair.png?v=1796529247 (cream-heart cardigans (mother and daughter holding hands in a winter living room, snow outside); photo #2 of /products/cream-heart-mommy-and-me-cardigans, Calidad VERIFIED 2026-12-06; replaces the sunny garden hero for a January pin; vertical 936x1664)
 - Title: Cozy Mommy and Me Looks for January: Matching Cardigans and Knits
 - Description: How to style cozy mommy and me looks in January: matching knit cardigans, warm layers and simple colors that keep mom and daughter coordinated for winter weekends, school runs and family photos.
 - Board: OWNER_PICK
