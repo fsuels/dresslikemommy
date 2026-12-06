@@ -63,12 +63,15 @@ Three likely reasons nobody buys:
 3. The second size is hard to add on a phone: after the first Add, the cart link sends the parent to the top of the page, and step 1 asks "who is this for" with only one answer. Small, but it hits exactly the two-children purchase. (Sessions are also thin and half are non-English locales, so the sample is small.)
 ONE change to test first (buy area, so a proposal for Frank via the CEO): on kids-only siblings listings, after the first Add, take the parent straight back to the size picker with a "Add the second child's size" button and show the two-child total; and hide the one-option "Choose who this piece is for" step. Measure add-to-carts with 2+ sizes per cart on the siblings listings for 14 days against the 30 days before.
 
+Follow-up (CEO 2026-12-06): (a) no FAMILY version of the teddy-bear, nordic-hearts or red-truck designs exists in the catalog (Admin search: only the three siblings listings; nordic-heart-reindeer-family is a different navy jacquard), so there is no family link to put first. The visible "You may also like" row on these pages is built by the theme from a collection, not from the related_products metafield, and the cart's row already shows family Christmas knits (christmas-reindeer, nordic-yoke). (b) The size range is already in the buy area as five size buttons (2 Years to 7-8 Years) right under price and delivery; the body's "Sizes: Five kids' sizes from 2 to 7-8 years" bullet sits behind "Show more". Adding it to the chart note would edit body_html and leave 20 body translations outdated on each of the 3 listings, so it is held for the CEO's call.
+
 ## Next: 1688 TURN (start only when the CEO sends the word TURN)
 Sharpened 2026-12-06 on the CEO's order: the 3 searches go only to what can activate. Offer ids and makers stay in the private notes.
 
 REJECT FAST (check in this order; one hit = close the tab, next offer):
 1. Shop: under 5 years on 1688, or 48 h pickup (揽收率) under 97%. Read both on the offer page header before anything else.
 2. Not sold in at least two child sizes on the offer (one SKU or one size = reject). Size run must cover at least 100-140 cm.
+   Prefer (CEO 2026-12-06, from the phone read): a child run that reaches at least 11-12 Years (150 cm) AND includes a baby size (80-90 cm). Between two otherwise equal offers, the wider run wins.
 3. Not one design for a boy and a girl: girls-only cuts (cropped, puff sleeve, lace collar, skirt), boys-only, or adult-only offers.
 4. Brand: 品牌 is a third-party or foreign brand, another brand's watermark or label in the photos, 是否IP授权 = 是, or the seller calls itself a brand's partner or licensee. Accept only 品牌 无, or own brand with 有可授权的自有品牌 = 是.
 5. Print: cartoon or licensed characters, words other than plain generic ones (e.g. "love"), Chinese New Year characters, school crests.
