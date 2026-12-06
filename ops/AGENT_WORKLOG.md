@@ -58388,6 +58388,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T21:32Z maternity (Experto Maternity, Opus): Mommy & Me next-20 cs body second native read: 9 fixes on 5 listings, written 21:32-21:32Z, readback 5/5, tables and digits unchanged, live sample ok; titles/search pairs/alts flagged to Mommy only (claim f5c26cf).
 - 2026-12-06T21:34Z maternity (Experto Maternity, Opus): closed claim «Mommy & Me next-20 body second native read in sv/da/no/fi/cs» (DONE, 208 fixes on 20 listings; sv kabelstickad kept).
 - 2026-12-06T21:36Z maternity (Experto Maternity, Opus): recorded claim «Daddy & Me button-down shirts body second native read in sv/da/no/fi/cs» (23 active shirts), CEO assignment; no writes yet.
+- 2026-12-06T21:41Z maternity (Experto Maternity, Opus): Daddy & Me button-down shirts sv body second native read: 3 fixes on 2 listings, written 21:41-21:41Z, readback 2/2, tables and digits unchanged, live sample ok; titles/search pairs flagged to Daddy only (claim fe639ad).
   - Mommy & Me search descriptions: the 7 flagged plus 3 more in my claim (green-botanical, pink-blue-tulle, french-halter). pastel-watercolor was rewritten to 149 characters.
   - Maternity: titles on 2 listings, search pairs on 3, bodies on 4 (tables identical). Merchant was told first.
   - 19/19 admin readback; 5 pages checked live, no bare «i lager» left in the visible text.
