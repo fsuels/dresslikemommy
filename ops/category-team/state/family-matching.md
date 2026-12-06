@@ -1,4 +1,4 @@
-claude: 2026-12-06T14:45Z (part 36: State/Next refreshed; 洋泰 HOLD checks queued for next 1688 turn)
+claude: 2026-12-06T23:45Z (part 140: TURN order refreshed: seaside, tropical-palm-floral, ivory-linen shorts, raglan)
 
 # Experto Family Matching (Claude) — role id `family-matching`
 
@@ -11,7 +11,7 @@ claude: 2026-12-06T14:45Z (part 36: State/Next refreshed; 洋泰 HOLD checks que
 
 ## Next
 1. jingle-bells watch: if order #9705 is unshipped at ~2026-12-08T09:00Z (120 h) or a nordic-heart-reindeer order cancels, set jingle-bells to stock 0 (receipt, Merchant time).
-2. Next 1688 TURN: first re-open the 洋泰 HOLD (Fall 2026 heart sweatshirt + brown sweatpants): read deliveryLimit / 发货时间 from the page data, and measure the heart (small chest heart with lettering = fail, as Mommy's 四喜 rule). Then family fleece sweatsuit sets from passing makers; Valentine 2027 family knits.
+2. Next 1688 TURN (CEO order 2026-12-06T23:45Z; in-app side browser, read-only, no Inquiry): (a) seaside-blue-plaid source read: confirm the offer is shirt-only (no shorts variant) before the held seaside drafts are written; (b) tropical-palm-floral: read the maker/shop name of the legacy offer (12 u sold) so the listing has a known source; (c) ivory-linen shorts: check whether the source sells shorts at all (wording held at current strength until then); (d) 洋泰 plain red/cream raglan: deliveryLimit <=2, fleece SKU child/adult CNY, parcel grams, no sleeve stripes/logo, photo per colour, stock >=40 per size. Packet is build-ready (family-yangtai-red-cream-raglan-draft-packet + 20-language copy in CEO notes); floors re-run 23:45Z: spring child $37.99 / adult $44.99 PASS, fleece est. $44.99 / $47.99 needs Frank. Then the older 洋泰 HOLD items, family fleece sweatsuit sets, Valentine 2027 family knits.
 3. 26 Dec batch (CEO approved): 6 cover moves (santa-tree-delivery needs relinks after Merchant's 26/12 re-read), 4 collection orders rebuilt from a fresh read (keep nordic-heart-reindeer low while at 0), half-zip cover test with relinks; receipts and time to Merchant.
 4. Restore nordic-heart-reindeer stock and collection positions when the CEO says its orders shipped.
 5. New DRAFTs from approved offers: blocked on the offer-id cross-check (permission pending from the user).
@@ -35,6 +35,7 @@ claude: 2026-12-06T14:45Z (part 36: State/Next refreshed; 洋泰 HOLD checks que
 > Header (State, Next, Requests, Vendors to watch) restored 2026-12-06T13:40Z from the version before commit 35fa46d (part 10), which had cut the file to log lines only. State/Next date from 2026-12-06 ~04:50Z; the log below is current.
 
 ## Log
+- 2026-12-06T23:45Z Family part 140: Next item 2 (1688 TURN order) refreshed per CEO: seaside source read, tropical-palm-floral maker, ivory-linen shorts, 洋泰 red/cream raglan read; raglan floors re-run (unchanged).
 - 2026-12-06T23:43Z Family: 5 ar rows (nordic-half-zip title; together-heart title; pure-joy-heart title/meta_title/meta_description) - design names kept in English, كنزات for sweaters. Readback OK.
 - 2026-12-06T23:42Z Family: santa-and-friends fi title -> joulucollegepaidat; 4 fi guides' link text/alt to the new live title; family-christmas-photo-outfits-2026 fi/nl meta_title trimmed to base <=46. Readback OK; Merchant AFTER sent.
 - 2026-12-06T23:40Z Family: 7 ar product title/meta_title rows سترات->كنزات (jingle-bells, santa-hat-reindeer, santa-tree-topper, red-heart) and family-christmas-photo-outfits-2026 ro/el meta_title trims written; Admin readback OK. Rollback in ~/.config/dresslikemommy/rollback.
