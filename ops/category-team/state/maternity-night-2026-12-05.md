@@ -552,4 +552,15 @@ Source: `ops/sourcing/state/skus/` and the recipes. The maker charges the same p
 
 **Next turn:** start from makers instead, using AlphaShop's merchant table and the followed-suppliers feed, not a keyword search.
 
+### NEXT MATERNITY 1688 TURN (CEO, 2026-12-06)
+1. **The two 4-year stores from search A** (ids in the private list).
+   - Open at most 2 offer pages, one at a time, about 30 s apart.
+   - Judge each under the CEO's 3–4-year allowance: 48 h pickup ≥97%, high fulfilment, low returns, and a 48 h promise on the offer.
+   - If one passes, build ONE DRAFT of the better one, with a photo per colour. It stays the maker's single active listing while on probation.
+   - **Condition:** when this note was written, TEAM.md's probation path still said "5+ years". On 2026-12-04 Frank refused an exception for a 4-year maker (that one had 95% pickup). Do this step only if TEAM.md on main carries the 3–4-year allowance when the turn opens. If it does not, skip to step 2.
+2. **Makers, not keywords.**
+   - AlphaShop merchant table: "孕妇礼服 欧美", short requests, one filter at a time.
+   - Then the followed-suppliers feed.
+3. Then the existing order below (old-source re-reads).
+
 Offer ids are in the private list only.
