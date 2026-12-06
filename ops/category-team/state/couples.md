@@ -232,3 +232,4 @@ hi Family knit body read: 28 bodies, 70 fixes (family-story calque, sweatshirt n
 he Family knit body read: 28 bodies, 67 fixes (family-story calque, sweatshirt not knit, cable 'כבל'→סריגת צמות, 'gold-shaped' buttons→זהובים, layering calques, nordic-half-zip machine text and gender, hoodie named as sweatshirt, cm→ס"מ, argyle/yoke not a print) at 20:41Z
 ja Family knit body read: 26 bodies, 74 fixes (family-story calque, sweatshirt headings not knit, nordic-half-zip machine text and spacing, 'お祝いのお祝い', plain-form care line, argyle/yoke 柄 not プリント) at 20:43Z
 ko Family knit body read: 28 bodies, 77 fixes (family-story calque, 커플룩→패밀리룩 on family bodies, sweatshirt not knit, '맞춤' read as custom-made on cable sweaters, brush-heart/nordic-half-zip machine text, argyle/yoke 패턴 not 프린트) at 20:44Z
+Family knit body native read (ru el ar hi he ja ko, 30 Family knits/sweatshirts) DONE 2026-12-06 20:45Z: 506 fixes, 7 commits; claim closed in AGENT_COORDINATION.
