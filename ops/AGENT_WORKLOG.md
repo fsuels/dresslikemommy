@@ -58124,3 +58124,8 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 - family-tops: SEO's shirt-first list applied to positions 1-15 (red-plaid held, its source offer is delisted). Read back through the API and on the live phone page (role main). Receipt: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/family_tops_order_part20.json`.
 - 1688 turn: 0 offers passed. Pom-pom star replacement not found. The red-plaid source is delisted (sent to the CEO). A real child-only Gray Nordic Yoke maker photo exists; there is no back view. Lock released and `result --found 0` recorded.
+
+## 2026-12-06T05:31Z - Family Matching part 21: red-plaid stock 0 and top-10 source check (family-matching expert, Opus)
+
+- red-plaid-family-matching-tops: source offer delisted. With the CEO's yes, its stock went to 0 at 05:29:36Z (22 variants, ACTIVE, DENY, 0 sellable, re-read). It moved to last place in thanksgiving-family-outfits. Receipt: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/red_plaid_stock0_part21.json`. Opened PROB-2026-12-06-FAMILY-SOURCE-OFFERS-DELISTED, which also covers pom-pom star.
+- Top-10 source check: `ops/category-team/state/family-matching-source-check-2026-12-06.md` (8 of 10 not re-read in 30 days; find their offers in the BuckyDrop order history first).

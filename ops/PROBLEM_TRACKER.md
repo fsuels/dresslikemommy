@@ -1,6 +1,23 @@
 # Problem Tracker
 
 
+
+## PROB-2026-12-06-FAMILY-SOURCE-OFFERS-DELISTED
+
+Status: OPEN, contained (2026-12-06). Owner: Experto Family Matching.
+
+Symptom: two live Family Matching listings lost their 1688 source offer.
+- pom-pom-star-family-matching-sweaters: the offer was delisted earlier. The CEO paused it at 0 stock (receipt pom-pom-star-family-pause-before.json).
+- red-plaid-family-matching-tops: the offer returns 404 (read in the 2026-12-06 Family Matching turn). At 2026-12-06T05:29:36Z, with the CEO's yes, its stock went to 0 on all 22 variants. It stays ACTIVE with policy DENY, and 0 of 22 variants can be bought. It was moved from #1 to the last place in thanksgiving-family-outfits. No collection shows it in the first 16, and no related list holds it. Receipt: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/red_plaid_stock0_part21.json`.
+
+Impact: a shopper could have paid for an item we cannot buy. Both are now unsellable; the pages and their search positions stay.
+
+Next (a later 1688 turn): re-open each old offer ONCE first, in case the 404 was temporary. Then search for a replacement (for pom-pom star: senda pages 2-4, then an image search with the old offer's photo). On PASS: relink, restore stock from the receipts, Calidad.
+
+Fixed criteria: each listing has a live source offer read in the turn, its stock is restored and read back, and Calidad gives PASS. Otherwise the owner decides to archive it.
+
+Prevention: `ops/category-team/state/family-matching-source-check-2026-12-06.md` lists the top-10 listings whose source has not been re-read in 30 days, so the next turns verify them first.
+
 ## PROB-2026-09-27-DE-TRUNCATED-LEGACY-TITLES
 
 Status: FIXED_VERIFIED except 2 held products (2026-09-27, anchor `2026-09-27-truncated-title-translations-repaired`). The all-locale audit found 1,622 truncated `title` translations on 82 ACTIVE products; 1,582 on 80 products were rewritten and verified. Remaining: `7109292130401` and `7230338039905` (20 locales each), held as title source-fact watches by the 2026-09-22 catalog localization repair. Fix them after the English title fact conflict is resolved. Originally found by session "Website visual improvements" [f7baa5] during anchor `2026-09-27-de-card-titles-shortened-live`.

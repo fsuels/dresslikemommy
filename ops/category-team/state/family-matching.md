@@ -10,3 +10,4 @@
 - 2026-12-06T05:15Z part 19: 83 stale image alts re-translated (1,658 pairs, 0 errors, 0 readback mismatches); queue now 0 Family Matching rows. Corrects part 18's '0 gaps' (that scan only read the outdated flag).
 - 2026-12-06T05:28Z part 20: family-tops shirt-first order (SEO list; red-plaid held, its source is delisted). 1688 turn: found 0; red-plaid offer delisted (CEO decision on stock); real child-only Gray Nordic Yoke photo exists at the maker (download needs Frank's yes); no back view.
 - RULE (alt scan): check alt translations with the digest queue (`ops/scripts/translate_image_alts_patient.py queue`, filtered to my media), never only Shopify's `outdated` flag. That flag stays false when the English alt changes.
+- 2026-12-06T05:31Z part 21: red-plaid stock 0 (DENY, ACTIVE, 0/22 sellable), last in thanksgiving; PROBLEM_TRACKER entry; top-10 source check (8/10 not re-read); together-heart fabric proposal for Frank. Nordic Yoke back view dropped (CEO).

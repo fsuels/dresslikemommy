@@ -235,3 +235,12 @@ Before-states and rollback: `media_changes_part5.json`.
 - red-plaid tops (SEO's #1) was held back: its maker offer returns 404 (delisted), and the CEO is deciding its stock. Its position is unchanged.
 - Readback: the API shows the first 15 in order, the rest in their old order, 110/110. The live phone page (theme role main) shows the same order.
 - Receipt with the full before-order for undo: `family_tops_order_part20.json`.
+
+## Part 21: red-plaid stock 0 (source delisted) and top-10 source check
+
+- **red-plaid-family-matching-tops** (CEO yes): at 2026-12-06T05:29:36Z its stock went from 2,100 to 0 on all 22 variants. It stays ACTIVE with policy DENY, and 0 of 22 variants can be bought (re-read: 0 on hand, 0 available).
+  - It moved from #1 to the last place (#30) in thanksgiving-family-outfits at 05:30:20Z; the rest of that collection keeps its order.
+  - No other collection shows it in the first 16 (family-tops #25). No related list holds it.
+  - Receipt: `red_plaid_stock0_part21.json`. Tracker: PROB-2026-12-06-FAMILY-SOURCE-OFFERS-DELISTED.
+- **Top-10 source check:** 8 of 10 have no source re-read in 30 days. The list and order to verify are in `ops/category-team/state/family-matching-source-check-2026-12-06.md`.
+- **together-heart fabric line:** proposal for Frank in `ops/category-team/state/family-matching-proposals-for-frank-2026-12-06.md` (not applied).
