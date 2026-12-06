@@ -75,3 +75,4 @@ Write each row's title and description together; replace '2T' with the local '2 
 ## Size-hint labels (added 2026-12-06 PM24, CEO; do NOT write before 12-20)
 - Romanian: on the three trio listings the size hint already shows for every size (read 2026-12-06), so no Romanian label change is needed.
 - Polish 3-4 years: the size hint is missing on teddy-bear, nordic-hearts and red-truck. The labels match the selector exactly. Experto Calidad is diagnosing it (notes: siblings-pl-size-hint-strings-2026-12-06.md); apply whatever data fix Calidad finds, if any, after 12-20.
+- 2026-12-06 PM27 (Calidad diagnosis, CEO yes): pl size-table label 'Dziecko 3-4 lata' -> 'Dziecko 3-4 lat' on teddy-bear, nordic-hearts and red-truck (1 cell each; single ages '2 lata'/'4 lata' stay). The pl size hint for 3-4 comes back with it. Apply after 12-20, together with the other trio fixes.
