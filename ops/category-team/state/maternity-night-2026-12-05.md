@@ -8,6 +8,16 @@
 - Stop at any login or CAPTCHA.
 - No offer ids or links in repo files.
 
+## Gap shortlist for the 1688 turn (CEO order 2026-12-06: step 0 Fanke list, then 泳顺, then Fuenna)
+Read from the 31 active listings on 2026-12-06 (colours in stock, styles, make days). Western 欧美/跨境 photoshoot style only; a photo per colour; release year 2026.
+1. **Valentine red or pink that ships fast.** Red is on 4 gowns (tiered-ruffle, deep-V, dotted, puff-sleeve), all made to order (7–15 days). All 5 fast 48 h sets are neutral (ivory, white, chocolate, cream). Want: a red or hot-pink Western gown or two-piece with 48 h dispatch. Search kept from the plan: `欧美 孕妇 红色 礼服 拖尾 2026`.
+2. **Winter long sleeve that is not sheer tulle.** Long sleeves today are only sheer tulle (dotted, ruffled nude, sheer robe, cloud-sleeve). Want: velvet or satin long-sleeve gown with a train, in burgundy, emerald, red or black (`孕妇 丝绒 长袖 拖尾 礼服 欧美`; Fanke first).
+3. **Satin off-shoulder wrap gown with a train.** No satin gown except the ivory statement-sleeve one. 东莞泳顺 first (`孕妇 缎面 一字肩 礼服 拖尾`), then Fanke.
+4. **Lower-price chiffon in real sizes, 48 h** (Search A): ivory-pleated ($48.99, one size) ranks about #2 in GB/AU for "maternity photoshoot dress"; we have no sized gown under about $100.
+5. **White gown sold as white** (Search B): Spanish gender-reveal searches land on pleated-ruffle, whose first colour is light blue.
+- Not a gap: dusty blue, blush, burgundy, champagne, ivory (5–7 gowns each).
+- **Per maker in the turn:** Fanke list page = tick the 24 live gowns + note newest for gaps 1–2; 泳顺 = gap 3 and its new items; Fuenna = new items, the pink robe reserve (photo download still needs Frank's yes) and gap 1.
+
 **Priority change (CEO, 2026-12-06):** NEW makers and new DRAFTs come first; fixes to existing listings come after. Every approved offer in the private list is already built or rejected, so the turn opens with these two searches:
 - **Search A:** `孕妇拍照礼服 雪纺 欧美 跨境 一件代发 48小时发货 2026新款`
   - **Why:** ivory-pleated, a simple $48.99 dress, ranks about #2 in Google for "maternity photoshoot dress" in GB and AU.
