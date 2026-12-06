@@ -273,3 +273,59 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: A blush pink satin-look maternity robe gown with a deep V, a tie belt above the bump and soft feather trim on the bell sleeves. Also in white. Made to order: about 10 days to make before it ships; delivery time after that depends on your country, and the product page shows the estimate. Sizes US 2 to US 26W.
 - Board: OWNER_PICK (suggest a Valentine's maternity photoshoot board)
 - Status: HOLD (feather robe colour check pending; post only after Experto Maternity clears it)
+
+## Pin 35: burgundy-trim-crew-daddy-and-me-sweaters — READY_FOR_OWNER (queued 2026-12-06T08:40Z, daddy-and-me expert, winter knits)
+- Destination: https://www.dresslikemommy.com/products/burgundy-trim-crew-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-winter-knits-burgundy-trim-crew (product ACTIVE by Admin readback 2026-12-06; 16/16 variants available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/hero-2026-12-06_0f5255a2-6ea4-44e5-a1a9-7b724a377e86.png?v=1796519926 (father and son holding hands by a Christmas tree and fireplace in matching burgundy knit sweaters with cream trim; the listing's first photo, Calidad PASS 2026-12-06; vertical)
+- Title: Father and Son Matching Burgundy Knit Sweaters for Christmas
+- Description: Matching burgundy crewneck knit sweaters with thin cream trim for a father and son, an easy Christmas photo outfit by the tree. Child sizes from 6-12 months, father sizes up to 4XL. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a daddy and me Christmas board)
+- Status: READY_FOR_OWNER
+
+## Pin 36: navy-cable-crew-daddy-and-me-sweaters — READY_FOR_OWNER (queued 2026-12-06T08:40Z, daddy-and-me expert, winter knits)
+- Destination: https://www.dresslikemommy.com/products/navy-cable-crew-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-winter-knits-navy-cable-crew (product ACTIVE by Admin readback 2026-12-06; 16/16 variants available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/hero-2026-12-06_a938ce39-c37a-4fe0-9420-874f19e9b7c7.png?v=1796519896 (father and son on a harbour pier in matching navy cable-knit crewneck sweaters; the listing's first photo, Calidad PASS 2026-12-06; vertical)
+- Title: Father and Son Matching Navy Cable Knit Sweaters
+- Description: Matching navy cable-knit crewneck sweaters for a father and son, a classic winter look for weekend walks and family photos. Child sizes from 6-12 months, father sizes up to 4XL. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a daddy and me winter outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 37: charcoal-layered-daddy-and-me-sweaters — READY_FOR_OWNER (queued 2026-12-06T08:40Z, daddy-and-me expert, winter knits)
+- Destination: https://www.dresslikemommy.com/products/charcoal-layered-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-winter-knits-charcoal-layered (product ACTIVE by Admin readback 2026-12-06; 16/16 variants available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/hero-2026-12-06_f0d1b331-0863-4fad-9040-061f40529d6b.png?v=1796519910 (father and son in a brick loft in matching charcoal knit sweaters with a cream keyhole neck and cream layered hem; the listing's first photo, Calidad PASS 2026-12-06; vertical)
+- Title: Father and Son Matching Charcoal Knit Sweaters With Cream Trim
+- Description: Matching charcoal knit sweaters with a cream keyhole neckline and a cream layered hem for a father and son, a calm grey look for winter photos. Child sizes from 6-12 months, father sizes up to 4XL. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a daddy and me winter outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 38: red-cable-crew-daddy-and-me-sweaters — READY_FOR_OWNER (queued 2026-12-06T08:40Z, daddy-and-me expert, winter knits)
+- Destination: https://www.dresslikemommy.com/products/red-cable-crew-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-winter-knits-red-cable-crew (product ACTIVE by Admin readback 2026-12-06; 16/16 variants available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_422174b4-f2a6-4cae-addb-36c65c7f4bde.png?v=1790557537 (father and son in an autumn park in matching red cable-knit crewneck sweaters with cream trim; the listing's first photo, Calidad PASS 2026-12-06; vertical)
+- Title: Father and Son Matching Red Cable Knit Sweaters
+- Description: Matching red cable-knit crewneck sweaters with cream trim at the neck, cuffs and hem for a father and son, a warm red for holiday photos and winter days out. Child sizes from 6-12 months, father sizes up to 4XL. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a daddy and me Christmas board)
+- Status: READY_FOR_OWNER
+
+## Pin 39: red-striped-cuff-daddy-and-me-sweaters — READY_FOR_OWNER (queued 2026-12-06T08:40Z, daddy-and-me expert, winter knits)
+- Destination: https://www.dresslikemommy.com/products/red-striped-cuff-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-winter-knits-red-striped-cuff (product ACTIVE by Admin readback 2026-12-06; 16/16 variants available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/hero-2026-12-06_24b65b7a-627e-418c-81ba-4c97e73da34b.png?v=1796519879 (father and son on a snowy old-town street in matching red crewneck knit sweaters with cream striped cuffs and hem; the listing's first photo, Calidad PASS 2026-12-06; vertical)
+- Title: Father and Son Matching Red Sweaters With Striped Cuffs
+- Description: Matching red crewneck knit sweaters with thin cream stripes at the cuffs and hem for a father and son, a simple red look for snowy days and Christmas cards. Child sizes from 6-12 months, father sizes up to 4XL. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a daddy and me Christmas board; keep apart from Pin 38 in the posting order, both are red)
+- Status: READY_FOR_OWNER
+
+## Pin 40: red-diamond-knit-daddy-and-me-sweaters — READY_FOR_OWNER (queued 2026-12-06T08:40Z, daddy-and-me expert, newest listing)
+- Destination: https://www.dresslikemommy.com/products/red-diamond-knit-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-new-red-diamond-knit (product ACTIVE by Admin readback 2026-12-06; 10/10 variants available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_a185633e-72e5-4f21-b10d-5db8a12b8c6a.png?v=1796506757 (father and son in matching red crewneck knit sweaters with a band of white diamonds across the chest; the listing's first photo; vertical)
+- Title: Father and Son Matching Red Diamond Knit Sweaters
+- Description: Matching red crewneck knit sweaters with a band of white diamonds across the chest for a father and son, a festive pattern for Christmas photos. Child sizes from 1-2 years, father sizes up to XL. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a daddy and me Christmas board)
+- Status: READY_FOR_OWNER
+
+## Pin 41: navy-raglan-daddy-and-me-sweatshirts — READY_FOR_OWNER (queued 2026-12-06T08:40Z, daddy-and-me expert, newest listing)
+- Destination: https://www.dresslikemommy.com/products/navy-raglan-daddy-and-me-sweatshirts?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-new-navy-raglan-sweatshirts (product ACTIVE by Admin readback 2026-12-06; 10/10 variants available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_f04c36ad-243b-4ff3-a528-63729a435941.png?v=1796517228 (father and son in matching cream sweatshirts with navy raglan sleeves and a red collar; the listing's first photo; vertical)
+- Title: Father and Son Matching Navy Raglan Sweatshirts
+- Description: Matching cream crewneck sweatshirts with navy raglan sleeves and a red collar for a father and son, an easy everyday winter look. Child sizes from 1-2 years, father sizes up to XL. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a daddy and me winter outfits board)
+- Status: READY_FOR_OWNER
