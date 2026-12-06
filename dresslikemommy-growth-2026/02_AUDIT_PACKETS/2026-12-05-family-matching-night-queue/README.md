@@ -167,3 +167,10 @@ Before-states and rollback: `media_changes_part5.json`.
    - Readback: 80/80 in 20 locales; the live /es page was checked.
    - Receipt: `alt_translations_part10.json`.
    - Follow-up: older /es alts on the palm-tree HOLIDAY beach set say "navideñas" (Christmas) for the summer HOLIDAY tees.
+
+## Part 11 (2026-12-06T08:00Z)
+
+- **Palm-tree HOLIDAY beach set, alts #2-#5:** 17 locales had translated the summer "HOLIDAY" tees as Christmas or festive. They now keep the literal slogan (es "camisetas HOLIDAY con palmeras"); ja, ko and hi were already correct.
+- **together-heart:** EN alts #1, #2, #3 and #5 now say "sweaters", matching the title, the description and the flat lays. All 20 locales use each language's sweater word, and es/no #4 were reworded.
+- Readback: every changed locale matches, 0 outdated; live /es checked on both pages.
+- Receipt: `alt_fixes_part11.json`.

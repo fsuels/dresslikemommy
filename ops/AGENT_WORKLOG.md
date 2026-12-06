@@ -58020,3 +58020,8 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - Receipt: `alt_translations_part10.json`.
 
 - 2026-12-06T03:32Z Mommy & Me: winter-first order on mommy-and-me, pajamas and mother-daughter dresses collections; french-halter height dash; receipts 2026-12-06/mm-collections-winter-2, mm-french-halter-height-dash.
+
+## 2026-12-06T08:00Z - Family Matching part 11: HOLIDAY mistranslation and together-heart alt wording (family-matching expert, Opus)
+- Palm-tree beach set alts #2-#5: the summer "HOLIDAY" tees were translated as Christmas or festive in 17 locales; they now keep the literal slogan.
+- together-heart: EN alts #1, #2, #3 and #5 changed from sweatshirt to sweater, matching the title and description, with all 20 locales re-registered; es/no #4 were reworded.
+- Readback: 0 outdated; live /es checked. Receipt: night-queue `alt_fixes_part11.json`.
