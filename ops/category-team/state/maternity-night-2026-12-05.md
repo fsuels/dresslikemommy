@@ -172,3 +172,9 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
   - Admin shows availableForSale false on the 52 paused variants.
   - Live `.js` shows 13/13 sold out for each paused colour, and the Black option is disabled on the product page.
   - Before-state and restore plan: `receipts/maternity-2026-12-06/feather-robe-pause-before.json`.
+
+## CEO batch 2026-12-06 (robe order, Valentine first photos, top-10 mobile, translations)
+1. Feather robe: moved from position 3 to position 14 of /collections/maternity, below the 13 Valentine gowns. Its first photo is Blush Pink, which is in stock. Receipt: `receipts/maternity-2026-12-06/maternity-collection-order-robe-move.json`. Admin readback matches. Move it back up once all colours are restored.
+2. Valentine first photos: proposed to Calidad. Six gowns get their red or pink photo moved to position 1 (dotted → Red, tiered → Red, deep-V → Red, ruffle-slit → Fuchsia Pink, sheer robe → Burgundy, sheer collar → Fuchsia Pink). The other 7 already lead with red or pink. Waiting for PASS. No new images, and no variant links change.
+3. Top 10 gowns: size picker order and chart rows match on all 10. Photo 3 alt now names the fabric plainly. Receipt: `receipts/maternity-2026-12-06/top10-size-and-closeup-alt.json`.
+4. Translations in ro, cs, nl, it, pl and de: 31 active gowns checked for title, option names and option values. Missing 0, outdated 0. The only values identical to English are size labels and "Set", which are correct in those languages. Nothing changed. Receipt: `receipts/maternity-2026-12-06/translations-ro-cs-nl-it-pl-de-audit.json`.
