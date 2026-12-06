@@ -58005,3 +58005,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Photo depth on the 8 kids-only siblings listings: every one has #2 brother and sister head to shoes and #3 a close-up. Visual check; nothing to generate.
 - Locale scan de/fr/es/it/nl (Admin translatableResourcesByIds: media alts, option names, option values): 0 missing, 0 outdated, 0 left in English. es "Color" is the correct Spanish word. No writes.
 - Phone read (375 px) of /blogs/news/siblings-matching-outfits-by-age and the siblings collection intro and guide block, plus the two linked Christmas guides: no pajama links, every linked product is available. No fix needed.
+
+- 2026-12-06T03:29Z Mommy & Me: paused ring-accent 3-4 and navy-orange 6-7 (no chart rows); pink-wrap and blue-bow maker size codes relabelled in EN + 20 locales (readback audits PASS, closeout throttled); swirl-print flat-lay alt text corrected.

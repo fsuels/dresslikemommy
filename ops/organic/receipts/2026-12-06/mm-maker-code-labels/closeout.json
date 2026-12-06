@@ -1,0 +1,291 @@
+{
+  "completed_at": "2026-12-06T03:28:04.551921+00:00",
+  "failed_step": "audit_full_product_after_size_repair",
+  "handles": [
+    "blue-bow-mommy-and-me-dresses",
+    "pink-wrap-mommy-and-me-bikini-set"
+  ],
+  "source_bindings": {
+    "blue-bow-mommy-and-me-dresses": {
+      "before": {
+        "locales": [
+          "ar",
+          "cs",
+          "da",
+          "de",
+          "el",
+          "es",
+          "fi",
+          "fr",
+          "he",
+          "hi",
+          "it",
+          "ja",
+          "ko",
+          "nl",
+          "no",
+          "pl",
+          "pt-BR",
+          "ro",
+          "ru",
+          "sv"
+        ],
+        "observed_at": "2026-12-06T03:26:33.547788+00:00",
+        "product_id": "gid://shopify/Product/7229027876961",
+        "source_sha256": "363edc3af185bf83d0e792cc928d3c9fce51c01dce8c5ad1acc0af9acf225388",
+        "updated_at": "2026-12-06T03:02:53Z"
+      },
+      "status": "incomplete"
+    },
+    "pink-wrap-mommy-and-me-bikini-set": {
+      "before": {
+        "locales": [
+          "ar",
+          "cs",
+          "da",
+          "de",
+          "el",
+          "es",
+          "fi",
+          "fr",
+          "he",
+          "hi",
+          "it",
+          "ja",
+          "ko",
+          "nl",
+          "no",
+          "pl",
+          "pt-BR",
+          "ro",
+          "ru",
+          "sv"
+        ],
+        "observed_at": "2026-12-06T03:26:36.289136+00:00",
+        "product_id": "gid://shopify/Product/7497751986273",
+        "source_sha256": "04ea286cb576bedad737a36c053d7adbbe112cc57635915411ba1093ea882344",
+        "updated_at": "2026-12-06T03:02:47Z"
+      },
+      "status": "incomplete"
+    }
+  },
+  "status": "failed",
+  "steps": [
+    {
+      "command": [
+        "/usr/bin/python3",
+        "/Users/fsuels/Projects/dresslikemommy/ops/scripts/poll_shopify_product_translations.py",
+        "--handles",
+        "blue-bow-mommy-and-me-dresses,pink-wrap-mommy-and-me-bikini-set",
+        "--min-age-seconds",
+        "0",
+        "--execute",
+        "--force-refresh"
+      ],
+      "exit_code": 0,
+      "name": "translate_full_product",
+      "report": null,
+      "stderr_tail": "/Users/fsuels/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(",
+      "stdout_tail": "{\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"candidate_products\": 2,\n  \"processed_products\": 0,\n  \"finalized_product_ids\": [],\n  \"blocked_by_error\": true,\n  \"execute\": true,\n  \"option_resources_only\": false,\n  \"deterministic_repairs_only\": false,\n  \"state_path\": \"/Users/fsuels/.config/dresslikemommy/shopify-product-translation-state.json\",\n  \"cache_path\": \"/Users/fsuels/Projects/dresslikemommy/ops/content/shopify-product-translation-live-cache.json\"\n}"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "/Users/fsuels/Projects/dresslikemommy/ops/scripts/audit_shopify_product_translation_completeness.py",
+        "--handles",
+        "blue-bow-mommy-and-me-dresses,pink-wrap-mommy-and-me-bikini-set",
+        "--report-json",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-hymdvui1/admin_translation_before_size_repair.json",
+        "--report-csv",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-hymdvui1/admin_translation_before_size_repair.csv",
+        "--fail-on-issues"
+      ],
+      "exit_code": 0,
+      "name": "audit_full_product_before_size_repair",
+      "report": {
+        "issues": [],
+        "summary": {
+          "body_language_issue_count": 0,
+          "eligible_translation_slots": 1040,
+          "issue_count": 0,
+          "locales": [
+            "ar",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "es",
+            "fi",
+            "fr",
+            "he",
+            "hi",
+            "it",
+            "ja",
+            "ko",
+            "nl",
+            "no",
+            "pl",
+            "pt-BR",
+            "ro",
+            "ru",
+            "sv"
+          ],
+          "locales_checked": 20,
+          "missing_count": 0,
+          "outdated_count": 0,
+          "products": [
+            {
+              "created_at": "2024-10-26T07:15:29Z",
+              "handle": "blue-bow-mommy-and-me-dresses",
+              "issue_count": 0,
+              "product_id": "7229027876961",
+              "resource_count": 30,
+              "status": "ACTIVE",
+              "updated_at": "2026-12-06T03:02:53Z"
+            },
+            {
+              "created_at": "2026-02-22T16:22:45Z",
+              "handle": "pink-wrap-mommy-and-me-bikini-set",
+              "issue_count": 0,
+              "product_id": "7497751986273",
+              "resource_count": 26,
+              "status": "ACTIVE",
+              "updated_at": "2026-12-06T03:02:47Z"
+            }
+          ],
+          "products_checked": 2,
+          "products_with_issues": 0,
+          "source_equal_count": 0,
+          "store_domain": "dresslikemommy-com.myshopify.com"
+        }
+      },
+      "stderr_tail": "/Users/fsuels/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(",
+      "stdout_tail": "{\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"products_checked\": 2,\n  \"locales_checked\": 20,\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"eligible_translation_slots\": 1040,\n  \"missing_count\": 0,\n  \"outdated_count\": 0,\n  \"source_equal_count\": 0,\n  \"body_language_issue_count\": 0,\n  \"issue_count\": 0,\n  \"products_with_issues\": 0,\n  \"products\": [\n    {\n      \"product_id\": \"7229027876961\",\n      \"handle\": \"blue-bow-mommy-and-me-dresses\",\n      \"status\": \"ACTIVE\",\n      \"created_at\": \"2024-10-26T07:15:29Z\",\n      \"updated_at\": \"2026-12-06T03:02:53Z\",\n      \"resource_count\": 30,\n      \"issue_count\": 0\n    },\n    {\n      \"product_id\": \"7497751986273\",\n      \"handle\": \"pink-wrap-mommy-and-me-bikini-set\",\n      \"status\": \"ACTIVE\",\n      \"created_at\": \"2026-02-22T16:22:45Z\",\n      \"updated_at\": \"2026-12-06T03:02:47Z\",\n      \"resource_count\": 26,\n      \"issue_count\": 0\n    }\n  ]\n}"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "/Users/fsuels/Projects/dresslikemommy/ops/scripts/repair_localized_product_size_charts.py",
+        "--handles",
+        "blue-bow-mommy-and-me-dresses,pink-wrap-mommy-and-me-bikini-set",
+        "--execute",
+        "--report-json",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-hymdvui1/size_chart_execute.json",
+        "--report-csv",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-hymdvui1/size_chart_execute.csv"
+      ],
+      "exit_code": 0,
+      "name": "repair_localized_size_charts",
+      "report": {
+        "rows": [
+          {
+            "already_ok_locales": [
+              "ar",
+              "cs",
+              "da",
+              "de",
+              "el",
+              "es",
+              "fi",
+              "fr",
+              "he",
+              "hi",
+              "it",
+              "ja",
+              "ko",
+              "nl",
+              "no",
+              "pl",
+              "pt-BR",
+              "ro",
+              "ru",
+              "sv"
+            ],
+            "errors": [],
+            "fallback_source_locales": [],
+            "handle": "blue-bow-mommy-and-me-dresses",
+            "locales_checked": 20,
+            "missing_locales": [],
+            "planned_translation_count": 0,
+            "product_gid": "gid://shopify/Product/7229027876961",
+            "product_id": "7229027876961",
+            "registered_translation_count": 0,
+            "source_body_length": 2858,
+            "source_has_size_chart": true,
+            "source_table_count": 1,
+            "status": "ACTIVE",
+            "title": "Blue Bow Mommy and Me Dresses — Sleeveless Midi Dress",
+            "updated_at": "2026-12-06T03:02:53Z"
+          },
+          {
+            "already_ok_locales": [
+              "ar",
+              "cs",
+              "da",
+              "de",
+              "el",
+              "es",
+              "fi",
+              "fr",
+              "he",
+              "hi",
+              "it",
+              "ja",
+              "ko",
+              "nl",
+              "no",
+              "pl",
+              "pt-BR",
+              "ro",
+              "ru",
+              "sv"
+            ],
+            "errors": [],
+            "fallback_source_locales": [],
+            "handle": "pink-wrap-mommy-and-me-bikini-set",
+            "locales_checked": 20,
+            "missing_locales": [],
+            "planned_translation_count": 0,
+            "product_gid": "gid://shopify/Product/7497751986273",
+            "product_id": "7497751986273",
+            "registered_translation_count": 0,
+            "source_body_length": 5507,
+            "source_has_size_chart": true,
+            "source_table_count": 1,
+            "status": "ACTIVE",
+            "title": "Pink Wrap Mommy and Me Bikini Set — Pink and White Two-Piece",
+            "updated_at": "2026-12-06T03:02:47Z"
+          }
+        ],
+        "summary": {
+          "error_count": 0,
+          "planned_translation_count": 0,
+          "products_scanned": 2,
+          "products_with_missing_locale_size_chart": 0,
+          "products_with_source_size_chart": 2,
+          "registered_translation_count": 0
+        }
+      },
+      "stderr_tail": "/Users/fsuels/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(",
+      "stdout_tail": "[progress] 1/2 scanned planned=0 registered=0\n[progress] 2/2 scanned planned=0 registered=0\n{\n  \"products_scanned\": 2,\n  \"products_with_source_size_chart\": 2,\n  \"products_with_missing_locale_size_chart\": 0,\n  \"planned_translation_count\": 0,\n  \"registered_translation_count\": 0,\n  \"error_count\": 0,\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"execute\": true,\n  \"report_json\": \"/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-hymdvui1/size_chart_execute.json\",\n  \"report_csv\": \"/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-hymdvui1/size_chart_execute.csv\"\n}"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "/Users/fsuels/Projects/dresslikemommy/ops/scripts/audit_shopify_product_translation_completeness.py",
+        "--handles",
+        "blue-bow-mommy-and-me-dresses,pink-wrap-mommy-and-me-bikini-set",
+        "--report-json",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-hymdvui1/admin_translation_after_size_repair.json",
+        "--report-csv",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-hymdvui1/admin_translation_after_size_repair.csv",
+        "--fail-on-issues"
+      ],
+      "exit_code": 1,
+      "name": "audit_full_product_after_size_repair",
+      "report": null,
+      "stderr_tail": "/Users/fsuels/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(\nTraceback (most recent call last):\n  File \"/Users/fsuels/Projects/dresslikemommy/ops/scripts/audit_shopify_product_translation_completeness.py\", line 291, in <module>\n    sys.exit(main())\n  File \"/Users/fsuels/Projects/dresslikemommy/ops/scripts/audit_shopify_product_translation_completeness.py\", line 241, in main\n    snapshots = collect_resource_snapshots(\n  File \"/Users/fsuels/Projects/dresslikemommy/ops/scripts/poll_shopify_product_translations.py\", line 1749, in collect_resource_snapshots\n    product_snapshot = client.fetch_resource(product_gid, locales, nested_limit)\n  File \"/Users/fsuels/Projects/dresslikemommy/ops/scripts/poll_shopify_product_translations.py\", line 922, in fetch_resource\n    node = self.graphql(query, {\"id\": resource_id, \"nestedFirst\": nested_first})[\"translatableResource\"]\n  File \"/Users/fsuels/Projects/dresslikemommy/ops/scripts/poll_shopify_product_translations.py\", line 807, in graphql\n    raise RuntimeError(json.dumps(errors, ensure_ascii=False))\nRuntimeError: [{\"message\": \"Throttled\", \"extensions\": {\"code\": \"THROTTLED\", \"documentation\": \"https://shopify.dev/api/usage/rate-limits\"}}]",
+      "stdout_tail": ""
+    }
+  ]
+}
