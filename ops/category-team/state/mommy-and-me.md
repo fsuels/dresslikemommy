@@ -329,3 +329,13 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
   - The rest: Spain-only words → Latin American (peque, vaqueros, lejía, hacer fotos); de grammar (sleeveless neckline, Jahren); fr English leftover «resort», «à la base», literal phrases.
   - No stock, shipping or review claims were found. Address form consistent per page.
   - Merchant told before and after. Receipts: ops/organic/receipts/2026-12-06/mm-edf-next20/.
+- 2026-12-06 21:10Z (Experto Mommy & Me): **it/pt-BR/nl/pl native read, same 20 listings** (CEO batch). 160 fixes in 34 body writes (it 11, pt-BR 50, nl 52, pl 47), outside tables only, all read back. pt-BR live-checked on coral-blossom. Size buttons and row labels untouched.
+  - Truth fixes:
+    - pt-BR: coral-blossom «ombros frios» → «ombros vazados»; pink-resort «filho» → «filha»; sunshine-yellow backless was called a neckline; pink-halter, green-botanical and navy-sprig «filhos» → «filha».
+    - pl: pink-halter belt is on the mom's dress only; floral-smocked «gorset» (corset) → smocked; coral-blossom neckline ruffle restored; pink-resort «solidnej» (sturdy) → solid; ivory-cascade «Nadruk» on a solid set.
+    - nl: floral-smocked «op maat gemaakt» (made-to-measure) and «gerimpeld»; ivory-cascade ironing and garment-word errors.
+    - it: red-lace-bow «perline» (beads) → «piccole perle».
+  - No «Dia dos Namorados» found on these 20.
+  - Calidad extras: sv «AVärlig» → «Luftig vävd känsla» on ivory-ruffle, ivory-dot and ivory-tiered-ruffle; de ruffle-hem «Überlage» → «Tüllschicht».
+  - Merchant told before and after. Receipts: ops/organic/receipts/2026-12-06/mm-ipnp-next20/.
+  - Proposal only (nothing written): en/es/de/fr search pairs for 8 knits, in the notes folder (mommy-knit-search-pairs-proposal-2026-12-06.md). Pick of the first 4: heart-button, cream-heart, navy-gingham-bow, argyle.
