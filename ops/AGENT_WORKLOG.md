@@ -57877,3 +57877,12 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 454 outdated body/meta-description translations on 24 target listings: updated by Codex, checked offline (same tags, same numbers), registered, cache seeded. Readback: 0 outdated except frozen meta titles.
 - product_type translations re-registered on 36 family listings (720), fixing the outdated state left by the type cleanup.
 - Evidence: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/README.md`.
+
+- 2026-12-06T07:10Z siblings (Claude): photo depth on the first collection cards I own. Calidad PASS 6/6.
+  - Photo counts: red-diamond 4→5, navy-raglan 4→5, burgundy-heart 4→5, cable-knit 8→9, teddy-bear 4→6.
+  - Each now has: hero #1 (unchanged), a head-to-shoes photo in a different setting at #2, and a knit close-up at #3. Burgundy's winter-street photo moved up from #4. Teddy's photo is new, made with the standard Codex workflow. The close-ups are crops of each listing's own approved flat lay, with nothing generated.
+  - Cable-knit's colour links are intact. 120 alt translations were registered.
+  - Live check: the .js order matches on all 5, and on mobile teddy shows the new photo at 2/6.
+  - Skipped, owned by Family Matching: nordic-yoke, christmas-reindeer, nordic-heart-reindeer.
+  - Receipt: `ops/category-team/receipts/siblings-photo-depth-2026-12-06.json`.
+  - Rollback: delete the new media by alt and restore the before order from the receipt.
