@@ -402,3 +402,4 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
 - 2026-12-06 night: Couples cross-read applied, 71 of 82 fixes (52 body writes, ar/he/hi/ja/ko), incl. ar Christmas on 5 sweaters, pizza cotton blend, he top-dad onesie, ko couple wording. 11 not applied (top-dad style, cow-print), 6 aside held for CEO. Receipt daddy-couples-crossread-apply.
 - 2026-12-06 night: CEO rulings on the cross-read holds. 5 rows next to <strong> applied (text only, tags identical, live); top-dad style, cow-print and the hi button colour stay unapplied.
 - 2026-12-06 night: Calidad passed the 5 rows next to <strong> tags (§94). hi hawaiian plural «पत्तों» applied (2 places), live.
+- 2026-12-06 night: Siblings European cross-read applied, 46/60 rows (40 writes, live 40/40). 14 held (cow-print, top-dad, red-striped-cuff until 03:30Z). 7 rows that run across tags are waiting on the CEO.
