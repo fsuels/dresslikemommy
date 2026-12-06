@@ -1,0 +1,37 @@
+{
+ "unit": "Nordic/cs collection copy release",
+ "utc": "2026-12-06T23:29Z",
+ "commit": "9f982a3",
+ "theme": "live main (sync-theme applied 6 verified 6; sync-locales in sync)",
+ "calidad": "preview PASS §105 on 158206558305",
+ "files": [
+  "snippets/collection-guide-maternity.liquid",
+  "snippets/collection-guide-siblings.liquid",
+  "snippets/collection-guide-valentines.liquid (new)",
+  "snippets/collection-seo-content.liquid",
+  "snippets/collection-seo-fallback.liquid",
+  "snippets/collection-guide-eu-winter.liquid",
+  "locales/sv,da,no,nb,fi.json valentines_html"
+ ],
+ "before": {
+  "locale_backup": "theme-locale-before-20261206T232601Z/",
+  "snippets": "git 9f982a3^"
+ },
+ "truth": "cs eu-winter: '7 až 15 dní' making time removed (gown making times 0/5/7/10/15); cs.json Valentine 'šaty' left as is per CEO (row-40 measure)",
+ "live_readback": {
+  "headings_ok_desktop_mobile": [
+   "sv",
+   "da",
+   "no",
+   "fi",
+   "cs",
+   "x maternity, siblings-matching-outfits, valentines-day-matching-outfits-1 (cs: no Valentine branch)"
+  ],
+  "cs_valentine_7_az_15_present": false,
+  "cs_valentine_new_wording_present": true
+ },
+ "remeasure": [
+  "2027-01-10",
+  "2027-02-16"
+ ]
+}
