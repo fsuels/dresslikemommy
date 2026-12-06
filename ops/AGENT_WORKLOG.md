@@ -57980,3 +57980,15 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - The sweatsuits search found one unisex Winter 2026 fleece set with heart embroidery that passes every numeric gate (fulfilment 99.65%, 13 years on 1688, landed 48.5%). It waits for the CEO on a brand-name question.
   - Two other sets failed (a game-character look; 86.9% pickup). Hoodies move to the next turn.
   - Maker and offer details are only in the private notes. Lock removed; `sourcing_rotation.py result --role siblings --found 1`.
+
+## 2026-12-06T05:00Z - Family Matching part 9: sweep 7 charts, family-tops winter-first order, photo depth on 10 listings (family-matching expert, Opus)
+- Sweep 7 (Calidad VERIFIED 4/4):
+  - Father 3XL is at 0 with DENY on the yellow and palm-tree beach sets.
+  - Rainbow and blue-apricot: one chart row per selector label, in EN plus 20 locales.
+  - Receipt: night-queue `sweep7_receipt_part9.json`.
+- Sweep 8: family-tops opens with 12 long-sleeve pieces that are in stock, best sellers first; pom-pom is last among actives.
+  - Admin, phone and Calidad live checks all match. Receipt: `family_tops_order_part9.json`.
+  - family-sets is all summer, so it is not reordered; the CEO relinks the home page.
+- Photo depth on 10 listings: #2 full family, #3 close-up; the hero and variant links are unchanged; the new alts are in 20 locales; Calidad PASS 15/15.
+  - Receipt: `photo_depth_part9.json`.
+- The together-heart source was found in private notes, so the fabric read is now on the Family Matching 1688 list.

@@ -137,3 +137,20 @@ Before-states and rollback: `media_changes_part5.json`.
    - Restore: quantity 1000 and policy CONTINUE. Receipt: `beach_sizes_paused_part8.json`.
    - They come back only if the maker's chart on 1688 shows real larger sizes.
 2. **Red Diamond description:** the 2 corrected sentences are for Frank, in `FRANK_red_diamond_description.md` (the English body is his; nothing changed).
+
+## Part 9 (2026-12-06T05:00Z)
+
+1. **Calidad sweep 7** (VERIFIED 4/4 by Calidad):
+   - Father 3XL has no chart row on the yellow and palm-tree beach sets, so it is now at 0 with DENY; the other sizes are still for sale.
+   - Vibrant rainbow set: one chart row per selector label (48 rows) and "Boy 2 Years", in EN plus 20 locales.
+   - Blue-apricot heart tops: "Adult … Mother VE" values renamed in place to Mother S-2XL and Father L-4XL (variant ids kept), with one chart row per label in EN plus 20 locales.
+   - Receipt: `sweep7_receipt_part9.json`.
+2. **Calidad sweep 8:**
+   - family-tops now opens with 12 long-sleeve pieces that are in stock, best sellers first. The summer tees follow, and pom-pom-star is last among actives.
+   - Admin and phone readbacks match; Calidad VERIFIED it live. Before and after: `family_tops_order_part9.json`.
+   - family-sets has no winter or long-sleeve set, so it was not reordered. The CEO is pointing the home page link to family-sweaters.
+3. **Photo depth on the top-10 Google-impression family listings** (non-pajama; Calidad PASS 15/15):
+   - #2 is a full-family head-to-shoes photo: newly generated on 5 listings, an existing photo moved up on the other 5.
+   - #3 is a new print close-up.
+   - The hero and variant links are unchanged, and the alts are in 20 locales.
+   - Receipt: `photo_depth_part9.json`.
