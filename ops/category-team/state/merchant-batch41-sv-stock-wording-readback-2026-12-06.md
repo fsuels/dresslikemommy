@@ -16,7 +16,7 @@ Google's sv offer uses the **search title and search description** (meta fields)
 | burgundy-trim-crew | Daddy | search description fixed | description «fåll i flera lager» | Approved, 0 |
 | tropical-palm-floral set | Family | body says «i flera lager» | description clean | Approved, 0 |
 | blue-striped set | Family | body says «i flera lager» | description clean | Approved, 0 |
-| blue-monstera-citrus tops | Family | body still says «lägga på lager» at 19:33Z (Family's nl/sv write may not have landed yet) | offer text has no «lager» | Approved, 0 |
+| blue-monstera-citrus tops | Family | body says «bära lager på lager» (fixed 19:30:59Z, commit 03fd228). **Correction:** my 19:33Z note that «lägga på lager» remained was wrong; my search for «på lager» matched the correct phrase «lager på lager» | offer text has no «lager» | Approved, 0 |
 
 **What "Limited" means on the gowns:**
 - "Over capacity for Shopping ads (CSS program), limits visibility in Sweden" is account-wide. It also shows on happy-faces sv, which nobody edited.

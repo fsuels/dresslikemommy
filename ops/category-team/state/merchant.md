@@ -259,3 +259,9 @@ Then classify each issue: fixable in Shopify product data vs feed/Worker vs Merc
   - happy-faces: Brown and Cream now correct in en-US, Approved; the child variants are still Adult, already in the staged fix.
   - Files: merchant-batch41-sv-stock-wording-readback-2026-12-06.md, plus merchant-day1-checklist-proposal-2026-12-06.md (proposal only, for the weekly review).
   - Schedule: 2026-12-07 03:30Z suffix-test read, with the nordic+polar recommendation first; Family es/de/fr/pl/ro/it spot-check rides along. Dec 9-10: re-read the Dec 5-6 cohort (20 listings) and Couples.
+- 2026-12-06 19:50Z batch 41 correction and notices.
+  - monstera sv is fixed («lager på lager», Family 19:30:59Z, commit 03fd228). My leftover flag was a search false positive.
+  - Family also wrote sv fixes at 19:34:52Z on striped-cardigans, red-plaid, summer-plaid and picnic-plaid.
+  - Family es/de/fr T-shirt bodies are being written now.
+  - Mommy sv bodies at 19:3xZ on charcoal-cream-collar, cow-print, cream-chiffon and scarlet-ruffle; charcoal search description ~19:58Z.
+  - Couples pt-BR/da/no/fi/cs bodies on Family's 30 everyday sweaters: no feed hold, since body edits don't change feed text.
