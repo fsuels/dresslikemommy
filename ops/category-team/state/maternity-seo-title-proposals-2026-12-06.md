@@ -267,3 +267,9 @@ Measure each change 21 days later, against the same 28-day impressions, clicks a
 - Live: es/de/fr read on all 10, and deep-V read in it/ja/de.
 - A cache-buster query string on a /es, /de or /fr URL redirects to English. Read localized pages without one.
 - Re-measure 2026-12-27 to 2027-01-03.
+
+## ruffle-slit English search description: APPLIED 2026-12-06 (CEO truth fix)
+- **English:** "6 colors" → "7 colors". The title was sent unchanged in the same request.
+- **Other languages:** 17 descriptions also said 6. Only the number was changed, and all 20 were re-registered on the new digest.
+- **Readback:** en OK. 0 outdated, 0 missing.
+- **Receipt:** ops/category-team/receipts/maternity-2026-12-06/seo-ruffle-slit-color-count-fix.json

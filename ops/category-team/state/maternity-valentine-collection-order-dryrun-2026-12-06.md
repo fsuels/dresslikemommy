@@ -36,3 +36,10 @@ The make days are the "about N days to make before it ships" figure on each page
 **To apply** (after the CEO's yes): use collectionReorderProducts on the manual sort, moving only the first 13. Read the order back in Admin and on the live /collections/maternity page, desktop and mobile.
 
 **Rollback:** the before-order receipt above.
+
+## APPLIED 2026-12-06 (CEO yes)
+- **What was applied:** the order in the table above, first 13 positions only, through collectionReorderProducts on the manual sort. Covers and variant photos were not touched; they are frozen until 12-26.
+- **Readback:**
+  - Admin: the order matches the plan and every product's cover is unchanged.
+  - Live /collections/maternity on mobile (375×812): positions 1–14 match. /es matches too.
+- **Receipt:** ops/category-team/receipts/maternity-2026-12-06/maternity-collection-order-valentine-applied.json. It holds the before and after order; the before order is the rollback.
