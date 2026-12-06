@@ -321,3 +321,11 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
   - **Description trims:** 7 translated descriptions that were 152–155 characters cut to ≤150 by dropping the word «knit» (red-lace-bow es/de/fr/it/nl/ro, burgundy-ruffle ro). Calidad PASS after its own reader fix.
   - **ar «سترات صوفية» (woollen) → «سترات محبوكة» (knitted):** done on custom.subcategory for 7 listings (cream-heart, navy-gingham-bow, red-lace-bow, red-cable-cardigan, navy-pearl-gingham, charcoal-cream-collar, burgundy-ruffle). argyle-wool kept because its fabric is Wool. The cream-heart ar body had the same word in 1 list item and 3 image alts; all fixed, tables and digits identical.
   - All writes read back. Merchant was told before and after. Family-style red-knit shops from the 1688 turn were handed to Family via the notes folder.
+- 2026-12-06 21:05Z (Experto Mommy & Me): **es/de/fr native read, next 20 listings by 60-day sessions after the top 15** (10 winter knits/cardigans, then 10 dresses; no pajamas, no swimwear).
+  - 46 fixes in 21 body writes (es 35, de 4, fr 7), outside tables only. Size buttons and row labels untouched. All read back.
+  - Truth fixes:
+    - pink-resort-ruffle de: «Taillenband» → «Taille» (the English says gathered waist, no band).
+    - pink-resort-ruffle and green-botanical-ruffle es: «efecto tela» / «tejido de calada» (openwork) → «aspecto de tejido plano» (the English says woven-look).
+  - The rest: Spain-only words → Latin American (peque, vaqueros, lejía, hacer fotos); de grammar (sleeveless neckline, Jahren); fr English leftover «resort», «à la base», literal phrases.
+  - No stock, shipping or review claims were found. Address form consistent per page.
+  - Merchant told before and after. Receipts: ops/organic/receipts/2026-12-06/mm-edf-next20/.
