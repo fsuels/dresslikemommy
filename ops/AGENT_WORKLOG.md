@@ -58257,3 +58257,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T16:46Z family-matching part 47: 3 sold-out listings to last in all manual collections; es/de/fr search pairs on beach-floral + 5 Christmas listings (live 18/18); BuckyDrop read list kept private. Rollback: soldout_last_and_es_de_fr_pairs_part47.json.
 
 - 2026-12-06T16:49Z family-matching part 48: santa-and-friends es/de search titles shortened to ≤65. Rollback: santa_friends_titles_part48.json.
+
+- 2026-12-06T17:05Z CEO: size chart audit now flags chart loss (English has 2+ charts, translation would render fewer); 7 new tests, 12 pass. Found by Calidad on green-palm-safari and red-gingham (24 product-locale pairs); data fix with Family and Mommy.

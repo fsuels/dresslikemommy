@@ -663,6 +663,52 @@ def row_order_issues(source_html: str, translated_html: str) -> list[str]:
     return issues
 
 
+FALLBACK_MARKER = "<!-- DLM localized size-chart fallback from source -->"
+
+
+def rendered_chart_count(html: str) -> int:
+    """Tables the storefront shows after snippets/description-duplicate-size-chart-fix.liquid.
+
+    Mirrors the snippet's Liquid on the raw string. When a description carries the
+    fallback marker with one table on each side, the snippet keeps one table (it merges
+    them when the row counts match, otherwise it drops the translated side). With more
+    tables on one side it drops the smaller side, or the head when the head has one table.
+    """
+    html = html or ""
+    if FALLBACK_MARKER not in html:
+        return html.count("<table")
+    halves = html.split(FALLBACK_MARKER)
+    if len(halves) != 2:
+        return html.count("<table")
+    head_n, tail_n = halves[0].count("<table"), halves[1].count("<table")
+    if head_n == 1 and tail_n == 1:
+        return 1
+    if head_n >= 1 and tail_n >= 1:
+        if head_n > tail_n:
+            return head_n
+        if head_n == 1:
+            return tail_n
+    return head_n + tail_n
+
+
+def chart_loss_issue(source_html: str, translated_html: str) -> str:
+    """Non-empty when a translated description shows fewer charts than the English one.
+
+    Catches two different charts (dress and shirt, top and pants) stored with the fallback
+    marker between them: the snippet takes them for a duplicate and hides one (2026-12-06,
+    green-palm-safari and red-gingham). The row-order check reads stored HTML and misses it.
+    """
+    source_count = rendered_chart_count(source_html)
+    shown = rendered_chart_count(translated_html)
+    if source_count >= 2 and shown < source_count:
+        detail = ""
+        if FALLBACK_MARKER in (translated_html or ""):
+            head, _, tail = translated_html.partition(FALLBACK_MARKER)
+            detail = f":marker_head{head.count('<table')}_tail{tail.count('<table')}"
+        return f"chart_count:{source_count}>{shown}{detail}"
+    return ""
+
+
 def body_item(snapshot: Any) -> dict[str, str] | None:
     for item in snapshot.translatable_content:
         if item.get("key") == "body_html":
@@ -688,6 +734,8 @@ def audit_product(client: ShopifyClient, product: dict[str, Any], locales: list[
         "unmatched": [],
         "row_order_issue_count": 0,
         "row_order_issues": [],
+        "chart_loss_count": 0,
+        "chart_loss": [],
     }
     if not row["source_has_size_chart"] or not size_name:
         return row
@@ -702,6 +750,11 @@ def audit_product(client: ShopifyClient, product: dict[str, Any], locales: list[
                 row["row_order_issue_count"] += 1
                 if len(row["row_order_issues"]) < 20:
                     row["row_order_issues"].append({"locale": locale, "first": order_issues[0], "count": len(order_issues)})
+            loss = chart_loss_issue((item or {}).get("value") or source_html, existing.value)
+            if loss:
+                row["chart_loss_count"] += 1
+                if len(row["chart_loss"]) < 20:
+                    row["chart_loss"].append({"locale": locale, "issue": loss})
         for variant in variants:
             ok, reason = variant_matches_table(variant, size_name, type_name, html)
             row["variant_locale_checks"] += 1
@@ -730,6 +783,8 @@ def write_reports(rows: list[dict[str, Any]], report_json: Path, report_csv: Pat
         "unmatched_variant_locale_count": sum(int(row["unmatched_count"]) for row in rows),
         "products_with_row_order_issues": sum(1 for row in rows if row.get("row_order_issue_count")),
         "row_order_issue_locale_count": sum(int(row.get("row_order_issue_count") or 0) for row in rows),
+        "products_with_chart_loss": sum(1 for row in rows if row.get("chart_loss_count")),
+        "chart_loss_locale_count": sum(int(row.get("chart_loss_count") or 0) for row in rows),
     }
     report_json.parent.mkdir(parents=True, exist_ok=True)
     report_json.write_text(json.dumps({"summary": summary, "rows": rows}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -737,7 +792,7 @@ def write_reports(rows: list[dict[str, Any]], report_json: Path, report_csv: Pat
     with report_csv.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(
             handle,
-            fieldnames=["product_id", "handle", "source_has_size_chart", "available_variants", "variants_checked", "variant_locale_checks", "unmatched_count", "unmatched", "row_order_issue_count", "row_order_issues"],
+            fieldnames=["product_id", "handle", "source_has_size_chart", "available_variants", "variants_checked", "variant_locale_checks", "unmatched_count", "unmatched", "row_order_issue_count", "row_order_issues", "chart_loss_count", "chart_loss"],
         )
         writer.writeheader()
         for row in rows:
@@ -753,6 +808,8 @@ def write_reports(rows: list[dict[str, Any]], report_json: Path, report_csv: Pat
                     "unmatched": json.dumps(row["unmatched"], ensure_ascii=False),
                     "row_order_issue_count": row.get("row_order_issue_count", 0),
                     "row_order_issues": json.dumps(row.get("row_order_issues", []), ensure_ascii=False),
+                    "chart_loss_count": row.get("chart_loss_count", 0),
+                    "chart_loss": json.dumps(row.get("chart_loss", []), ensure_ascii=False),
                 }
             )
     return summary
@@ -785,7 +842,7 @@ def main() -> None:
             print(f"[progress] {index}/{len(products)} scanned", flush=True)
     summary = write_reports(rows, Path(args.report_json), Path(args.report_csv))
     print(json.dumps(summary, indent=2, ensure_ascii=False))
-    if args.fail_on_unmatched and (summary["unmatched_variant_locale_count"] or summary["row_order_issue_locale_count"]):
+    if args.fail_on_unmatched and (summary["unmatched_variant_locale_count"] or summary["row_order_issue_locale_count"] or summary["chart_loss_locale_count"]):
         raise SystemExit(1)
 
 
