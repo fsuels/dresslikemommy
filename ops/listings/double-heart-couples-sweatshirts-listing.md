@@ -91,5 +91,7 @@
 | 6 | Adult Red Raglan piece, cropped from the family listing's Red Raglan colour shot (child piece removed) | — |
 - All four were checked against the maker's product shots: small red double heart (one filled heart overlapping one outline heart) on the wearer's left chest, the colours, ribbed collar, cuffs and hem, and no text.
 
+- Alts translated in 20 locales (80 registered 2026-12-06 21:35Z): ops/listings/alt-translations-double-heart-couples-sweatshirts.json.
+
 ## Manual follow-ups
 - The maker is UNPROVEN in our record: watch first-order pickup.
