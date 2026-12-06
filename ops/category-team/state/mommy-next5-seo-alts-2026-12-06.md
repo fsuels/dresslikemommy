@@ -232,3 +232,44 @@ Listings (pajamas excluded): cream-heart, red-lace-bow, willow-mist, polka-dot, 
 - Product names are inconsistent across languages: Weidennebel / Brume de saule are translated, Red Resort / Golden Daisy / Heart Button stay in English.
 - Table decimals use a point in es/de/fr.
 - Child row labels vary in fr: Fille / Enfant / Bébé.
+
+## Description translations, listings 21–40 by impressions (2026-12-06 17:36Z)
+Listings: ruffle-hem, navy-pearl-gingham, flower-accent, pink-blue-tulle, pink-tropical, navy-sprig, coral-blossom, blue-watercolor, sunflower-print swimsuit, navy-orange, pastel-bloom, blue-paisley, floral-smocked, chic cover-up swimsuit set, watercolor-stripe, white-crochet, white-lace, ivory-bow-back, orange-print, red-tropical-leaf.
+- Same method and guards as the top 20. es 109 fixes, de 76, fr 54.
+- Spain-only words in es neutralised (braguita, tendedero).
+- chic cover-up es/de/fr bodies were outdated vs the English, so they were re-translated to the current English. They are the only ones whose tag count changed; it now equals the English, and the digits are equal to the English.
+- 56 bodies, readback 56/56, 0 outdated.
+- Size-chart audit 0 unmatched and 0 chart_loss on all 20 (6,980 checks). Live check 6/6.
+- Calidad sample of 5 sent.
+- Receipts: `ops/organic/receipts/2026-12-06/mm-bodies-21-40/`.
+- Decimal points inside the es/de/fr tables: left as they are on CEO order (tables stay byte-identical).
+
+## Design names across languages (CEO: list first, apply only clear cases)
+- 15 listings have a proper design name. A reviewer read 85 non-pajama listings × es/de/fr/it/nl/ja.
+- 90 rows: KEPT_EN 32, FAITHFUL 30, DROPPED 11, MIXED 12, DIFFERENT 5.
+- Full list: `names.json` in the receipt folder.
+
+| Listing | Lang | Current | Proposed | Status |
+|---|---|---|---|---|
+| powder-blue | es | "Azul claro" (= light blue) in title + body | Azul empolvado | APPLIED (title + 2 body) |
+| powder-blue | it | title "blu polvere", body «Powder Blue» | Blu polvere | APPLIED (body ×2) |
+| powder-blue | nl | meta Poederblauw, body "Powder Blue" | Poederblauw | APPLIED (body) |
+| pastel-bloom | ja | title パステルの花, body パステル ブルーム (+ ママと私) | パステルの花 / 親子おそろい | APPLIED (body ×2) |
+| pink-lace-garden | fr | meta "Jardin de dentelle rose", body English | Jardin de dentelle rose | APPLIED (body ×2) |
+| green-lace-garden | es | meta translated, body English | Jardín de encaje verde | APPLIED |
+| green-lace-garden | fr | same | Jardin de dentelle verte | APPLIED (×2) |
+| green-lace-garden | it | same | Giardino di pizzo verde | APPLIED |
+| green-lace-garden | ja | title グリーンのレースガーデン, body Latin | グリーンのレースガーデン | APPLIED |
+| ivory-cascade | de | "Cascade" (half name) | „Elfenbein-Kaskade“ | APPLIED (title + 2 body) |
+| navy-sprig | es | "Ramitas marinas" (reads "sea twigs") | Ramitas azul marino | APPLIED (×3) |
+| pink-lace-garden | nl | body "Pink Lace Garden" + "roze kanten tuin" | — | NOT applied: the reviewer proposed going back to English, so the direction is unclear |
+| pastel-bloom | it | meta "Fiori pastello" capitalised like a name | — | UNSURE, not applied |
+| scarlet-ruffle | es, de | meta shortens to "Scarlet" | — | UNSURE, not applied (English leftovers already removed from it/nl/fr in round 7) |
+| pink-resort-ruffle | nl | body "Roze Resort Ruffle" (half-translated) | — | UNSURE, not applied |
+| navy-sprig | fr | "Brins de fleurs" (no navy) | — | UNSURE, not applied |
+
+- Applied: 11 (listing, language) cases, readback 11/11, 0 outdated.
+- Search titles had no design name in these cases, so no search pair needed changing. English untouched.
+- Size-chart audit on the 6 listings: 0.
+
+**Not in scope (follow-up):** 21 ja bodies still contain 「ママと私」/「ママ&ミー」 (26 places). Same sweep as the ja titles is possible (親子おそろい).
