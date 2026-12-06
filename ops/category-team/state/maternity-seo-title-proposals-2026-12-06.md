@@ -234,3 +234,12 @@ Measure each change 21 days later, against the same 28-day impressions, clicks a
 
 ### My pick
 **ivory-floral first:** its English title is missing the category word, and it already sits at position 1.8 for "maternity shoot outfits". Then tiered-sweetheart.
+
+
+## Batch 3: APPLIED 2026-12-06 (CEO order: next 5, es/de/fr only, English untouched)
+- **Picked by** Google-referred Shopify sessions, 90 days, because Search Console ranks 9–16 were asked of SEO and had not arrived: ruffled-tulle (42), deep-V (30), cloud-sleeve (22), strapless mermaid (20), bloom fishtail (20). Feather robe and ruffle-trim stay out (CEO).
+- **Change:** es/de/fr search title and description together on each, with the searched phrase first ("sesión de fotos de embarazo", "Umstandskleid fürs Fotoshooting", "robe de grossesse pour séance photo") and the colour for single-colour gowns.
+- **deep-V:** es/de/fr now say 7 colours including red. The English search description still says "6 colors"; that English fix waits for Frank (item 1 of the top-10 proposals file).
+- **Readback:** 0 outdated, 0 missing on all 5; live en/es/de/fr read. English unchanged.
+- **Alts:** es/de/fr image alts checked on all 31 maternity listings: 0 missing, 0 outdated, 0 left in English, so no change.
+- **Receipt:** ops/category-team/receipts/maternity-2026-12-06/seo-es-de-fr-batch3.json (before values for rollback). Re-measure 2026-12-27 to 2027-01-03.
