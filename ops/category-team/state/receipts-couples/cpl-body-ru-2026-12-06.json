@@ -1,0 +1,44 @@
+{
+ "locale": "ru",
+ "date": "2026-12-06",
+ "writer": "Experto Couples (CEO claim: body native read, own couples listings)",
+ "field": "body_html (outside tables)",
+ "bodies": 2,
+ "fixes": 3,
+ "guards": "tables byte-identical, digits identical, banned words absent; checked before write",
+ "readback_ok": 2,
+ "live_check": "live /ru 2/2",
+ "before_copies": "private, not in repo",
+ "items": [
+  {
+   "handle": "red-diamond-knit-couples-sweaters",
+   "fixes": [
+    {
+     "old": "наденьте уютный парный образ на следующее свидание",
+     "new": "создайте уютный парный образ к следующему свиданию",
+     "why": "one does not \"put on\" an образ",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "navy-raglan-couples-sweatshirts",
+   "fixes": [
+    {
+     "old": "создают лёгкий парный образ",
+     "new": "создают простой парный образ",
+     "why": "\"лёгкий\" reads as light-weight",
+     "n": 1
+    },
+    {
+     "old": "наслаждайтесь лёгким парным образом",
+     "new": "наслаждайтесь простым парным образом",
+     "why": "\"лёгкий\" reads as light-weight",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  }
+ ]
+}
