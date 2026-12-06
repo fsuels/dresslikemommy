@@ -273,3 +273,19 @@ Measure each change 21 days later, against the same 28-day impressions, clicks a
 - **Other languages:** 17 descriptions also said 6. Only the number was changed, and all 20 were re-registered on the new digest.
 - **Readback:** en OK. 0 outdated, 0 missing.
 - **Receipt:** ops/category-team/receipts/maternity-2026-12-06/seo-ruffle-slit-color-count-fix.json
+
+## Batch 6: APPLIED 2026-12-06 — es/de/fr keyword-first pairs on all 29, with the length check (CEO)
+- **Rule:** title ≤65 characters including " | Dress Like Mommy", description ≤155. The search phrase goes in the title: es "fotos de embarazo", de "fürs Fotoshooting", fr "pour séance photo". Every es/de/fr pair before this one failed the length rule, including batches 3–5 (titles 56–98, descriptions up to 214), so all 29 were rewritten and batches 3–5 are superseded.
+- **Not included:** feather robe (photos waiting on the 1688 turn) and ruffle-trim (CEO: leave). English untouched.
+- **Readback:**
+  - Admin: 29 × 20 locales, 0 outdated, 0 missing.
+  - Live: 24 es/de/fr pages read. All within the limits, with no redirects.
+- **Receipt:** ops/category-team/receipts/maternity-2026-12-06/seo-es-de-fr-all-29-length-check.json (has the before values for rollback).
+
+## Truth sweep of the search descriptions, 31 listings, English + 20 locales (2026-12-06)
+- **English vs listing:** colour counts and size ranges match on 31 of 31. No English description states make days.
+- **Translations vs English:** every number was compared on 31 × 20. No count or range is wrong. Where the numbers differ, the text is mine on purpose and true: it names both colours instead of "2", or lists the real sizes (organza "US 4, 8, 12, 16"; lavender "US 4 to 8"). 0 outdated, 0 missing. No translation fix was needed.
+- **English length items, for the CEO's yes:** these are over the limit but contain no false statement.
+  - pleated-ruffle: title 66 characters.
+  - tiered-sweetheart: title 70 characters (top-5 page).
+  - dotted: description 160 characters (top-5 page).
