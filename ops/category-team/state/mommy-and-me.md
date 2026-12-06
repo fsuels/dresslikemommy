@@ -414,3 +414,5 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
 - 2026-12-06 22:29Z Siblings sv/da/no/fi ranks 21-60: applied 177 (175 rows + 2 manual fi Tulosta), dropped 18 (4 table, 13 size-range lines, 1 wrong da phrase); cs 4 on released Maternity listings; el meta_title pairs x5 (coral-blossom, green-botanical-ruffle, ivory-cascade, navy-sprig, pink-blue-tulle) SEO-cleared, desc re-sent. All readback ok. ja polka-dot missing </li> is pre-existing.
 
 - 2026-12-06 22:32Z Daddy ar/he/hi/ja/ko ranks 21-60: 255 of 257 findings applied as 260 replacements in 62 writes, all readback ok; dropped 2, adjusted 2 (he address form). Receipt mm-body-daddy-ar-he-hi-ja-ko-21-60/.
+
+- 2026-12-06 22:38Z CEO size-line rule: 20 size-range body lines (sv5 da5 fi3 pl3 pt-BR4) rewritten with button role words, letters/digits identical. el title package: 21 meta_title pairs + 3 visible titles (45 fields), SEO-cleared. Siblings sv/da/no/fi rank 61+: 187 applied (182 + 5 fi Tulosta all). Couples ar/he/hi/ja/ko rank 61+: 224 applied, 3 dropped. All readback ok.
