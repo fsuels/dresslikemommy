@@ -493,3 +493,9 @@ Source: `ops/sourcing/state/skus/` and the recipes. The maker charges the same p
 - **Kept, as maker-photo crops:** bloom, ruffle-trim, ivory-pleated, white-lace, organza v2, ruffle-cloud 3D.
 - **Replacements:** 10 maker-photo crops are with Calidad, NOT applied. Pleated-ruffle has no usable maker photo and goes to the 1688 list.
 - Receipt: `receipts/maternity-2026-12-06/closeup-generated-removal.json`.
+- **Maker-photo replacements applied (Calidad PASS):**
+  - **At #3:** tiered-ruffle, dotted, deep-V, tiered-sweetheart, ruffle-slit and puff-sleeve.
+  - **At the end:** ruffled, strapless, cloud-sleeve and the feather robe, because they are small, 296-381 px.
+  - Alts in 20 languages were registered before attaching (20/20 each). Hero and variant links unchanged. Live check on EN, /fr and /ja is 10/10.
+  - Photo counts: ruffled, strapless, sweetheart and cloud-sleeve are back to 5; pleated-ruffle keeps 8.
+  - Receipt: `receipts/maternity-2026-12-06/closeup-maker-replacements-applied.json`.
