@@ -135,8 +135,8 @@
   {%- when 'couples' -%}
     {%- case field -%}
       {%- when 'display_title' -%}Matching Couple Outfits
-      {%- when 'meta_title' -%}Matching Couple Outfits – His and Hers Matching Clothes
-      {%- when 'meta_description' -%}Matching couple outfits: his and hers sweaters, Christmas pajamas, heart tees and tropical shirts for men and women, in separate sizes. Shipping included.
+      {%- when 'meta_title' -%}Matching Couples Sweaters & Outfits – His and Hers Clothes
+      {%- when 'meta_description' -%}Matching couples sweaters and his and hers outfits: red Valentine knits, Nordic sweaters, sweatshirts, heart tees and tropical shirts, for her and him.
       {%- when 'lead' -%}Matching couple outfits let the two of you coordinate without dressing identically: the same knit, print or holiday pattern, cut for men and for women.
       {%- when 'heading' -%}How to choose matching couple outfits
       {%- when 'guide' -%}
@@ -195,6 +195,16 @@
         <p><strong>For Christmas:</strong> reindeer, Santa and Fair Isle designs; see <a href="{{ cg_base }}/christmas-sweaters">Christmas sweaters</a>. <strong>For everyday:</strong> sweatshirts wash easily and layer over tees.</p>
         <p><strong>Sizing:</strong> knits vary by style, so check the size chart on each product page for chest and length, and go up a size for a relaxed fit. Shopping for just mom and daughter? See <a href="{{ cg_base }}/sweaters">mommy and me sweaters</a>. {{ cg_delivery }}</p>
     {%- endcase -%}
+  {%- when 'fall-winter' -%}
+    {%- comment -%} Winter wording Dec 1 - end of Feb only (GSC: winter queries reach this page at pos ~20 with a "fall" title); other months render blank, so the page keeps its previous copy. {%- endcomment -%}
+    {%- if cg_mmdd >= 1201 or cg_mmdd <= 229 -%}
+    {%- case field -%}
+      {%- when 'display_title' -%}Fall and Winter Matching Outfits
+      {%- when 'meta_title' -%}Matching Winter Outfits for Family: Sweaters & Cozy Knits
+      {%- when 'meta_description' -%}Matching winter outfits for the family: Nordic, cable and heart sweaters, cardigans and sweatshirts for mom, dad and kids, sized per person.
+      {%- when 'lead' -%}Matching winter outfits for the family: Nordic, cable and heart sweaters, cardigans and sweatshirts for cold days, the holidays and winter photos. Choose a size for each person on the product page.
+    {%- endcase -%}
+    {%- endif -%}
   {%- when 'thanksgiving-family-outfits' -%}
     {%- case field -%}
       {%- when 'display_title' -%}Matching Family Fall Outfits
