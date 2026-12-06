@@ -58326,3 +58326,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T19:02Z Experto Family Matching parts 72-73: ru size-table en-dash labels (18 cells, 5 listings, CEO yes, audit 0) and es/de/fr house-form search titles on next 10 family listings (27+4, readback 0 bad, live checked). Receipt dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/ru_endash_next10_part72_73.json.
 
 - 2026-12-06T19:04Z Experto Family Matching part 74: es/de/fr house-form search titles on 10 everyday family sweatshirts (28+4, readback 0 bad, live checked). Receipt dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/sweatshirts_es_de_fr_part74.json.
+
+- 2026-12-06T19:05Z Experto Family Matching part 75: es/de/fr house-form search titles on panda, pure-joy-heart, navy-raglan (7+2, readback 0 bad, live checked). Receipt dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/knits_es_de_fr_part75.json.
