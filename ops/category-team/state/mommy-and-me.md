@@ -285,3 +285,4 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
 - 2026-12-06 evening: red-gingham es/it girl labels fixed (unmatched 0 on 280 checks); 3 family sets handed to Family (mommy-to-family-chart-rows-2026-12-06.md); round 6 SEO pairs done.
 - 2026-12-06 late: round 7. 103 machine-sounding es/de/fr product/search titles fixed to the search-title wording (readback 103/103); next 5 by impressions: 12 pairs (red-tropical-leaf de/fr truncated titles fixed). Receipts mm-round7-titles.
 - 2026-12-06 17:22Z: round 7b. it/nl 96 title fixes, ja 52 (term 親子おそろい, Calidad sample 9/10 PASS + golden-daisy fixed). 0 outdated.
+- 2026-12-06 17:31Z: es/de/fr description translations reviewed on top 20 (56 bodies, ustedes/Sie/vous, 0 numbers changed); red-resort + golden-daisy girl table labels fixed (audit 0). cream-heart BuckyDrop pull list: mommy-cream-heart-buckydrop-pull-2026-12-06.md.

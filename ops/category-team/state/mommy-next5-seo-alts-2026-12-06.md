@@ -205,3 +205,30 @@
   - Receipts: `ja-sample-apply.json`, `ja-golden-fix.json`, `ja-rest-apply.json`.
 - Live: 6/6 (it blue-baroque, it golden-daisy, nl geometric-print, nl blush-garden, ja lavender, ja navy-sprig).
 - Optional, from Calidad: the ja product titles of the swimsuits still use 「ママとおそろい」 (natural, kept); they could be unified to 親子おそろい later.
+
+## Description translations, top 20 by impressions (2026-12-06 17:27–17:31Z, CEO request)
+Listings (pajamas excluded): cream-heart, red-lace-bow, willow-mist, polka-dot, red-cable-cardigan, charcoal-cream-collar, red-resort, black-and-white-stripe, powder-blue, elegant-beige (batch 1); mom-child two-piece, argyle-wool, ivory-cascade, color-block, burgundy-ruffle, sunshine-yellow, navy-gingham-bow, golden-daisy, pastel-watercolor, heart-button (batch 2).
+
+**Review.** Three native-language reviewers (Opus), one each for es, de and fr, read every body against the English and proposed exact replacements:
+- es: «ustedes» everywhere, no tú/vosotros. de: «Sie». fr: «vous».
+- Machine-made lines rewritten. fr: "à la base" (meaning hem) → "en bas", and the child-age sentence fixed. de: grammar fixes (einem/Jahren/sind).
+
+**Guards checked before every write:** each old text occurs exactly once; every `<table>` is byte-identical; the digit sequence is identical (numbers and sizes unchanged); the tag count is unchanged.
+- No decimal points were found in prose. Decimals inside tables (e.g. 12.5) were left alone for the size-chart audit.
+
+**Result:**
+- Batch 1: 29 bodies. Batch 2: 27 bodies. Readback 56/56, 0 outdated.
+- Receipts: `ops/organic/receipts/2026-12-06/mm-bodies-top20/`.
+
+**Size-chart audit after each batch:**
+- Batch 1 had 15 unmatched rows, all on red-resort. Batch 2 had 42, all on golden-daisy.
+- Both were old problems (these tables were not touched): the girl SKUs had «Niño/a», «Bambino/a» and «ילד/ה» rows.
+- I fixed the table cells only, as on red-gingham: Niña / Bambina / ילדה. That is 15 cells on red-resort and 24 on golden-daisy, with before copies saved.
+- Re-audit: 0 unmatched and 0 chart_loss on all 20 (6,280 checks).
+
+**Live check:** 5/5. **Calidad:** sample of 5 PASS (batch 1). Its nit was applied: fr powder-blue "ceinture" → "taille élastique facile à enfiler" (2 places, readback OK).
+
+**Still open (not changed):**
+- Product names are inconsistent across languages: Weidennebel / Brume de saule are translated, Red Resort / Golden Daisy / Heart Button stay in English.
+- Table decimals use a point in es/de/fr.
+- Child row labels vary in fr: Fille / Enfant / Bébé.
