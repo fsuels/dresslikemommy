@@ -319,6 +319,49 @@
   border-bottom: 0;
 }
 
+/* Swipe hint: a soft shadow on the trailing edge appears only while the table is wider
+   than its box and more columns sit past the edge (CSS scroll shadows: the "local" cover
+   travels with the content and hides the "scroll" shadow once the last column is reached).
+   The theme's global `table { display: block; overflow-x: auto }` made the table its own
+   scroll box; keep it a real table so the wrap is the one scroller and the hint can show. */
+.matching-size-guide__table-wrap .matching-size-guide__table {
+  display: table;
+  overflow: visible;
+}
+
+.matching-size-guide__table-wrap {
+  --msg-cover: rgb(251, 251, 253);
+  background:
+    linear-gradient(to left, var(--msg-cover) 45%, rgba(251, 251, 253, 0)) right center / 2.4rem 100% no-repeat local,
+    linear-gradient(to left, rgba(17, 24, 39, 0.28), rgba(17, 24, 39, 0)) right center / 1.8rem 100% no-repeat scroll;
+}
+
+/* The table is laid out left to right in every language (Size first, numbers after); the wrap
+   must scroll the same way, or in ar/he it starts at the far end and hides the Size column. */
+[dir='rtl'] .matching-size-guide__table-wrap {
+  direction: ltr;
+}
+
+/* Phones: tighter cells and two-line headers so a five-column chart (e.g. Size, Bust, Waist,
+   Hips, Hollow to Floor) fits a 375 px screen; wider charts still scroll, with the hint above. */
+@media screen and (max-width: 749px) {
+  .matching-size-guide__table {
+    font-size: 1.08rem;
+  }
+
+  .matching-size-guide__table th,
+  .matching-size-guide__table td {
+    padding: 0.7rem 0.55rem;
+  }
+
+  .matching-size-guide__table th {
+    white-space: normal;
+    min-width: 3.6em;
+    line-height: 1.25;
+    vertical-align: bottom;
+  }
+}
+
 body.dlm-fit-modal-open {
   overflow: hidden;
 }
