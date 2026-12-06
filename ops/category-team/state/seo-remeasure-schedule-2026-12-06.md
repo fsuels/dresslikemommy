@@ -8,7 +8,8 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 ## 2026-12-18 (1 units)
 - Daddy & Me red-striped-cuff meta description — re-read 2026-12-18 to 2026-12-26
 
-## 2026-12-20 (36 units)
+## 2026-12-20 (37 units)
+- best-sellers in-stock rule — Re-measure 2026-12-20: best-sellers sessions-to-cart vs 28 days before
 - Europe winter/Valentine collection copy — Re-measure 2026-12-20 (GSC impressions/position per page per country) and 2027-01-10 (clicks into these pages after Christmas)
 - Merchant SEO-title test — Re-measure 2026-12-20 with Merchant
 - Sleepwear-hold correction — Re-measure siblings guide 2026-12-20
@@ -58,7 +59,8 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 - Valentine internal links — re-measure 2026-12-27 views and GSC impressions for the collection
 - UK "matching family outfits" -> winter hub — Re-measure 2026-12-27 and 2027-01-10: GSC country=GBR, query "matching family outfits", landing page split (target: /collections/matching-outfits or the winter
 
-## 2027-01-03 (7 units)
+## 2027-01-03 (8 units)
+- Dutch maternity gown guide — Re-measure 2027-01-03 (28d): nl guide impressions/position for the 5 queries
 - Winter guide translation pass — Re-measure 2027-01-03 with the English unit: non-US impressions/position for winter matching outfit queries in es/de/fr
 - Nordic half-zip search pair — Re-measure 2027-01-03 vs before 28d 361 impr / 10 clicks / pos 4
 - Siblings search pairs — Re-measure 2027-01-03 (28d): GSC impressions/CTR per query and page for "brother and sister matching", "matching sibling outfits", "ropa a juego para hermanos",
