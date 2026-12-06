@@ -1,0 +1,394 @@
+{
+  "completed_at": "2026-12-06T21:17:19.191471+00:00",
+  "failed_step": "",
+  "handles": [
+    "double-heart-couples-sweatshirts"
+  ],
+  "source_bindings": {
+    "double-heart-couples-sweatshirts": {
+      "after": {
+        "locales": [
+          "ar",
+          "cs",
+          "da",
+          "de",
+          "el",
+          "es",
+          "fi",
+          "fr",
+          "he",
+          "hi",
+          "it",
+          "ja",
+          "ko",
+          "nl",
+          "no",
+          "pl",
+          "pt-BR",
+          "ro",
+          "ru",
+          "sv"
+        ],
+        "observed_at": "2026-12-06T21:17:19.069351+00:00",
+        "product_id": "gid://shopify/Product/9610698588257",
+        "source_sha256": "39d4455bf8e5fee1efa4814e1e3f0910d0ed96cd090804c79dbcf237c8e57fef",
+        "updated_at": "2026-12-06T21:01:31Z"
+      },
+      "before": {
+        "locales": [
+          "ar",
+          "cs",
+          "da",
+          "de",
+          "el",
+          "es",
+          "fi",
+          "fr",
+          "he",
+          "hi",
+          "it",
+          "ja",
+          "ko",
+          "nl",
+          "no",
+          "pl",
+          "pt-BR",
+          "ro",
+          "ru",
+          "sv"
+        ],
+        "observed_at": "2026-12-06T21:14:35.688452+00:00",
+        "product_id": "gid://shopify/Product/9610698588257",
+        "source_sha256": "39d4455bf8e5fee1efa4814e1e3f0910d0ed96cd090804c79dbcf237c8e57fef",
+        "updated_at": "2026-12-06T21:01:31Z"
+      },
+      "status": "stable"
+    }
+  },
+  "status": "passed",
+  "steps": [
+    {
+      "command": [
+        "/usr/bin/python3",
+        "/Users/fsuels/Projects/dresslikemommy/ops/scripts/poll_shopify_product_translations.py",
+        "--handles",
+        "double-heart-couples-sweatshirts",
+        "--min-age-seconds",
+        "0",
+        "--execute",
+        "--force-refresh"
+      ],
+      "exit_code": 0,
+      "name": "translate_full_product",
+      "report": null,
+      "stderr_tail": "/Users/fsuels/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(",
+      "stdout_tail": "[progress] product=double-heart-couples-sweatshirts locale=ar batch=1/1 completed=1/1 cache=2651\n[progress] product=double-heart-couples-sweatshirts locale=cs batch=1/1 completed=1/1 cache=2642\n[progress] product=double-heart-couples-sweatshirts locale=da batch=1/1 completed=1/1 cache=2642\n[progress] product=double-heart-couples-sweatshirts locale=de batch=1/1 completed=1/1 cache=2645\n[progress] product=double-heart-couples-sweatshirts locale=el batch=1/1 completed=1/1 cache=2646\n[progress] product=double-heart-couples-sweatshirts locale=es batch=1/1 completed=1/1 cache=2953\n[progress] product=double-heart-couples-sweatshirts locale=fi batch=1/1 completed=1/1 cache=2641\n[progress] product=double-heart-couples-sweatshirts locale=fr batch=1/1 completed=1/1 cache=2637\n[progress] product=double-heart-couples-sweatshirts locale=he batch=1/1 completed=1/1 cache=2642\n[progress] product=double-heart-couples-sweatshirts locale=hi batch=1/1 completed=1/1 cache=2658\n[progress] product=double-heart-couples-sweatshirts locale=it batch=1/1 completed=1/1 cache=2630\n[progress] product=double-heart-couples-sweatshirts locale=ja batch=1/1 completed=1/1 cache=2641\n[progress] product=double-heart-couples-sweatshirts locale=ko batch=1/1 completed=1/1 cache=2650\n[progress] product=double-heart-couples-sweatshirts locale=nl batch=1/1 completed=1/1 cache=2624\n[progress] product=double-heart-couples-sweatshirts locale=no batch=1/1 completed=1/1 cache=2625\n[progress] product=double-heart-couples-sweatshirts locale=pl batch=1/1 completed=1/1 cache=2624\n[progress] product=double-heart-couples-sweatshirts locale=pt-BR batch=1/1 completed=1/1 cache=2628\n[progress] product=double-heart-couples-sweatshirts locale=ro batch=1/1 completed=1/1 cache=2621\n[progress] product=double-heart-couples-sweatshirts locale=ru batch=1/1 completed=1/1 cache=2628\n[progress] product=double-heart-couples-sweatshirts locale=sv batch=1/1 completed=1/1 cache=2572\n{\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"candidate_products\": 1,\n  \"processed_products\": 1,\n  \"finalized_product_ids\": [],\n  \"blocked_by_error\": false,\n  \"execute\": true,\n  \"option_resources_only\": false,\n  \"deterministic_repairs_only\": false,\n  \"state_path\": \"/Users/fsuels/.config/dresslikemommy/shopify-product-translation-state.json\",\n  \"cache_path\": \"/Users/fsuels/Projects/dresslikemommy/ops/content/shopify-product-translation-live-cache.json\"\n}"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "/Users/fsuels/Projects/dresslikemommy/ops/scripts/audit_shopify_product_translation_completeness.py",
+        "--handles",
+        "double-heart-couples-sweatshirts",
+        "--report-json",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-2nwvmt6a/admin_translation_before_size_repair.json",
+        "--report-csv",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-2nwvmt6a/admin_translation_before_size_repair.csv",
+        "--fail-on-issues"
+      ],
+      "exit_code": 0,
+      "name": "audit_full_product_before_size_repair",
+      "report": {
+        "issues": [],
+        "summary": {
+          "body_language_issue_count": 0,
+          "eligible_translation_slots": 640,
+          "issue_count": 0,
+          "locales": [
+            "ar",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "es",
+            "fi",
+            "fr",
+            "he",
+            "hi",
+            "it",
+            "ja",
+            "ko",
+            "nl",
+            "no",
+            "pl",
+            "pt-BR",
+            "ro",
+            "ru",
+            "sv"
+          ],
+          "locales_checked": 20,
+          "missing_count": 0,
+          "outdated_count": 0,
+          "products": [
+            {
+              "created_at": "2026-12-06T20:56:08Z",
+              "handle": "double-heart-couples-sweatshirts",
+              "issue_count": 0,
+              "product_id": "9610698588257",
+              "resource_count": 30,
+              "status": "DRAFT",
+              "updated_at": "2026-12-06T21:01:31Z"
+            }
+          ],
+          "products_checked": 1,
+          "products_with_issues": 0,
+          "source_equal_count": 0,
+          "store_domain": "dresslikemommy-com.myshopify.com"
+        }
+      },
+      "stderr_tail": "/Users/fsuels/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(",
+      "stdout_tail": "{\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"products_checked\": 1,\n  \"locales_checked\": 20,\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"eligible_translation_slots\": 640,\n  \"missing_count\": 0,\n  \"outdated_count\": 0,\n  \"source_equal_count\": 0,\n  \"body_language_issue_count\": 0,\n  \"issue_count\": 0,\n  \"products_with_issues\": 0,\n  \"products\": [\n    {\n      \"product_id\": \"9610698588257\",\n      \"handle\": \"double-heart-couples-sweatshirts\",\n      \"status\": \"DRAFT\",\n      \"created_at\": \"2026-12-06T20:56:08Z\",\n      \"updated_at\": \"2026-12-06T21:01:31Z\",\n      \"resource_count\": 30,\n      \"issue_count\": 0\n    }\n  ]\n}"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "/Users/fsuels/Projects/dresslikemommy/ops/scripts/repair_localized_product_size_charts.py",
+        "--handles",
+        "double-heart-couples-sweatshirts",
+        "--execute",
+        "--report-json",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-2nwvmt6a/size_chart_execute.json",
+        "--report-csv",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-2nwvmt6a/size_chart_execute.csv"
+      ],
+      "exit_code": 0,
+      "name": "repair_localized_size_charts",
+      "report": {
+        "rows": [
+          {
+            "already_ok_locales": [
+              "ar",
+              "cs",
+              "da",
+              "de",
+              "el",
+              "es",
+              "fi",
+              "fr",
+              "he",
+              "hi",
+              "it",
+              "ja",
+              "ko",
+              "nl",
+              "no",
+              "pl",
+              "pt-BR",
+              "ro",
+              "ru",
+              "sv"
+            ],
+            "errors": [],
+            "fallback_source_locales": [],
+            "handle": "double-heart-couples-sweatshirts",
+            "locales_checked": 20,
+            "missing_locales": [],
+            "planned_translation_count": 0,
+            "product_gid": "gid://shopify/Product/9610698588257",
+            "product_id": "9610698588257",
+            "registered_translation_count": 0,
+            "source_body_length": 2580,
+            "source_has_size_chart": true,
+            "source_table_count": 1,
+            "status": "DRAFT",
+            "title": "Double Heart Couples Sweatshirts — His and Hers Crewnecks",
+            "updated_at": "2026-12-06T21:01:31Z"
+          }
+        ],
+        "summary": {
+          "error_count": 0,
+          "planned_translation_count": 0,
+          "products_scanned": 1,
+          "products_with_missing_locale_size_chart": 0,
+          "products_with_source_size_chart": 1,
+          "registered_translation_count": 0
+        }
+      },
+      "stderr_tail": "/Users/fsuels/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(",
+      "stdout_tail": "[progress] 1/1 scanned planned=0 registered=0\n{\n  \"products_scanned\": 1,\n  \"products_with_source_size_chart\": 1,\n  \"products_with_missing_locale_size_chart\": 0,\n  \"planned_translation_count\": 0,\n  \"registered_translation_count\": 0,\n  \"error_count\": 0,\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"execute\": true,\n  \"report_json\": \"/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-2nwvmt6a/size_chart_execute.json\",\n  \"report_csv\": \"/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-2nwvmt6a/size_chart_execute.csv\"\n}"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "/Users/fsuels/Projects/dresslikemommy/ops/scripts/audit_shopify_product_translation_completeness.py",
+        "--handles",
+        "double-heart-couples-sweatshirts",
+        "--report-json",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-2nwvmt6a/admin_translation_after_size_repair.json",
+        "--report-csv",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-2nwvmt6a/admin_translation_after_size_repair.csv",
+        "--fail-on-issues"
+      ],
+      "exit_code": 0,
+      "name": "audit_full_product_after_size_repair",
+      "report": {
+        "issues": [],
+        "summary": {
+          "body_language_issue_count": 0,
+          "eligible_translation_slots": 640,
+          "issue_count": 0,
+          "locales": [
+            "ar",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "es",
+            "fi",
+            "fr",
+            "he",
+            "hi",
+            "it",
+            "ja",
+            "ko",
+            "nl",
+            "no",
+            "pl",
+            "pt-BR",
+            "ro",
+            "ru",
+            "sv"
+          ],
+          "locales_checked": 20,
+          "missing_count": 0,
+          "outdated_count": 0,
+          "products": [
+            {
+              "created_at": "2026-12-06T20:56:08Z",
+              "handle": "double-heart-couples-sweatshirts",
+              "issue_count": 0,
+              "product_id": "9610698588257",
+              "resource_count": 30,
+              "status": "DRAFT",
+              "updated_at": "2026-12-06T21:01:31Z"
+            }
+          ],
+          "products_checked": 1,
+          "products_with_issues": 0,
+          "source_equal_count": 0,
+          "store_domain": "dresslikemommy-com.myshopify.com"
+        }
+      },
+      "stderr_tail": "/Users/fsuels/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(",
+      "stdout_tail": "{\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"products_checked\": 1,\n  \"locales_checked\": 20,\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"eligible_translation_slots\": 640,\n  \"missing_count\": 0,\n  \"outdated_count\": 0,\n  \"source_equal_count\": 0,\n  \"body_language_issue_count\": 0,\n  \"issue_count\": 0,\n  \"products_with_issues\": 0,\n  \"products\": [\n    {\n      \"product_id\": \"9610698588257\",\n      \"handle\": \"double-heart-couples-sweatshirts\",\n      \"status\": \"DRAFT\",\n      \"created_at\": \"2026-12-06T20:56:08Z\",\n      \"updated_at\": \"2026-12-06T21:01:31Z\",\n      \"resource_count\": 30,\n      \"issue_count\": 0\n    }\n  ]\n}"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "/Users/fsuels/Projects/dresslikemommy/ops/scripts/repair_localized_product_size_charts.py",
+        "--handles",
+        "double-heart-couples-sweatshirts",
+        "--report-json",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-2nwvmt6a/size_chart_readback.json",
+        "--report-csv",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-2nwvmt6a/size_chart_readback.csv",
+        "--fail-on-missing"
+      ],
+      "exit_code": 0,
+      "name": "audit_localized_size_charts",
+      "report": {
+        "rows": [
+          {
+            "already_ok_locales": [
+              "ar",
+              "cs",
+              "da",
+              "de",
+              "el",
+              "es",
+              "fi",
+              "fr",
+              "he",
+              "hi",
+              "it",
+              "ja",
+              "ko",
+              "nl",
+              "no",
+              "pl",
+              "pt-BR",
+              "ro",
+              "ru",
+              "sv"
+            ],
+            "errors": [],
+            "fallback_source_locales": [],
+            "handle": "double-heart-couples-sweatshirts",
+            "locales_checked": 20,
+            "missing_locales": [],
+            "planned_translation_count": 0,
+            "product_gid": "gid://shopify/Product/9610698588257",
+            "product_id": "9610698588257",
+            "registered_translation_count": 0,
+            "source_body_length": 2580,
+            "source_has_size_chart": true,
+            "source_table_count": 1,
+            "status": "DRAFT",
+            "title": "Double Heart Couples Sweatshirts — His and Hers Crewnecks",
+            "updated_at": "2026-12-06T21:01:31Z"
+          }
+        ],
+        "summary": {
+          "error_count": 0,
+          "planned_translation_count": 0,
+          "products_scanned": 1,
+          "products_with_missing_locale_size_chart": 0,
+          "products_with_source_size_chart": 1,
+          "registered_translation_count": 0
+        }
+      },
+      "stderr_tail": "/Users/fsuels/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(",
+      "stdout_tail": "[progress] 1/1 scanned planned=0 registered=0\n{\n  \"products_scanned\": 1,\n  \"products_with_source_size_chart\": 1,\n  \"products_with_missing_locale_size_chart\": 0,\n  \"planned_translation_count\": 0,\n  \"registered_translation_count\": 0,\n  \"error_count\": 0,\n  \"store_domain\": \"dresslikemommy-com.myshopify.com\",\n  \"locales\": [\n    \"ar\",\n    \"cs\",\n    \"da\",\n    \"de\",\n    \"el\",\n    \"es\",\n    \"fi\",\n    \"fr\",\n    \"he\",\n    \"hi\",\n    \"it\",\n    \"ja\",\n    \"ko\",\n    \"nl\",\n    \"no\",\n    \"pl\",\n    \"pt-BR\",\n    \"ro\",\n    \"ru\",\n    \"sv\"\n  ],\n  \"execute\": false,\n  \"report_json\": \"/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-2nwvmt6a/size_chart_readback.json\",\n  \"report_csv\": \"/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-2nwvmt6a/size_chart_readback.csv\"\n}"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "/Users/fsuels/Projects/dresslikemommy/ops/scripts/audit_localized_size_chart_variant_mapping.py",
+        "--handles",
+        "double-heart-couples-sweatshirts",
+        "--report-json",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-2nwvmt6a/variant_mapping_readback.json",
+        "--report-csv",
+        "/var/folders/5t/g_ys4vp54n9c0cfg7zkjm4n00000gn/T/dlm-listing-localization-2nwvmt6a/variant_mapping_readback.csv",
+        "--fail-on-unmatched"
+      ],
+      "exit_code": 0,
+      "name": "audit_variant_size_chart_mapping",
+      "report": {
+        "rows": [
+          {
+            "available_variants": 18,
+            "handle": "double-heart-couples-sweatshirts",
+            "product_id": "9610698588257",
+            "source_has_size_chart": true,
+            "title": "Double Heart Couples Sweatshirts — His and Hers Crewnecks",
+            "unmatched": [],
+            "unmatched_count": 0,
+            "variant_locale_checks": 360,
+            "variants_checked": 18
+          }
+        ],
+        "summary": {
+          "products_scanned": 1,
+          "products_with_source_size_chart": 1,
+          "products_with_unmatched_variants": 0,
+          "unmatched_variant_locale_count": 0,
+          "variant_locale_checks": 360,
+          "variants_checked": 18
+        }
+      },
+      "stderr_tail": "/Users/fsuels/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(",
+      "stdout_tail": "[progress] 1/1 scanned\n{\n  \"products_scanned\": 1,\n  \"products_with_source_size_chart\": 1,\n  \"variants_checked\": 18,\n  \"variant_locale_checks\": 360,\n  \"products_with_unmatched_variants\": 0,\n  \"unmatched_variant_locale_count\": 0\n}"
+    }
+  ]
+}

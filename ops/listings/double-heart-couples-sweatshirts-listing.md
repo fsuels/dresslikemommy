@@ -1,0 +1,95 @@
+# Double Heart Couples Sweatshirts — His and Hers Crewnecks
+
+## Status and links
+- Status: DRAFT. Built by Experto Couples on 2026-12-06 under the CEO's brief (reuse of the Double Heart family maker, #1 on the couples reuse list) and sent to Calidad. The CEO activates; Couples never does.
+- Admin: https://admin.shopify.com/store/dresslikemommy/products/9610698588257
+- Product GID: gid://shopify/Product/9610698588257
+- Handle: double-heart-couples-sweatshirts
+- Vendor: Dress Like Mommy
+- Scripts:
+  - Runner: ops/scripts/create-dhcs-double-heart-couples-sweatshirts.py
+  - Photos: Codex on the ChatGPT app plus ops/scripts/attach-dhcs-photos.py
+  - Translations: ops/scripts/seed-dhcs-translations.py plus finalize_shopify_listing_localization.py. The result is in double-heart-couples-sweatshirts-localization-closeout.json.
+
+## Activation gates (all three must be true; the CEO activates)
+1. Calidad PASS.
+2. On the next «TURN de 1688», re-read the maker's 48 h dispatch and adult size table on its offer page.
+3. Frank answers on pricing couples pieces above the store formula. This question is already pending with him.
+
+## Request resolution
+| Field | Resolved value |
+|---|---|
+| Source | Same maker offer as the Double Heart family listing (辰承, UNPROVEN in our record, 48 h dispatch as last read). No new 1688 browsing. No vendor link in the repo. |
+| Listing mode | Couples: adult woman + adult man, one sweatshirt per size, adult-only images |
+| Product type | Couples Sweatshirts |
+| Taxonomy | Apparel & Accessories > Clothing > Clothing Tops > Sweatshirts |
+| Variant model | Size × Color; 9 sizes × 2 colours = 18 variants |
+| Colours | White (WHT), Red Raglan (RDR: cream body, red raglan sleeves) |
+| Sizes | Woman S, M, L, XL, 2XL, 3XL; Man M, L, XL |
+| Shortcode | DHCS |
+| Near-duplicate | Reuse was the brief, so the CEO waived the near-duplicate rule for this item |
+
+## Size decision (unisex adult chart, measurements unchanged)
+| Picker | Maker | Height (cm) | Weight (kg) | Chest (cm) | Length (cm) |
+|---|---|---|---|---:|---:|
+| Woman S | S | 150–165 | 42.5–55 | 110 | 61 |
+| Woman M | M | 150–170 | 55–65 | 114 | 63 |
+| Woman L | L | 155–175 | 65–75 | 118 | 66 |
+| Woman XL | XL | 160–180 | 75–85 | 122 | 69 |
+| Woman 2XL | 2XL | 165–185 | 85–95 | 126 | 71 |
+| Woman 3XL | 3XL | 170–190 | 95–105 | 130 | 73 |
+| Man M | XL | 160–180 | 75–85 | 122 | 69 |
+| Man L | 2XL | 165–185 | 85–95 | 126 | 71 |
+| Man XL | 3XL | 170–190 | 95–105 | 130 | 73 |
+- Fulfilment: men's sizes are ordered by the maker size in the table (Man M = maker XL, Man L = 2XL, Man XL = 3XL).
+
+## Title and SEO
+- Title: Double Heart Couples Sweatshirts — His and Hers Crewnecks
+- SEO title: Double Heart Couples Sweatshirts | Dress Like Mommy
+- SEO description: Double Heart: matching his and hers fleece-lined crewneck sweatshirts with a small red double heart. Woman S–3XL, Man M–XL.
+- The copy has no lettering, stock, shipping-speed, review or bestseller claims.
+
+## Pricing
+- All 18 variants: price 44.99, compare-at 54.99 (+$10), cost 22.50 (50% of price), stock 100 each at the usual location.
+- 44.99 matches the existing couples sweatshirt (navy raglan).
+- Landed and net, by the private formula (yuan costs stay private):
+
+| Colour | Landed | Net |
+|---|---:|---:|
+| White | 45.4% | 47.3% |
+| Red Raglan | 48.8% | 44.0% |
+
+- Both colours are within the floors: landed ≤ 50%, net ≥ 35%.
+
+## Metafields and tags
+- **Fabric:** shopify.fabric = Cotton + Spandex, from the record (cotton 95 / spandex 5). The body states the full blend.
+  - The «Spandex» fabric entry was added 2026-12-06 with CEO approval: metaobject 675423944801, taxonomy reference Lycra (TaxonomyValue/1007), label translated into 20 locales.
+- **custom:**
+  - category1: Couples
+  - subcategory: Sweatshirts
+  - subcategory2: Couples Sweatshirts
+  - pattern: Double Heart
+  - style and type: Crewneck Sweatshirt
+- **mm-google-shopping:**
+  - gender: unisex
+  - age_group: adult
+  - condition: new
+  - custom labels: Couples / Double Heart / Valentine / Crewneck Sweatshirt / Couples Sweatshirts
+- **shopify:**
+  - age-group: adult
+  - target-gender: Unisex
+  - size: S–3XL
+  - color-pattern: the family listing's metaobjects
+- **Tags:** Couples, Couples Sweatshirts, Matching Couples, His and Hers, Women's/Men's Sweatshirt, Sweatshirts, Crewneck Sweatshirt, Raglan, Heart, Double Heart, Valentine's Day, Winter, White, Red Raglan, Long Sleeve Top, Tops, plus the 9 size labels.
+
+## Images (4, all adult-only)
+| # | Content | Variant links |
+|---|---|---|
+| 1 | Hero (Codex, ChatGPT app): woman and man head to shoes in Red Raglan, on a sunny park path | All 9 Red Raglan variants |
+| 3 | Codex: the same couple in White, in a café | All 9 White variants |
+| 5 | Adult White piece, cropped from the family listing's White colour shot (child piece removed) | — |
+| 6 | Adult Red Raglan piece, cropped from the family listing's Red Raglan colour shot (child piece removed) | — |
+- All four were checked against the maker's product shots: small red double heart (one filled heart overlapping one outline heart) on the wearer's left chest, the colours, ribbed collar, cuffs and hem, and no text.
+
+## Manual follow-ups
+- The maker is UNPROVEN in our record: watch first-order pickup.
