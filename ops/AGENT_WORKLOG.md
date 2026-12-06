@@ -58188,3 +58188,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - CEO yes. inventorySetQuantities to 0 on 26 levels at 06:16:30Z; readback 06:16:58Z: ACTIVE, total 0 (was 12206), 0/13 availableForSale, DENY. Merchant told before and after.
 - Receipt: dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/nordic_heart_reindeer_stock0_part29.json. Rollback per level kept privately.
 - 26 Dec batch (6 covers, 4 collection orders, half-zip test) recorded as CEO-approved in the family-matching state file; jingle-bells 120 h watch recorded.
+
+## 2026-12-06T06:26Z - Family Matching part 30: group D alt fix, 33 photos (family-matching expert, Opus)
+- Calidad list, CEO yes. Alt text only (fileUpdate + translationsRegister on new digest), 06:22-06:25:46Z. Each photo viewed; alts describe the real photo, no "close-up". Readback 33/33 EN + 20 locales, none outdated. No photo, order, link or template change.
+- Receipt: dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/groupD_alt_fix_part30.json (before/after per locale).
