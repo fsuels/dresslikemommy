@@ -275,3 +275,7 @@ Rules for all three: kids 90/100-140 cm or wider in a unisex or boy+girl cut of 
    - 1688: 兄妹装 春季 2026 新款 纯棉 套装 外出服 ; 儿童 条纹 长袖T恤 兄妹装 2026春
    - Watch: two-piece cotton sets are often pajama cuts; take only street wear (外出服), never 家居服.
 Notes: no Spanish, German or French autocomplete exists for "Valentine + siblings" or "spring + siblings" (empty), so those languages ride on the general sibling phrases. These searches run after the TURN plan's maker pages (腾云鸽 list + 3 new makers), only if pages remain.
+- 2026-12-06 PM37 (CEO: add to the edits waiting for Frank; no store write). pt-BR «Dia dos Namorados» is a couples-only day in Brazil, so it does not fit sibling sets. 2 prepared meta_description edits (pt-BR), same gate as the 100 prepared cells:
+  8. red-diamond-knit-siblings pt-BR meta_description: «…Para o inverno e o Dia dos Namorados. De 1-2 a 11-12 anos.» (155) -> «Suéteres combinando para irmão e irmã em tricô vermelho macio com uma faixa de losangos brancos. Para o inverno e fotos em família. De 1-2 a 11-12 anos.» (152)
+  9. burgundy-heart-knit-siblings pt-BR meta_description: «Roupas combinando para irmãos no Dia dos Namorados. Suéteres…» (152) -> «Roupas combinando para irmãos no inverno. Suéteres de tricô na cor vinho com um pequeno coração branco. Tamanhos infantis de 1-2 a 11-12 anos.» (142)
+  Meta title unchanged on both; digits unchanged. Total for Frank: 100 cells + 9 text edits.
