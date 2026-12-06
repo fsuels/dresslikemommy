@@ -733,3 +733,51 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: A burgundy one-shoulder chiffon maternity gown with fabric rosettes and a long cape, an elegant deep-red look for Valentine maternity photos. Also in dusty rose, black, dusty blue. Made to order; the product page shows the make time and the delivery estimate for your country. Sizes US 2 to US 20W.
 - Board: OWNER_PICK (suggest the same Valentine's maternity photoshoot board as Pins 22-47)
 - Status: DRAFT
+
+## Pin 92: red-cable-cardigan-mommy-and-me-sweaters (winter cover) — DRAFT (queued 2026-12-06T06:05Z, mommy-and-me expert, winter set; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/red-cable-cardigan-mommy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=mommy-and-me-winter-red-cable-snow (product ACTIVE by Admin readback 2026-12-06; 15/15 sizes available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/red-cable-cardigan-mommy-and-me-sweaters-winter-pair.png?v=1796535757 (mother and daughter standing hand in hand by a snowy window in matching red cable-knit cardigans with cream collars and gold buttons, head to shoes; the listing's cover since 2026-12-06T05:42Z, Calidad PASS; vertical 936x1664; not used in earlier Pins, Pin 64 uses the old autumn photo)
+- Title: Mommy and Me Red Cable Knit Cardigans for Snowy Winter Days
+- Description: Matching red cable-knit cardigans with cream collars and gold buttons, made so mother and daughter can dress alike all winter. Child sizes from 6-12 months to 13-14 years, mother sizes S to 3XL; each size is one cardigan. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a mommy and me winter outfits board)
+- Status: DRAFT
+
+## Pin 93: red-lace-bow-mommy-and-me-sweaters (winter cover) — DRAFT (queued 2026-12-06T06:05Z, mommy-and-me expert, winter/Valentine set; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/red-lace-bow-mommy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=mommy-and-me-winter-red-lace-bow-snow (product ACTIVE by Admin readback 2026-12-06; 15/15 sizes available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/red-lace-bow-mommy-and-me-sweaters-winter-pair.png?v=1796535774 (mother and daughter by a snowy window in matching red sweaters with white lace bows, pearl buttons and lace cuffs, head to shoes; the listing's cover since 2026-12-06T05:43Z, Calidad PASS; vertical 936x1664; Pin 66 uses the old autumn photo)
+- Title: Mommy and Me Red Sweaters with White Lace Bows for Winter
+- Description: Matching red knit sweaters with a white lace bow at the collar, pearl buttons and lace at the cuffs, for a mother and daughter in winter and on Valentine's Day. Child sizes from 6-12 months to 13-14 years, mother sizes S to 3XL; each size is one sweater. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a mommy and me winter outfits board)
+- Status: DRAFT
+
+## Pin 94: navy-gingham-bow-mommy-and-me-cardigans (winter cover) — DRAFT (queued 2026-12-06T06:05Z, mommy-and-me expert, winter set; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/navy-gingham-bow-mommy-and-me-cardigans?utm_source=pinterest&utm_medium=organic&utm_campaign=mommy-and-me-winter-navy-gingham-snow (product ACTIVE by Admin readback 2026-12-06; 13/13 sizes available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/navy-gingham-bow-mommy-and-me-cardigans-winter-pair.png?v=1796529252 (mother and daughter by a snowy window in matching navy cable-knit cardigans with pearl-trimmed gingham collars, bow brooches and gingham ruffles, head to shoes; the listing's cover since 2026-12-06T05:38Z, Calidad PASS; vertical 936x1664; not used in earlier Pins)
+- Title: Mommy and Me Navy Cable Cardigans with Gingham Bows
+- Description: Matching navy cable-knit cardigans with gingham collars trimmed in pearls, bow brooches and gingham ruffles, a winter look for mother and daughter. Child sizes 2-3 to 11-12 years, mother sizes S to 3XL; each size is one cardigan. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a mommy and me winter outfits board)
+- Status: DRAFT
+
+## Pin 95: cream-heart-mommy-and-me-cardigans (winter cover) — DRAFT (queued 2026-12-06T06:05Z, mommy-and-me expert, winter/Valentine set; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/cream-heart-mommy-and-me-cardigans?utm_source=pinterest&utm_medium=organic&utm_campaign=mommy-and-me-winter-cream-heart-snow (product ACTIVE by Admin readback 2026-12-06; 13/13 sizes available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/cream-heart-mommy-and-me-cardigans-winter-pair.png?v=1796529247 (mother and daughter holding hands in a cozy winter living room in matching cream cardigans with black hearts and black scalloped trim; the listing's cover since 2026-12-06T05:38Z; vertical 936x1664). NOTE: the same image is already in Pin 62 (destination: the January collection page). Publish only one of Pin 62 / Pin 95 to avoid a duplicate image; recommended: this product Pin, because cream-heart is the best Mommy & Me converter.
+- Title: Mommy and Me Cream Heart Cardigans for Winter and Valentine's Day
+- Description: Matching cream button-up cardigans with rows of small black hearts and black scalloped trim, for a mother and daughter in winter and on Valentine's Day. Child sizes from 1-2 to 8-9 years, mother sizes S to 2XL; each size is one cardigan. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a Valentine's mommy and me outfits board)
+- Status: DRAFT
+
+## Pin 96: heart-button-mommy-and-me-cardigan-dress-sets (at home) — DRAFT (queued 2026-12-06T06:05Z, mommy-and-me expert, Valentine set; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/heart-button-mommy-and-me-cardigan-dress-sets?utm_source=pinterest&utm_medium=organic&utm_campaign=mommy-and-me-valentine-heart-button-home (product ACTIVE by Admin readback 2026-12-06; 15/15 sizes available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image6_d878546c-b036-41c6-b261-2ef70ab4bdee.png?v=1795675163 (mother and daughter sitting together on a sofa in matching cream cardigans with red collars and heart buttons over red knit dresses; gallery photo 4, live on the listing; vertical 936x1664; the cover is already in Pin 61, so a different photo is used here)
+- Title: Mommy and Me Heart Button Cardigan and Dress Sets for Valentine's Day
+- Description: Matching sets of a cream knit cardigan with a red collar and red heart buttons over a red knit dress, for mother and daughter on Valentine's Day and through winter. Child sizes from 6-12 months to 13-14 years, mother sizes S to 3XL; each size is one set (cardigan and dress). Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a Valentine's mommy and me outfits board)
+- Status: DRAFT
+
+## Pin 97: burgundy-ruffle-mommy-and-me-sweaters (at home) — DRAFT (queued 2026-12-06T06:05Z, mommy-and-me expert, winter set; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/burgundy-ruffle-mommy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=mommy-and-me-winter-burgundy-ruffle-home (product ACTIVE by Admin readback 2026-12-06; 15/15 sizes available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image6_befd8ce5-6b35-45ed-9953-7eaa28a53466.png?v=1790564870 (mother and daughter relaxing on a sofa at home in matching burgundy knit cardigans with white lace ruffle cuffs and hems; gallery photo 4, live on the listing; vertical 936x1664; the cover is already in Pin 65, so a different photo is used here)
+- Title: Mommy and Me Burgundy Cardigans with Lace Ruffles
+- Description: Matching burgundy knit cardigans with white lace ruffles at the cuffs and hem and a tie at the waist, a cozy winter look for mother and daughter at home. Child sizes from 6-12 months to 13-14 years, mother sizes S to 3XL; each size is one cardigan. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a mommy and me winter outfits board)
+- Status: DRAFT
