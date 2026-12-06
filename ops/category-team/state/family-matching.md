@@ -35,6 +35,7 @@ claude: 2026-12-06T14:45Z (part 36: State/Next refreshed; 洋泰 HOLD checks que
 > Header (State, Next, Requests, Vendors to watch) restored 2026-12-06T13:40Z from the version before commit 35fa46d (part 10), which had cut the file to log lines only. State/Next date from 2026-12-06 ~04:50Z; the log below is current.
 
 ## Log
+- 2026-12-06 23:25Z Family: part 131 live — length sweep of 146 Family listings × 20 locales found 132 over-length fields; 19 non-pajama non-es rows shortened (el trio + jingle-bells/nordic/polar-bear/doodle), plus Calidad §100 el string-lights / no jingle-bells wording. SEO-cleared; 110 pajama rows held for owner call, 3 es rows wait for 03:30Z. Readback 21/21.
 - 2026-12-06 23:12Z Family: part 128 live — 153 translated title/meta_title/meta_description fixes on the top-46 (18 locales; suffix restored on reindeer-string-lights + jingle-bells, ko «커플» removed from whole-family products, nl bijpassende, machine wording on fresh-blue-plaid/tropical/argyle). SEO held 9 (nordic-yoke control, EU measure 3, pl jingle-bells). Readback 153/153, 0 outdated.
 - 2026-12-06 23:05Z Family: part 130 live — Calidad §96 nit: ja citrus-bloom missing </li> added (li 11/11). Parity bad 0.
 - 2026-12-06 22:55Z Family: part 129 live — Calidad §84 markup nits: nl curly quotes in data-* attrs on 3 listings (7 tags), ja fresh-blue-plaid missing </li>; ru ivory-stripe-cargo <em> NO_CHANGE (no option word to wrap). Parity bad 0.

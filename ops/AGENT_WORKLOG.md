@@ -58634,3 +58634,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Live: `translationsRegister` on `nordic-half-zip-couples-sweaters` body_html. pl «krótkim suwakiem» ×2 → «suwakiem do połowy»; cs «krátkým zipem» → «polovičním zipem». Readback equals the sent value, outdated false.
 - Repo: the translation seed's pl/cs body set to the live readback (the seed had drifted behind live). Receipt: `ops/category-team/state/receipts-couples/nhz-halfzip-pl-cs-body-2026-12-07.json`.
 - Held: the pl/cs meta descriptions carry the same wording, but the search pairs are frozen until SEO's 2026-12-20 measurement. ru size-range lines kept, because they repeat the button labels.
+
+- 2026-12-06 23:25Z Family: part 131 live — length sweep of 146 Family listings × 20 locales found 132 over-length fields; 19 non-pajama non-es rows shortened (el trio + jingle-bells/nordic/polar-bear/doodle), plus Calidad §100 el string-lights / no jingle-bells wording. SEO-cleared; 110 pajama rows held for owner call, 3 es rows wait for 03:30Z. Readback 21/21.
