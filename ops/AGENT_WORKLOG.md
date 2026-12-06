@@ -57933,3 +57933,9 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - Photo counts: nordic-yoke 6→8, red-diamond-knit 4→6, navy-raglan 4→6, vintage-argyle 4→6, red-heart 4→6, nordic-half-zip 4→6. None skipped: none had a winter head-to-shoes photo or a knit close-up.
   - Each gets a generated head-to-shoes family-of-four photo on a snowy path at #2 (same colour split as the hero) and a knit close-up cropped from its own flat lay at #3. Hero and variant links unchanged (readback). 240 alt translations registered. Live EN and ES readback OK; on mobile, red-heart shows the new photo at 2/6.
   - Receipt: `ops/category-team/receipts/family-winter-knits-photo-depth-2026-12-06.json`.
+
+## 2026-12-06T02:40Z - Family Matching night queue, part 6: i-love hero, Merchant 3-set photo test, senda WATCH (family-matching expert, Opus)
+- colorful-i-love: the retouched hero is first and linked to the 15 Blue variants (Calidad PASS). Yellow stays paused.
+- Merchant test (compare 2026-12-19): every variant on ivory-stripe-cargo, scarlet-blossom and fresh-blue-plaid now links to the family hero. Readback 89/89; Merchant notified.
+- VENDOR_TRACK_RECORD: senda set to WATCH by CEO ruling (the pom-pom-star offer was delisted).
+- Evidence: night-queue README Part 6, `media_changes_part6.json`.

@@ -103,3 +103,14 @@ Every change below was read back in Admin. Before-states are in `media_changes_p
    - The brush-heart DE meta title is already single and current.
 
 Before-states and rollback: `media_changes_part5.json`.
+
+## Part 6 (2026-12-06T02:40Z)
+
+1. **colorful-i-love:** the retouched hero (Calidad PASS) is now first and linked to the 15 Blue variants.
+   - White, Black and Red keep their own photos.
+   - Yellow stays at 0 available, linked to the red flat lay, until it has its own photo.
+2. **Merchant photo test (CEO order, compare 2026-12-19):** every variant now links to the family first photo on ivory-stripe-cargo (39), scarlet-blossom (25) and fresh-blue-plaid (25).
+   - Gallery order is unchanged.
+   - Before links are in `media_changes_part6.json` (`before_links`).
+   - Merchant was told the handles and the time.
+3. **senda:** set to WATCH by CEO ruling, because a delisted offer on an active listing counts as an incident. Couples was told.
