@@ -685,3 +685,51 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Matching navy cable-knit crewneck sweaters for a father and son, a classic winter knit for weekend walks and family photos. Child sizes from 6-12 months to 13-14 years, father sizes S to 4XL. Delivery time depends on your country; the product page shows the estimate.
 - Board: OWNER_PICK (suggest a daddy and me winter board)
 - Status: DRAFT
+
+## Pin 86: tiered-ruffle-tulle-off-shoulder-maternity-gown (Burgundy) — DRAFT (queued 2026-12-06T13:00Z, maternity expert, Valentine colour set; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/tiered-ruffle-tulle-off-shoulder-maternity-gown?variant=49122406957153&utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-burgundy-tiered-ruffle (product ACTIVE by Admin readback 2026-12-06; Burgundy in stock in 13/13 sizes; the variant link opens the page in Burgundy)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/color_BRG.png?v=1790911081 (listing photo linked to the Burgundy variant: burgundy off-shoulder maternity gown with ruffled tulle skirt, train and front slit, studio colour photo; downloaded and viewed OK; vertical 927x1648; not used in Pins 22-47)
+- Title: Burgundy Ruffle Maternity Gown for a Valentine Photoshoot
+- Description: A burgundy off-shoulder maternity gown with a cloud of ruffled tulle, a sweetheart bodice, a train and a front slit, for a deep-red Valentine maternity photoshoot. Also in red, dusty blue, black, ivory, blush pink, emerald green. Made to order; the product page shows the make time and the delivery estimate for your country. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest the same Valentine's maternity photoshoot board as Pins 22-47)
+- Status: DRAFT
+
+## Pin 87: deep-v-tiered-ruffle-tulle-maternity-gown (Blush Pink) — DRAFT (queued 2026-12-06T13:00Z, maternity expert, Valentine colour set; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/deep-v-tiered-ruffle-tulle-maternity-gown?variant=49149441671265&utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-blush-deep-v-tiered (product ACTIVE by Admin readback 2026-12-06; Blush Pink in stock in 13/13 sizes; the variant link opens the page in Blush Pink)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/color_BLP_93ba546f-415b-4987-b511-a008e39c87d1.png?v=1796518382 (listing photo linked to the Blush Pink variant: blush pink deep-V maternity gown with a full skirt of tiered tulle ruffles, side view, studio colour photo; downloaded and viewed OK; vertical 936x1664; not used in Pins 22-47)
+- Title: Blush Pink Tiered Tulle Maternity Gown for Valentine Photos
+- Description: A blush pink deep-V maternity gown with a full skirt of tiered tulle ruffles, soft and romantic for Valentine maternity photos. Also in red, dusty blue, champagne gold, white, black, burgundy. Made to order; the product page shows the make time and the delivery estimate for your country. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest the same Valentine's maternity photoshoot board as Pins 22-47)
+- Status: DRAFT
+
+## Pin 88: puff-sleeve-ruffle-cloud-high-slit-maternity-gown (Burgundy) — DRAFT (queued 2026-12-06T13:00Z, maternity expert, Valentine colour set; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/puff-sleeve-ruffle-cloud-high-slit-maternity-gown?variant=51277321011297&utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-burgundy-cloud-ruffle (product ACTIVE by Admin readback 2026-12-06; Burgundy in stock in 14/14 sizes; the variant link opens the page in Burgundy)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/color_BUR_55668d4e-b7fe-4d50-a9dd-3dbc5eb1069f.png?v=1796478571 (listing photo linked to the Burgundy variant: burgundy maternity gown with ruffled puff sleeves and cloud-ruffle skirt with a high slit, studio colour photo; downloaded and viewed OK; vertical 828x1472; not used in Pins 22-47)
+- Title: Burgundy Cloud Ruffle Maternity Gown with Puff Sleeves
+- Description: A burgundy maternity gown with big ruffled puff sleeves, a wrap bodice and a cloud-ruffle skirt with a high slit, made for a bold Valentine photoshoot. Also in red, blush pink, light pink, champagne, black, dusty blue. Made to order; the product page shows the make time and the delivery estimate for your country. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest the same Valentine's maternity photoshoot board as Pins 22-47)
+- Status: DRAFT
+
+## Pin 89: dotted-tulle-off-shoulder-maternity-gown (Pink) — DRAFT (queued 2026-12-06T13:00Z, maternity expert, Valentine colour set; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/dotted-tulle-off-shoulder-maternity-gown?variant=49120704757857&utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-pink-dotted-tulle (product ACTIVE by Admin readback 2026-12-06; Pink in stock in 13/13 sizes; the variant link opens the page in Pink)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/color_PNK.png?v=1790890253 (listing photo linked to the Pink variant: pink off-shoulder dotted tulle maternity gown with long sheer sleeves, studio colour photo; downloaded and viewed OK; vertical 936x1664; not used in Pins 22-47)
+- Title: Pink Dotted Tulle Maternity Gown with Sheer Sleeves
+- Description: A pink off-shoulder maternity gown in dotted tulle with long sheer balloon sleeves and a flowing skirt, a soft choice for Valentine maternity photos. Also in red, dusty blue, black, white, champagne gold. Made to order; the product page shows the make time and the delivery estimate for your country. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest the same Valentine's maternity photoshoot board as Pins 22-47)
+- Status: DRAFT
+
+## Pin 90: ruffle-slit-off-shoulder-maternity-gown (Dusty Pink) — DRAFT (queued 2026-12-06T13:00Z, maternity expert, Valentine colour set; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/ruffle-slit-off-shoulder-maternity-gown?variant=49122370355297&utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-dusty-pink-ruffle-slit (product ACTIVE by Admin readback 2026-12-06; Dusty Pink in stock in 13/13 sizes; the variant link opens the page in Dusty Pink)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/color_DPK.png?v=1790894175 (listing photo linked to the Dusty Pink variant: dusty pink off-shoulder chiffon maternity gown with flutter sleeves and ruffled front slit, studio colour photo; downloaded and viewed OK; vertical 936x1664; not used in Pins 22-47)
+- Title: Dusty Pink Off-Shoulder Maternity Gown with Ruffle Slit
+- Description: A dusty pink off-shoulder maternity gown with flutter sleeves and a ruffle-trimmed front slit, light and flowing for Valentine maternity photos. Also in fuchsia pink, dusty blue, champagne gold, ivory, deep emerald, burgundy. Made to order; the product page shows the make time and the delivery estimate for your country. Sizes US 2 to US 26W.
+- Board: OWNER_PICK (suggest the same Valentine's maternity photoshoot board as Pins 22-47)
+- Status: DRAFT
+
+## Pin 91: one-shoulder-rosette-cape-chiffon-maternity-gown (Burgundy) — DRAFT (queued 2026-12-06T13:00Z, maternity expert, Valentine colour set; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/one-shoulder-rosette-cape-chiffon-maternity-gown?variant=51208500412513&utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-maternity-burgundy-one-shoulder-cape (product ACTIVE by Admin readback 2026-12-06; Burgundy in stock in 11/11 sizes; the variant link opens the page in Burgundy)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/color_BRG_680f5c67-42f9-47fd-a2a7-3978c1a92f68.png?v=1796143548 (listing photo linked to the Burgundy variant: burgundy one-shoulder chiffon maternity gown with rosettes and a long cape, studio colour photo; downloaded and viewed OK; vertical 936x1664; not used in Pins 22-47)
+- Title: Burgundy One-Shoulder Cape Maternity Gown with Rosettes
+- Description: A burgundy one-shoulder chiffon maternity gown with fabric rosettes and a long cape, an elegant deep-red look for Valentine maternity photos. Also in dusty rose, black, dusty blue. Made to order; the product page shows the make time and the delivery estimate for your country. Sizes US 2 to US 20W.
+- Board: OWNER_PICK (suggest the same Valentine's maternity photoshoot board as Pins 22-47)
+- Status: DRAFT

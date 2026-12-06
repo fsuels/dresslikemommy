@@ -8,8 +8,36 @@
 - Stop at any login or CAPTCHA.
 - No offer ids or links in repo files.
 
-**Order:**
-1. **Feather robe colour photos (first).**
+**Order (CEO 2026-12-06: re-read old sources first, before any new design; source table below):**
+0. **Fanke shop list, one page:** open the shop's maternity category (sorted by time). For each of our 24 live Fanke gowns, tick listed or missing. One read covers 24 of 31 listings.
+   - Missing offer: set that listing's stock to 0 the same day, through the CEO, as with Family's red-plaid.
+0b. **Per-offer re-reads, in this order** (sources last read 2026-10-01/02, ordered by sessions; finite-stock makers marked *):
+   1. tiered-ruffle
+   2. dotted
+   3. pleated-ruffle
+   4. ruffled-tulle
+   5. white-lace-halter set*
+   6. tiered-sweetheart
+   7. ivory-pleated rosette dress*
+   8. strapless mermaid
+   9. ruffle-trim V-neck
+   10. bloom fishtail
+   11. deep-V
+   12. cloud-sleeve
+   13. feather robe (do step 1 in the same visit)
+   14. lavender halter*
+   15. ivory-floral lace set*
+   16. floral cape
+   17. ruffle-slit
+   18. organza puff-sleeve*
+   19. sheer ruffle-collar
+   20. cream sheer bustier set*
+   21. sheer tiered robe
+   22. chocolate bandeau set*
+   23. tie-waist V-neck
+
+   For each, read whether it is live, the dispatch promise and stock for every colour we sell. Record only in the private file. Sources read 2026-12-01/05 (8 gowns) are not due before 2026-12-31.
+1. **Feather robe colour photos (in the visit at 0b item 13, or first if 0 shows its offer missing).**
    - Read the full-size photo of every colour we sell: Black, Burgundy, Forest Green, Champagne Gold, Blush Pink and White.
    - Check it is the same satin feather robe. Our photos show one wide cuff band plus feather down the whole front edge.
    - Make per-colour photos that match the maker's, and send them to Calidad.
@@ -393,3 +421,64 @@ Source: `ops/sourcing/state/skus/` and the recipes. The maker charges the same p
   - In the Valentine collection, tiered-ruffle is at 23 and dotted at 24; positions 1-22 are unchanged.
   - The related lists are confirmed.
   - Calidad sent the CEO a theme proposal on the mobile add-to-cart depth for gowns with 7 colours × 13 sizes. It matches my earlier swatch-size proposal.
+
+## 2026-12-06: Source freshness for every ACTIVE maternity listing (CEO request after Family's delisted source)
+- **Sources:**
+  - Maker and read date: saved maker manifests and private round notes.
+  - Maker status: `ops/sourcing/VENDOR_TRACK_RECORD.md`.
+  - Sessions: 30-day sessions by landing page, all languages summed, read 2026-12-06.
+  - No offer ids or links here. They live only in the private files.
+- **"Colours with maker stock":** what the file recorded at that read. It is not a live check: nothing has been re-read on 1688 since then.
+- **Result:**
+  - A maker is recorded for 31 of 31 listings.
+  - 23 sources were last read 2026-10-01/02, 65-66 days ago. 8 were read 2026-12-01/05.
+  - Every colour we sell had maker stock at its last read.
+  - Biggest risk: the finite-stock makers (孕味, 弯月, Fuenna: 98-800 units per colour). They can sell out or delist like Family's red-plaid. Fanke is made to order, so a stock-out there is unlikely, but a delisting is not.
+
+| Read order | Listing | Sessions / carts (30 d) | Maker recorded | Maker status | Source last re-read | Colours we sell with maker stock at that read |
+|---|---|---|---|---|---|---|
+| 1 | tiered-ruffle-tulle-off-shoulder-maternity-gown | 123 / 4 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-01 (66 d) | 7/7 yes (made to order, large stock) |
+| 2 | dotted-tulle-off-shoulder-maternity-gown | 60 / 3 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-01 (66 d) | 6/6 yes (made to order, large stock) |
+| 3 | pleated-ruffle-tulle-v-neck-maternity-gown | 40 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-02 (65 d) | 5/5 yes (made to order, large stock) |
+| 4 | ruffled-tulle-off-shoulder-maternity-gown | 34 / 4 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-01 (66 d) | 1/1 yes (made to order, large stock) |
+| 5 | white-lace-halter-crop-top-flowing-skirt-maternity-photoshoot-set | 29 / 0 | yes | 曹县孕味研发服装厂: UNPROVEN | 2026-10-01 (66 d) | 1/1 yes (finite stock 199-199 units) |
+| 6 | tiered-tulle-sweetheart-sheer-waist-maternity-gown | 28 / 2 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-02 (65 d) | 1/1 yes (made to order, large stock) |
+| 7 | ivory-pleated-off-shoulder-rosette-maternity-photoshoot-dress | 26 / 1 | yes | 曹县弯月服饰: UNPROVEN | 2026-10-01 (66 d) | 1/1 yes (finite stock 98-98 units) |
+| 8 | strapless-ruffle-tulle-mermaid-maternity-gown | 24 / 1 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-01 (66 d) | 1/1 yes (made to order, large stock) |
+| 9 | ruffle-trim-v-neck-tiered-train-maternity-gown | 21 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-02 (65 d) | 1/1 yes (made to order, large stock) |
+| 10 | bloom-puff-sleeve-fishtail-maternity-gown | 19 / 1 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-02 (65 d) | 1/1 yes (made to order, large stock) |
+| 11 | deep-v-tiered-ruffle-tulle-maternity-gown | 18 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-02 (65 d) | 7/7 yes (made to order, large stock) |
+| 12 | cloud-sleeve-ruffle-tulle-slit-maternity-gown | 17 / 1 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-02 (65 d) | 1/1 yes (made to order, large stock) |
+| 13 | feather-trim-deep-v-maternity-robe-gown | 16 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-01 (66 d) | 6/6 yes (made to order, large stock); we hold 4 at 0 for the photo fix, not maker stock |
+| 14 | lavender-halter-mesh-maternity-gown | 15 / 0 | yes | 苏州富恩娜商贸 (Fuenna): not rated (no order on record) | 2026-10-01 (66 d) | 1/1 yes (finite stock 300-300 units) |
+| 15 | ivory-floral-lace-top-tiered-ruffle-skirt-maternity-photoshoot-set | 13 / 0 | yes | 曹县孕味研发服装厂: UNPROVEN | 2026-10-01 (66 d) | 1/1 yes (finite stock 200-200 units) |
+| 16 | floral-tulle-cape-slit-maternity-gown | 12 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-02 (65 d) | 2/2 yes (made to order, large stock) |
+| 17 | ruffle-slit-off-shoulder-maternity-gown | 11 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-01 (66 d) | 7/7 yes (made to order, large stock) |
+| 18 | organza-puff-sleeve-off-shoulder-maternity-gown | 11 / 1 | yes | 苏州富恩娜商贸 (Fuenna): not rated (no order on record) | 2026-10-01 (66 d) | 1/1 yes (finite stock 800-800 units) |
+| 19 | sheer-tulle-ruffle-collar-maternity-gown | 11 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-01 (66 d) | 4/4 yes (made to order, large stock) |
+| 20 | cream-sheer-top-bustier-skirt-maternity-photoshoot-set | 9 / 0 | yes | 曹县弯月服饰: UNPROVEN | 2026-10-01 (66 d) | 2/2 yes (finite stock 100-100 units) |
+| 21 | off-shoulder-sheer-tiered-ruffle-maternity-robe-gown | 7 / 1 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-02 (65 d) | 5/5 yes (made to order, large stock) |
+| 22 | chocolate-bandeau-draped-skirt-maternity-photoshoot-set | 6 / 0 | yes | 曹县弯月服饰: UNPROVEN | 2026-10-01 (66 d) | 1/1 yes (finite stock 100-100 units) |
+| 23 | ruffle-tulle-v-neck-tie-waist-maternity-gown | 6 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-10-01 (66 d) | 2/2 yes (made to order, large stock) |
+| - | one-shoulder-rosette-cape-chiffon-maternity-gown | 13 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-12-01 (fresh) | 4/4 yes (made to order, large stock) |
+| - | champagne-tulle-puff-sleeve-bow-maternity-gown | 13 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-12-01 (fresh) | 1/1 yes (made to order, large stock) |
+| - | ruffle-collar-organza-off-shoulder-maternity-gown | 9 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-12-01 (fresh) | 1/1 yes (made to order, large stock) |
+| - | ruffle-cloud-3d-bodice-tulle-maternity-gown | 8 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-12-01 (fresh) | 1/1 yes (made to order, large stock) |
+| - | rose-hem-tulle-off-shoulder-maternity-gown | 5 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-12-01 (fresh) | 1/1 yes (made to order, large stock) |
+| - | boho-lace-off-shoulder-2-piece-maternity-photoshoot-set | 5 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-12-01 (fresh) | 1/1 yes (made to order, large stock) |
+| - | satin-statement-puff-sleeve-ruffle-train-maternity-gown | 2 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-12-01 (fresh) | 1/1 yes (made to order, large stock) |
+| - | puff-sleeve-ruffle-cloud-high-slit-maternity-gown | 0 / 0 | yes | 六安凡客新娘服饰 (Fanke): WATCH (owner exception, made to order) | 2026-12-05 (fresh) | 7/7 yes (made to order, large stock) |
+
+### Same CEO batch: Pins, audits, pleated-ruffle
+- **Pins 86-91 (DRAFT, in `ops/organic/PIN_QUEUE.md`):** Valentine colour set on colours not used in Pins 22-47:
+  - tiered-ruffle Burgundy
+  - deep-V Blush Pink
+  - cloud-ruffle Burgundy
+  - dotted Pink
+  - ruffle-slit Dusty Pink
+  - one-shoulder Burgundy
+  Each uses the listing's own photo of that colour, viewed OK. The variant link opens the page in that colour, checked live 6/6. Every colour is in stock in all sizes. No make-time promise beyond "the product page shows".
+- **Audits on the top 15, via `run_with_throttle_retry.py`:**
+  - Translation completeness: 0 missing, 0 outdated, 0 source-equal across 10,360 slots.
+  - Size-chart mapping: 12 flags, all on the 2 one-size sets in cs/de/es/fr/it/ro. Those are audit-side only: the localized chart cell equals the localized option value. Not changed. The one-cell chart is still proposal #4 for Frank.
+- **Pleated-ruffle (40 sessions, 0 carts):** traffic quality plus a spring palette. Test White first in the colour order (paragraph in the CEO report). Not applied; awaiting the CEO.
