@@ -39,3 +39,43 @@ CEO night queue (owner: keep working): (1) the 30 family listings with most cart
   - The first original-remix try printed the wrong words and was discarded. The redo copies the exact tee text.
 - **Checked, no change:** vibrant-rainbow's Color option is really a piece type. T-shirt and Short link to a family photo, Overall to the overalls photo, and the flat lay shows all three pieces.
 - **Rollback:** move `old_first` back to position 1 (`productReorderMedia`) and re-link `before_links` (`productVariantDetachMedia` + `productVariantAppendMedia`). New photos: `productDeleteMedia`.
+
+## Part 4 (2026-12-06 UTC): Calidad live audit, CEO and peer requests
+Every change below was read back in Admin. Before-states are in `media_changes_part4.json`.
+- **First photos (Calidad batch 2+3 PASS):**
+  - Moved first: palm, dino, rainbow, balloon, cartoon, midnight-palm; scribble-heart and minimalist heart in Red (Valentine).
+  - Single-colour or piece listings link every variant to the new photo: palm 21, rainbow 48, midnight 10.
+  - Multi-colour listings link only the colour shown: dino Pink 15, balloon White 15, cartoon Red 15, scribble Red 13, minimalist Red 15. Other colours keep their own photo.
+  - The red-cable cardigan keeps its Pullover and Cardigan style photos.
+  - Result: 0 variants without a photo.
+- **Waiting for Calidad (appended last):**
+  - together-heart winter red first photo (the beach photo failed in Valentine and Mommy & Me);
+  - 12 grouped head-to-shoes first photos from Calidad's first-photo list.
+  - plug-lightbulb was dropped: Codex moved the kids' back print to the front.
+  - New photos are upscaled to 1200 px wide (≤1.5x).
+- **Couple photos (Couples, on CEO decision):**
+  - moved to position 3 on smiley-heart and together-heart;
+  - little-heart red couple photo appended last.
+  - 0 variant links on any of them.
+  - little-heart first-photo alt corrected (burgundy and cream).
+- **Merchant:**
+  - shopify.fabric = Cotton on 16 listings whose English description states cotton or a cotton blend for the garment. Six rows did not qualify (linen-look, lace panel or trim, denim-style sleeves, styling pairings); they wait for a maker read.
+  - shopify.fabric cleared on sky-blue-stripe and doodle-christmas-tree: unsupported text, or a contradiction with the listing file.
+  - navy-raglan-family shopify.size copied from red-diamond family.
+  - Two images under 500 px were removed as redundant extras (copies saved). blue-tropical's small shirt flat lay waits for a larger maker image.
+- **Truth:** internal supplier notes ("the seller…", "the vendor's chart…", "to be reconfirmed") were removed from 18 body translations on 9 listings: retranslated from the English, checked (same tags, same numbers, 0 seller or vendor words), and registered. The cache was not written: Daddy & Me holds it.
+- **Labels:**
+  - vibrant-rainbow "Mother  L" → "Mother L", 20 translations re-registered.
+  - Italian Baby sizes on 5 listings: "Bambino" → "Neonato" for months, and "Bimbi 1-2 anni" for 1-2 years.
+- **To CEO/owner (frozen English body):**
+  - red-diamond zigzag sentence: it is a dark-red zigzag between grey lines, not grey zigzag lines;
+  - Boy/Girl "T" labels on 4 tropical sets, mapped by chart height;
+  - brush-heart de meta title doubled;
+  - child landed cost on together-heart, little-heart and sky-blue-stripe (58-64% at 300 g; the weight is unconfirmed).
+- **For the next 1688 turn:** hat circumference; sky-blue-stripe and doodle-tree fabric; 39 + 6 fabric rows; blue-tropical larger shirt flat lay; happy-faces Brown photo; sweatsuits (first search).
+- **Translations (Calidad unit 5):**
+  - Rescan at about 03:30Z found body_html outdated on 19 family listings and meta_description on 5; product_type was already clean from part 2.
+  - All 23 listings refreshed: 469 translations, written by ChatGPT-app Codex from the current English plus the existing wording. Each passed the offline check (same tags, same numbers) and the poller's size-chart repair before it was registered.
+  - Live readback over every family listing in 20 locales: 0 outdated body_html, meta_description or product_type. 34 listings keep meta_title outdated by rule (frozen on live listings).
+  - Cache seeds are saved in the job folders. They were not merged, because another expert's poller was running.
+- **Colour truth for the CEO:** colorful-i-love sells "Yellow", but its 15 Yellow variants show the red photo. The only extra colour photo is pink, and the listing sells no Pink. Recommendation: make Yellow unpurchasable until a maker read.

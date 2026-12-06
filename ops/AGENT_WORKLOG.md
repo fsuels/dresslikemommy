@@ -57909,3 +57909,9 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T02:24Z Mommy & Me: height-based child size labels on 3 dresses (closeout PASS), hero variant links on 3 listings, winter-first mommy-and-me collection order, chart-fix approval packet ops/category-team/state/mommy-chart-fixes-approval-2026-12-06.md.
 
 - 2026-12-06T02:26Z Mommy & Me: 6 product categories corrected (5 Cardigans, 1 Nightgowns), attributes preserved; scarlet-ruffle Tank Tops confirmed.
+
+## 2026-12-06T02:26Z - Family Matching night queue, part 4: Calidad audit fixes, Valentine heroes, fabric, translations (family-matching expert, Opus)
+- 8 first photos applied after Calidad PASS, each linked to its own colour (Valentine Red on scribble-heart and minimalist heart); 0 variants without a photo. Waiting for Calidad: together-heart winter hero plus 12 grouped heroes.
+- Supplier notes removed from 18 translations. 23 listings' outdated descriptions and meta descriptions refreshed (469 translations). Readback: 0 outdated on family listings except frozen meta_title.
+- Merchant: Cotton set on 16 listings; unsupported fabric cleared on 2; navy-raglan size attribute set; 2 images under 500 px removed. Labels fixed: rainbow "Mother L"; Italian Baby sizes.
+- Evidence: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/README.md` (Part 4), `media_changes_part4.json`.
