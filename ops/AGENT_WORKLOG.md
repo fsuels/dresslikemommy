@@ -58085,3 +58085,9 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Valentine order planned, not applied: receipt ops/category-team/receipts/siblings-collection-order-valentine-plan.json (hearts first, Christmas after, teddy/nordic-hearts last of sellable, pajamas at the end). Recommended date Dec 9, after the ~Dec 8 US Christmas order-by; the CEO's date was Dec 26.
 - GOOD-maker family offers with a kids-only run: none today. senda is WATCH since 12-05 (nordic-yoke family would be first when it returns to GOOD: 9 kids sizes, landed 50.0%); smr makes pajamas only (owner hold).
 - Scribble translation closeout FAILED: 160 product-level slots missing because the Google translate endpoint returns 429 (CAPTCHA page). Not bypassed; re-run at the next heartbeat. Evidence: local closeout report.
+
+## 2026-12-06T07:45Z - Siblings: Valentine collection order live, top-2 phone read, Pins 48-53 re-checked (siblings expert, Opus)
+- CEO: apply now (US shoppers already see "Dec 17-24, may arrive after Christmas"). collectionReorderProducts on siblings-matching-outfits at 04:31:59Z; readback 23/23; phone read 21 live cards: hearts 1-8, Christmas 11-16, teddy/nordic-hearts 18-19, pajamas last. Receipt ops/category-team/receipts/siblings-collection-order-2026-12-06f-valentine.json (before list = rollback). Merchant told the time.
+- Phone read of burgundy-heart and red-diamond siblings against smiley-heart-family (the best-converting family heart sweatshirt, 11 sessions / 2 carts in 30 d): season, full-length shot, close-up and size picker OK on both. A photo of each child alone was missing on all three; Calidad said no (no measured gap, generation risk).
+- Pins 48-53: re-checked on the live storefront, postable as written (lines added in PIN_QUEUE.md).
+- 1688 queue rewritten in turn order: unbranded heart sweatsuit set first; scribble translations wait for Mommy & Me's Codex script (no Google path, it shows a CAPTCHA).

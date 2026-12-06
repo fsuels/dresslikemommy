@@ -432,6 +432,7 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Matching sweaters for brothers and sisters for Valentine's Day: burgundy and red knits with a small heart or a diamond band, in kids' sizes. One design for both children, so the photo looks like a set.
 - Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
 - Status: READY_FOR_OWNER
+- Re-checked 2026-12-06T07:40Z (siblings, live storefront): destination 200, image still in the listing gallery, sizes/colours in the text match the picker, nothing sold out, no price, no pajama link. Postable as written.
 
 ## Pin 49: siblings-matching-outfits collection (winter) — READY_FOR_OWNER (queued 2026-12-06T04:00Z, siblings expert, winter/Valentine set 2)
 - Destination: https://www.dresslikemommy.com/collections/siblings-matching-outfits?utm_source=pinterest&utm_medium=organic&utm_campaign=winter-siblings-matching-outfits (page checked 200 on 2026-12-06)
@@ -440,6 +441,7 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Winter knits and sweatshirts made to match for a brother and sister: red diamond, burgundy heart, cable knit and navy raglan designs. Pick one design for both children for cozy photos at home.
 - Board: OWNER_PICK (suggest a winter family outfits board)
 - Status: READY_FOR_OWNER
+- Re-checked 2026-12-06T07:40Z (siblings, live storefront): destination 200, image still in the listing gallery, sizes/colours in the text match the picker, nothing sold out, no price, no pajama link. Postable as written.
 
 ## Pin 50: siblings-matching-outfits-by-age guide — READY_FOR_OWNER (queued 2026-12-06T04:00Z, siblings expert, winter/Valentine set 2)
 - Destination: https://www.dresslikemommy.com/blogs/news/siblings-matching-outfits-by-age?utm_source=pinterest&utm_medium=organic&utm_campaign=siblings-matching-outfits-by-age (page checked 200 on 2026-12-06)
@@ -448,6 +450,7 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: How to match a baby, a toddler, a big kid and a tween in one design: which sizes each design comes in, how to size each child, and winter knits that work for brothers and sisters of different ages.
 - Board: OWNER_PICK (suggest a siblings matching outfits board)
 - Status: READY_FOR_OWNER
+- Re-checked 2026-12-06T07:40Z (siblings, live storefront): destination 200, image still in the listing gallery, sizes/colours in the text match the picker, nothing sold out, no price, no pajama link. Postable as written.
 
 ## Pin 51: siblings-matching-outfits-by-age guide (cozy) — READY_FOR_OWNER (queued 2026-12-06T04:00Z, siblings expert, winter/Valentine set 2)
 - Destination: https://www.dresslikemommy.com/blogs/news/siblings-matching-outfits-by-age?utm_source=pinterest&utm_medium=organic&utm_campaign=siblings-by-age-cable-knit (page checked 200 on 2026-12-06)
@@ -456,6 +459,7 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: A toddler and an older sibling can wear the same sweater: ideas for picking one design in kids' sizes, checking each child's size, and dressing them for winter photos at home.
 - Board: OWNER_PICK (suggest a siblings matching outfits board)
 - Status: READY_FOR_OWNER
+- Re-checked 2026-12-06T07:40Z (siblings, live storefront): destination 200, image still in the listing gallery, sizes/colours in the text match the picker, nothing sold out, no price, no pajama link. Postable as written.
 
 ## Pin 52: cable-knit-siblings-matching-sweaters (Pink) — READY_FOR_OWNER (queued 2026-12-06T04:00Z, siblings expert, winter/Valentine set 2)
 - Destination: https://www.dresslikemommy.com/products/cable-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-pink-cable-knit-siblings-sweaters (page checked 200 on 2026-12-06)
@@ -464,6 +468,7 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Pink cable knit sweaters to match a brother and sister for Valentine's Day, also offered in ivory, red, camel and mocha. Kids' sizes 1-2 to 13-14 years.
 - Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
 - Status: READY_FOR_OWNER
+- Re-checked 2026-12-06T07:40Z (siblings, live storefront): destination 200, image still in the listing gallery, sizes/colours in the text match the picker, nothing sold out, no price, no pajama link. Postable as written.
 
 ## Pin 53: navy-raglan-siblings-matching-sweatshirts — READY_FOR_OWNER (queued 2026-12-06T04:00Z, siblings expert, winter/Valentine set 2)
 - Destination: https://www.dresslikemommy.com/products/navy-raglan-siblings-matching-sweatshirts?utm_source=pinterest&utm_medium=organic&utm_campaign=winter-navy-raglan-siblings-sweatshirts (page checked 200 on 2026-12-06)
@@ -472,6 +477,7 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Cream sweatshirts with navy raglan sleeves and a red collar, made to match for a brother and sister. An easy everyday winter look for school, weekends and family photos. Kids' sizes 1-2 to 11-12 years.
 - Board: OWNER_PICK (suggest a siblings matching outfits board)
 - Status: READY_FOR_OWNER
+- Re-checked 2026-12-06T07:40Z (siblings, live storefront): destination 200, image still in the listing gallery, sizes/colours in the text match the picker, nothing sold out, no price, no pajama link. Postable as written.
 
 ## Pin 67: red-cable-crew-daddy-and-me-sweaters — READY_FOR_OWNER (queued 2026-12-06T03:24Z, daddy-and-me expert, Valentine angle; second Pin for this listing, different photo from the first)
 - Destination: https://www.dresslikemommy.com/products/red-cable-crew-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-valentine-red-cable-crew (product ACTIVE by Admin readback 2026-12-06; 16/16 variants available)
