@@ -62,7 +62,8 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 - Valentine internal links — re-measure 2026-12-27 views and GSC impressions for the collection
 - UK "matching family outfits" -> winter hub — Re-measure 2026-12-27 and 2027-01-10: GSC country=GBR, query "matching family outfits", landing page split (target: /collections/matching-outfits or the winter
 
-## 2027-01-03 (10 units)
+## 2027-01-03 (11 units)
+- es/de/fr guides 12-16 native read — Re-measure 2027-01-03 (28d): main-URL clicks, CTR, impressions per locale vs the 2026-12-06 baseline
 - es/de/fr guides 7-11 native read — Re-measure 2027-01-03 (28d): main-URL clicks, CTR, impressions per locale vs the 2026-12-06 baseline
 - es/de/fr guides native read (6 guides) — Re-measure 2027-01-03 (28d): main-URL clicks, CTR, impressions per locale vs the 2026-12-06 baseline in organic-remeasure.md
 - Dutch maternity gown guide — Re-measure 2027-01-03 (28d): nl guide impressions/position for the 5 queries
@@ -108,3 +109,6 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 
 ## 2027-04-01 (1 units)
 - Daddy & Me swim/shirt es/de/fr search pairs — Re-measure spring 2027 (2027-04-01), same 90-day GSC window, es/de/fr impressions/position per page
+
+## Revisit on an event, not a date
+- Family sweatsuits (CEO 2026-12-06): home page ranks 10.1 for "matching family sweatsuits" (317 impr/28d, 0 listings). Change nothing until Family lists a sweatsuit; then link it from the home page copy and the sweatshirts collection, and re-measure 28 days after.
