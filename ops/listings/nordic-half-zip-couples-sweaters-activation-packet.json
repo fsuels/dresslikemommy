@@ -23,9 +23,10 @@
   "Woman 2XL": "maker 4XL",
   "Man S": "maker L",
   "Man M": "maker XL",
-  "Man L": "maker 3XL"
+  "Man L": "maker 2XL",
+  "Man XL": "maker 3XL (old Man L variant, SKU unchanged)"
  },
- "fit_note": "Same maker adult table as Nordic Yoke (chest S 100 to 4XL 124 in 4 cm steps): Woman S=S, M=M, L=L, XL=2XL, 2XL=4XL (7-16 cm over the US bust); Man S=L, M=XL, L=3XL (9-17 cm over the US chest). Man XL left out: maker 4XL is only 3-8 cm over a 116-121 chest.",
+ "fit_note": "Same maker adult table as Nordic Yoke (chest S 100 to 4XL 124 in 4 cm steps): Woman S=S, M=M, L=L, XL=2XL, 2XL=4XL (7-16 cm over the US bust); Man S=L, M=XL, L=2XL, XL=3XL (2026-12-06 CEO mapping fix: the old Man L variants that ship maker 3XL were relabelled Man XL with SKU and fulfilment unchanged; a new Man L = maker 2XL, 75-85 kg, chest 116, was added). Maker 4XL not sold to men.",
  "max_landed_pct": 49.7,
  "min_net_margin": 0.4312,
  "economics": [
@@ -197,5 +198,10 @@
    "quote_as_of": "2026-12-06T00:24:00Z",
    "landed_pct_of_price": 49.7
   }
- ]
+ ],
+ "mapping_fix_2026_12_06": {
+  "renamed": "Man L (maker 3XL) -> Man XL; variant ids, SKUs DLM-NHCS-MAN-L-* and fulfilment unchanged",
+  "added": "Man L = maker 2XL (75-85 kg, chest 116, sleeve 56, length 70), SKU DLM-NHCS-MAN-L2XL-*, same price/compare/cost, 0 available + DENY until BuckyDrop ordering by maker 2XL is confirmed, linked to the same colour photo",
+  "before_state": "ops/category-team/state/couples-men-mapping-fix-before-2026-12-06.json"
+ }
 }

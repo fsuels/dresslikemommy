@@ -12,7 +12,7 @@ length; weight guide in kg; no adult heights published):
   Rule: at least about 7 cm ease over the US body chest of the size.
   Woman S=S (11-16), M=M (10-15), L=L (7-12), XL=2XL (7-12), 2XL=4XL (7-12) over bust 84-89/89-94/96-101/104-109/112-117.
   Man S=L (12-17), M=XL (11-16), L=3XL (9-14) over chest 91-96/96-101/106-111.
-  Man XL left out: maker 4XL gives only 3-8 cm over a 116-121 chest.
+  2026-12-06 mapping fix: Man L = maker 2XL (new), Man XL = maker 3XL (old Man L variants renamed); maker 4XL not sold to men.
 
 Price 54.99: landed at the maker's 500 g (CNY 69 + 8 + 13.5 + freight 80.88 at 500 g, FX 6.6459) = USD 25.79,
 46.9% of 54.99; at the family price 49.99 it would be 51.6% (over the 50% cap).
@@ -60,7 +60,8 @@ ROWS = [
     ("Woman 2XL", "4XL", "2XL", "WMN", "92.5–105", 124, 79, 74),
     ("Man S", "L", "S", "MAN", "57.5–67.5", 108, 71, 66),
     ("Man M", "XL", "M", "MAN", "67.5–75", 112, 73, 68),
-    ("Man L", "3XL", "L", "MAN", "85–92.5", 120, 77, 72),
+    ("Man L", "2XL", "L2XL", "MAN", "75–85", 116, 75, 70),  # added 2026-12-06 (CEO mapping fix)
+    ("Man XL", "3XL", "L", "MAN", "85–92.5", 120, 77, 72),  # was Man L; SKU suffix L kept
 ]
 COLORS = [("Cream", "CRM"), ("Gray", "GRY")]
 SIZE_GIDS = {"S": "gid://shopify/Metaobject/129975255137", "M": "gid://shopify/Metaobject/129975222369",
@@ -77,11 +78,11 @@ EN = {
     "print_label": "Print:", "print_text": "A Nordic-style knit yoke in black and white circles the shoulders of the cream or gray sweater, with small diamond and dot bands.",
     "design_label": "Design details:", "design_text": "Long-sleeve crewneck knit sweater with a ribbed neckline, cuffs, and hem.",
     "care_label": "Care:", "care_text": "Follow the care label sewn into each garment.",
-    "size_label": "Size range:", "size_text": "Woman S through Woman 2XL, and Man S through Man L.",
+    "size_label": "Size range:", "size_text": "Woman S through Woman 2XL, and Man S through Man XL.",
     "h3_chart": "Size Chart - Sweater",
     "th": ["Size", "Weight (kg)", "Chest/Bust (cm)", "Sleeve (cm)", "Garment Length (cm)"],
     "note": "Garment measurements in cm; chest is the full chest around the sweater. Weight is the recommended range for each size. Allow 1-3 cm difference.",
-    "men": "Men's sizes run S to L only, and each size has its own row in the chart. Each size is one knit sweater; the jeans and shoes in the photos are not included. Compare the chart with a sweater that fits well today.",
+    "men": "Men's sizes run S to XL, and each size has its own row in the chart. Each size is one knit sweater; the jeans and shoes in the photos are not included. Compare the chart with a sweater that fits well today.",
     "cta": "Pick a size and a colour for each of you for a cozy matching look this winter.",
 }
 MEDIA_ALT = "A woman in a cream and a man in a gray Nordic yoke knit sweater, standing side by side."

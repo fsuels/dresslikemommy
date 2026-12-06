@@ -23,14 +23,14 @@
 Maker table as published on the family listing (unisex adult, garment cm, full chest / sleeve / length, weight guide kg; no adult heights): S 100/67/62 40-50, M 104/69/64 50-57.5, L 108/71/66 57.5-67.5, XL 112/73/68 67.5-75, 2XL 116/75/70 75-85, 3XL 120/77/72 85-92.5, 4XL 124/79/74 92.5-105.
 Rule: at least about 7 cm of ease over the US body chest of the size (this knit runs narrower than the sweatshirts).
 - Woman S = maker S (11-16 cm over bust 84-89), Woman M = maker M (10-15 over 89-94), Woman L = maker L (7-12 over 96-101), Woman XL = maker 2XL (7-12 over 104-109), Woman 2XL = maker 4XL (7-12 over 112-117).
-- Man S = maker L (12-17 over chest 91-96), Man M = maker XL (11-16 over 96-101), Man L = maker 3XL (9-14 over 106-111).
-- Man XL left out: maker 4XL is only 3-8 cm over a 116-121 chest. The body says "Men's sizes run S to L only".
+- Man S = maker L (12-17 over chest 91-96), Man M = maker XL (11-16 over 96-101), Man L = maker 2XL (new 2026-12-06), Man XL = maker 3XL (9-14 over 106-111).
+- Man S=L, M=XL, L=2XL, XL=3XL. Mapping fix 2026-12-06 (CEO): the old Man L variants (maker 3XL) were renamed Man XL with SKU and fulfilment unchanged; a new Man L = maker 2XL (75-85 kg, chest 116) was added at 0 available + DENY until BuckyDrop ordering by maker 2XL is confirmed. Maker 4XL is not sold to men. Before-state: ops/category-team/state/couples-men-mapping-fix-before-2026-12-06.json. The body says "Men's sizes run S to XL".
 - Chart columns: Size, Weight (kg), Chest/Bust, Sleeve, Garment Length (the maker's own rows for each mapped size).
 
 ## Title and SEO
 - Title (49/70): Nordic Yoke Couples Sweaters — His and Hers Knits
 - SEO title (47/60): Nordic Yoke Couples Sweaters | Dress Like Mommy
-- SEO description (116/155): Nordic Yoke: matching his and hers knit sweaters in cream or gray with a black and white yoke. Woman S–2XL, Man S–L.
+- SEO description (116/155): Nordic Yoke: matching his and hers knit sweaters in cream or gray with a black and white yoke. Woman S–2XL, Man S–XL.
 - Copy written for couples: intro, matching-look text, size range, chart note, men's note, closing line (hand-translated in 20 locales). Labels, fabric, print, design, care, chart heading and headers reuse the family listing's sentences and their published translations.
 - Not tagged Valentine's Day (a Nordic winter knit is not an honest Valentine's piece). Seasonal label: Winter (tags Fall, Winter).
 
@@ -52,8 +52,9 @@ Rule: at least about 7 cm of ease over the US body chest of the size (this knit 
 | Woman 2XL | 4XL | DLM-NYCS-WMN-2XL-CRM / -GRY | 54.99 | 64.99 | 27.50 | 100 |
 | Man S | L | DLM-NYCS-MAN-S-CRM / -GRY | 54.99 | 64.99 | 27.50 | 100 |
 | Man M | XL | DLM-NYCS-MAN-M-CRM / -GRY | 54.99 | 64.99 | 27.50 | 100 |
-| Man L | 3XL | DLM-NYCS-MAN-L-CRM / -GRY | 54.99 | 64.99 | 27.50 | 100 |
-- Fulfilment note: order the maker size in the second column (Woman XL = maker 2XL, Woman 2XL = maker 4XL, Man S = maker L, Man M = maker XL, Man L = maker 3XL).
+| Man L | 2XL | DLM-NYCS-MAN-L2XL-CRM / -GRY | 54.99 | 64.99 | 27.50 | 0 (DENY until BuckyDrop maker-2XL ordering is confirmed) |
+| Man XL | 3XL | DLM-NYCS-MAN-L-CRM / -GRY | 54.99 | 64.99 | 27.50 | 100 |
+- Fulfilment note: order the maker size in the second column (Woman XL = maker 2XL, Woman 2XL = maker 4XL, Man S = maker L, Man M = maker XL, Man L = maker 2XL, Man XL = maker 3XL keeps the old DLM-NYCS-MAN-L-* SKU).
 
 ## Metafields and tags
 - custom: category1 Couples, subcategory Sweaters, subcategory2 Couples Sweaters, pattern Nordic Yoke, style/type Crewneck Sweater.

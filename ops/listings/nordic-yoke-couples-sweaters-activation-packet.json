@@ -23,7 +23,8 @@
   "Woman 2XL": "maker 4XL",
   "Man S": "maker L",
   "Man M": "maker XL",
-  "Man L": "maker 3XL"
+  "Man L": "maker 2XL",
+  "Man XL": "maker 3XL (old Man L variant, SKU unchanged)"
  },
  "max_landed_pct": 46.9,
  "min_net_margin": 0.4599,
@@ -348,5 +349,10 @@
    "quote_as_of": "2026-12-06T00:24:00Z",
    "landed_pct_of_price": 46.9
   }
- ]
+ ],
+ "mapping_fix_2026_12_06": {
+  "renamed": "Man L (maker 3XL) -> Man XL; variant ids, SKUs DLM-NYCS-MAN-L-* and fulfilment unchanged",
+  "added": "Man L = maker 2XL (75-85 kg, chest 116, sleeve 75, length 70), SKU DLM-NYCS-MAN-L2XL-*, same price/compare/cost, 0 available + DENY until BuckyDrop ordering by maker 2XL is confirmed, linked to the same colour photo",
+  "before_state": "ops/category-team/state/couples-men-mapping-fix-before-2026-12-06.json"
+ }
 }
