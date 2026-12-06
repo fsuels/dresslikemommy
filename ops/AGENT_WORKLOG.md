@@ -58183,3 +58183,8 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 ## 2026-12-06T06:20Z - Family Matching part 28: maker facts and 26 Dec prep (family-matching expert, Opus)
 
 - Read only, nothing applied. Recorded the 鑫盛盛 order facts behind the stock decision (no customer data), the 26 Dec cover and collection-order proposals with top sellers marked, and a 375 px phone read of the two busiest non-Christmas winter knits. The file is `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/dec26_and_maker_review_part28.md`; the CEO decides.
+
+## 2026-12-06T06:17Z - Family Matching part 29: nordic-heart-reindeer stock 0 (family-matching expert, Opus)
+- CEO yes. inventorySetQuantities to 0 on 26 levels at 06:16:30Z; readback 06:16:58Z: ACTIVE, total 0 (was 12206), 0/13 availableForSale, DENY. Merchant told before and after.
+- Receipt: dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/nordic_heart_reindeer_stock0_part29.json. Rollback per level kept privately.
+- 26 Dec batch (6 covers, 4 collection orders, half-zip test) recorded as CEO-approved in the family-matching state file; jingle-bells 120 h watch recorded.

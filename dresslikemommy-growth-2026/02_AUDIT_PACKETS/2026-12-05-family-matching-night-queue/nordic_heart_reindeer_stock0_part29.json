@@ -1,0 +1,44 @@
+{
+ "part": 29,
+ "action": "stock 0 (CEO approved 2026-12-06: hold until its 3 open orders ship)",
+ "handle": "nordic-heart-reindeer-family-matching-sweaters",
+ "before": {
+  "read_at": "2026-12-06T06:15Z",
+  "status": "ACTIVE",
+  "totalInventory": 12206,
+  "variants": 13,
+  "availableForSale": 13,
+  "policy": "DENY",
+  "per_variant_available": {
+   "Child 2 Years / Navy": 1100,
+   "Child 3 Years / Navy": 985,
+   "Child 4 Years / Navy": 1091,
+   "Child 5 Years / Navy": 1000,
+   "Child 6-7 Years / Navy": 900,
+   "Adult XXS / Navy": 900,
+   "Adult XS / Navy": 900,
+   "Adult S / Navy": 896,
+   "Adult M / Navy": 868,
+   "Adult L / Navy": 889,
+   "Adult XL / Navy": 881,
+   "Adult 2XL / Navy": 900,
+   "Adult 3XL / Navy": 896
+  }
+ },
+ "write": {
+  "mutation": "inventorySetQuantities",
+  "levels_zeroed": 26,
+  "at": "2026-12-06T06:16:30Z"
+ },
+ "after": {
+  "read_at": "2026-12-06T06:16:58Z",
+  "status": "ACTIVE",
+  "totalInventory": 0,
+  "availableForSale": 0,
+  "policy": [
+   "DENY"
+  ]
+ },
+ "rollback": "private copy with per-level quantities in sourcing-private/rollback (restore after the 3 orders ship, CEO call)",
+ "linked_watch": "jingle-bells stays for sale; set to 0 if order #9705 unshipped at ~2026-12-08T09:00Z (120 h) or any nordic-heart-reindeer order cancels"
+}
