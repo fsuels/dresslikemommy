@@ -5,6 +5,7 @@
   assign image_width = 1200
   assign image_height = 1500
   assign image_alt = article.title | default: 'Dress Like Mommy Style Journal article image'
+  assign use_article_image = false
 
   case article_handle
     when 'halloween-family-matching-costume-ideas'
@@ -164,6 +165,11 @@
     when 'how-to-style-cozy-mommy-and-me-looks-in-january'
       assign image_asset = 'style-journal-067-how-to-style-cozy-mommy-and-me-looks-in-january.jpg'
     else
+      comment
+        2026-12-06: articles without their own theme picture use their Admin featured image when set
+        (tonight's guides showed an off-season stock picture); the rotating pictures stay as the last resort.
+      endcomment
+      assign use_article_image = true
       assign image_variant = article.id | modulo: 12
       case image_variant
         when 0
@@ -197,7 +203,10 @@
 
   # These articles' theme pictures did not match the topic; their Admin featured image was replaced with a verified product photo (2026-09-26, 20 posts). Update both together.
   assign article_image_handles = 'family-matching-outfits-spring-photos,mother-daughter-matching-swimsuits-complete-guide-for-summer,family-matching-pajamas-our-top-picks-for-cozy-nights,easter-sunday-family-matching-outfits,mommy-and-me-summer-dress-guide,mommy-and-me-back-to-school-style-guide,halloween-family-matching-costume-ideas,mommy-and-me-thanksgiving-style-guide,christmas-matching-family-pajamas,mommy-and-me-easter-outfit-ideas,end-of-summer-mommy-and-me-beach-style,floral-matching-outfits-for-spring,mommy-and-me-outfits-for-every-budget,matching-family-outfits-for-pumpkin-patch-photos,fall-festival-matching-outfits-for-the-whole-family,mommy-and-me-halloween-outfits-that-are-actually-stylish,back-to-school-daddy-and-me-photo-outfits,pumpkin-spice-and-everything-nice-fall-family-fashion,coordinating-family-outfits-for-october-events,best-matching-swimsuits-for-the-whole-family,matching-family-christmas-pajamas-guide-2026,matching-family-christmas-sweaters-guide-2026,family-christmas-photo-outfits-2026' | split: ','
-  if article.image and article_image_handles contains article_handle
+  if article_image_handles contains article_handle
+    assign use_article_image = true
+  endif
+  if article.image and use_article_image
     assign image_width = article.image.width | at_most: 1200
     assign image_height = image_width | divided_by: article.image.aspect_ratio | round
     assign image_url = article.image | image_url: width: image_width
