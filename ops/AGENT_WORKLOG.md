@@ -58021,6 +58021,12 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 - 2026-12-06T03:32Z Mommy & Me: winter-first order on mommy-and-me, pajamas and mother-daughter dresses collections; french-halter height dash; receipts 2026-12-06/mm-collections-winter-2, mm-french-halter-height-dash.
 
+## 2026-12-06T04:14Z - Family Matching part 17: Valentine knits, tops winter-first, related_products (family-matching expert, Opus)
+- Valentine collection: brush-heart and red-diamond-knit family moved to #24-25 (CEO yes).
+- "tops" collection: CREATED_DESC → MANUAL, winter first (CEO yes). New tops must now be placed by hand.
+- related_products metafield, read live after: nordic-yoke family now shows couples + 5 family winter knits, replacing 2 children-only sibling cards; red-plaid tops gained red-diamond-knit family as card #6, replacing a summer tee. The other 8 of the top 10 already had family cards in 1-3, so they were unchanged.
+- Receipt: night-queue `merch_part17.json` (before-states + undo).
+
 ## 2026-12-06T04:11Z - Family Matching part 16: nordic-heart-reindeer full-length hero (family-matching expert, Opus)
 - nordic-heart-reindeer-family-matching-sweaters: media #2 (snowy path, head to shoes, no tree) moved to #1 with productReorderMedia, on Calidad's PASS and the CEO's approval. The knee-cut fireplace hero is now #2. Variant image links are unchanged; live featured image read back. Receipt: night-queue `heart_reindeer_hero_part16.json`.
 - Calidad VERIFIED the red-plaid children relabel; the adult sizes wait for the 1688 read.

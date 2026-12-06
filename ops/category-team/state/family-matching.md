@@ -5,3 +5,4 @@
 - 2026-12-06T04:04Z part 14: red-plaid children relabelled (CEO exception; 21 languages, SKUs); Nordic Yoke already first in my 3 lists; reindeer post-Dec-24 proposal written; nordic-heart-reindeer #2→#1 proposed to Calidad.
 - 2026-12-06T04:09Z part 15: Valentine tag on 3 red-heart tees (love-grows added at #34); similar-styles audit of top 10 pages (2 weak spots to CEO); private 1688 list rewritten in turn order.
 - 2026-12-06T04:11Z part 16: nordic-heart-reindeer full-length snowy-path hero to #1 (Calidad PASS, CEO yes; variant links intact). red-plaid children VERIFIED by Calidad.
+- 2026-12-06T04:14Z part 17: Valentine knits to #24-25; 'tops' collection now MANUAL winter-first (NEW TOPS MUST BE PLACED BY HAND); related_products set on nordic-yoke (family knits) and red-plaid (+red-diamond family), live cards read.

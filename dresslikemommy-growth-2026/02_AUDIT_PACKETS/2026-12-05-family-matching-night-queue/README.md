@@ -200,3 +200,14 @@ Before-states and rollback: `media_changes_part5.json`.
 
 - **nordic-heart-reindeer hero:** photo #2 (family of three on a snowy path, head to shoes, no tree) moved to #1, and the old knee-cut fireplace hero to #2. Calidad gave PASS first; the CEO approved. 6 media and every variant image link are unchanged. Live: the snowy-path photo is media[0] and featured. Receipt: `heart_reindeer_hero_part16.json`.
 - red-plaid children relabel: Calidad VERIFIED it live; the adults wait for the 1688 read.
+
+## Part 17 (CEO answers to part 15)
+
+- **Valentine:** brush-heart sweatshirts and red-diamond-knit family moved into the knit block, at #24 and #25. No other product changed its relative order.
+- **"tops" collection** went from newest-first to MANUAL, winter first: the 8 Mommy & Me knits, the plaid flannel, the long-sleeve tees, together-heart, then the fall tees, with the summer family tees last. **From now on, a new product in "tops" lands at the end and must be placed by hand.**
+- **Similar-styles cards (related_products metafield):**
+  - nordic-yoke family now shows Nordic Yoke couples, then red-diamond-knit, nordic-half-zip, vintage-argyle, red-heart and together-heart family knits. All are family listings, in stock and not sleepwear; the children-only sibling cards are gone.
+  - red-plaid tops gained red-diamond-knit family as card #6, in place of the summer cat tee.
+  - The other 8 top pages already show family listings in cards 1-3, so they were left unchanged.
+  - Both pages were read live after the change.
+- Receipt with before-states and undo: `merch_part17.json`.
