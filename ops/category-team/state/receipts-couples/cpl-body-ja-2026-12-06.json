@@ -1,0 +1,74 @@
+{
+ "locale": "ja",
+ "date": "2026-12-06",
+ "writer": "Experto Couples (CEO claim: body native read, own couples listings)",
+ "field": "body_html (outside tables)",
+ "bodies": 3,
+ "fixes": 7,
+ "guards": "tables byte-identical, digits identical, banned words absent; checked before write",
+ "readback_ok": 3,
+ "live_check": "live /ja 1/1",
+ "before_copies": "private, not in repo",
+ "items": [
+  {
+   "handle": "red-diamond-knit-couples-sweaters",
+   "fixes": [
+    {
+     "old": "やわらかニット:</strong>",
+     "new": "やわらかニット：</strong>",
+     "why": "full-width colon",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "red-heart-couples-sweaters",
+   "fixes": [
+    {
+     "old": "生地:</strong>",
+     "new": "生地：</strong>",
+     "why": "full-width colon as in the other labels",
+     "n": 1
+    },
+    {
+     "old": "デザイン:</strong>",
+     "new": "デザイン：</strong>",
+     "why": "full-width colon",
+     "n": 1
+    },
+    {
+     "old": "デザインの詳細:</strong>",
+     "new": "デザインの詳細：</strong>",
+     "why": "full-width colon",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "nordic-half-zip-couples-sweaters",
+   "fixes": [
+    {
+     "old": "生地:</strong>",
+     "new": "生地：</strong>",
+     "why": "full-width colon as in the other labels",
+     "n": 1
+    },
+    {
+     "old": "デザイン:</strong>",
+     "new": "デザイン：</strong>",
+     "why": "full-width colon",
+     "n": 1
+    },
+    {
+     "old": "デザインの詳細:</strong>",
+     "new": "デザインの詳細：</strong>",
+     "why": "full-width colon",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  }
+ ]
+}
