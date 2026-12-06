@@ -244,3 +244,4 @@ Family knit body native read (ru el ar hi he ja ko, 30 Family knits/sweatshirts)
 2026-12-06 22:30Z cs body second read, 8 couples listings: 8 fixes on 7 listings, readback ok, live ok.
 2026-12-06 22:30Z fi body second read, 8 couples listings: 11 fixes on 8 listings, readback ok, live ok.
 2026-12-06 22:30Z pt-BR body second read, 8 couples listings: 1 fixes on 1 listings, readback ok, live ok.
+2026-12-06 22:30Z da body second read, 8 couples listings: 1 fixes on 1 listings, readback ok, live ok.
