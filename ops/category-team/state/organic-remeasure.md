@@ -63,3 +63,4 @@
 - German siblings Christmas titles (2026-12-06, receipts/2026-12-06/de-sibling-christmas-titles.json): before 825 impr / 9 clicks / pos ~3 for "geschwister weihnachtspullover" (DE). Re-measure 2026-12-20 GSC DE query+page CTR.
 - Valentine maternity swap (2026-12-06, receipts/2026-12-06/valentine-maternity-feather-swap.json): re-measure 2026-12-20 sessions on /blogs/news/valentines-day-maternity-photoshoot-gowns and clicks to the ruffle-collar gown.
 - Release b86a05a (2026-12-06): re-measure 2026-12-20 sessions/clicks to /blogs/news/couples-matching-sweaters-valentines-guide from the 2 couples PDPs; Merchant's 3rd-piece add rate. US /es free-listing share: GSC US page=*/es/ English queries, 14 days after Merchant changes the feed language.
+- Daddy & Me red-striped-cuff meta description (Experto Daddy & Me, 2026-12-06, receipts/2026-12-06/daddy-striped-meta/): baseline 15 search sessions / 0 carts in 28 days; re-read 2026-12-18 to 2026-12-26.
