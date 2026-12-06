@@ -428,3 +428,4 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
 - 2026-12-06 23:34Z pl/ar guides batch 1 applied under SEO claim: 4 guides × 2 locales, 50 rows, 14 fields, readback ok (sweaters guide pl/ar no longer outdated). fcp card titles fixed per Calidad §110. Receipt mm-plar-guides-batch1-apply.
 - 2026-12-06 23:36Z photo-2026 card image alt = live product titles (pt-BR 3, hi 3, pl 2, ar 3), Calidad §113 note; readback ok.
 - 2026-12-06 23:40Z pl/ar guides batches 2+3 applied under SEO claim: 21 pairs, 183 rows + 50 live-title alt/caption/link fixes, 35 fields, readback ok; measured pairs and pajama links skipped. Receipt mm-plar-guides-batch2-3-apply.
+- 2026-12-06 23:45Z ar guides: product names re-synced to Family/Daddy fixed live titles (8 bodies), Daddy wool HIGH + 2 rows applied on my dad guides. Receipt mm-ar-guide-title-resync.
