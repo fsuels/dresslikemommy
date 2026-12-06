@@ -58196,3 +58196,9 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 ## 2026-12-06T06:45Z - Family Matching part 32: nordic-heart-reindeer moved down in 8 collections (family-matching expert, Opus)
 - CEO request after the health check. collectionReorderProducts, one move per collection, to #24 (right behind the last in-stock product of the top 24). Readback: only this product moved in all 8. Other experts' collections untouched.
 - Receipt: dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/nhr_collection_demote_part32.json (order before/after, restore positions).
+
+## 2026-12-06T08:05Z CEO: product page shows one size chart control (owner order)
+
+- Owner (chat, with screenshot): the "Size guide & fit" text link above the square "Size Chart" button in the matching-set builder is a duplicate; keep the button.
+- Changed: `sections/main-product.liquid` no longer loads `dlm-size-chart-link.css` / `dlm-size-chart-link.js` (added 2026-09-27, commit 24627d0). The asset files stay in the theme, unused. The square Size Chart button and the inline chart are untouched.
+- Rollback: restore the two include lines.
