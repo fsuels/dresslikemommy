@@ -170,3 +170,14 @@ These two metafields render in JSON-LD, meta tags and the dataLayer.
 - **Live check:** pl deep-V and white-lace, ro pleated-ruffle and tiered-ruffle serve the new pairs.
 
 **Receipts:** robe-gown-housecoat-word-body-alts-seo.json, size-chart-audit-robe-gown-10-locales.json and seo-pl-ro-top10-native-pairs.json.
+
+## pl/ro search pairs on listings 11–20, plus robe gown title length (2026-12-06)
+**23 pairs rewritten natively, readback 23/23 OK.** Each title went with its description in the same request.
+- **pl/ro on listings 11–20:** 19 pairs changed. Organza pl was already within length and was left alone.
+- **Robe gown:** the titles in cs, da, el, ru and pl are cut to ≤65 with the brand; their descriptions were already ≤155. nl was left to SEO, as the CEO directed.
+- **Limits:** every pair is now ≤65 characters with the brand and ≤155 for the description.
+- **Wording:** the bloom pl description no longer says "flower-shaped"; it now says ruffle puff sleeves, matching Calidad batch 21. The robe gown ro now uses "Rochie-pelerină", the same as its style field.
+- **Live check:** cs, ru and ro robe gown, pl bloom and ro lavender serve the new pairs.
+- English, prices, photos and the product page are untouched; it was not touched.
+
+**Receipt:** receipts/maternity-2026-12-06/seo-pl-ro-11-20-and-robe-title-length.json.
