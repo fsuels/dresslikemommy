@@ -1,29 +1,23 @@
 # Store health check (latest run)
 
-Run 2026-12-06T02:52Z by ops/scripts/store_health_check.py, read-only, 355 ACTIVE products. Owners come from the handle, then collection membership. Each expert fixes only its own rows.
+Run 2026-12-06T02:58Z by ops/scripts/store_health_check.py, read-only, 355 ACTIVE products. Owners come from the handle, then collection membership. Each expert fixes only its own rows.
 
 | Check | FAILs | NOTEs |
 |---|---|---|
 | ACTIVE product with a variant that has no photo (`variant_without_photo`) | 0 | 0 |
 | ACTIVE product with every variant unavailable (`fully_unavailable`) | 1 | 0 |
 | Size value looks like a maker code (`maker_size_label`) | 2 | 1008 |
-| Kids' sleepwear in the first 16 of a manual collection (`sleepwear_in_first16`) | 1 | 0 |
+| Kids' sleepwear in the first 16 of a manual collection (`sleepwear_in_first16`) | 0 | 0 |
 | related_products entry that should not be shown (`bad_related_product`) | 0 | 0 |
-| Same design in two categories without dlm-design-repeat (`design_repeat_untagged`) | 2 | 0 |
+| Same design in two categories without dlm-design-repeat (`design_repeat_untagged`) | 0 | 0 |
 | First photo narrower than 500 px (`narrow_first_photo`) | 0 | 0 |
 
 # FAILs (fix)
 
-## mommy-and-me FAIL (1 rows, 1 lines)
-
-- `design_repeat_untagged` tropical-floral-mommy-and-me-swimsuits: design 'tropical-floral' untagged in: tropical-floral-family-matching-shirt-and-dress-outfit-set, tropical-floral-mommy-and-me-swimsuits
-
-## family-matching FAIL (5 rows, 4 lines)
+## family-matching FAIL (3 rows, 2 lines)
 
 - `fully_unavailable` pom-pom-star-family-matching-sweaters: first 24: christmas-tops#20
 - `maker_size_label` matching-family-beach-outfits-with-floral-dresses-and-shorts: "Boy 12T" (T code); "Girl 11-12T" (T code)
-- `sleepwear_in_first16` plaid-reindeer-family-matching-pajamas: couples position 10
-- `design_repeat_untagged` tropical-floral-family-matching-shirt-and-dress-outfit-set: design 'tropical-floral' untagged in: tropical-floral-family-matching-shirt-and-dress-outfit-set, tropical-floral-mommy-and-me-swimsuits
 
 # NOTEs (cosmetic or low risk, no action required)
 

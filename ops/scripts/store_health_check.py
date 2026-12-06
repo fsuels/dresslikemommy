@@ -62,6 +62,11 @@ MAKER_SIZE_RES = (
     ("Adult", re.compile(r"\bAdult\b", re.I), "NOTE"),
     ('lowercase "years"', re.compile(r"\byears?\b"), "NOTE"),
 )
+# Handle groups that share a design name but are different designs, confirmed by Calidad from the photos.
+DESIGN_REPEAT_ALLOWLIST = (
+    # 2026-12-06: pink/purple wildflowers on white vs coral hibiscus and palms on ivory.
+    frozenset({"tropical-floral-mommy-and-me-swimsuits", "tropical-floral-family-matching-shirt-and-dress-outfit-set"}),
+)
 MIN_FIRST_PHOTO_WIDTH = 500
 FIRST_N_AVAILABLE = 24
 FIRST_N_SLEEPWEAR = 16
@@ -190,6 +195,8 @@ def run_checks(data: dict) -> list[dict]:
     for name, group in design_groups.items():
         owners = {owner_of(p) for p in group}
         untagged = [p for p in group if "dlm-design-repeat" not in (p.get("tags") or [])]
+        if any({x["handle"] for x in untagged} <= allowed for allowed in DESIGN_REPEAT_ALLOWLIST):
+            continue
         if len(owners) > 1 and len(untagged) > 1:
             others = ", ".join(sorted(x["handle"] for x in untagged))
             for p in untagged:

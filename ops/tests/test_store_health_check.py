@@ -66,6 +66,9 @@ def main() -> None:
     assert bad == ["fully unavailable", "kids' sleepwear", "not ACTIVE (DRAFT)", "points to itself"], bad
     twins = {f["handle"] for f in findings if f["check"] == "design_repeat_untagged"}
     assert twins == {"red-heart-mommy-and-me-sweaters", "red-heart-family-matching-sweaters"}, twins
+    allowed = [product("P20", "tropical-floral-mommy-and-me-swimsuits"),
+               product("P21", "tropical-floral-family-matching-shirt-and-dress-outfit-set")]
+    assert run_checks({"products": allowed, "collections": []}) == [], "allowlisted pair must not FAIL"
     assert ("narrow_first_photo", "navy-raglan-siblings-matching-sweatshirts") in got
     assert not any(f["handle"] in {"navy-cable-crew-daddy-and-me-sweaters", "red-cable-crew-daddy-and-me-sweaters"}
                    for f in findings), "clean products must not FAIL"
