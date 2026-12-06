@@ -1,0 +1,72 @@
+{
+ "unit": "Decode HTML-entity-encoded translated bodies to plain UTF-8 so plain-text leak scans can read them (Merchant FYI); text outside size tables only; amp/lt/gt/quot/nbsp kept",
+ "handle": "matching-dad-and-son-pink-black-color-block-swim-shorts",
+ "guards": "html.unescape(after)==html.unescape(before); tables byte-identical; fail-closed on change since fetch",
+ "langs": {
+  "da": {
+   "entities_decoded": 20,
+   "log": {
+    "l": "da",
+    "at": "21:41:08Z",
+    "err": [],
+    "readback": true
+   }
+  },
+  "el": {
+   "entities_decoded": 552,
+   "log": {
+    "l": "el",
+    "at": "21:41:09Z",
+    "err": [],
+    "readback": true
+   }
+  },
+  "fi": {
+   "entities_decoded": 48,
+   "log": {
+    "l": "fi",
+    "at": "21:41:11Z",
+    "err": [],
+    "readback": true
+   }
+  },
+  "nl": {
+   "entities_decoded": 1,
+   "log": {
+    "l": "nl",
+    "at": "21:41:13Z",
+    "err": [],
+    "readback": true
+   }
+  },
+  "no": {
+   "entities_decoded": 18,
+   "log": {
+    "l": "no",
+    "at": "21:41:14Z",
+    "err": [],
+    "readback": true
+   }
+  },
+  "pl": {
+   "entities_decoded": 47,
+   "log": {
+    "l": "pl",
+    "at": "21:41:16Z",
+    "err": [],
+    "readback": true
+   }
+  },
+  "pt-BR": {
+   "entities_decoded": 26,
+   "log": {
+    "l": "pt-BR",
+    "at": "21:41:18Z",
+    "err": [],
+    "readback": true
+   }
+  }
+ },
+ "live": "4/4 el pl da pt render normal text, no entity text visible",
+ "decoded_leak_rescan": "51 own listings x 20 langs x 4 fields with html.unescape: 0 real leaks (2 known false positives on excluded listings), 0 extra paragraphs"
+}
