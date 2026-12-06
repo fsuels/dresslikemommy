@@ -143,3 +143,4 @@
 - es baby-shower vosotros nit (2026-12-06): no separate measure; rides the es article checks on 2026-12-20. AFTER 2026-12-08 jingle-bells read: decide pl meta_title brand suffix (needs <=46 base).
 - pl reindeer-string-lights meta_title (2026-12-06): re-measure pl impressions/CTR 2027-01-06. el sweaters-guide search fields restored 2026-12-06 so the 12-05 measure stays clean.
 - cs/el guide batch 2 (2026-12-06): re-measure /cs and /el impressions/position for the 6 Christmas guides on 2027-01-06. AFTER the 12-05 sweaters-guide measure ends: el meta_description there is 159 (>155), shorten then.
+- cs/el guide batch 3 (2026-12-06): re-measure /cs and /el impressions/position for the 6 guides on 2027-01-06 and (Valentine/couples) 2027-02-16. vibrant-rainbow es pair: re-measure es impressions/CTR 2027-01-06. AFTER 2027-01-06: fi couples collection title 'Samanlaiset pariasut' + intro word.
