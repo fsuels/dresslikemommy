@@ -851,3 +851,15 @@ So 3 of the top 5 sold: tiered-ruffle 1, dotted 2, ivory-pleated 1. Only **ruffl
 **Receipt:** before-values in all 21 languages, after-values, and the fix: `receipts/maternity-2026-12-06/seo-title-description-5-listings.json`.
 
 **Re-measure:** 2026-12-27 to 2027-01-03, same 28-day Search Console window per page (impressions, clicks, CTR, position). Experto SEO pulls the numbers.
+
+## 1688 turn 2026-12-06 (lock 17:24Z, released; result found 0)
+Side browser pane. Used 4 offer pages, 2 searches and 2 shop lists. No downloads, follows or messages, and no login, slider or CAPTCHA. Offer ids are kept in the private notes only.
+- **Step 0, Fanke shop list:** newest first, page 1 of 8 (225 items). None of our 24 Fanke gowns are on page 1; their newest items are cosplay and evening dresses. The page shows no maternity release newer than the last read, so it is **inconclusive** about delistings, because our gowns sit on older pages. Next time, read the shop's 孕妇礼服 category (46 items, 2 pages) as step 0.
+- **东莞泳顺** (14 y, service 5.0), newest list: new 2026 Western long-sleeve lace and embroidered photoshoot gowns, with no red or pink. Offer page 1, the black/brown lace long-sleeve fishtail (48 h, 2026), **fails: minimum 10 sets**. The shop's photoshoot gowns are wholesale-only, so 泳顺 stays a watch maker, not a source.
+- **Search 1** `欧美 孕妇 红色 拍照 礼服 拖尾 2026新款` led to offer page 2: **六安迪魅尔服饰** (8 y, pickup 99.5%), a pink halter layered gown in 12 colours including red, wine and pink, US2–24W. **Fails: 45-day shipping.**
+- **Search 2** `欧美 孕妇 拍照 礼服 红色 现货 48小时发货` led to two offer pages:
+  - **Offer page 3:** **乐琪儿** (13 y, five-star, pickup 100%), a one-shoulder tulle gown, ¥47. **Fails:** Spring 2025 release, one colour (orange-red), sizes S–XL only.
+  - **Offer page 4:** **广州爱悠雅** velvet long-sleeve midi, wine red. **Fails:** ships in 7 days, pickup 94.3%. It was already on the do-not-retry list. Lesson: check that list before opening a page.
+- **Not read:** the tie-waist 28W chart (no page left).
+- **Leads for the next turn,** each needing its offer page: a 7-year shop's pink ruffle train gown (likely made to order); a deep-V lantern-sleeve tulle gown (repurchase 62%); a multi-colour see-through deep-V mesh gown; a 2026 lace front-opening gown at ¥39 with minimum 1.
+- **Conclusion:** none of the Western red/pink gowns from a maker of 5 years or more qualify. They are either made to order (7–45 days) or in stock but released in 2025. Red/pink 48 h depth for Valentine's Day comes from the colours we already carry (7–10 days), not from a new maker today.
