@@ -25,8 +25,8 @@ ORDER = ["couples", "siblings", "family-matching", "mommy-and-me", "daddy-and-me
 LOCK_MAX = 60 * 60       # a lock older than this is stale
 TURN_MAX = 90 * 60       # a sent turn with no result after this is treated as lost
 GAP = 60 * 60            # quiet time after any turn (30 min until 2026-12-05: two sliders that day)
-DAILY = 2                # new listings per role per day
-TURNS_PER_DAY = 3        # owner 2026-12-05: more ambition; one empty turn no longer ends the day
+DAILY = 4                # new listings per role per day (owner 2026-12-05: use every turn)
+TURNS_PER_DAY = 6        # owner 2026-12-05: keep working, do not stop for the day
 LONG_REST = 3 * 24 * 60 * 60  # after 3 empty days in a row
 
 
