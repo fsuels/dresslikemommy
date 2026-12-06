@@ -66,13 +66,13 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Board: OWNER_PICK
 - Status: READY_FOR_OWNER
 
-## Pin 9: burgundy-heart-knit-siblings-matching-sweaters — READY_FOR_OWNER (queued 2026-12-06T05:00Z, siblings expert, Valentine set)
+## Pin 9: burgundy-heart-knit-siblings-matching-sweaters — SUPERSEDED (queued 2026-12-06T05:00Z, siblings expert, Valentine set)
 - Destination: https://www.dresslikemommy.com/products/burgundy-heart-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-burgundy-heart-knit-siblings-matching-sweaters (product ACTIVE by Admin readback 2026-12-06)
 - Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image3_e04dd87d-9581-4759-acfe-3195a508fa85.png?v=1796519224 (brother and sister making Valentine cards at a kitchen table in matching burgundy knit sweaters with a small white heart; downloaded and viewed OK; vertical 936x1664)
 - Title: Brother and Sister Valentine Sweaters: Matching Burgundy Heart Knits
 - Description: Matching burgundy knit sweaters with a small heart for brothers and sisters, in kids' sizes from 1-2 to 11-12 years. A simple Valentine's Day look for card-making, school parties and family photos.
 - Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
-- Status: READY_FOR_OWNER
+- Status: SUPERSEDED by Pin 107 (same photo; 2026-12-06 siblings Valentine set)
 
 ## Pin 10: red-diamond-knit-siblings-matching-sweaters — READY_FOR_OWNER (queued 2026-12-06T05:00Z, siblings expert, Valentine set)
 - Destination: https://www.dresslikemommy.com/products/red-diamond-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-red-diamond-knit-siblings-matching-sweaters (product ACTIVE by Admin readback 2026-12-06)
@@ -461,13 +461,13 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Status: READY_FOR_OWNER
 - Re-checked 2026-12-06T07:40Z (siblings, live storefront): destination 200, image still in the listing gallery, sizes/colours in the text match the picker, nothing sold out, no price, no pajama link. Postable as written.
 
-## Pin 52: cable-knit-siblings-matching-sweaters (Pink) — READY_FOR_OWNER (queued 2026-12-06T04:00Z, siblings expert, winter/Valentine set 2)
+## Pin 52: cable-knit-siblings-matching-sweaters (Pink) — SUPERSEDED (queued 2026-12-06T04:00Z, siblings expert, winter/Valentine set 2)
 - Destination: https://www.dresslikemommy.com/products/cable-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-pink-cable-knit-siblings-sweaters (page checked 200 on 2026-12-06)
 - Image: https://cdn.shopify.com/s/files/1/1557/1635/files/color_PNK_c4c90e1f-f0ef-4b94-a542-4bc9c0b9b44a.png?v=1796480997 (two pink cable knit kids' sweaters laid flat on a light background; downloaded and viewed OK; vertical 936x1664)
 - Title: Pink Cable Knit Sweaters for Siblings: A Soft Valentine's Day Look
 - Description: Pink cable knit sweaters to match a brother and sister for Valentine's Day, also offered in ivory, red, camel and mocha. Kids' sizes 1-2 to 13-14 years.
 - Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
-- Status: READY_FOR_OWNER
+- Status: SUPERSEDED by Pin 108 (same photo; 2026-12-06 siblings Valentine set)
 - Re-checked 2026-12-06T07:40Z (siblings, live storefront): destination 200, image still in the listing gallery, sizes/colours in the text match the picker, nothing sold out, no price, no pajama link. Postable as written.
 
 ## Pin 53: navy-raglan-siblings-matching-sweatshirts — READY_FOR_OWNER (queued 2026-12-06T04:00Z, siblings expert, winter/Valentine set 2)
@@ -598,13 +598,13 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Board: OWNER_PICK (suggest a winter family outfits board)
 - Status: READY_FOR_OWNER
 
-## Pin 75: red-diamond-knit-siblings-matching-sweaters (Valentine, second photo) — READY_FOR_OWNER (queued 2026-12-06T05:45Z, siblings expert, winter/Valentine set 3; DRAFT, publishing waits for the owner)
+## Pin 75: red-diamond-knit-siblings-matching-sweaters (Valentine, second photo) — SUPERSEDED (queued 2026-12-06T05:45Z, siblings expert, winter/Valentine set 3; DRAFT, publishing waits for the owner)
 - Destination: https://www.dresslikemommy.com/products/red-diamond-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-siblings-red-diamond (checked 200 on 2026-12-06 from the live storefront, Shopify.theme.role = main; available, 0 variants sold out)
 - Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_de2f7b00-9363-404e-b7ba-710665da5342.png?v=1796516983 (brother and sister standing at home in matching red sweaters with a white diamond band; 936x1664; two children wearing the listed product; downloaded and viewed OK; vertical; not used by any earlier Pin)
 - Title: Red Matching Sweaters for Siblings: Valentine's Day and Winter Photos
 - Description: A red knit with a white diamond band for a brother and sister to wear together. No Christmas motif, so it works from winter through Valentine's Day. Kids' sizes 1-2 to 11-12 Years.
 - Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
-- Status: READY_FOR_OWNER
+- Status: SUPERSEDED by Pin 110 (same photo; 2026-12-06 siblings Valentine set)
 
 ## Pin 76: cable-knit-siblings-matching-sweaters (winter, second photo) — READY_FOR_OWNER (queued 2026-12-06T05:45Z, siblings expert, winter/Valentine set 3; DRAFT, publishing waits for the owner)
 - Destination: https://www.dresslikemommy.com/products/cable-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=winter-siblings-cable-knit (checked 200 on 2026-12-06 from the live storefront, Shopify.theme.role = main; available, 0 variants sold out)
@@ -870,5 +870,74 @@ Shared for all 8: board OWNER_PICK; status DRAFT; post only on Frank's yes and i
 - Description (en, 226): Matching red couples sweaters with cream striped cuffs and hem for a relaxed weekend at home. Same design in women's S–4XL and men's S–2XL. A simple his and hers outfit idea for a Valentine's night in or a cosy photo together.
 - Title (es, 65): Fin de semana de San Valentín: suéteres rojos de pareja con rayas
 - Description (es, 257): Suéteres rojos a juego para parejas con rayas crema en los puños y el bajo, para un fin de semana tranquilo en casa. El mismo diseño en mujer S–4XL y hombre S–2XL. Una idea sencilla de look de pareja para una noche de San Valentín en casa o una foto juntos.
+- Board: OWNER_PICK
+- Status: DRAFT
+
+## Siblings Valentine Pins 106–111 (Experto Siblings, queued 2026-12-06; CEO request; drafts only)
+Shared for all 6: board OWNER_PICK; status DRAFT; post only on Frank's yes and inside the 3-Pins-per-168 h limit. Existing product photo only (position given; no new media). Destination pages read 200 in en and es on 2026-12-06 (in-app browser). Photos fetched: 200 image/jpeg; viewed. Sizes equal the live variants. No stock, shipping, review, bestseller or delivery-by-Valentine wording. Spanish uses neutral phrasing (no «vosotros»). Supersedes older siblings Pins with the same photo: 9, 52, 75.
+
+## Pin 106: burgundy-heart-knit-siblings-matching-sweaters (photo 1) — DRAFT (queued 2026-12-06, siblings expert, Valentine set; publishing waits for Frank)
+- Destination (en): https://www.dresslikemommy.com/collections/valentines-day-matching-outfits-1/products/burgundy-heart-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=siblings-valentine-hero
+- Destination (es): https://www.dresslikemommy.com/es/collections/valentines-day-matching-outfits-1/products/burgundy-heart-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=siblings-valentine-hero-es
+- Image: product photo 1 of burgundy-heart-knit-siblings-matching-sweaters, 936x1664: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_efb63781-efe6-4b38-b227-d14961e6db3b.png?v=1796519223 (A brother and a sister standing side by side at home in matching burgundy knit sweaters with a small white heart, paper hearts on the wall.)
+- Title (en, 68): Brother and Sister Valentine Sweaters: Matching Burgundy Heart Knits
+- Description (en, 294): Matching Valentine's Day sweaters for a brother and a sister: a burgundy knit with one small white heart on the chest and cream tipping at the cuffs and hem. The same sweater in kids' sizes 1-2 to 11-12 years. A simple sibling look for school parties, family photos and Valentine's Day at home.
+- Title (es, 64): Jerséis de San Valentín para hermanos: punto burdeos con corazón
+- Description (es, 297): Jerséis a juego para hermano y hermana en San Valentín: punto burdeos con un pequeño corazón blanco en el pecho y ribetes crema en puños y bajo. El mismo jersey en tallas infantiles de 1-2 a 11-12 años. Un look de hermanos sencillo para la fiesta del cole, fotos en familia o San Valentín en casa.
+- Board: OWNER_PICK
+- Status: DRAFT
+
+## Pin 107: burgundy-heart-knit-siblings-matching-sweaters (photo 4) — DRAFT (queued 2026-12-06, siblings expert, Valentine set; publishing waits for Frank)
+- Destination (en): https://www.dresslikemommy.com/collections/valentines-day-matching-outfits-1/products/burgundy-heart-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=siblings-valentine-cards
+- Destination (es): https://www.dresslikemommy.com/es/collections/valentines-day-matching-outfits-1/products/burgundy-heart-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=siblings-valentine-cards-es
+- Image: product photo 4 of burgundy-heart-knit-siblings-matching-sweaters, 936x1664: https://cdn.shopify.com/s/files/1/1557/1635/files/image3_e04dd87d-9581-4759-acfe-3195a508fa85.png?v=1796519224 (A brother and a sister making Valentine cards at a kitchen table in the matching burgundy heart sweaters.)
+- Title (en, 55): Making Valentine Cards Together: Sibling Heart Sweaters
+- Description (en, 259): A Valentine's afternoon idea for siblings: making cards together at the kitchen table in matching burgundy knit sweaters with a small white heart. Kids' sizes 1-2 to 11-12 years, the same design for a boy and a girl. Easy to wear with jeans or cream trousers.
+- Title (es, 62): Tarjetas de San Valentín entre hermanos con jerséis de corazón
+- Description (es, 284): Una idea para una tarde de San Valentín entre hermanos: hacer tarjetas juntos en la mesa de la cocina con jerséis burdeos a juego con un pequeño corazón blanco. Tallas infantiles de 1-2 a 11-12 años, el mismo diseño para niño y niña. Fáciles de combinar con vaqueros o pantalón crema.
+- Board: OWNER_PICK
+- Status: DRAFT
+
+## Pin 108: cable-knit-siblings-matching-sweaters (photo 5) — DRAFT (queued 2026-12-06, siblings expert, Valentine set; publishing waits for Frank)
+- Destination (en): https://www.dresslikemommy.com/collections/valentines-day-matching-outfits-1/products/cable-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=siblings-valentine-pink
+- Destination (es): https://www.dresslikemommy.com/es/collections/valentines-day-matching-outfits-1/products/cable-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=siblings-valentine-pink-es
+- Image: product photo 5 of cable-knit-siblings-matching-sweaters, 936x1664: https://cdn.shopify.com/s/files/1/1557/1635/files/color_PNK_c4c90e1f-f0ef-4b94-a542-4bc9c0b9b44a.png?v=1796480997 (Two pink cable-knit kids' sweaters, a larger and a smaller size, laid flat on a light background.)
+- Title (en, 60): Pink Cable Knit Sweaters for Siblings: A Soft Valentine Look
+- Description (en, 275): Matching pink cable-knit sweaters for a brother and a sister: a plain crew-neck knit with cable columns down the front and sleeves. Also in ivory, camel, red and mocha, so siblings can match in pink for Valentine's Day or pick their own shade. Kids' sizes 1-2 to 13-14 years.
+- Title (es, 67): Jerséis de ochos rosas para hermanos: un look suave de San Valentín
+- Description (es, 268): Jerséis de ochos rosas a juego para hermano y hermana: punto de cuello redondo con ochos en el delantero y las mangas. También en marfil, camel, rojo y moca, para ir iguales en rosa por San Valentín o que cada uno elija su color. Tallas infantiles de 1-2 a 13-14 años.
+- Board: OWNER_PICK
+- Status: DRAFT
+
+## Pin 109: cable-knit-siblings-matching-sweaters (photo 6) — DRAFT (queued 2026-12-06, siblings expert, Valentine set; publishing waits for Frank)
+- Destination (en): https://www.dresslikemommy.com/collections/valentines-day-matching-outfits-1/products/cable-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=siblings-valentine-red
+- Destination (es): https://www.dresslikemommy.com/es/collections/valentines-day-matching-outfits-1/products/cable-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=siblings-valentine-red-es
+- Image: product photo 6 of cable-knit-siblings-matching-sweaters, 936x1664: https://cdn.shopify.com/s/files/1/1557/1635/files/color_RED_2dc9aa2f-f58c-4209-94db-a386bd666d1a.png?v=1796480998 (Two red cable-knit kids' sweaters, a larger and a smaller size, laid flat on a light background.)
+- Title (en, 63): Red Cable Knit Sweaters for Brother and Sister: Valentine Knits
+- Description (en, 295): Matching red cable-knit sweaters for siblings: a warm crew-neck knit with cable columns from the neckline to the hem. The same sweater for a boy and a girl in kids' sizes 1-2 to 13-14 years, and also in ivory, camel, pink and mocha. A classic red look for Valentine's Day and the rest of winter.
+- Title (es, 61): Jerséis de ochos rojos para hermanos: punto para San Valentín
+- Description (es, 290): Jerséis de ochos rojos a juego para hermanos: punto cálido de cuello redondo con ochos desde el cuello hasta el bajo. El mismo jersey para niño y niña en tallas infantiles de 1-2 a 13-14 años, también en marfil, camel, rosa y moca. Un rojo clásico para San Valentín y el resto del invierno.
+- Board: OWNER_PICK
+- Status: DRAFT
+
+## Pin 110: red-diamond-knit-siblings-matching-sweaters (photo 1) — DRAFT (queued 2026-12-06, siblings expert, Valentine set; publishing waits for Frank)
+- Destination (en): https://www.dresslikemommy.com/collections/valentines-day-matching-outfits-1/products/red-diamond-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=siblings-valentine-home
+- Destination (es): https://www.dresslikemommy.com/es/collections/valentines-day-matching-outfits-1/products/red-diamond-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=siblings-valentine-home-es
+- Image: product photo 1 of red-diamond-knit-siblings-matching-sweaters, 936x1664: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_de2f7b00-9363-404e-b7ba-710665da5342.png?v=1796516983 (A brother and a sister standing at home in matching red knit sweaters with a white diamond band across the chest.)
+- Title (en, 61): Matching Red Sweaters for Brother and Sister: Valentine Knits
+- Description (en, 268): Matching red knit sweaters for siblings with one band of white diamonds across the chest and sleeves. No Christmas motif, so they work for Valentine's Day and all winter. Kids' sizes 1-2 to 11-12 years, the same design for a boy and a girl, easy with jeans or a skirt.
+- Title (es, 60): Jerséis rojos a juego para hermanos: punto para San Valentín
+- Description (es, 283): Jerséis rojos de punto a juego para hermanos, con una franja de rombos blancos en el pecho y las mangas. Sin motivos navideños, así que sirven para San Valentín y todo el invierno. Tallas infantiles de 1-2 a 11-12 años, el mismo diseño para niño y niña, fáciles con vaqueros o falda.
+- Board: OWNER_PICK
+- Status: DRAFT
+
+## Pin 111: red-diamond-knit-siblings-matching-sweaters (photo 4) — DRAFT (queued 2026-12-06, siblings expert, Valentine set; publishing waits for Frank)
+- Destination (en): https://www.dresslikemommy.com/collections/valentines-day-matching-outfits-1/products/red-diamond-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=siblings-valentine-cocoa
+- Destination (es): https://www.dresslikemommy.com/es/collections/valentines-day-matching-outfits-1/products/red-diamond-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=siblings-valentine-cocoa-es
+- Image: product photo 4 of red-diamond-knit-siblings-matching-sweaters, 936x1664: https://cdn.shopify.com/s/files/1/1557/1635/files/image6_5b524a17-d754-4184-be42-e3e4e8e88af1.png?v=1796516991 (A brother and a sister laughing on a sofa with mugs of cocoa in the matching red diamond knit sweaters.)
+- Title (en, 59): Cocoa on the Sofa: Sibling Red Sweaters for Valentine's Day
+- Description (en, 261): A cosy Valentine's Day at home for a brother and a sister: matching red knit sweaters with a white diamond band, mugs of cocoa and a blanket on the sofa. Kids' sizes 1-2 to 11-12 years. A sibling look for family photos and winter days without a Christmas motif.
+- Title (es, 65): Chocolate en el sofá: jerséis rojos de hermanos para San Valentín
+- Description (es, 278): Un San Valentín acogedor en casa para hermano y hermana: jerséis rojos a juego con una franja de rombos blancos, tazas de chocolate y una manta en el sofá. Tallas infantiles de 1-2 a 11-12 años. Un look de hermanos para fotos en familia y días de invierno sin motivos navideños.
 - Board: OWNER_PICK
 - Status: DRAFT
