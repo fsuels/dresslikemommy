@@ -15,6 +15,8 @@ pushed from there.
   status --name N              list changed files in worktree N
   check --name N               git diff --check, JSON validity, theme check (if theme files changed), engine tests
   commit --name N --message-file F   check, commit everything in N, rebase onto a moved origin/main, push to main
+                               if the commit touched locales/*.json the result adds "locales_changed" and
+                               "release_not_done_until": run sync-locales --apply and wait for 'locales in sync'
   sync-theme --name N [--apply]      compare live theme with origin/main (run after a theme commit)
   finish --name N              remove worktree N
   organic --message-file F     commit the organic engine's files (ops/organic/**, its articles) from the shared checkout
@@ -243,9 +245,30 @@ def commit_and_push(path: Path, message: str) -> str:
     raise SystemExit("push rejected 3 times; nothing pushed")
 
 
+def locale_release_note(changed_files) -> dict:
+    """Extra fields for the commit result when the pushed commit touched locales/*.json.
+
+    The GitHub-to-Shopify sync has been measured dropping locale JSON changes (not lag: 7 keys
+    still missing 15 minutes after a push, PROB-2026-12-06-GITHUB-SYNC-DROPS-LOCALE-JSON), so a
+    locale release is not done at {"pushed"}. `commit` never writes to the live theme itself.
+    """
+    locales = sorted(f for f in changed_files if f.startswith("locales/") and f.endswith(".json"))
+    if not locales:
+        return {}
+    return {
+        "locales_changed": locales,
+        "release_not_done_until": "run `ceo_worktree.py sync-locales --apply`, then `ceo_worktree.py sync-locales` "
+                                  "until it prints 'locales in sync'; do not report the release done before that",
+    }
+
+
 def cmd_commit(args) -> int:
-    sha = commit_and_push(tree(args.name), Path(args.message_file).read_text(encoding="utf-8"))
-    print(json.dumps({"pushed": sha}))
+    path = tree(args.name)
+    sha = commit_and_push(path, Path(args.message_file).read_text(encoding="utf-8"))
+    out = {"pushed": sha}
+    files = run(["git", "diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD"], path, check=False).stdout.split()
+    out.update(locale_release_note(files))
+    print(json.dumps(out))
     return 0
 
 
