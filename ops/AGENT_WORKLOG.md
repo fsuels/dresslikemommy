@@ -58162,3 +58162,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 ## 2026-12-06T05:52:35Z siblings expert: close-ups re-cut from maker photos (Calidad cleanup)
 - 8 siblings listings: the generated-image close-up at #3 was replaced by a crop of a maker photo already in uploads/<handle>/ai/ (no new download, max 1.5x); old media deleted; variant links verified; 160 alt translations applied. Receipt ops/category-team/receipts/siblings-closeup-maker-source-2026-12-06.json.
+
+## 2026-12-06T06:01Z - Family Matching part 26: maker-crop close-ups live (family-matching expert, Opus)
+
+- After Calidad's PASS, replaced 12 generated close-ups with crops cut from maker photos already held: jingle-bells, bluebell-meadow, doodle, little-heart, navy-raglan, nordic-half-zip, red-heart, santa-and-friends, scribble-heart, sky-blue-stripe, smiley-heart and vintage-argyle. Each sits at the same position with the same English alt and its 20 translations (20/20 read back). The old generated crops were deleted between 05:59:01Z and 06:01:12Z. Covers, the rest of the order and variant links are unchanged. Receipt: .
