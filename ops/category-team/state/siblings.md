@@ -26,20 +26,20 @@ Verified 2026-12-06 (Admin and storefront readback; receipts under `ops/category
 ## NO ACTIVAR (CEO 2026-12-06)
 - `nordic-yoke-siblings-matching-sweaters` (DRAFT, 18 variants, 3 photos; built in 768e56e): NO ACTIVAR, duplica la ficha familiar (mismas 9 tallas, mismo precio). Stays DRAFT; not archived or deleted today. Readback 2026-12-06: status DRAFT, publishedAt none, published on 0 channels. Excluded from the 12-26 order while DRAFT.
 
-## Source table (9 ACTIVE listings, 2026-12-06; makers by shop name only, ids in the private notes)
-Unknown or oldest re-read first. "Re-read" = the date someone last opened the source offer page.
-| listing | maker recorded | maker status (VENDOR_TRACK_RECORD) | source last re-read |
+## Source table (9 ACTIVE listings; re-checked 2026-12-06 PM22 against the private source index and VENDOR_TRACK_RECORD; shop names only, ids in the private notes)
+Private source index: 9/9 have a source row. Maker with a known status: 7/9 (all UNPROVEN, 0 GOOD); 2/9 makers are not in VENDOR_TRACK_RECORD. Maker only inferred (offer not re-read): 3/9.
+| listing | maker recorded | maker status (VENDOR_TRACK_RECORD) | risk |
 |---|---|---|---|
-| nordic-hearts-siblings-christmas-sweaters | no (source offer not on record; built 2026-09-28) | unknown | never since build |
-| red-truck-siblings-christmas-sweaters | no (source offer not on record; built 2026-09-28) | unknown | never since build |
-| cozy-fleece-siblings-matching-pajamas | yes (台州 梦婕) | not tracked (0 orders) | 2026-12-01 (owner sleepwear hold) |
-| pumpkin-patch-siblings-matching-sweaters | yes (台州 亦晗, trading company, 6 years) | not tracked (0 orders) | 2026-12-01 |
-| teddy-bear-siblings-christmas-sweaters | yes (腾云鸽, 14 years, pickup 99.8%) | not tracked | 2026-12-06 |
-| navy-raglan-siblings-matching-sweatshirts | yes (四喜) | UNPROVEN | 2026-12-05 |
-| cable-knit-siblings-matching-sweaters | yes (牧绒) | UNPROVEN | 2026-12-05 |
-| red-diamond-knit-siblings-matching-sweaters | yes (四喜, shared with couples/daddy) | UNPROVEN | 2026-12-05 (couples/daddy builds) |
-| burgundy-heart-knit-siblings-matching-sweaters | yes (四喜, shared with mommy-and-me) | UNPROVEN | 2026-12-05 (mommy-and-me build) |
-None of the 9 has sold in the last 90 days (ShopifyQL, 2026-12-06), so no maker here has a track record yet.
+| cozy-fleece-siblings-matching-pajamas | 台州市椒江梦婕服装厂 | NOT TRACKED | maker missing from the track record (owner sleepwear hold) |
+| pumpkin-patch-siblings-matching-sweaters | 台州市亦晗贸易有限公司 (trading company) | NOT TRACKED | maker missing from the track record |
+| nordic-hearts-siblings-christmas-sweaters | 腾云鸽 (inferred from the create script; offer not re-read) | UNPROVEN | maker inferred; frozen until 12-20 |
+| red-truck-siblings-christmas-sweaters | 腾云鸽 (inferred from the create script; offer not re-read) | UNPROVEN | maker inferred; frozen until 12-20 |
+| red-diamond-knit-siblings-matching-sweaters | 四喜 (inferred: same design as the family listing) | UNPROVEN | maker inferred |
+| teddy-bear-siblings-christmas-sweaters | 腾云鸽 | UNPROVEN | none beyond no orders yet |
+| navy-raglan-siblings-matching-sweatshirts | 四喜 | UNPROVEN | none beyond no orders yet |
+| cable-knit-siblings-matching-sweaters | 牧绒 | UNPROVEN | none beyond no orders yet |
+| burgundy-heart-knit-siblings-matching-sweaters | 四喜 | UNPROVEN | none beyond no orders yet |
+None of the 9 has sold in the last 90 days (ShopifyQL, 2026-12-06), so no maker here has a track record yet. TURN step 1 (腾云鸽 list) confirms the two inferred trio offers.
 
 ## Reusable approved offers for new non-Christmas siblings listings (2026-12-06; shop names only, ids in private notes)
 Each offer already passed the supplier + offer gates for a live listing. A kids-only siblings listing reuses the same offer, sizes and photos; re-read stock, release year and 48 h promise on the day.
@@ -102,6 +102,17 @@ DO NOT REPEAT (already read and failed or decided; shop names only):
 - Never as a source: 合肥野狼魅力 (UNPROVEN, median 83 h); BLOCKED in VENDOR_TRACK_RECORD (玺召, 艾莉雅, 陈东弟, 昱宝贝, 千程) and its never-used avoid list.
 - 腾云鸽 offers already seen on its list (do not open): construction-truck jacquard (2025), reindeer jacquard (2025), cartoon car jacquard, 2026 baby deer (Christmas), 2026 reindeer/snowman pullover (Christmas), girls' mink heart cardigan (girls only).
 - Searches already run: company search 兄妹装 (all + Guangdong); factory search 儿童卫衣套装 兄妹装.
+
+## Draft template: siblings sweatsuit set (sweatshirt + pants), CEO 2026-12-06 PM22
+Use only if a TURN finds an offer that passes every gate. Canonical flow: ops/prompts/START-HERE.md + new-listing workflow (DRAFT, 100 stock per size, 4 images, CEO/Calidad QA before ACTIVE).
+- Gates first (REJECT FAST list above): shop 5+ years and 48 h pickup 97%+; MOQ 1; dispatch 48 h or less; release a/w 2026 or 2027; one design for boy and girl; no brand, IP, character or word print other than plain generic words; NOT 睡衣/家居服/居家服 or pajama-style (owner hold); no hood drawstring or neck cord; a photo for every colour sold; 2+ child sizes covering at least 100-140 cm; not a copy of the love-you-heart DRAFT print; not a duplicate of a live card. Money gates: landed cost 50% or less of price, net 35%+ (autosource.price).
+- Handle: <design>-siblings-matching-sweatsuits. Product type: Siblings Matching Sweatsuit Sets. Options: Color, Size.
+- Size labels: Child N Years only, never maker codes or cm (size-label-convention). Map by height: 80-90 cm Child 1-2 Years; 100 cm Child 2-3 Years; 110 cm Child 4 Years; 120 cm Child 5-6 Years; 130 cm Child 7-8 Years; 140 cm Child 9-10 Years; 150 cm Child 11-12 Years; 160 cm Child 13-14 Years. Prefer a run reaching Child 11-12 Years plus a baby size. Copy label translations from an existing siblings listing (dr_tr.py donor method).
+- Variant age_group (mm-google-shopping.age_group per variant, Merchant map): Child 1-2, 2-3 and 4 Years = toddler; Child 5-6 to 11-12 Years = kids; Child 13-14 Years and up = adult. Product level: gender unisex, age_group kids, condition new.
+- Price: autosource.price(highest child SKU cost in CNY, grams); landed = (cost + 3 + 45.4 + 8.2 x grams/100) / 7.11; price = ceil(2.06 x landed - 0.99) + 0.99; compare-at = price + 10. Weigh the set (top + pants, usually 350-450 g), never the top alone. One price for all child sizes.
+- Metafields: custom.category1 Siblings; subcategory Sets; subcategory2 Sweatsuit Sets; style Sweatshirt and Jogger Set; type Sweatsuit Set; custom_label_0 Siblings, _3 Sweatsuit Set, _4 Siblings Matching Sweatsuit Sets; shopify.fabric = every real fibre (full blend); shopify.size, color-pattern, target-gender filled.
+- Body: same block order as navy-raglan (intro, Matching look, Fabric, Style incl. waistband and cuffed ankles, Sizes, Care, size chart with top AND pants rows from the maker's own chart, closing line). No stock, shipping-speed, review or bestseller claims; no sleepwear words.
+- SEO pair together: title 65 or less including " | Dress Like Mommy", description 155 or less; 20 languages via the standard ChatGPT-app Codex translation, then check_size_chart_tables + variant mapping audit at 0.
 
 ## Next: 1688 TURN (start only when the CEO sends the word TURN)
 Sharpened 2026-12-06 on the CEO's order: the 3 searches go only to what can activate. Offer ids and makers stay in the private notes.
@@ -185,6 +196,7 @@ Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/wint
 - 2026-12-06 PM19 (CEO batch): (1) size charts 6 listings x 20 languages: 0 findings, 2520 variant-row checks 0 unmatched, cs/he role words correct -> 0 fixed. (2) print-for-knit word: 0 in the 4 knits -> 0 fixed. (3) pl/cs/fi/no titles + search pairs: 12 rows changed (4 pumpkin titles out of English, 4 fi 'yhteensopivat' titles, no red-diamond 'rutemønster' -> 'rombemønster', cozy-fleece '2T' -> '2' + pl/fi/nl search titles <=65 + fi description 172 -> 125; nl = Calidad WATCH closed). Admin 12/12, live 6/6. Receipt: receipts/siblings-charts-print-plcsfino-2026-12-06.json.
 - 2026-12-06 PM20 (CEO batch): (1) search pairs 6 listings x 20 languages: 21 rows fixed (13 cozy-fleece: '2T' + long titles/descriptions; 8 es/de/fr knit pairs over 65/155), Admin 21/21, re-audit 0, live 6/6; receipts/siblings-search-pairs-20lang-2026-12-06.json. (2) es/de/fr bodies: 0 register hits, tables byte-identical, chart audit 0 -> 0 changes. (3) frozen trio read-only: siblings-trio-fixes-after-1220.md (52 search rows, 5 chart cells, 7 body sentence types); nothing written.
 - 2026-12-06 PM21 (CEO batch): (1) native body read pl/ro/it, 6 non-frozen listings: 9 fields fixed in pl/ro (8 bodies + 1 title; decimal comma in pumpkin, cozy-fleece, cable, burgundy x pl/ro; ro pumpkin title out of English; ro pumpkin "la bază" -> "la tiv"; ro cable dropped "cu dungi înguste", which the English does not say), it 0 changes; Admin readback 18/18, tables byte-identical 18/18, chart audit 0 findings, variant mapping 0 unmatched, live /ro and /pl 3/3; receipts/siblings-translation-polish-pl-ro-it-2026-12-06.json. (2) SEO demand gaps added to the 1688 TURN block (sweatsuits page 2, hoodies without cord pages 1-2); order unchanged; 2 searches left for the next turn.
+- 2026-12-06 PM22 (CEO batch): (1) native body read of the 13 remaining languages (nl sv da nb fi cs el ru ja ko ar he hi) on the 6 non-frozen listings: 78 pairs read, 34 fields fixed (27 bodies + 7 titles), 68 edits: decimal comma in nb/fi/cs/el/ru x 4 listings (20 bodies); pumpkin title still in English ("Pumpkin Patch") in el/ru/ja/ko/ar/he/hi (7 titles); "2T" size code in ja/ko pumpkin+cozy and he pumpkin (5); fi cozy "toddler size" wording; ko navy particle error; he cable fibre name. nl/sv/da 0 changes. Admin readback 78/78, tables byte-identical 78/78, chart audit 0 findings, variant mapping 0 unmatched, live ja/ru/he/ko 4/4 (2T left only in SKUs). Receipt receipts/siblings-translation-polish-13lang-2026-12-06.json. (2) Source risk: index 9/9; 2 makers not tracked (cozy-fleece 梦婕, pumpkin 亦晗); 3 inferred (nordic-hearts, red-truck, red-diamond). (3) Sweatsuit draft template written above the TURN brief.
 
 ## Assortment gaps for January-February (CEO, 2026-12-06; Google autocomplete read 2026-12-06)
 Rules for all three: kids 90/100-140 cm or wider in a unisex or boy+girl cut of the same design, no sleepwear wording or 家居服/睡衣 cut, no brand, licensed character, logo or big lettering, release 2026, 48 h, MOQ 1, photo per colour. Skip if the same design is already a Family or Siblings listing.
