@@ -65,3 +65,32 @@ The other 24 listings sell every colour their maker data shows. Most of these ma
 - **Fixed:** dotted, ruffle-slit, tiered-ruffle, deep-V, pleated-ruffle and tiered-sweetheart now have sv titles of 59–62 characters and descriptions of 143–159. The keyword is "gravidklänning för fotografering".
 - **Checks:** 0 outdated, 0 missing.
 - **Receipt:** ops/category-team/receipts/maternity-2026-12-06/seo-sv-6-length-fix.json
+
+## Swedish search fields over the limits, all listings (2026-12-06, CEO)
+- **Scope:** a fresh read of all 31 listings found 22 Swedish pairs over the limits (description over 155 or title over 65). 21 were rewritten, with title and description sent together. The feather robe was left out because it stays out of search-text batches.
+- **Lengths now:** titles 50–63 characters, descriptions 139–155.
+- **Kept true:** colour counts, sizes, made-to-order and "även röd/vit" all match the English.
+- **Checks:** readback 21 × 20 locales with 0 problems, English unchanged. Live check on /sv satin puff-sleeve.
+- **Receipt:** receipts/maternity-2026-12-06/seo-sv-21-length-fix.json
+- **Still open:** the feather robe's sv pair (title 86, description 160) waits for its photo fix and the lifting of the CEO's exclusion.
+
+## Native read, it/nl/pt-BR, top 10 listings by Google sessions (2026-12-06)
+- **Fixed 3 issues (8 fields):**
+  - **White-lace set** product title in it/nl/pt-BR: it said "high neck and bare shoulders", which contradicts the halter top. Now "top all'americana in pizzo" / "kanten haltertop" / "top frente única de renda", matching the es/de/fr fix.
+  - **Pleated-ruffle**, nl: "Tule zwangerschapsjurk" corrected to the adjective "Tulen" in the product title and search description. The search title was resent unchanged with it.
+  - **Ruffled-tulle**, pt-BR: "feito por encomenda" changed to the idiomatic "feito sob encomenda" in the search description. The search title was resent unchanged with it.
+- **Left as is:** the rest reads naturally. Many it/nl/pt search titles run over 65 characters. They were not shortened in this pass:
+  - pt-BR: the 4 SEO pairs are measured from 63c75b5.
+  - nl: SEO's lane.
+  - it: skipped earlier by the CEO.
+- **Checks:** readback OK on all 8 fields, live on /it, /nl and /pt.
+- **Receipt:** receipts/maternity-2026-12-06/it-nl-pt-native-read-fixes.json
+
+## Red/pink make-time line, es/de/fr against English (2026-12-06)
+- **Checked:** 14 listings with a red, pink, rose, fuchsia, blush or burgundy colour, × es/de/fr.
+- **Result:** every one gives the same make time as English, so 0 changes:
+  - 7 days on 9 listings
+  - 10 days on 3 (dotted, organza, feather)
+  - 5 days on 1 (sheer collar)
+  - "about 15 days, 27–31 days to delivery" on 3 (cloud-ruffle, rose-hem, one-shoulder)
+- **Not touched:** nothing added to the product page.
