@@ -234,6 +234,20 @@
       endif
     endif
 
+    comment
+      SEO 2026-12-06: winter and Valentine titles for five collections in ro, cs, nl, it, el, pl and de.
+    endcomment
+    if request.page_type == 'collection' and collection != blank
+      capture collection_eu_title
+        render 'collection-guide-eu-winter', handle: collection.handle, field: 'title'
+      endcapture
+      assign collection_eu_title = collection_eu_title | strip
+      if collection_eu_title != blank
+        assign resolved_page_title = collection_eu_title
+        assign append_shop_name_to_title = false
+      endif
+    endif
+
     if request.page_type == 'collection' and collection != blank and collection_seo_force_theme == 'true' and collection_seo_meta_description != blank
       assign resolved_page_description = collection_seo_meta_description
     elsif request.page_type == 'product' and product != blank and product_seo_description != blank

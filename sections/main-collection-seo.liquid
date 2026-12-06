@@ -1,4 +1,18 @@
-{% if collection != blank and collection.id != 290635284577 %}
+{%- liquid
+  comment
+    Couples (290635284577) keeps no SEO block, except the winter and Valentine copy in ro, cs, nl, it, el, pl and de (SEO 2026-12-06).
+  endcomment
+  assign mcs_show = true
+  if collection.id == 290635284577
+    assign mcs_show = false
+    assign mcs_key = request.locale.iso_code | default: 'en' | downcase | split: '-' | first
+    assign mcs_key = ',' | append: mcs_key | append: ','
+    if ',ro,cs,nl,it,el,pl,de,' contains mcs_key
+      assign mcs_show = true
+    endif
+  endif
+-%}
+{% if collection != blank and mcs_show %}
   {%- liquid
     capture collection_seo_body_description
       render 'collection-seo-fallback', collection: collection, field: 'body_description'
