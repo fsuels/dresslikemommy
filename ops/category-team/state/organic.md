@@ -198,3 +198,4 @@ Elsewhere: ro locale-file keys («Caută», slideshow, ~55) go to the theme agen
 - 2026-12-06 (Experto SEO): striking-distance unit 3: winter guide title/description now lead with 'family matching winter outfits' (~150 US impr, pos 8.5-10.2). Live read. Re-measure 2026-12-20. Body still says 'coordinating pajamas' / 'sweater or pajama set' in 2 generic lines (no product link); left for the 12-26 refresh.
 - 2026-12-06 (Experto SEO): 2 new red couples knits linked from the couples Valentine guide (21 languages, live). Collection order left to Couples.
 - 2026-12-06 unit: "family sweatshirts" cluster (US 323 impr, best pos 7.0–11.1; collection pos 19.9) -> /collections/matching-family-sweatshirts English title/description/intro; re-measure 2026-12-20 and 2027-01-09.
+- 2026-12-06 unit: "mother daughter matching sweaters" cluster (US 101 impr, 0 clicks, pos 8.6–10.2) -> /collections/sweaters English description/intro; re-measure 2026-12-20 and 2027-01-10.
