@@ -153,3 +153,20 @@ These two metafields render in JSON-LD, meta tags and the dataLayer.
 **Next batch (proposed):** the robe gown's page text (it, nl, cs, da, el, he, no, pl, ru, sv) and alt texts (it, cs, el, he, pl, ro, ru, sv) still use the housecoat word.
 
 **Receipts:** receipts/maternity-2026-12-06/body-es-de-fr-listings-11-20-fixes.json and size-chart-audit-11-20-es-de-fr.json.
+
+## Robe gown "housecoat" word removed, plus a native pl/ro search pass on the top 10 (2026-12-06)
+**Robe gown (off-shoulder-sheer-tiered-ruffle-maternity-robe-gown): 96 fields fixed, readback 96/96 OK.**
+- **Page text:** 10 locales (it, nl, cs, da, el, he, no, pl, ru, sv). Size tables byte-identical; `check_size_chart_tables.py` on 10 locales: 0 findings.
+- **Photo alt texts:** 68 alts in 8 locales (it, cs, el, he, pl, ro, ru, sv).
+- **Search title and description:** 9 locales carried the same word, so these pairs were fixed together.
+- **Wording:** each language uses the same term already in the style/pattern fields and titles, for example it "mantella", pl "peleryna", ro "pelerină", ru "накидка", he "גלימה", sv "kappa".
+- **Rescan:** the old word appears 0 times in all 12 checked locales; es "bata" is accepted. On the live pages in it, pl, ru, cs, sv, he and nl it appears 0 times.
+
+**pl/ro search titles and descriptions, top 10 by visits: 20 pairs rewritten natively, readback 20/20 OK.**
+- Every title is ≤65 characters with the brand; every description is ≤155.
+- **pl:** the titles centre on "suknia ciążowa do sesji" and "sukienka ciążowa na sesję".
+- **ro:** "Rochie de maternitate" throughout, and "șliț" replaces the anglicism "slit".
+- it was not touched (long it titles stay, by CEO decision). English, prices, photos and the product page are untouched.
+- **Live check:** pl deep-V and white-lace, ro pleated-ruffle and tiered-ruffle serve the new pairs.
+
+**Receipts:** robe-gown-housecoat-word-body-alts-seo.json, size-chart-audit-robe-gown-10-locales.json and seo-pl-ro-top10-native-pairs.json.
