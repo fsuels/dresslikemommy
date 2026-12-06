@@ -211,3 +211,4 @@ Unbranded only (skip AMI/CDG/Kith).
 - 2026-12-06 Couples own-listing ro body read: 6 bodies, 9 fixes («tricot rib» → reiat, «look/ținută asortat(ă) ușor(ă)» → simplu/simplă, «tricot dulce», «garnitură» → borduri); it read: native, 0 fixes, no write; live /ro 2/2 at 20:11Z.
 - 2026-12-06 Couples own-listing cs body read: 6 bodies, 7 fixes (% spacing, «snadný» → «jednoduchý sladěný vzhled»); live /cs 2/2 at 20:11Z.
 - 2026-12-06 Couples own-listing nl body read: 1 body, 1 fix (red-diamond «mouwen» → «manchetten», matches the English cuffs); rest native; live /nl 1/1 at 20:12Z.
+- 2026-12-06 Couples own-listing sv body read: 3 bodies, 3 fixes (% spacing, «middagar på alla hjärtans dag»); live /sv 2/2 at 20:12Z.
