@@ -586,3 +586,86 @@ Offer ids are in the private list only.
 - **4-year store, halter chiffon:** FAIL. 30-day dispatch and Summer 2026 tag.
 
 **My pick:** do not spend Frank's photo-download yes on the Fuenna robe; keep it as a fallback. The next turn should go to AlphaShop's merchant table and the followed-suppliers feed.
+
+## 2026-12-06: CEO batch (makers to open first, top-5 organic check, Fuenna robe file)
+
+### A. Makers to open first in the next 1688 turn (Western photoshoot gowns, store 5+ years)
+**Rules:**
+- Rule 15 (made to order): dispatch of 10 days or less, service ≥4.0, quality returns ≤1%, disputes ≈0, and a Fall/Winter 2026 tag (or no tag and listed on or after 2026-08-01).
+- Rule 15 has no 3–4-year option.
+- Shop ids and offer ids are in the private list only.
+
+**How to read each store:** open the store's own offer list sorted by newest. Count only offers released after 2026-10-31. This costs no offer page. Open an offer page only for a card that shows maternity on a pregnant model, Western style, and a release in 2026.
+
+| Order | Maker (store age) | Why first | What must change to pass | Read last |
+|---|---|---|---|---|
+| 1 | 东莞泳顺 (14 y) | Best numbers we have read: 48 h pickup 98.34%, fulfilment 98.96%, returns 0, disputes 0, service 4.5. Western mermaid and off-shoulder gowns. | Its photoshoot gowns need 2 sets minimum. Look only for a min-1 gown listed in Fall/Winter 2026. | 2026-12-04 |
+| 2 | 苏州富恩娜 Fuenna (7 y) | Maker of our organza-puff-sleeve and lavender-halter. Pink robe passes rule 15 (file C below). | A second design in more than one colour, or with a measurement range. The black/white colour-block gown (CNY 496.5) is still unread. | 2026-12-06 |
+| 3 | 六安凡客 Fanke (8 y) | WATCH under the owner exception; 23 of our 31 maternity listings. Made to order, owner allows 15 days. | Only releases after 2026-10-31 are new. Everything older is built, a near-duplicate, or rejected. | 2026-12-04 |
+| 4 | Store from search A (7 y, 48 h 97%) | The only 5+-year store in search A with strong 48 h numbers. Its gown was a 2023 design. | A 2026 maternity gown in the same store. | 2026-12-06 (list only) |
+| 5 | Liandimier (8 y) | Western layered chiffon gowns, 12 colours, sizes to US 24W. | Its gown failed on a Summer 2026 tag and a 45-day promise. Pass only with a Fall/Winter 2026 offer promising 10 days or less. | 2026-12-06 |
+
+**Not to open:**
+- leqier (13 y): 15-day dispatch, over rule 15's 10, and 48 h pickup 0%.
+- 爱悠雅 (5 y): everyday maternity dresses with 7-day dispatch, not photoshoot gowns.
+- Qianqian: 45-day promise.
+- The 4-year stores: no rule-15 path.
+- Caoxian studio-set stores: Asian 影楼 style.
+- The 17-year bridal store: non-pregnant model, off category.
+
+**After these five:** AlphaShop merchant table "孕妇礼服 欧美", one filter at a time. Then the followed-suppliers feed. Any new name enters this table only with 5+ years shown on its store.
+
+### B. Top 5 maternity listings by organic (search) visits: data check, nothing to fix
+**Source:** Shopify sessions from search referrers, 28 days, read 2026-12-06, all languages added up.
+
+| Listing | Search sessions | Carts |
+|---|---|---|
+| tiered-ruffle | 45 | 2 |
+| dotted | 28 | 1 |
+| ruffled | 24 | 4 |
+| ivory-pleated | 22 | 1 |
+| white-lace | 21 | 0 |
+
+**Checked on all five (read live through the Admin API):**
+- **Photo per colour:** every colour's variants link one photo, and that photo is attached to the product. Each colour has its own photo: tiered-ruffle 7/7, dotted 6/6, ruffled 1/1, ivory-pleated 1/1, white-lace 1/1.
+- **Sizes:** the three gowns run US 2–26W, 13 sizes; the two sets are One Size. Every variant is for sale, with stock.
+- **Size chart:** the chart row labels match the size options exactly on all five. The gowns have 13 rows with bust, waist, hips and hollow-to-floor in cm.
+- **Translations, 20 languages:**
+  - Product fields, option names and option values: 0 missing, 0 outdated.
+  - Photo alts: 800 slots, 0 missing, 0 outdated, 0 left in English.
+
+**Result:** nothing to fix, nothing written.
+
+**Still open, Frank's call:**
+- On ivory-pleated and white-lace, the one-cell "One Size" chart and the missing fit range: proposals #2 and #6.
+- Ruffled has 4 carts from 24 search visits but only one colour, Nude Blush. A second colour would need a maker photo, so it waits for Frank's download yes.
+
+### C. Fuenna pink organza robe: reserve file (read 2026-12-06, not built)
+**The gown:** pink organza off-shoulder ruffled robe with train. Fuenna, 7 years, maker of two of our live gowns. Offer id is in the private list.
+
+**Rule 15 check, all passed:**
+- Tag: Fall 2026, listed 2026-07-27.
+- Dispatch promise: 10 days.
+- Minimum order: 1.
+- Service 4.5; 30-day refund rate 0.00%.
+
+**Cost and price:**
+- Cost: CNY 358 (CNY 353 on a first order), plus about CNY 8 domestic.
+- Price by the formula (358+8)/7.11×4.2: **about $216**, compare-at about $226.
+- Landed cost: CNY 366 plus about CNY 124 freight (YunExpress 1 kg quote; the robe weighs 800 g) = CNY 490 = **about $69, 32% of the price** (gate ≤50%).
+- **Net: about $147 an order** before payment fees and returns.
+
+**Make time:** custom.made_to_order_days = 10. The page would use the standard made-to-order sentence, with nothing added.
+
+**What is missing before a build:**
+1. Frank's yes to download maker photos. Without it there are no photos to build from.
+2. A fit range. The page shows "one size fits all" with no measurements. Read the description images during the download. Without a range it repeats the fit gap on ivory-pleated and white-lace.
+3. Quality-return %. The page does not show it; read it on the store's rating page.
+4. One colour only, Pink. "Customized colour" is offered but must not be sold.
+
+**Weak points:**
+- About $216 would be our most expensive gown; today's top is $161.99.
+- The silhouette is close to our sheer tiered-ruffle robe.
+- The offer has fewer than 10 sales a year.
+
+**Recommendation:** keep it in reserve. Build it only if Frank says yes to downloads AND the next turn finds no stronger new gown. If built, the draft title would be "Pink Organza Off-Shoulder Ruffle Maternity Robe Gown with Train", sent to Frank as a proposal like every English title.
