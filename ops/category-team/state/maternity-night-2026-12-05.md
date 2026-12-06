@@ -703,17 +703,17 @@ Offer ids are in the private list only.
 **Feather robe:** 52 of 78 variants are paused (Black, Burgundy, Forest Green, Champagne Gold). That is the known hold until the 1688 colour photos are fixed; it is not a defect to repair.
 
 ### E. Why the 5 most visited listings do not sell: comparison with the maternity listings that had orders
-**The premise is partly wrong.** Real orders, read from Shopify; none are test orders and none are cancelled:
+**The premise is partly wrong: 3 of the 5 sold.** Order counts per listing, read from Shopify; none are test orders and none are cancelled. No order numbers or customer data here.
 
-| Order | Date | Listing | Colour and size | Price | Visit source |
-|---|---|---|---|---|---|
-| #9582 | 10-08 | deep-V | Black, US 6 | $136.99 | Google, landed on the product |
-| #9592 | 10-18 | ivory-floral set | One Size | $48.99 | ChatGPT |
-| #9594 | 10-20 | chocolate set + **ivory-pleated** | One Size | $99.98 | ChatGPT |
-| #9643 | 11-14 | **dotted** | Champagne Gold, US 12 | $107.99 | Google |
-| #9664 | 11-22 | **dotted** | Champagne Gold, US 4 | $107.99 | direct, then Google |
-| #9687 | 11-29 | **tiered-ruffle** | Dusty Blue, US 12 | about $163 with shipping/tax | direct |
-| #9700 | 12-02 | pleated-ruffle | Lavender, US 24W | $139.99 | direct |
+| Listing | Orders (since 2026-10-08) | Price |
+|---|---|---|
+| **dotted** | 2 | $107.99 |
+| **tiered-ruffle** | 1 | $133.99 |
+| **ivory-pleated** | 1 | $48.99 |
+| deep-V | 1 | $136.99 |
+| pleated-ruffle | 1 | $139.99 |
+| ivory-floral set | 1 | $48.99 |
+| chocolate set | 1 | $50.99 |
 
 So 3 of the top 5 sold: tiered-ruffle 1, dotted 2, ivory-pleated 1. Only **ruffled** and **white-lace** have no order.
 
@@ -762,7 +762,7 @@ So 3 of the top 5 sold: tiered-ruffle 1, dotted 2, ivory-pleated 1. Only **ruffl
 | 7 | one-shoulder-rosette | Dusty Rose |
 | 8 | ruffled | 6 carts in 60 days, from #18 |
 | 9 | floral-cape | Dusty Pink |
-| 10 | ruffle-trim | Dusty Rose; the buyer of order #9594 landed here first |
+| 10 | ruffle-trim | Dusty Rose; one maternity buyer landed here first |
 | 11 | off-shoulder robe | Burgundy |
 | 12 | sheer-ruffle-collar | Fuchsia Pink |
 
