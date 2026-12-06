@@ -39,3 +39,4 @@ The rest are medium/low wording fixes. Highlights:
   - ja tropical-floral 100-cotton heading «サイズ展開»
 
   Only text changed: the HTML tag sequence is byte-identical, and no size labels or tables were touched. All 5 were digest-guarded, read back identical with no userErrors, and are live. Merchant was told after (I missed the before notice). Calidad got the exact list to read one by one; any row that fails is reverted.
+- Calidad read the 5 rows next to <strong> tags one by one: all 5 PASS, no revert (Calidad §94). Following Calidad's minor note, hi green-black hawaiian «पत्ते» became «पत्तों» in 2 places (the <strong> text and the Pattern line). Text only: tags and tables are identical. It was digest-guarded and read back, it is live, and Merchant was told before and after.
