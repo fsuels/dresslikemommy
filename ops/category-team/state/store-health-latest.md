@@ -1,33 +1,26 @@
 # Store health check (latest run)
 
-Run 2026-12-06T02:58Z by ops/scripts/store_health_check.py, read-only, 355 ACTIVE products. Owners come from the handle, then collection membership. Each expert fixes only its own rows.
+Run 2026-12-06T03:04Z by ops/scripts/store_health_check.py, read-only, 355 ACTIVE products. Owners come from the handle, then collection membership. Each expert fixes only its own rows.
 
 | Check | FAILs | NOTEs |
 |---|---|---|
 | ACTIVE product with a variant that has no photo (`variant_without_photo`) | 0 | 0 |
-| ACTIVE product with every variant unavailable (`fully_unavailable`) | 1 | 0 |
-| Size value looks like a maker code (`maker_size_label`) | 2 | 1008 |
+| ACTIVE product with every variant unavailable (`fully_unavailable`) | 0 | 1 |
+| Size value looks like a maker code (`maker_size_label`) | 0 | 1003 |
 | Kids' sleepwear in the first 16 of a manual collection (`sleepwear_in_first16`) | 0 | 0 |
 | related_products entry that should not be shown (`bad_related_product`) | 0 | 0 |
 | Same design in two categories without dlm-design-repeat (`design_repeat_untagged`) | 0 | 0 |
 | First photo narrower than 500 px (`narrow_first_photo`) | 0 | 0 |
-
-# FAILs (fix)
-
-## family-matching FAIL (3 rows, 2 lines)
-
-- `fully_unavailable` pom-pom-star-family-matching-sweaters: first 24: christmas-tops#20
-- `maker_size_label` matching-family-beach-outfits-with-floral-dresses-and-shorts: "Boy 12T" (T code); "Girl 11-12T" (T code)
+| Variant at 0 or less still for sale (policy CONTINUE) (`paused_size_for_sale`) | 0 | 0 |
 
 # NOTEs (cosmetic or low risk, no action required)
 
-## mommy-and-me NOTE (147 rows, 27 lines)
+## mommy-and-me NOTE (140 rows, 26 lines)
 
 - `maker_size_label` abstract-print-mommy-and-me-swimsuits: "Child 2-3 years" (lowercase "years"); "Child 4-5 years" (lowercase "years"); "Child 6-8 years" (lowercase "years"); "Child 8-10 years" (lowercase "years"); "Child 10-12 years" (lowercase "years")
 - `maker_size_label` animal-ruffle-mommy-and-me-swimsuits: "Child 2-3 years" (lowercase "years"); "Child 4-5 years" (lowercase "years"); "Child 6-8 years" (lowercase "years"); "Child 8-10 years" (lowercase "years"); "Child 10-12 years" (lowercase "years")
 - `maker_size_label` black-and-white-stripe-mommy-and-me-sweaters: "Girl 2-3 years" (lowercase "years"); "Girl 3-4 years" (lowercase "years"); "Girl 5-6 years" (lowercase "years"); "Girl 6-7 years" (lowercase "years"); "Girl 7-8 years" (lowercase "years"); "Girl 8-9 years" (lowercase "years")
 - `maker_size_label` blue-baroque-mommy-and-me-swimsuits: "Child 2-3 years" (lowercase "years"); "Child 4-5 years" (lowercase "years"); "Child 6-8 years" (lowercase "years"); "Child 8-10 years" (lowercase "years"); "Child 10-12 years" (lowercase "years")
-- `maker_size_label` blue-bow-mommy-and-me-dresses: "Child 1 years" (lowercase "years"); "Child 2 years" (lowercase "years"); "Child 4 years" (lowercase "years"); "Child 6 years" (lowercase "years"); "Child 8 years" (lowercase "years"); "Child 10 years" (lowercase "years"); "Child 12 years" (lowercase "years")
 - `maker_size_label` blue-paisley-mommy-and-me-swimsuits: "Child 2-3 years" (lowercase "years"); "Child 4-5 years" (lowercase "years"); "Child 6-8 years" (lowercase "years"); "Child 8-10 years" (lowercase "years"); "Child 10-12 years" (lowercase "years")
 - `maker_size_label` color-block-mommy-and-me-swimsuits: "Child 2-3 years" (lowercase "years"); "Child 4-5 years" (lowercase "years"); "Child 6-8 years" (lowercase "years"); "Child 8-10 years" (lowercase "years"); "Child 10-12 years" (lowercase "years")
 - `maker_size_label` cute-matching-mom-and-daughter-cartoon-pajama-set-fun-and-cozy-sleepwear: "Girl 2-3 years" (lowercase "years"); "Girl 3-4 years" (lowercase "years"); "Girl 4-5 years" (lowercase "years"); "Girl 5-6 years" (lowercase "years"); "Girl 6-7 years" (lowercase "years"); "Girl 7-8 years" (lowercase "years"); "Girl 8-9 years" (lowercase "years"); "Girl 9-10 years" (lowercase "years")
@@ -95,8 +88,9 @@ Run 2026-12-06T02:58Z by ops/scripts/store_health_check.py, read-only, 355 ACTIV
 - `maker_size_label` navy-floral-cotton-short-sleeve-button-down-shirt-for-men-boys: "Child 1 year" (lowercase "years"); "Child 2 years" (lowercase "years"); "Child 3 years" (lowercase "years"); "Child 4 years" (lowercase "years"); "Child 5-6 years" (lowercase "years"); "Child 7-8 years" (lowercase "years"); "Child 9-10 years" (lowercase "years")
 - `maker_size_label` tropical-flair-father-and-son-matching-swim-trunks-flamingo-and-foliage-print: "Child 2-3 years" (lowercase "years"); "Child 4-5 years" (lowercase "years"); "Child 6-8 years" (lowercase "years"); "Child 8-10 years" (lowercase "years"); "Child 10-12 years" (lowercase "years")
 
-## family-matching NOTE (582 rows, 83 lines)
+## family-matching NOTE (585 rows, 85 lines)
 
+- `fully_unavailable` pom-pom-star-family-matching-sweaters: at the tail of the active cards or below 24 (first 24: christmas-tops#20)
 - `maker_size_label` battery-themed-matching-family-t-shirt-set-super-tired-parents-energetic-kids: "Child 1 year" (lowercase "years"); "Child 2 years" (lowercase "years"); "Child 3 years" (lowercase "years"); "Child 4 years" (lowercase "years"); "Child 5-6 years" (lowercase "years"); "Child 7-8 years" (lowercase "years"); "Child 9-10 years" (lowercase "years"); "Child 10-12 years" (lowercase "years")
 - `maker_size_label` beautiful-rainbow-family-matching-t-shirts-colorful-sunshine-design: "Adult S" (Adult); "Adult M" (Adult); "Adult L" (Adult); "Adult XL" (Adult); "Adult 2XL" (Adult); "Adult 3XL" (Adult); "Adult 4XL" (Adult); "Adult 5XL" (Adult)
 - `maker_size_label` black-white-spelling-family-matching-tops: "Adult S" (Adult); "Adult M" (Adult); "Adult L" (Adult); "Adult XL" (Adult); "Adult 2XL" (Adult); "Adult 3XL" (Adult); "Adult 4XL" (Adult)
@@ -139,6 +133,7 @@ Run 2026-12-06T02:58Z by ops/scripts/store_health_check.py, read-only, 355 ACTIV
 - `maker_size_label` little-lamb-family-matching-sweatshirts: "Adult S" (Adult); "Adult M" (Adult); "Adult L" (Adult); "Adult XL" (Adult); "Adult 2XL" (Adult); "Adult 3XL" (Adult); "Adult 4XL" (Adult)
 - `maker_size_label` love-grows-family-matching-t-shirts-watering-can-plant-design: "Adult S" (Adult); "Adult M" (Adult); "Adult L" (Adult); "Adult XL" (Adult); "Adult 2XL" (Adult); "Adult 3XL" (Adult); "Adult 4XL" (Adult); "Adult 5XL" (Adult)
 - `maker_size_label` make-life-sweet-family-matching-sweatshirts: "Adult M" (Adult); "Adult L" (Adult); "Adult XL" (Adult); "Adult 2XL" (Adult); "Adult 3XL" (Adult); "Adult 4XL" (Adult)
+- `maker_size_label` matching-family-beach-outfits-with-floral-dresses-and-shorts: "Boy 12T" (T code, paused); "Girl 11-12T" (T code, paused)
 - `maker_size_label` matching-family-denim-button-up-shirts-casual-unisex-jean-jackets-for-parents-and-kids: "Adult S" (Adult); "Adult M" (Adult); "Adult L" (Adult); "Adult XL" (Adult); "Adult 2XL" (Adult); "Adult 3XL" (Adult)
 - `maker_size_label` matching-family-love-balloon-t-shirt-set-heart-love-design-in-4-colors: "Adult S" (Adult); "Adult M" (Adult); "Adult L" (Adult); "Adult XL" (Adult); "Adult 2XL" (Adult); "Adult 3XL" (Adult); "Adult 4XL" (Adult); "Adult 5XL" (Adult)
 - `maker_size_label` matching-family-minimalist-heart-t-shirt-set-simple-love-design-in-4-colors: "Adult S" (Adult); "Adult M" (Adult); "Adult L" (Adult); "Adult XL" (Adult); "Adult 2XL" (Adult); "Adult 3XL" (Adult); "Adult 4XL" (Adult); "Adult 5XL" (Adult)
@@ -180,3 +175,5 @@ Run 2026-12-06T02:58Z by ops/scripts/store_health_check.py, read-only, 355 ACTIV
 - `maker_size_label` vibrant-rainbow-family-matching-outfits-striped-t-shirts-and-yellow-overalls-set-for-family-outings: "Boy 2 years" (lowercase "years"); "Boy 3-4 years" (lowercase "years"); "Boy 5-6 years" (lowercase "years"); "Boy 7-8 years" (lowercase "years"); "Boy 9-10 years" (lowercase "years"); "Boy 11-12 years" (lowercase "years"); "Boy 13-14 years" (lowercase "years"); "Girl 2 years" (lowercase "years"); "Girl 3-4 years" (lowercase "years"); "Girl 5-6 years" (lowercase "years"); "Girl 7-8 years" (lowercase "years"); "Girl 9-10 years" (lowercase "years"); "Girl 10-12 years" (lowercase "years"); "Girl 12-14 years" (lowercase "years")
 - `maker_size_label` vintage-argyle-family-matching-sweaters: "Adult S" (Adult); "Adult M" (Adult); "Adult L" (Adult); "Adult XL" (Adult); "Adult 2XL" (Adult); "Adult 3XL" (Adult)
 - `maker_size_label` washed-denim-family-matching-vests: "Adult S" (Adult); "Adult M" (Adult); "Adult L" (Adult); "Adult XL" (Adult); "Adult 2XL" (Adult); "Adult 3XL" (Adult)
+
+No FAILs.

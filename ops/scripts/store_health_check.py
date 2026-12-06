@@ -6,13 +6,16 @@ category expert. No writes, no model calls, so it costs no tokens to run.
 
   1 variant_without_photo      ACTIVE product with a variant that has no photo
   2 fully_unavailable          ACTIVE product whose every variant is unavailable (+ first-24 positions in manual collections);
-                               NOTE when it sits in the unavailable tail of every manual collection that holds it
+                               FAIL only when a shopper meets it above an available product in the first 24 of a
+                               manual collection (ACTIVE products only); otherwise NOTE
   3 maker_size_label           Size values that look like maker codes: number+T, number+cm, bare numbers, parenthesised
-                               maker notes (FAIL); "Adult" and lowercase "years" are cosmetic (NOTE)
+                               maker notes (FAIL); "Adult" and lowercase "years" are cosmetic (NOTE); a maker code
+                               on a paused size (every variant with it unavailable) is a NOTE
   4 sleepwear_in_first16       Kids' sleepwear (pajama / nightgown types) in the first 16 of a non-pajama manual collection
   5 bad_related_product        related_products entry that is not ACTIVE, fully unavailable, the product itself, or sleepwear
   6 design_repeat_untagged     Same design name ACTIVE in two categories and more than one version lacks dlm-design-repeat
   7 narrow_first_photo         First photo narrower than 500 px
+  8 paused_size_for_sale       Tracked variant with available <= 0 and inventory policy CONTINUE (still sells)
 
 Usage: store_health_check.py [--json] [--report PATH] [--no-report]
 Writes ops/category-team/state/store-health-latest.md (handles only: no secrets, no vendor URLs).
@@ -46,6 +49,7 @@ CHECKS = {
     "bad_related_product": "related_products entry that should not be shown",
     "design_repeat_untagged": "Same design in two categories without dlm-design-repeat",
     "narrow_first_photo": "First photo narrower than 500 px",
+    "paused_size_for_sale": "Variant at 0 or less still for sale (policy CONTINUE)",
 }
 OWNERS = ("mommy-and-me", "daddy-and-me", "family-matching", "siblings", "couples", "maternity", "unassigned")
 CATEGORY_TOKENS = ("family-matching", "matching-family", "daddy-and-me", "mommy-and-me", "siblings", "couples",
@@ -134,8 +138,8 @@ def run_checks(data: dict) -> list[dict]:
                          "detail": detail})
 
     positions: dict[str, list[str]] = defaultdict(list)
-    not_in_tail: set[str] = set()  # sold-out products placed above an available product in some manual collection
-    in_manual: set[str] = set()
+    # Sold-out products a shopper meets above an available product inside the first 24 of a manual collection.
+    blocking: dict[str, list[str]] = defaultdict(list)
     for col in data.get("collections", []):
         if not col.get("manual"):
             continue
@@ -145,9 +149,8 @@ def run_checks(data: dict) -> list[dict]:
             product = by_id.get(pid)
             if not product:
                 continue
-            in_manual.add(pid)
-            if pos - 1 < last_available:
-                not_in_tail.add(pid)
+            if pos <= FIRST_N_AVAILABLE and pos - 1 < last_available and fully_unavailable(product):
+                blocking[pid].append(f"{col['handle']}#{pos}")
             if pos <= FIRST_N_AVAILABLE:
                 positions[pid].append(f"{col['handle']}#{pos}")
             # Pajama collections are where sleepwear belongs; only flag it elsewhere.
@@ -160,16 +163,23 @@ def run_checks(data: dict) -> list[dict]:
         if no_photo:
             add("variant_without_photo", p, f"{len(no_photo)} of {len(p['variants'])} variants, e.g. {no_photo[0]}")
         if fully_unavailable(p):
-            where = ", ".join(positions.get(p["id"], [])) or "not in any first 24"
-            if p["id"] in in_manual and p["id"] not in not_in_tail:
-                add("fully_unavailable", p, f"last in every manual collection; first 24: {where}", "NOTE")
+            if blocking.get(p["id"]):
+                add("fully_unavailable", p, "above available products in first 24: " + ", ".join(blocking[p["id"]]))
             else:
-                add("fully_unavailable", p, f"first 24: {where}")
+                where = ", ".join(positions.get(p["id"], [])) or "none"
+                add("fully_unavailable", p, f"at the tail of the active cards or below 24 (first 24: {where})", "NOTE")
+        live_sizes = {o for v in p.get("variants", []) if v.get("availableForSale") for o in v.get("options", [])}
         for value in p.get("sizeValues", []):
             for label, rx, level in MAKER_SIZE_RES:
                 if rx.search(value):
-                    add("maker_size_label", p, f'"{value}" ({label})', level)
+                    paused = level == "FAIL" and "options" in (p.get("variants") or [{}])[0] and value not in live_sizes
+                    add("maker_size_label", p, f'"{value}" ({label}{", paused" if paused else ""})',
+                        "NOTE" if paused else level)
                     break
+        oversell = [v["title"] for v in p.get("variants", [])
+                    if v.get("tracked") and (v.get("quantity") or 0) <= 0 and v.get("policy") == "CONTINUE"]
+        if oversell:
+            add("paused_size_for_sale", p, f"{len(oversell)} variant(s), e.g. {oversell[0]}")
         for ref in p.get("related", []):
             target = by_id.get(ref["id"])
             reason = None
@@ -277,7 +287,8 @@ PRODUCTS_Q = """query($c:String){products(first:10,after:$c,query:"status:active
  nodes{id handle productType tags collections(first:40){nodes{handle}}
   featuredMedia{... on MediaImage{image{width}}}
   options{name values}
-  variants(first:100){nodes{title availableForSale media(first:1){nodes{id}}}}
+  variants(first:100){nodes{title availableForSale inventoryQuantity inventoryPolicy inventoryItem{tracked}
+   selectedOptions{value} media(first:1){nodes{id}}}}
   metafield(namespace:"shopify--discovery--product_recommendation",key:"related_products"){
    references(first:20){nodes{... on Product{id handle status}}}}}}}"""
 COLLECTIONS_Q = """query($c:String){collections(first:100,after:$c){pageInfo{hasNextPage endCursor} nodes{id handle sortOrder}}}"""
@@ -297,7 +308,10 @@ def fetch_store(admin: Admin) -> dict:
                 "firstPhotoWidth": ((n.get("featuredMedia") or {}).get("image") or {}).get("width"),
                 "sizeValues": size_values,
                 "variants": [{"title": v["title"], "availableForSale": v["availableForSale"],
-                              "hasMedia": bool(v["media"]["nodes"])} for v in n["variants"]["nodes"]],
+                              "hasMedia": bool(v["media"]["nodes"]), "quantity": v.get("inventoryQuantity"),
+                              "policy": v.get("inventoryPolicy"), "tracked": (v.get("inventoryItem") or {}).get("tracked"),
+                              "options": [o["value"] for o in v.get("selectedOptions") or []]}
+                             for v in n["variants"]["nodes"]],
                 "related": [r for r in refs if r],
             })
         if not page["pageInfo"]["hasNextPage"]:

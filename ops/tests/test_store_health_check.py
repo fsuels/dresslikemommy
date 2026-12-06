@@ -66,6 +66,27 @@ def main() -> None:
     assert bad == ["fully unavailable", "kids' sleepwear", "not ACTIVE (DRAFT)", "points to itself"], bad
     twins = {f["handle"] for f in findings if f["check"] == "design_repeat_untagged"}
     assert twins == {"red-heart-mommy-and-me-sweaters", "red-heart-family-matching-sweaters"}, twins
+    # Check 8 and paused sizes (Family Matching beach set, CEO 2026-12-06).
+    beach = product("P30", "beach-family-matching-sets", sizeValues=["Boy 10 Years", "Boy 12T"], variants=[
+        {"title": "Boy 10 Years", "availableForSale": True, "hasMedia": True, "options": ["Boy 10 Years"],
+         "tracked": True, "quantity": 100, "policy": "DENY"},
+        {"title": "Boy 12T", "availableForSale": False, "hasMedia": True, "options": ["Boy 12T"],
+         "tracked": True, "quantity": 0, "policy": "DENY"}])
+    oversell = product("P31", "player-daddy-and-me-t-shirts", variants=[
+        {"title": "Father M / White", "availableForSale": True, "hasMedia": True, "options": ["Father M", "White"],
+         "tracked": True, "quantity": 0, "policy": "CONTINUE"},
+        {"title": "Father M / Black", "availableForSale": True, "hasMedia": True, "options": ["Father M", "Black"],
+         "tracked": True, "quantity": 100, "policy": "DENY"}])
+    deep = product("P32", "old-star-family-matching-sweaters",
+                   variants=[{"title": "Child 2 Years", "availableForSale": False, "hasMedia": True}])
+    long_col = {"handle": "sweaters", "manual": True,
+                "active_order": [f"F{i}" for i in range(30)] + ["P32", "P2"]}
+    fillers = [product(f"F{i}", f"filler-{i}-daddy-and-me-sweaters", tags=["dlm-design-repeat"]) for i in range(30)]
+    extra = run_checks({"products": [beach, oversell, deep, ok2] + fillers, "collections": [long_col]})
+    lv = {(f["check"], f["handle"]): f["level"] for f in extra}
+    assert lv == {("maker_size_label", "beach-family-matching-sets"): "NOTE",
+                  ("paused_size_for_sale", "player-daddy-and-me-t-shirts"): "FAIL",
+                  ("fully_unavailable", "old-star-family-matching-sweaters"): "NOTE"}, lv
     allowed = [product("P20", "tropical-floral-mommy-and-me-swimsuits"),
                product("P21", "tropical-floral-family-matching-shirt-and-dress-outfit-set")]
     assert run_checks({"products": allowed, "collections": []}) == [], "allowlisted pair must not FAIL"
