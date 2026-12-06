@@ -57953,3 +57953,10 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Category: 3 sets to Outfit Sets and 2 cardigans to Cardigans; product_type and attributes unchanged.
 - 13 hero alts translated into 20 languages.
 - Evidence: night-queue README Part 7.
+
+## 2026-12-06T03:45Z - Family Matching part 8: beach set sizes paused, Red Diamond sentences for Frank (family-matching expert, Opus)
+- Beach set (CEO ruling): Boy 12T, Girl 11-12T, Father 4XL, Mother 3XL and Mother 4XL are at 0 with inventory policy DENY.
+  - The listing sold with CONTINUE, so 0 alone would not have stopped sales.
+  - Readback: the 5 are not for sale; the other 19 are unchanged.
+  - Receipt: night-queue `beach_sizes_paused_part8.json`.
+- `FRANK_red_diamond_description.md` (commit d73b324): 2 corrected English sentences for the owner (the zigzag is dark red, not grey). No live edit.

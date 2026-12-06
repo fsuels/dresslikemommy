@@ -128,3 +128,12 @@ Before-states and rollback: `media_changes_part5.json`.
    - Before: `category_before_part7.json`. Merchant was told.
 3. **Hero alts:** 13 alts (batch 4, colorful-i-love, together-heart winter) translated into 20 languages. Print text stays in English. Source and translations: `hero_alt_translations_part7.json`.
 4. **Open:** older gallery alts lack translations (for example the together-heart beach and couple photos), so a family-wide alt-translation sweep is needed. 5 Halloween pajama pages are still active in December (reported by Maternity). The beanie-ghost hero alt mentions a Christmas tree.
+
+## Part 8 (2026-12-06T03:45Z)
+
+1. **Beach set** (CEO ruling): Boy 12T and Girl 11-12T, which duplicate the 11-12 rows, plus Father 4XL, Mother 3XL and Mother 4XL, which have no chart row, are now at 0 available.
+   - The whole product sold with inventory policy CONTINUE, so 0 alone did not stop sales. These 5 sizes are now set to DENY.
+   - Readback: none of the 5 is for sale; the other 19 are unchanged.
+   - Restore: quantity 1000 and policy CONTINUE. Receipt: `beach_sizes_paused_part8.json`.
+   - They come back only if the maker's chart on 1688 shows real larger sizes.
+2. **Red Diamond description:** the 2 corrected sentences are for Frank, in `FRANK_red_diamond_description.md` (the English body is his; nothing changed).
