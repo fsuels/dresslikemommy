@@ -5,7 +5,8 @@ Brother and sister matching outfits. Dropshipping only: no stock, warehouse, shi
 ## State
 Verified 2026-12-06 (Admin and storefront readback; receipts under `ops/category-team/receipts/`):
 - Kids-only siblings listings live: red-diamond-knit, navy-raglan, burgundy-heart-knit, cable-knit, teddy-bear, nordic-hearts, red-truck, pumpkin-patch (sweaters/sweatshirts) and cozy-fleece pajamas. Every one has 5 or more photos.
-- Collection order (2026-12-06d): 8 kids-only cards at 1-8, then 5 Family Matching cards at 9-13, the rest, pajamas last. CEO compares clicks; reversible from receipt 06d.
+- Collection order (2026-12-06e): 7 kids-only winter cards at 1-7, Family Matching cards 8-18, pumpkin-patch (autumn) 19, pajamas last; the DRAFT sweatsuit sits at 22 and is not shown. Reversible from receipts 06d/06e.
+- DRAFT love-you-heart-siblings-matching-sweatsuits (CEO yes, DRAFT only): 12 variants, 6 photos with colour links; packet `ops/listings/love-you-heart-siblings-matching-sweatsuits-draft-packet.json`. Open: brand check, chart rows, translations, Calidad, freight quote, CEO activation.
 - Photo depth: a snowy head-to-shoes photo plus a flat-lay close-up on siblings cards and on Family Matching rounds 3-5 (receipts siblings-photo-depth*, family-christmas-, family-winter-knits-, family-heart-sweatshirts-photo-depth-2026-12-06).
 - No siblings build from best sellers is eligible: landed cost is over 50% at current prices. The CEO took pricing to the owner.
 - Owner hold: children's loose sleepwear (cozy-fleece, plaid-reindeer pajamas) is not promoted or linked from guides.
@@ -29,7 +30,7 @@ Queue, in order (after the 2026-12-06 03:00Z turn):
 Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/winter 2026 or 2027, landed cost 50% or less, net 35% or more, a photo for every colour. Calidad signs before activation.
 
 ## Requests
-- To the CEO: decision on the heart fleece sweatsuit set that passed the turn's numeric gates (brand-name question; details in the private turn notes).
+- Waiting on the CEO's 2-page mini TURN (offer page size chart/fabric/weight + company page brand check), then `result --found 0`.
 - To the CEO: pricing decision on siblings builds from best sellers (landed cost over 50%).
 
 ## Log
@@ -39,3 +40,4 @@ Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/wint
 - 2026-12-06: related lists on teddy-bear, nordic-hearts, red-truck, cable-knit and cozy-fleece (Calidad FAILs); mobile check of collection cards 1-12 (none sold out, no adult-only hero; 5 family cards show parents with children).
 - 2026-12-06: collection reordered children-first (receipt siblings-collection-order-2026-12-06d).
 - 2026-12-06: 1688 turn (2 searches, 7 pages): 1 offer passes the numeric gates (heart fleece sweatsuit set) pending a brand check; teddy-bear has no 9-12 years.
+- 2026-12-06: love-you-heart sweatsuit DRAFT built; pumpkin-patch moved to #19 (receipt 06e, phone readback); 6 winter/Valentine Pins 48-53; 6 Valentine guide picks sent to SEO; Valentine tag was already on red-diamond and burgundy-heart.

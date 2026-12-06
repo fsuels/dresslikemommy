@@ -424,4 +424,51 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Title: Smiley Heart Couple Sweatshirts: A Playful Valentine's Match
 - Description: A little scribble heart with a smiling face on cream sweatshirts with navy, red or lilac raglan sleeves, among seven colours. Matching sweatshirts for the two of you, for a relaxed Valentine's weekend.
 - Board: OWNER_PICK
+
+## Pin 48: siblings-matching-outfits collection (Valentine) — READY_FOR_OWNER (queued 2026-12-06T04:00Z, siblings expert, winter/Valentine set 2)
+- Destination: https://www.dresslikemommy.com/collections/siblings-matching-outfits?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-siblings-matching-outfits (page checked 200 on 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image1_efb63781-efe6-4b38-b227-d14961e6db3b.png?v=1796519223 (brother and sister standing in matching burgundy knit sweaters with a small white heart, paper hearts on the wall; downloaded and viewed OK; vertical 936x1664)
+- Title: Brother and Sister Valentine Outfits: Matching Kids' Sweaters
+- Description: Matching sweaters for brothers and sisters for Valentine's Day: burgundy and red knits with a small heart or a diamond band, in kids' sizes. One design for both children, so the photo looks like a set.
+- Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 49: siblings-matching-outfits collection (winter) — READY_FOR_OWNER (queued 2026-12-06T04:00Z, siblings expert, winter/Valentine set 2)
+- Destination: https://www.dresslikemommy.com/collections/siblings-matching-outfits?utm_source=pinterest&utm_medium=organic&utm_campaign=winter-siblings-matching-outfits (page checked 200 on 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image6_5b524a17-d754-4184-be42-e3e4e8e88af1.png?v=1796516991 (brother and sister on a sofa holding mugs in matching red sweaters with a white diamond band; downloaded and viewed OK; vertical 936x1664)
+- Title: Matching Sibling Outfits for Winter: Knits for Brothers and Sisters
+- Description: Winter knits and sweatshirts made to match for a brother and sister: red diamond, burgundy heart, cable knit and navy raglan designs. Pick one design for both children for cozy photos at home.
+- Board: OWNER_PICK (suggest a winter family outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 50: siblings-matching-outfits-by-age guide — READY_FOR_OWNER (queued 2026-12-06T04:00Z, siblings expert, winter/Valentine set 2)
+- Destination: https://www.dresslikemommy.com/blogs/news/siblings-matching-outfits-by-age?utm_source=pinterest&utm_medium=organic&utm_campaign=siblings-matching-outfits-by-age (page checked 200 on 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image6_b8778300-2425-4422-b78e-ba10f4ca062e.png?v=1796519226 (brother and sister walking hand in hand on a winter street in matching burgundy heart knit sweaters; downloaded and viewed OK; vertical 936x1664)
+- Title: Siblings Matching Outfits by Age: Match a Toddler and a Big Kid
+- Description: How to match a baby, a toddler, a big kid and a tween in one design: which sizes each design comes in, how to size each child, and winter knits that work for brothers and sisters of different ages.
+- Board: OWNER_PICK (suggest a siblings matching outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 51: siblings-matching-outfits-by-age guide (cozy) — READY_FOR_OWNER (queued 2026-12-06T04:00Z, siblings expert, winter/Valentine set 2)
+- Destination: https://www.dresslikemommy.com/blogs/news/siblings-matching-outfits-by-age?utm_source=pinterest&utm_medium=organic&utm_campaign=siblings-by-age-cable-knit (page checked 200 on 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image6_5db63f03-aa01-4a51-84e5-85b1abc3d091.png?v=1796480995 (brother and sister sitting on a sofa in matching ivory cable knit sweaters; downloaded and viewed OK; vertical 936x1664)
+- Title: Matching Sweaters for Siblings of Different Ages
+- Description: A toddler and an older sibling can wear the same sweater: ideas for picking one design in kids' sizes, checking each child's size, and dressing them for winter photos at home.
+- Board: OWNER_PICK (suggest a siblings matching outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 52: cable-knit-siblings-matching-sweaters (Pink) — READY_FOR_OWNER (queued 2026-12-06T04:00Z, siblings expert, winter/Valentine set 2)
+- Destination: https://www.dresslikemommy.com/products/cable-knit-siblings-matching-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=valentines-pink-cable-knit-siblings-sweaters (page checked 200 on 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/color_PNK_c4c90e1f-f0ef-4b94-a542-4bc9c0b9b44a.png?v=1796480997 (two pink cable knit kids' sweaters laid flat on a light background; downloaded and viewed OK; vertical 936x1664)
+- Title: Pink Cable Knit Sweaters for Siblings: A Soft Valentine's Day Look
+- Description: Pink cable knit sweaters to match a brother and sister for Valentine's Day, also offered in ivory, red, camel and mocha. Kids' sizes 1-2 to 13-14 years.
+- Board: OWNER_PICK (suggest a Valentine's Day matching outfits board)
+- Status: READY_FOR_OWNER
+
+## Pin 53: navy-raglan-siblings-matching-sweatshirts — READY_FOR_OWNER (queued 2026-12-06T04:00Z, siblings expert, winter/Valentine set 2)
+- Destination: https://www.dresslikemommy.com/products/navy-raglan-siblings-matching-sweatshirts?utm_source=pinterest&utm_medium=organic&utm_campaign=winter-navy-raglan-siblings-sweatshirts (page checked 200 on 2026-12-06)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image6_b4915ea7-90a7-424a-8e29-3601798f4949.png?v=1796480858 (brother and sister laughing on front steps in matching cream sweatshirts with navy sleeves and a red collar; downloaded and viewed OK; vertical 936x1664)
+- Title: Matching Sibling Sweatshirts for School and Weekends: Navy Raglan
+- Description: Cream sweatshirts with navy raglan sleeves and a red collar, made to match for a brother and sister. An easy everyday winter look for school, weekends and family photos. Kids' sizes 1-2 to 11-12 years.
+- Board: OWNER_PICK (suggest a siblings matching outfits board)
 - Status: READY_FOR_OWNER

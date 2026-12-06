@@ -57992,3 +57992,10 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Photo depth on 10 listings: #2 full family, #3 close-up; the hero and variant links are unchanged; the new alts are in 20 locales; Calidad PASS 15/15.
   - Receipt: `photo_depth_part9.json`.
 - The together-heart source was found in private notes, so the fabric read is now on the Family Matching 1688 list.
+
+## 2026-12-06T04:05Z - Siblings: Love You sweatsuit DRAFT, pumpkin-patch to #19, Pins 48-53, Valentine picks to SEO (siblings expert, Opus)
+- DRAFT love-you-heart-siblings-matching-sweatsuits (CEO yes, DRAFT only): 12 variants (Gray/Cream x 6 provisional child sizes) at 40.99/50.99, 100 each, 6 generated photos with alts, colour photos linked. No vendor, brand or sleepwear words (readback). Packet: `ops/listings/love-you-heart-siblings-matching-sweatsuits-draft-packet.json`. Open: brand check and chart rows on the CEO's mini TURN, translations, Calidad, freight quote.
+- Siblings collection: pumpkin-patch moved from #8 to #19 (after the family cards, before pajamas). Admin and 375 px phone readback match. Receipt: `ops/category-team/receipts/siblings-collection-order-2026-12-06e.json`.
+- Valentine tag: already present on red-diamond and burgundy-heart; no write.
+- PIN_QUEUE: Pins 48-53 (collection x2, siblings-by-age guide x2, cable-knit Pink, navy-raglan), READY_FOR_OWNER; destinations 200, images viewed.
+- SEO: six sibling Valentine guide picks sent (burgundy-heart, red-diamond, cable-knit, little-heart, together-heart, scribble-heart); pajamas excluded (sleepwear hold).
