@@ -769,3 +769,26 @@ So 3 of the top 5 sold: tiered-ruffle 1, dotted 2, ivory-pleated 1. Only **ruffl
 - **Leaves the first 12:** organza-puff-sleeve, which goes to #13. It sells only US 4/8/12/16, against US 2–26W on the others.
 - **Unchanged:** the rest of the order.
 - **Rollback:** the current order is in `receipts/maternity-2026-12-06/maternity-collection-order-robe-move.json`.
+
+### G. 2026-12-06 (later): applied with the CEO's yes, plus a Calidad size-chart note
+**Collection order (APPLIED, LIVE_VERIFIED):** the first 12 of `maternity` are now in the order proposed in F.
+- Just before the move: stock check on all 12, all ACTIVE, 0 paused variants, 0 at zero stock.
+- Applied with 16 moves.
+- Admin readback matches the target order. Live `/collections/maternity` grid shows dotted, tiered-ruffle and deep-V first, in that order.
+- No covers or photos touched.
+- Receipt with before and after order: `receipts/maternity-2026-12-06/maternity-collection-order-first12-sellers.json`.
+
+**One-size chart cell (APPLIED, LIVE_VERIFIED):** Calidad flagged white-lace in cs/de/es/fr/it/ro, but those 6 already matched. The real defect was the other way round. On all 5 one-size sets (white-lace, ivory-pleated, ivory-floral, chocolate, cream), 14 languages showed the chart cell in English, "One Size", and Romanian used "Mărime unică" while its size picker says "Mărime universală".
+- **Fix:** 75 translated `body_html` cells now use each language's own size-picker word. Only that cell changed.
+- **Readback:** 0 of 100 mismatches. Live check on /nl, /ja, /de and /ro.
+- **Receipt** with the before bodies: `receipts/maternity-2026-12-06/one-size-chart-cell-localized.json`.
+- **Audit note for Calidad:** `audit_localized_size_chart_variant_mapping.py` compares the chart row with the English variant value. So it now flags all 20 languages on these 5 sets, where before it flagged only the translated ones. It needs localized one-size tokens. The shopper-facing text is right.
+
+**Mobile cart check on ruffled (read only):** US 8 added, cart and the first checkout screen read, nothing typed, cart emptied (0 items).
+- **Product page:** "Estimated delivery: Fri, Dec 25, 2026 – Fri, Jan 1, 2027". This includes the 7-day make time.
+- **Cart drawer:** "Estimated delivery: Fri, Dec 18 – Fri, Dec 25" and "Ordered today, this is expected to arrive after Christmas."
+  - The cart date is a week EARLIER than the product page, so the cart apparently leaves out the make time.
+  - Its own two lines contradict each other: a range ending on Dec 25, then "after Christmas".
+  - The drawer also shows "+ Add another family member's size" on a maternity gown.
+- **Checkout first screen:** total $140.99 and express buttons. Shipping reads "Enter your shipping address to view available shipping methods". No date and no warning.
+- **Reading:** the buyer gets two different dates, and a cart message saying the gown will miss Christmas. That fits the cart-to-checkout drop. It is a theme (cart) issue, so it is Frank's call through the CEO. Not touched.
