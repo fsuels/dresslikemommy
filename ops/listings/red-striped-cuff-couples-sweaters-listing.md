@@ -1,0 +1,55 @@
+# Red Striped Cuff Couples Sweaters — His and Hers Knits
+
+## Status and links
+- Status: DRAFT (built by Experto Couples 2026-12-06, CEO batch "reuse approved Daddy & Me / Family offers for couples"; sent to Calidad)
+- Admin: https://admin.shopify.com/store/dresslikemommy/products/9609874276449
+- Product GID: gid://shopify/Product/9609874276449
+- Handle: red-striped-cuff-couples-sweaters
+- Source listing (same garment, same offer): red-striped-cuff-daddy-and-me-sweaters (ACTIVE)
+- Runner: ops/scripts/create-couples-knit-from-family.py red-striped-cuff-couples-sweaters (config ops/listings/couples-config-red-striped-cuff-couples-sweaters.json; the runner now picks chart columns by name so a Daddy & Me body works); photos: Codex 4-image run + ops/scripts/attach-couples-knit-photos.py; translations: ops/scripts/seed-couples-translations.py + finalize_shopify_listing_localization.py
+
+## Maker and activation conditions (CEO 2026-12-06)
+- Maker: 东莞市森大服饰 (senda), WATCH since 2026-12-05 (one delisted offer). Existing approved offer, not a new one.
+- Before activation: Calidad PASS, AND at the next 1688 turn the source offer is confirmed still listed, red in stock in the adult crew sizes, dispatch ≤48 h. If the offer is gone, this DRAFT is deleted.
+- CEO cap: no further senda reuses until senda is GOOD again.
+
+## Request resolution
+| Field | Resolved value |
+|---|---|
+| Listing mode | Couples (adult woman + adult man, the same knit sweater) |
+| Product type | Couples Sweaters |
+| Variant model | Size x Color; 8 sizes x 1 colour (Red) = 8 |
+| Sizes | Woman S, M, L, XL, 2XL; Man S, M, L |
+| Shortcode / colour token | RSCC / RED |
+
+## Size decision
+- The maker's unisex adult crewneck table (圆领 S–4XL, weight guide in jin halved to kg; the 开衫 cardigan rows are a different garment and are not used).
+- By the maker weight ranges: Woman S=S (40-50 kg, chest 96), M=M, L=L, XL=XL, 2XL=2XL (75-85 kg, chest 112). Man S=L (57.5-67.5 kg, chest 104), M=XL, L=2XL. Maker 3XL/4XL left out to keep the shared Man S-L sentence.
+
+## Title and SEO
+- Title: Red Striped Cuff Couples Sweaters — His and Hers Knits
+- SEO title: Red Striped Cuff Couples Sweaters | Dress Like Mommy
+- SEO description: Red Striped Cuff: matching his and hers red knit sweaters with cream striped cuffs. Woman S–2XL, Man S–L.
+- Copy written for couples: intro, matching-look text, closing line, title and SEO, hand-translated in 20 locales. Fabric, print, design, care, labels and chart heading reuse the Daddy & Me listing's English sentences and their published translations; size range, chart note and men's note reuse nordic-yoke-couples-sweaters.
+- Tags: Valentine's Day (red knit) and dlm-design-repeat (the Daddy & Me version is ACTIVE).
+
+## Pricing
+- All 8 variants 54.99 / compare-at 64.99 / cost 27.50 (50%). CEO decision 2026-12-06: keep 54.99 like the other couples knits.
+- Landed 24.88 = 45.2%, net 47.6% at 500 g (maker weight attribute on these senda knits; freight CNY 80.88, BuckyDrop public calculator 2026-12-06T00:24Z, FX 6.6459, domestic CNY 8, services CNY 13.5, adult CNY 63; fees 2.9% + 0.30, refunds 3.7%). Packet: ops/listings/red-striped-cuff-couples-sweaters-activation-packet.json.
+
+## Variant recap
+| Picker label | Maker size (fulfilment) | SKU | Price | Compare-at | Cost | Stock |
+|---|---|---|---:|---:|---:|---:|
+| Woman S | S | DLM-RSCC-WMN-S-RED | 54.99 | 64.99 | 27.50 | 100 |
+| Woman M | M | DLM-RSCC-WMN-M-RED | 54.99 | 64.99 | 27.50 | 100 |
+| Woman L | L | DLM-RSCC-WMN-L-RED | 54.99 | 64.99 | 27.50 | 100 |
+| Woman XL | XL | DLM-RSCC-WMN-XL-RED | 54.99 | 64.99 | 27.50 | 100 |
+| Woman 2XL | 2XL | DLM-RSCC-WMN-2XL-RED | 54.99 | 64.99 | 27.50 | 100 |
+| Man S | L | DLM-RSCC-MAN-S-RED | 54.99 | 64.99 | 27.50 | 100 |
+| Man M | XL | DLM-RSCC-MAN-M-RED | 54.99 | 64.99 | 27.50 | 100 |
+| Man L | 2XL | DLM-RSCC-MAN-L-RED | 54.99 | 64.99 | 27.50 | 100 |
+- Fulfilment: order the maker crewneck (圆领) size in the second column.
+
+## Images
+- 4 Codex photos (ChatGPT app, first try), checked against the Daddy & Me references (red crewneck knit with thin cream stripes at the cuffs and hem): snowy cafe-square hero, park walk, flat lay, sofa. Adults only, no logo or extra text.
+- One colour: the hero is linked to all 8 variants. Alts translated into 20 locales with translate_image_alts.py.

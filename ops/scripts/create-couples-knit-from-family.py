@@ -79,10 +79,11 @@ def family_segments() -> tuple[dict, dict]:
     th = [_txt(x) for x in re.findall(r"<th>(.*?)</th>", b, re.S)]
     h3 = [_txt(x) for x in re.findall(r"<h3>(.*?)</h3>", b, re.S)]
     labels = [a for a, _ in li[:6]]
-    if labels != ["Fabric:", "Family story:", "Print:", "Design details:", "Care:", "Size range:"] or th[:7] != [
-            "Size", "Age", "Weight (kg)", "Height (cm)", "Chest/Bust (cm)", "Sleeve (cm)", "Garment Length (cm)"]:
+    need = ["Size", "Weight (kg)", "Height (cm)", "Chest/Bust (cm)", "Sleeve (cm)", "Garment Length (cm)"]
+    # family bodies have 7 chart columns; Daddy & Me bodies add Pant/Hip/Waist, so columns are picked by name
+    if labels != ["Fabric:", "Family story:", "Print:", "Design details:", "Care:", "Size range:"] or not set(need) <= set(th):
         raise SystemExit(f"family body layout changed: {labels} {th}")
-    cols = [th[0], th[2]] + ([th[3]] if HAS_HEIGHT else []) + [th[4], th[5], th[6]]
+    cols = ["Size", "Weight (kg)"] + (["Height (cm)"] if HAS_HEIGHT else []) + ["Chest/Bust (cm)", "Sleeve (cm)", "Garment Length (cm)"]
     seg = {"intro": CFG["intro"], "look_label": "Matching look:", "look_text": CFG["look_text"],
            "fab_label": li[0][0], "fab_text": li[0][1], "print_label": li[2][0], "print_text": CFG.get("print_text") or li[2][1],
            "design_label": li[3][0], "design_text": li[3][1], "care_label": li[4][0], "care_text": li[4][1],
