@@ -58179,3 +58179,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 ## 2026-12-06T06:20Z CEO: product page shows shipping once (owner order)
 - Owner (Frank, 2026-12-06, in chat): the product page repeated shipping/arrival three times and he had not asked for it. Removed the under-price value strip render and the sticky-bar "Standard shipping included" line in sections/main-product.liquid; the purchase-confidence card under Add to cart is the single place. snippets/dlm-pdp-value-strip.liquid kept, not rendered. Rule: no shipping/arrival/returns line is added to the product page outside that card without the owner's yes.
+
+## 2026-12-06T06:20Z - Family Matching part 28: maker facts and 26 Dec prep (family-matching expert, Opus)
+
+- Read only, nothing applied. Recorded the 鑫盛盛 order facts behind the stock decision (no customer data), the 26 Dec cover and collection-order proposals with top sellers marked, and a 375 px phone read of the two busiest non-Christmas winter knits. The file is `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/dec26_and_maker_review_part28.md`; the CEO decides.
