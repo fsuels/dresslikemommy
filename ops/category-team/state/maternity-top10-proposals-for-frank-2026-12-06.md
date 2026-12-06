@@ -89,6 +89,11 @@ Calidad's reading was that these visitors are looking for photoshoot ideas and n
 - **What the queries say:** the searches are for the product type, not for general ideas. Merchant Center has all three Approved, in stock, at prices that match the store, with no price or availability warnings.
 - **Ivory-pleated:** it ranks about #2 for "maternity photoshoot dress" in the UK and Australia. The visits are real buyers, and the fit answer (#6) is what is missing.
 - **Pleated-ruffle:** its Spanish searchers look for a **white** gown, but the page opens on Light Blue.
+- **Experto SEO's split by search type** (Search Console, Nov 7 – Dec 4):
+  - **White-lace:** more image impressions than web (728 against 399). Most web queries are one-word follow-ups that look like Google Lens ("foto?", "romântico", "найди такую же"). For this listing Calidad's "ideas" reading holds, so #6 matters less here than on ivory-pleated.
+  - **Ivory-pleated:** buying queries, at about position 2 on free listings in GB, MX and AU. #6 applies here first.
+  - **Pleated-ruffle:** Spanish white gender-reveal queries, plus Christmas image queries ("gravidkjole jul").
+  - Web clicks are small on all three (6, 10 and 3), so most Google visits likely come from Images and Shopping.
 
 ### 5. Delivery estimate on the first phone screen (my pick: yes, first)
 - **Test page:** pleated-ruffle (most visits; it already has full sizes and colours, so delivery is the only unanswered question). If it works, extend to every maternity gown.
