@@ -228,3 +228,8 @@ Native read of pl and ro body on 10 listings (feather robe not in this set). 18 
 - Found, not changed (English needs a yes): English body colour line omits Red on tiered-ruffle-tulle-off-shoulder (says 6, sells 7) and deep-v-tiered-ruffle-tulle (says 6, sells 7); every locale copies it.
 - es search descriptions (CEO yes, descriptions only, titles resent unchanged): 5 listings now say blanco/marfil; floral cape already did. Live check 5/5. Merchant told before. SEO measures es 'blanco/marfil' queries on 2026-12-20. Titles 'Vestido blanco…' wait for option B after 12-26.
 - pl bloom alt (Calidad note): 'z falbaniastymi rękawami w kształcie kwiatów' -> 'z falbaniastymi, bufiastymi rękawami'. Readback ok.
+
+## Red colour line + Italian over-limit pairs (2026-12-06 ~18:55Z)
+- CEO yes (translations only): Red added first to the colour line on tiered-ruffle-tulle-off-shoulder and deep-v-tiered-ruffle-tulle in all 20 locales (40 edits). Red variants checked first: ACTIVE, 13/13 available, qty 100 each. Readback 40/40, tables byte-identical, audit 0 findings; live es/de/ja ok. English colour line still omits Red: Frank's decision via CEO; when applied, re-save translations if marked outdated.
+- CEO lifted the Italian hold for over-limit pairs: 28 it search pairs (all over 65/155) shortened, both fields sent together; feather robe excluded and still over limit (90/148). Readback 28/28; live check ivory-pleated, white-lace, boho ok.
+- Merchant question on cream set (475 US impressions, 0 clicks): all 5 photos are cream-on-light; proposed after 12-26: photo #4 (couple, warmer background) or #2 first. Not changed.

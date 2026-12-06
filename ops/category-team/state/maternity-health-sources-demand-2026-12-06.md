@@ -55,3 +55,14 @@ Desktop (1024 px), pl and en, dotted tulle gown: the main form pre-checks Red + 
 
 ## Next 1688 turn adds
 Confirm the maker of the 3 one-size sets (chocolate bandeau, ivory-pleated rosette dress, cream bustier set) by opening each source offer; expected 曹县弯月. Counts against the 4-page cap. Offer ids stay in the private notes.
+
+## SEO demand table x catalog (2026-12-06 ~19:00Z), source: maternity-search-demand-2026-12-06.md
+| SEO "possible gap" | Catalog today | Verdict |
+|---|---|---|
+| Two-piece skirt+top sets ("two piece maternity sets for photoshoot", "maternity skirt and top set", "conjunto saia e cropped gestante") | 5 one-size sets + boho lace 2-piece in US 2-26W (sized) | Real but partial gap: only 1 sized two-piece. Matches the approved brief (two-piece S-XL, Western, white/ivory first). |
+| Black maternity dress ("sorte maternity-kjoler", da) | Black offered on tiered-ruffle, dotted, deep-V, puff-sleeve cloud, one-shoulder rosette, feather robe | Landing gap (da collection at 28), not product. SEO lane. |
+| Christmas/party in no/sv ("gravidkjole jul" img pos 6.8, "gravidklänning jul", "gravidklänning fest") | 7 red gowns, burgundy and emerald options | Landing/wording gap, not product. Made-to-order 27-31 days means Christmas 2026 delivery is no longer realistic; do not promise it. Reuse for Valentine (red). |
+| Fall / long sleeve ("fall maternity dress for photoshoot") | Long sheer sleeves on dotted, ruffled-tulle, rose-hem, tie-waist; nothing non-tulle/warm | Small product gap: a long-sleeve non-tulle (lace/knit) gown. Second brief line after two-piece sets. |
+| Easter ("maternity easter dress", collection pos 20) | Pastels: pleated (lavender/yellow/mint), lavender halter, light-blue organza | Landing gap for spring; SEO/collection copy before March. |
+| "pregnant padme blue dress" (27+27) | n/a | Costume/IP query; skip. |
+Home page "/" ranks 10-13 for the head photoshoot queries: SEO landing work, not sourcing.
