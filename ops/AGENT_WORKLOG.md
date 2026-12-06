@@ -57960,3 +57960,9 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - Readback: the 5 are not for sale; the other 19 are unchanged.
   - Receipt: night-queue `beach_sizes_paused_part8.json`.
 - `FRANK_red_diamond_description.md` (commit d73b324): 2 corrected English sentences for the owner (the zigzag is dark red, not grey). No live edit.
+
+- 2026-12-06T02:55Z siblings (Claude): fixed Calidad's 2 FAILs on related-product lists.
+  - teddy-bear, nordic-hearts, red-truck and cable-knit had no list, so the bottom row filled with Mommy & Me cardigans. cozy-fleece showed Mommy & Me pajamas; children's sleepwear is on owner hold.
+  - Each now has 6 in-stock siblings knits and sweatshirts, with matching Christmas designs first; no pajamas and nothing sold out. No other active version of these designs exists.
+  - Readback: Admin matches; live bottom row shows the same 6 in English and Spanish on all five pages.
+  - Receipt: `ops/category-team/receipts/siblings-related-products-2-2026-12-06.json`.

@@ -36,3 +36,4 @@ Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/wint
 - 2026-12-06: collection order, size picker, EU size labels, related products, description claims audit, es "Infantil" size labels.
 - 2026-12-06: photo depth rounds 1-5 (Calidad PASS 6, 5, 10, 12, 8).
 - 2026-12-06: state file created; 1688 queue written for the next TURN.
+- 2026-12-06: related lists on teddy-bear, nordic-hearts, red-truck, cable-knit and cozy-fleece (Calidad FAILs); mobile check of collection cards 1-12 (none sold out, no adult-only hero; 5 family cards show parents with children).
