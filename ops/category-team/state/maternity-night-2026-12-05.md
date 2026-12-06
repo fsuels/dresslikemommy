@@ -208,3 +208,17 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
 ## Sleepwear correction and winter tops cross-links (CEO, 2026-12-06)
 - Sleepwear hold: 20 lists on non-pajama pages rebuilt with no pajama targets (readback 20/20); 14 pajama-page lists now recommend 6 sweaters/sweatshirts only, so the theme no longer fills slot 6 with a pajama set (readback 14/14; live read on buffalo-plaid-tree shows 6 knits). Receipt: `ops/category-team/receipts/christmas-related-products-sleepwear-correction-2026-12-06.json`.
 - Winter tops with no list: 15 written (10 family, 5 Mommy & Me), readback 15/15, before empty on all. Same design first where a photo matched: nordic-half-zip and vintage-argyle family -> couples versions; charcoal-cream-collar Mommy & Me -> charcoal-layered Daddy & Me. Then in-stock winter tops of the same category by 90-day orders, mixing knit and sweatshirt. No sleepwear, nothing sold out, no pom-pom-star. Live read OK on nordic-half-zip family and cream-heart cardigans. Receipt: `ops/category-team/receipts/winter-tops-related-products-cross-category-2026-12-06.json`.
+
+## Last cross-link unit: every family and Mommy & Me page with no list (CEO, 2026-12-06)
+- 178 pages written in 5 batches (40/40/40/40/18): 77 family, 101 Mommy & Me. Before empty on all, readback 178/178.
+- No same-design links: 13 name-matched groups checked by photo; the prints and garments differ.
+- Pools: same category and season, in stock, best sellers by 365-day orders, because summer pieces have no 90-day sales in December. Swimwear pages link to swimwear. Pajama pages get 6 non-sleepwear pieces (summer dresses/sets, or knits on cold pajama pages) so the theme never fills slot 6 with a pajama set.
+- Live checks: 4 mobile reads, plus a cache-busted sweep of all 178 pages. No sleepwear or pom-pom in any slot.
+- Odd pages (list only, owners fix):
+  - pink-wrap bikini uses maker sizes 8Y-12Y.
+  - blue-bow shows "Child 1 years".
+  - 31 pages write "years" in lower case.
+  - swirl-print swimsuit's first photo is a flat lay.
+  - 5 Halloween pajama pages are still active.
+  - No sold-out colour shows first on any page.
+- Receipt: `ops/category-team/receipts/summer-related-products-cross-category-2026-12-06.json`.
