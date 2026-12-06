@@ -72,6 +72,16 @@ if EXISTING:
     new = EXISTING
 else:
     if alt not in [n["alt"] for n in p["media"]["nodes"]]:
+        # CEO 2026-12-06: new first photos are >= 1200 px wide for Google large image previews. Codex output is
+        # 792-936 px wide, so NEW generated images are exported at 1200 px (Lanczos); existing media is never resized.
+        from PIL import Image, ImageFilter
+        im = Image.open(image)
+        if im.width < 1200:
+            import tempfile
+            big = Path(tempfile.gettempdir()) / f"{handle}-upload-1200.png"  # not in receipts: never commit images
+            im.convert("RGB").resize((1200, round(im.height * 1200 / im.width)), Image.LANCZOS).filter(
+                ImageFilter.UnsharpMask(radius=1, percent=40, threshold=2)).save(big, optimize=True)
+            image = big
         A.upload(pid, image, alt)
     for _ in range(40):
         nodes = A.media_nodes(pid)
