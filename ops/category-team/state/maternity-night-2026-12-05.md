@@ -200,3 +200,7 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
 - Shade notes (CEO): rename nothing. If Calidad finds a wrong photo, replace the photo only.
 - Cross-category unit (CEO): related products written on 17 ACTIVE Valentine products that had no list: 16 family, 1 Mommy & Me, 0 Daddy & Me (none without a list). Admin readback 17/17. Live mobile check on red-heart-family and heart-button Mommy & Me: list first and in order. Receipt: `receipts/valentine-related-products-cross-category-2026-12-06.json`. Family Matching, Mommy & Me and Daddy & Me were told; the tail of each list stays theirs.
 - Second winter photos are LIVE as photo 2 on 6 Valentine gowns, after Calidad's PASS 6/6. Admin and live readback 6/6. Readback file: `quality-maternity-second-photos-2026-12-06.md`. Mint Green → Lime Green waits for the owner's yes (CEO); nothing changed.
+- Cross-category unit, Christmas (CEO): related products written on 31 ACTIVE Christmas products that had no list: family 23, Daddy & Me 5, Mommy & Me 3. Admin readback 31/31.
+  - Photo-checked dad/mom same-line links: red cable, burgundy, charcoal.
+  - Live mobile check (cache-busted) on plaid-reindeer pajamas and red-cable-crew Daddy & Me: the list shows first and in order. The first read was a stale cached page.
+  - Receipt: `receipts/christmas-related-products-cross-category-2026-12-06.json`.
