@@ -1,4 +1,4 @@
-# Merchant batch 34 (2026-12-06, about 20:00–20:40Z): Mommy summer vs winter (28 days), Daddy growth, Daddy readbacks
+# Merchant batch 34 (2026-12-06, before 19:16Z; clock times first written here were estimates, corrected): Mommy summer vs winter (28 days), Daddy growth, Daddy readbacks
 
 Read-only. No Shopify or Merchant writes.
 - Chrome: test profile, used only while the rotation said WAIT. One tab, closed afterwards.

@@ -1,4 +1,4 @@
-# Merchant batch 36 (2026-12-06, about 21:10–21:40Z): 8 best click-rate listings vs 8 high-impression low-click listings (knitwear and tops)
+# Merchant batch 36 (2026-12-06, before 19:16Z; clock times first written here were estimates, corrected): 8 best click-rate listings vs 8 high-impression low-click listings (knitwear and tops)
 
 Read-only. No Shopify or Merchant writes.
 - **Clicks and impressions:** Merchant Analytics → Products, 28 days (Nov 8 – Dec 5), all countries, free listings (same pull as batches 34–35). Impressions count only offers with ≥20, so they are lower bounds.
@@ -35,7 +35,7 @@ Read-only. No Shopify or Merchant writes.
 | red-lace-bow (Mommy) | 769 | 5 | 0.65% | "Red Lace Bow Mommy & Me Sweaters" | Red | $38.99–48.99 ($58.99) | Mother and daughter by a snowy window | 6 |
 | **Total** | **29,845** | **32** | **0.11%** | | | | | |
 
-**What Google shows on Shopping (US, read about 21:15Z):**
+**What Google shows on Shopping (US, read during batch 36):**
 
 | Listing | Display title | Price shown |
 |---|---|---|

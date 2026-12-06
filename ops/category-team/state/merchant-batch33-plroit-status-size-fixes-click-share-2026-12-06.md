@@ -1,4 +1,4 @@
-# Merchant batch 33 (2026-12-06, about 19:35–19:55Z): pl/ro/it status, today's size-label fixes, click share by category
+# Merchant batch 33 (2026-12-06, before 19:16Z; clock times first written here were estimates, corrected): pl/ro/it status, today's size-label fixes, click share by category
 
 Read-only. No Shopify or Merchant writes.
 - Chrome: test profile, used only while the rotation said WAIT. One tab, closed afterwards.
@@ -70,4 +70,4 @@ Read-only. No Shopify or Merchant writes.
 3. **Optional check for SEO:** the ro storefront page title shows the brand as "Îmbracă-te ca Mami".
 4. **Next:** Daddy's hi readback after write times; age-group readback after Frank's yes; the 03:30Z read.
 
-**Correction (batch 34, 20:40Z):** matching-family-striped-cardigans (8 vs 1 clicks) is a Family listing, not Daddy. Corrected shares: Family 175 (50.0%) vs 128 (47.6%); Daddy 30 (8.6%) vs 15 (5.6%), +100% not +138%. Also, hi is **not** in the feed (no hi offers on Daddy's tees); Daddy's hi change is storefront-only.
+**Correction (batch 34):** matching-family-striped-cardigans (8 vs 1 clicks) is a Family listing, not Daddy. Corrected shares: Family 175 (50.0%) vs 128 (47.6%); Daddy 30 (8.6%) vs 15 (5.6%), +100% not +138%. Also, hi is **not** in the feed (no hi offers on Daddy's tees); Daddy's hi change is storefront-only.

@@ -1,4 +1,4 @@
-# Merchant batch 32 (2026-12-06, about 19:00–19:20Z): attribute gaps by category, child offers sent as "Adult", striped-cardigan readback
+# Merchant batch 32 (2026-12-06, before 19:16Z; clock times first written here were estimates, corrected): attribute gaps by category, child offers sent as "Adult", striped-cardigan readback
 
 Read-only. No Shopify or Merchant writes.
 - Chrome: test profile, used only while the rotation said WAIT (checked 19:1xZ). One tab, closed afterwards.
@@ -75,7 +75,7 @@ Read-only. No Shopify or Merchant writes.
 - **Risk:** low. The metafield isn't on the storefront; it's a Google attribute only. The offer IDs don't change.
 - **Recommendation: yes.** It's the largest wrong-data item in the feed right now, and it touches the December sweatshirts.
 
-## Update about 19:30Z: the CEO accepted the batch; the write waits for Frank's own yes, passed on by the CEO
+## Update (before 19:16Z; "19:30Z" was an estimate): the CEO accepted the batch; the write waits for Frank's own yes, passed on by the CEO
 
 **Dry run split by owner** (`fix_variant_age_group.py --handles <owner's list>`, nothing written):
 

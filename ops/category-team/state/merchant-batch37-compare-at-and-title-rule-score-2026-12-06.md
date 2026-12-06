@@ -1,4 +1,4 @@
-# Merchant batch 37 (2026-12-06, about 21:45–22:10Z): compare-at vs the +$10 rule; rule 1 scored on every active knit and sweatshirt
+# Merchant batch 37 (2026-12-06, before 19:16Z; clock times first written here were estimates, corrected): compare-at vs the +$10 rule; rule 1 scored on every active knit and sweatshirt
 
 Read-only. No Shopify or Merchant writes.
 - **Data:** Shopify Admin API read of all 357 active products (variant price and compare-at, product and SEO titles).

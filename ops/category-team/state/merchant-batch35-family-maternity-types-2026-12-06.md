@@ -1,4 +1,4 @@
-# Merchant batch 35 (2026-12-06, about 20:45–21:05Z): Family and Maternity by product type, best click rates, Family zero-click
+# Merchant batch 35 (2026-12-06, before 19:16Z; clock times first written here were estimates, corrected): Family and Maternity by product type, best click rates, Family zero-click
 
 Read-only. No Shopify or Merchant writes.
 - **Data:** the same 28-day pull as batch 34 (Merchant Analytics → Products, Nov 8 – Dec 5, all countries, free listings), matched to listings.
