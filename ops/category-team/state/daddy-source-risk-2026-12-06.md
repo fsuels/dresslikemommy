@@ -69,3 +69,10 @@ Read-only search of the old Shopify exports (2026-04-28 variant export with tags
 | classic paisley swim trunks | no | - | - | same SKU style (2024 listing); no tag |
 | 6 tropical/floral/hawaiian cotton shirts (created 2026-03-03) | no | - | - | no tag, no SKU, store-made images only (no 1688 image names); first repo trace is 2026-05 audits |
 Result: 2 found (high), 0 weak, 9 not found. Next 1688 turn (4 offer pages, CEO order): open the 2 big-trouble offers to confirm by photo (2 pages), then image-search the green-stripe swim trunks hero (best seller of the rest), then one tropical shirt hero; top-dad only if Calidad has not pulled it.
+
+## Couples storewide export rescue (2026-12-06, reported by Experto Couples; ids only in the private index)
+From each product's own Vendor/Tags field in the frozen 2026-04-28 exports, matched by product id. Shop names not recorded; liveness not checked.
+- High (4): daddy-me-matching-family-t-shirt-set-heartfelt-father-child-bond-outfit (own offer); daddy-me-beer-monster-milk-monster-matching-t-shirt-set, father-child-matching-striped-tie-t-shirt-set-dad-and-baby-toddler-outfits, daddy-baby-matching-daddysaurus-and-babysaurus-t-shirt-set-fun-dinosaur-dad-and-baby-outfit (one multi-design offer shared by the 3).
+- Medium, print not confirmed (4): mr-fix-it, player-1-and-player-2, pizza-slice, bestie-heart (one offer on 9 products, likely a blank tee printed per design).
+- Counts now: 46 without a source minus 2 (my rescue: big-trouble, top-dad) minus 8 (Couples) = 36 without any recorded source; 4 of the 10 found are medium.
+- Next 1688 turn order unchanged (CEO plan): 2 big-trouble pages, green-stripe image search, one tropical shirt. If a page is spare: open the shared 3-product tee offer (covers 3 listings in one page) before top-dad; prefer a GOOD maker for a Valentine dad + child sweatshirt per CEO. 合肥野狼魅力 stays UNPROVEN (1 order, median 83 h vs 48 h): no build.
