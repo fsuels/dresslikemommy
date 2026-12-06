@@ -1,0 +1,32 @@
+{%- comment -%}
+  Japan notice (CEO yes 2026-12-06, Experto SEO). Japan is not a sellable market, so a visitor in Japan can
+  browse /ja but cannot check out. On /ja pages only, and only when Shopify's geolocation
+  (/browsing_context_suggestions.json) detects Japan, one line says we cannot ship to Japan yet.
+  No price, date or "soon" wording. Hidden by default; nothing shows if the lookup fails.
+  Test hook for QA: ?dlm_ja_notice=1 shows it without geolocation.
+{%- endcomment -%}
+{%- if request.locale.iso_code == 'ja' -%}
+  <div class="dlm-ja-notice" data-dlm-ja-notice hidden role="status">
+    <p class="dlm-ja-notice__text">現在、日本へはお届けできません。</p>
+  </div>
+  <style>
+    .dlm-ja-notice { background: #f4ece6; color: #3a2a20; text-align: center; padding: 8px 16px; font-size: 1.3rem; line-height: 1.5; }
+    .dlm-ja-notice__text { margin: 0; }
+  </style>
+  <script>
+    (function () {
+      var el = document.querySelector('[data-dlm-ja-notice]');
+      if (!el) return;
+      function show() { el.hidden = false; }
+      if (/[?&]dlm_ja_notice=1\b/.test(window.location.search)) { show(); return; }
+      if (typeof window.fetch !== 'function') return;
+      fetch('/browsing_context_suggestions.json?source=dlm_ja_notice', { credentials: 'same-origin' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (data) {
+          var c = data && data.detected_values && data.detected_values.country;
+          if (c && c.handle === 'JP') show();
+        })
+        .catch(function () {});
+    })();
+  </script>
+{%- endif -%}

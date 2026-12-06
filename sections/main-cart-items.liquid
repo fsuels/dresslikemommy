@@ -295,11 +295,14 @@
                       {%- endif -%}
 
                       <ul class="discounts list-unstyled" role="list" aria-label="{{ 'customer.order.discount' | t }}">
+                        {%- comment -%} Tag only on a line that is actually discounted: Shopify also gives full-price lines a $0 allocation (SEO 2026-12-06). {%- endcomment -%}
                         {%- for discount in item.line_level_discount_allocations -%}
+                          {%- if discount.amount > 0 -%}
                           <li class="discounts__discount">
                             {%- render 'icon-discount' -%}
                             {% render 'discount-title', title: discount.discount_application.title %}
                           </li>
+                          {%- endif -%}
                         {%- endfor -%}
                       </ul>
 

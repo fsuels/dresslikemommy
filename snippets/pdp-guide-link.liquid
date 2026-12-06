@@ -1,0 +1,22 @@
+{%- comment -%}
+  One descriptive link from a product page to its style guide (Experto SEO, CEO queue 2026-12-06).
+  Couples Valentine guide: from the two lead couples listings, shown 1 Nov to 14 Feb only.
+  Text: products.guide_link.couples_valentine_html (all locales). Add a handle here only with a guide that features it.
+{%- endcomment -%}
+{%- liquid
+  assign pgl_key = blank
+  assign pgl_guide = blank
+  assign pgl_md = 'now' | date: '%m%d' | plus: 0
+  if pgl_md >= 1101 or pgl_md <= 214
+    case product.handle
+      when 'red-heart-couples-sweaters', 'nordic-yoke-couples-sweaters'
+        assign pgl_key = 'products.guide_link.couples_valentine_html'
+        assign pgl_guide = 'couples-matching-sweaters-valentines-guide'
+    endcase
+  endif
+-%}
+{%- if pgl_key != blank -%}
+  {%- assign pgl_url = routes.root_url | append: '/blogs/news/' | append: pgl_guide | replace: '//', '/' -%}
+  <style>.product__guide-link a { color: rgba(var(--color-foreground), 0.85); text-decoration: underline; text-underline-offset: 0.3rem; }</style>
+  <p class="product__guide-link">{{ pgl_key | t: guide_url: pgl_url }}</p>
+{%- endif -%}
