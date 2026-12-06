@@ -233,3 +233,7 @@ Native read of pl and ro body on 10 listings (feather robe not in this set). 18 
 - CEO yes (translations only): Red added first to the colour line on tiered-ruffle-tulle-off-shoulder and deep-v-tiered-ruffle-tulle in all 20 locales (40 edits). Red variants checked first: ACTIVE, 13/13 available, qty 100 each. Readback 40/40, tables byte-identical, audit 0 findings; live es/de/ja ok. English colour line still omits Red: Frank's decision via CEO; when applied, re-save translations if marked outdated.
 - CEO lifted the Italian hold for over-limit pairs: 28 it search pairs (all over 65/155) shortened, both fields sent together; feather robe excluded and still over limit (90/148). Readback 28/28; live check ivory-pleated, white-lace, boho ok.
 - Merchant question on cream set (475 US impressions, 0 clicks): all 5 photos are cream-on-light; proposed after 12-26: photo #4 (couple, warmer background) or #2 first. Not changed.
+
+## da/no/fi/cs over-limit search pairs (2026-12-06 ~19:30Z)
+CEO order: same 65/155 check in da, nb (shop locale 'no'), fi, cs on the 31 listings minus the feather robe; only over-limit pairs, both fields together. 100 pairs were over (74 titles, 55 descriptions changed; the in-limit half of each pair resent unchanged). Readback 100/100; live spot check da/no/fi/cs ok. Receipt: seo-da-no-fi-cs-over-limit-pairs.json. nl stays with SEO.
+SEO got the 3 landing gaps (black, Easter, home at 10-13) with candidate listings.
