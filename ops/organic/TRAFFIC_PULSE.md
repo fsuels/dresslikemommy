@@ -18,10 +18,10 @@ Humans only, all ad markers removed, the last two weeks were:
 
 | Week | Sessions | Carts | Reached checkout | Completed |
 |---|---|---|---|---|
-| 11-29 → 12-05 | 1,999 | 164 | 28 | 11 |
+| 11-29 → 12-05 | 2,008 | 166 | 28 | 11 |
 | 11-22 → 11-28 | 1,316 | 115 | 15 | 5 |
 
-That's **+52%**, not the +80% the unfiltered count shows. Earlier rows include bots.
+That's **+53%** (final 12-05 numbers), not the +80% the unfiltered count shows. Earlier rows include bots.
 
 **Read it like this:**
 - **Headline:** the 7-day average of organic search sessions per day, against the previous 7 days and the same week last year.
@@ -125,7 +125,7 @@ Columns: date | search sessions | google | bing+ddg+yahoo | carts from search | 
 | 2026-12-02 | 299 | 288 | 11 | 18 | 2 | 2 / n/a | 239.9 | +37% | HUMAN ONLY (human_or_bot_session = human; no gad_/gclid/gbraid/wbraid/msclkid/cpc); backfilled 2026-12-06 by Experto Merchant; all-source orders not pulled |
 | 2026-12-03 | 309 | 302 | 7 | 15 | 3 | 2 / n/a | 262.7 | +49% | HUMAN ONLY (human_or_bot_session = human; no gad_/gclid/gbraid/wbraid/msclkid/cpc); backfilled 2026-12-06 by Experto Merchant; all-source orders not pulled |
 | 2026-12-04 | 303 | 292 | 11 | 26 | 6 | 2 / n/a | 278.4 | +54% | HUMAN ONLY (human_or_bot_session = human; no gad_/gclid/gbraid/wbraid/msclkid/cpc); backfilled 2026-12-06 by Experto Merchant; all-source orders not pulled |
-| 2026-12-05 | 270 | 259 | 12 | 20 | 4 | 1 / n/a | 285.6 | +52% | HUMAN ONLY (human_or_bot_session = human; no gad_/gclid/gbraid/wbraid/msclkid/cpc); week 11-29 → 12-05 = 1,999 sessions / 164 carts / 28 reached checkout / 11 completed vs 11-22 → 11-28 = 1,316 / 115 / 15 / 5; engine split sums to 271 (one session counted under two engines); all-source orders not pulled; added by Experto Merchant 2026-12-06 |
+| 2026-12-05 | 279 | 267 | 12 | 22 | 4 | 1 / n/a | 286.9 | +53% | HUMAN ONLY, FINAL (read 2026-12-06 05:05Z after the store-time day closed; human_or_bot_session = human; no gad_/gclid/gbraid/wbraid/msclkid/cpc); google 267, bing/yahoo/duckduckgo 4 each; week 11-29 → 12-05 = 2,008 sessions / 166 carts / 28 reached checkout / 11 completed vs 11-22 → 11-28 = 1,316 / 115 / 15 / 5; all-source orders not pulled; Experto Merchant |
 
 ## Weekly Search Console rows (Mondays)
 
