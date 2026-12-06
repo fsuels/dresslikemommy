@@ -58032,3 +58032,4 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Open: the gram weight and size run on the next full siblings 1688 turn, re-price, translations, Calidad, CEO.
 
 - 2026-12-06T03:43Z Mommy & Me: top-15 audit + polka-dot preselect fix; Pins 61 62 63 64 65 66  READY_FOR_OWNER; swirl-print hero candidate to Calidad; no GOOD-maker knit for winter gap.
+- 2026-12-06T03:46Z Mommy & Me: Calidad block A photo reorder (polar, willow-mist, powder-blue, ocean-bloom, polka-dot) done; swirl-print AI hero uploaded #1 with Pink 9/9 linked (Calidad passed); readbacks sent to Calidad. Receipts ops/organic/receipts/2026-12-06/mm-top15-photo-order, mm-swirl-print-hero.
