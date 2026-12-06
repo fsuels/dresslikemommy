@@ -22,8 +22,7 @@ Rules:
 - End with `sourcing_rotation.py result --role siblings --found N` and delete the lock.
 
 Queue, in order (after the 2026-12-06 03:00Z turn):
-0. Brand check and chart for the Love You sweatsuit DRAFT: tonight's 2-page mini TURN only.
-0b. Next FULL turn: child gram weight and size run for the scribble-heart siblings DRAFT (offer of the family listing; details in private notes).
+0. DONE 2026-12-06 mini turn: sweatsuit brand check and chart (CEO decides the brand finding); scribble-heart 350 g and size run 100-160 confirmed.
 1. Siblings hoodies (search 1 of 2). Winter 2026 / Valentine's 2027, same design for brother and sister.
 2. A second Valentine's search for heart knits or sweatshirts for brother and sister (search 2 of 2). The little-hearts image search found only girls' styles or makers that fail the gates.
 3. Together-heart fabric: needs the source offer id from Family Matching or the owner (the listing was built from owner images).
@@ -32,7 +31,8 @@ Queue, in order (after the 2026-12-06 03:00Z turn):
 Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/winter 2026 or 2027, landed cost 50% or less, net 35% or more, a photo for every colour. Calidad signs before activation.
 
 ## Requests
-- Waiting on the CEO's 2-page mini TURN (offer page size chart/fabric/weight + company page brand check), then `result --found 0`.
+- To Calidad: re-check of both DRAFTs (sweatsuit chart, relabelled sizes, fabric; scribble price 28.99).
+- To the CEO: decision on the sweatsuit brand finding (maker set up with a Korean brand; designs and photos are that brand's), and activation of both DRAFTs.
 - To the CEO: pricing decision on siblings builds from best sellers (landed cost over 50%).
 
 ## Log
@@ -45,3 +45,4 @@ Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/wint
 - 2026-12-06: love-you-heart sweatsuit DRAFT built; pumpkin-patch moved to #19 (receipt 06e, phone readback); 6 winter/Valentine Pins 48-53; 6 Valentine guide picks sent to SEO; Valentine tag was already on red-diamond and burgundy-heart.
 - 2026-12-06: sweatsuit DRAFT close-up added at #3, Calidad photos PASS 7/7. Photo depth on the 8 kids-only listings: all have a head-to-shoes #2 and a close-up #3, no gaps. de/fr/es/it/nl scan of alts and option names/values: 0 missing, 0 outdated, 0 left in English (es "Color" is correct). On a phone, the age guide and collection intro link no pajamas and no sold-out piece.
 - 2026-12-06: CEO reuse review of 5 Family Matching heart sweatshirts: scribble-heart YES as DRAFT (maker UNPROVEN, gate numbers pass); double-heart NO (206 h order); little-heart, smiley-heart (WATCH) and sky-blue NO. Built scribble-heart-siblings-matching-sweatshirts DRAFT (28 variants, 9 photos, colour links); sent to Calidad.
+- 2026-12-06: 3-page mini TURN, no searches, no login or slider; `result --found 0`. Sweatsuit: maker chart size N = height N-10..N, so the labels moved down one band (2-3 to 11-12); 6-row chart applied; fabric is polyester-cotton fleece; brand finding to the CEO. Scribble: 350 g, 100% cotton, 7 sizes 100-160 confirmed; re-priced 28.99/38.99.

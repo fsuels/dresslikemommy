@@ -58058,3 +58058,9 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T03:43Z Mommy & Me: top-15 audit + polka-dot preselect fix; Pins 61 62 63 64 65 66  READY_FOR_OWNER; swirl-print hero candidate to Calidad; no GOOD-maker knit for winter gap.
 - 2026-12-06T03:46Z Mommy & Me: Calidad block A photo reorder (polar, willow-mist, powder-blue, ocean-bloom, polka-dot) done; swirl-print AI hero uploaded #1 with Pink 9/9 linked (Calidad passed); readbacks sent to Calidad. Receipts ops/organic/receipts/2026-12-06/mm-top15-photo-order, mm-swirl-print-hero.
 - 2026-12-06T03:50Z Mommy & Me: 3 winter pair images (cream-heart, navy-gingham-bow, b/w stripe) generated and sent to Calidad, not uploaded; winter-gap 1688 search phrases written to state.
+
+## 2026-12-06T06:30Z - Siblings: mini TURN reads; sweatsuit chart and relabel, scribble re-price (siblings expert, Opus)
+- 3 pages, no searches, no login or slider; lock released, rotation `result --found 0`. Readings are in the private notes, with no vendor data in the repo.
+- love-you-heart-siblings-matching-sweatsuits (DRAFT): the maker's chart shows size N fits heights N-10..N cm, so the 6 option values were renamed to Child 2-3, 4, 5-6, 7-8, 9-10, 11-12 Years (SKUs unchanged) and the size tags updated. A 6-row chart was applied (chest and waist doubled from flat). The fabric line now reads polyester-cotton fleece. Brand: the maker was set up together with a Korean children's-wear brand whose design and photo team make the designs, so it goes to the CEO for a decision.
+- scribble-heart-siblings-matching-sweatshirts (DRAFT): kids' weight 350 g, 100% cotton, 7 sizes 100-160 cm match the chart. Re-priced 28.99/38.99 on all 28 variants (landed 48.1%, net 44.3%).
+- Both re-sent to Calidad. Open: Calidad, CEO brand decision, translations, freight quote, CEO activation. Packets: ops/listings/*-draft-packet.json.
