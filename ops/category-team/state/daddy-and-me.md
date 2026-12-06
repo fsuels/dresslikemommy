@@ -270,3 +270,8 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
   - B: striped cardigan it/sv baby option values; listing is Family's, so Family wrote it and I verified the picker live.
   - pl «2-3 lata» → «2-3 lat» on 2 trunks; audit 0; note = EN.
   - Sweep of 49 listings × 20 locales: «/» labels cause no other breakage. 40 pages (ja/ko/sv/hi on 10 father-baby tees) have no size picker because of unknown baby words. 23 pages (ar/pl/cs) put the baby under the child tab, with a correct note. Both wait for the CEO.
+- 2026-12-06T19:20Z baby words on CEO yes (receipt ops/organic/receipts/2026-12-06/daddy-baby-words-ja-ko-sv):
+  - Change: 10 father-baby tees, ja/ko/sv baby option values plus table cells to the page's words (ベビー/베이비/Baby + space + size). 60 values and 60 cells; Merchant told first; audit 0 of 696.
+  - Live mobile: the picker loads, and the baby note = EN on 5 samples (sent to Calidad).
+  - hi held: child options «बच्चों के लिए N वर्ष» are also unknown to the page (170 values), so a baby-only fix would not load the picker; to the CEO.
+  - Fix 3 left by CEO decision: ar/pl/cs baby sizes sit under the child tab (46 values, 23 pages), and the note is correct.
