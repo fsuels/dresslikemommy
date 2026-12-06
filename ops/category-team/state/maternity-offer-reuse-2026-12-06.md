@@ -237,3 +237,16 @@ Native read of pl and ro body on 10 listings (feather robe not in this set). 18 
 ## da/no/fi/cs over-limit search pairs (2026-12-06 ~19:30Z)
 CEO order: same 65/155 check in da, nb (shop locale 'no'), fi, cs on the 31 listings minus the feather robe; only over-limit pairs, both fields together. 100 pairs were over (74 titles, 55 descriptions changed; the in-limit half of each pair resent unchanged). Readback 100/100; live spot check da/no/fi/cs ok. Receipt: seo-da-no-fi-cs-over-limit-pairs.json. nl stays with SEO.
 SEO got the 3 landing gaps (black, Easter, home at 10-13) with candidate listings.
+
+## it/nl/sv check on the top 10 (2026-12-06 ~20:30Z)
+- Search pairs: it 10/10 and sv 10/10 already within 65/155 with no stock/shipping/review claims (sv 'i lager' = 'in layers', not stock). nl: 9 of 10 over the limits; rewritten (title + description together), readback 9/9. No pair states made-to-order days, so nothing to reconcile with the listing text.
+- Option labels: Colore/Kleur/Färg and Taglia/Maat/Storlek on all 10, none outdated or missing. Size tables: check_size_chart_tables it/nl/sv 0 findings.
+- pl/ro untouched until the 12-20 read.
+
+## Ready, NOT applied: English colour line with Red (waits for Frank's yes via CEO)
+- tiered-ruffle-tulle-off-shoulder-maternity-gown body_html: `<strong>Colors:</strong> Dusty Blue, Black, Ivory, Blush Pink, Burgundy and Emerald Green.` -> `<strong>Colors:</strong> Red, Dusty Blue, Black, Ivory, Blush Pink, Burgundy and Emerald Green.`
+- deep-v-tiered-ruffle-tulle-maternity-gown body_html: `<strong>Colors:</strong> Dusty Blue, Champagne Gold, White, Black, Blush Pink and Burgundy.` -> `<strong>Colors:</strong> Red, Dusty Blue, Champagne Gold, White, Black, Blush Pink and Burgundy.`
+- After applying: the 20 locale bodies (already carrying Red) become outdated by digest; re-register them unchanged with the new digest, then readback and size-table audit.
+
+## Fanke turn prep
+Private gap list for the 24 Fanke listings written (fanke-24-gaps-2026-12-06.md in sourcing-private): 14 have no confirmed release year in the recipe; most list one vendor size we do not offer (US 16W); colour photos complete. The 3 one-size sets already name 曹县弯月 in their recipes, so the 1688 turn needs no page for them.
