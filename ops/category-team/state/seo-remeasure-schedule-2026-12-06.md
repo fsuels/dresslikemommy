@@ -116,7 +116,8 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 - Matching-outfits winter unit — Re-measure 2027-01-03 and 2027-01-17: collection impressions/position for both queries (US), and the homepage/summer-guide share
 - Winter guide January refresh — Re-measure 2027-01-03 and 2027-01-17: clicks/CTR on the 4 winter queries, page position
 
-## 2027-01-31 (3 units)
+## 2027-01-31 (4 units)
+- Maternity es/de/fr collection guide (same snippet, native copy; replaces the one-sentence es/de/fr intro and generic block) — Re-measure 2027-01-31 and 2027-03-31 with the English unit: es/de/fr /collections/maternity impressions/position and maternity-query clicks per locale vs the 2026-12-06 90d table
 - Maternity English collection guide (collection-guide-maternity: new lead plus guide below the grid, black/pastel lines, 3 query anchors) — Re-measure 2027-01-31 and 2027-03-31 (alongside swim): share of the maternity photoshoot-gown queries landing on /collections/maternity vs / and the gowns; collection impressions/position; kill criterion at 03-31 (no gain in collection share or position -> revert to the one-sentence lead)
 - Swim landing release (en intro mother-daughter + UK mum/swimwear, he title/description + family intro line, ro title) — Re-measure 2027-01-31 and 2027-03-31: /collections/swimsuits US and UK impressions/position for mother-daughter swim queries; /he/collections/swimsuits position for בגדי ים תואמים למשפחה (Israel)
 - CANDIDATE (CEO hold, decide on this date): English search title of /collections/swimsuits -> "Mommy and Me Swimsuits – Mother Daughter Matching Swimsuits" (57), description unchanged; decide from the 01-31 read of the swim release (US/UK mother-daughter swim queries)
