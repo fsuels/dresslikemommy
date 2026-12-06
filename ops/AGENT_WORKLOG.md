@@ -58143,3 +58143,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 ## 2026-12-06T06:20Z siblings expert: source table, Valentine SEO facts, Jan-Feb cover check
 - ops/category-team/state/siblings.md: source table for the 9 ACTIVE listings (maker recorded, status, last re-read; unknown first: nordic-hearts and red-truck have no source on record), 1688 turn now starts with source re-reads before searches; Valentine facts table for SEO (sizes, colours, boy+girl, two-children photos) for burgundy-heart, red-diamond, cable-knit; cover check with 2 proposals (Christmas-tree covers to snowy path on 2026-12-26; pumpkin stays back). Read-only: no Shopify writes. 0 siblings sales in 90 days (ShopifyQL).
+
+## 2026-12-06T05:41Z - Family Matching part 23: santa-tree-topper close-up (family-matching expert, Opus)
+
+- A close-up cropped from the listing's own flat lay was added as photo #5 (Calidad PASS). Alts 20/20; hero and variant links unchanged; read live. Receipt: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/santa_tree_topper_closeup_part23.json`.

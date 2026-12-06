@@ -252,3 +252,9 @@ Before-states and rollback: `media_changes_part5.json`.
   - Theme note for the CEO: the page code holds a blank-celled size-guide table marked visible. It was not seen on screen.
 - **(c) santa-tree-topper close-up:** cropped from its own flat lay (1.44x Lanczos, 749x1331) and sent to Calidad. It will be added at the end of the gallery on PASS. No new photos for the pajamas (sleepwear hold).
 - **(d)** Variant photo links not touched (Merchant is checking first).
+
+## Part 23: santa-tree-topper close-up (Calidad PASS)
+
+- A close-up of the knit motif, cropped from the listing's own flat lay, was added as photo #5 of 5 at 2026-12-06T05:40:34Z. It is not linked to any variant. Alt text in EN + 20 languages, 20/20 read back.
+- The hero and the variant links are unchanged. Live readback (theme role main): 5 photos, the close-up last, Spanish alt live.
+- Receipt: `santa_tree_topper_closeup_part23.json`.
