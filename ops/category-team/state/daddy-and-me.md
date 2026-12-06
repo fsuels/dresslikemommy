@@ -309,3 +309,4 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
   1-2) father-son knit sweaters (cable/crew/half-zip, non-Christmas winter colours, adult + kids in one offer, strict-gate makers, not 四喜/合肥野狼魅力);
   3) 涟可 plaid shirt only if the card shows 48 h, else a 3rd sweater;
   4) big-trouble source photo confirm; green-stripe moves to the next turn.
+- 2026-12-06T19:50Z sv SEO wording: 5 tee descriptions said «tröjor» (reads as sweaters); changed to «t-shirts», with title + description written together; readback OK (receipt daddy-seo-length/sv/sv-tshirt-fix.json).
