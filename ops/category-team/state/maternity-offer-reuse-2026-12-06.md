@@ -219,3 +219,6 @@ English, prices, photos and the product page are untouched.
 English, prices, photos and the product page are untouched.
 
 **Receipts:** body-pl-ro-listings-11-20-fixes.json, size-chart-audit-11-20-pl-ro.json, body-it-top10-fixes.json and size-chart-audit-top10-it.json.
+
+## pl/ro page text, listings 21-30 (2026-12-06 ~18:10Z)
+Native read of pl and ro body on 10 listings (feather robe not in this set). 18 edits: single-colour label Kolory->Kolor / Culori->Culoare (5 pl, 6 ro), ro boho colour 'ivoire' (French) -> 'Ivoar', pl 'na boso' -> 'boso', pl/ro chocolate set studio sentence rewritten, pl/ro tie-waist made-to-order sentence smoothed, ro two repeated length sentences shortened. Readback 18/18, size tables byte-identical, check_size_chart_tables 0 findings. Receipts: body-pl-ro-listings-21-30-fixes.json, size-chart-audit-21-30-pl-ro.json.

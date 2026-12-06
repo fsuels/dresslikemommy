@@ -49,3 +49,9 @@ SEO's non-Christmas gap list has no maternity rows, and Search Console is not re
 | Italian maternity | SEO ranking | weak demand; do not chase |
 
 **Provisional brief after Fanke:** two-piece maternity photoshoot sets in real sizes (S–XL or US sizes), Western style, white or ivory first. Long sleeves without tulle stay on the list, pending SEO's export.
+
+## Desktop check of the size-guard bug (~18:00Z)
+Desktop (1024 px), pl and en, dotted tulle gown: the main form pre-checks Red + US 2 and the button is enabled in BOTH languages, so desktop adds the default size in English too. No language difference on desktop; the pl/ro-only failure is the mobile sticky button ("Select size" in English only). Cart emptied after.
+
+## Next 1688 turn adds
+Confirm the maker of the 3 one-size sets (chocolate bandeau, ivory-pleated rosette dress, cream bustier set) by opening each source offer; expected 曹县弯月. Counts against the 4-page cap. Offer ids stay in the private notes.
