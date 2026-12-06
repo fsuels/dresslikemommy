@@ -34,3 +34,5 @@
 - **Live:** all 7 pages return 200 with the new text; 0 «أبي وأنا» left in my 6 guides.
 
 **Not applied:** the row with «نافذة التسليم المقدرة», which is in Mommy's fathers-day guide and no longer live.
+
+**Addendum (Calidad §121):** my full ar retranslation of daddy-daughter-dance-matching-outfits (23:50:53Z) came after Couples' 23:49:27Z ar insert. Couples' section is carried once by the retranslation (same h3, intro, 5 product links with live ar titles, pants note): no duplicate. The retranslation left 5 broken size-range phrases («من للأطفال عمر … إلى للأطفال عمر …»; 3 identical lines). Fixed at 23:55:46Z with the same numbers and the buttons' role words; read back; live 200, 0 broken phrases left. Pairs in dance-size-phrases-fix.json. Guard change: before a full-field write I now compare the live ar with my read, not only the English digest.
