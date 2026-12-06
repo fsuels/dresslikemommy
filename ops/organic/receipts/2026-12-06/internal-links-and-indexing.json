@@ -1,0 +1,33 @@
+{
+ "unit": "internal links guides<->collections (CEO queue item 2) and Search Console indexing requests (item 3)",
+ "date": "2026-12-06",
+ "release_commit": "a6107de",
+ "theme_files": ["snippets/collection-seo-fallback.liquid", "sections/curated-product-grid.liquid", "snippets/collection-related-guides.liquid", "locales/*.json (35)"],
+ "before": {
+  "/collections/sweaters hero": "linked family-sweaters only; no link to siblings collection or mommy-and-me-sweaters-guide",
+  "home winter footer": "no link to siblings collection",
+  "valentine related guides": "couples-for-winter mix; no couples Valentine guide in the 3 slots",
+  "siblings related guides": "by-age, sibling-christmas-sweaters, sibling-matching-christmas (no sibling Valentine guide)",
+  "maternity related guides": "gown guide only among the new maternity guides"
+ },
+ "after_live_readback_2026-12-06T03:55Z": {
+  "/collections/sweaters (en, fr)": "hero links /collections/siblings-matching-outfits and /blogs/news/mommy-and-me-sweaters-guide; 0 'Translation missing'",
+  "/ and /es": "winter footer links siblings collection",
+  "/collections/valentines-day-matching-outfits-1": "related guides: family Valentine, couples Valentine, maternity Valentine",
+  "/collections/siblings-matching-outfits": "related guides: sibling Christmas sweaters, sibling Valentine, by-age (date rotation)",
+  "/collections/maternity": "related guides include maternity-gown-with-train and maternity-baby-shower-dresses"
+ },
+ "sync_checks": {"sync_live_theme_from_main.py (dry)": "0 differ", "ceo_worktree.py sync-locales (dry)": "locales in sync"},
+ "sitemap_2026-12-06T03:45Z": {
+  "present": ["red-diamond-knit-couples-sweaters", "cable-knit-siblings-matching-sweaters", "navy-raglan-siblings-matching-sweatshirts", "navy-raglan-family-matching-sweatshirts", "red-diamond-knit-mommy-and-me-sweaters", "burgundy-heart-knit-mommy-and-me-sweaters"],
+  "not_yet": ["nordic-yoke-couples-sweaters", "red-heart-couples-sweaters", "nordic-half-zip-couples-sweaters", "vintage-argyle-couples-sweaters", "burgundy-heart-knit-siblings-matching-sweaters", "4 guides"],
+  "note": "all not_yet items are ACTIVE/published within the last ~4h; Shopify sitemap lags"
+ },
+ "gsc_url_inspection": {
+  "state_before": "all inspected URLs: 'URL is not on Google - URL is unknown to Google'",
+  "indexing_requested": ["red-heart-couples-sweaters", "red-diamond-knit-couples-sweaters", "nordic-yoke-couples-sweaters", "nordic-half-zip-couples-sweaters", "vintage-argyle-couples-sweaters", "cable-knit-siblings-matching-sweaters", "navy-raglan-siblings-matching-sweatshirts", "burgundy-heart-knit-siblings-matching-sweaters", "navy-raglan-family-matching-sweatshirts", "red-diamond-knit-mommy-and-me-sweaters", "burgundy-heart-knit-mommy-and-me-sweaters"],
+  "blocked_quota_exceeded": ["blogs/news/sibling-valentines-day-outfits", "blogs/news/maternity-gown-with-train", "blogs/news/maternity-baby-shower-dresses", "blogs/news/plus-size-maternity-photoshoot-dresses"],
+  "blocked_note": "GSC daily quota exceeded on request 12; retry on or after 2026-12-07. All 4 guides are linked from indexed pages (siblings/maternity collections, gown guide)."
+ },
+ "remeasure": "2026-12-20 GSC: indexed status of the 15 URLs; impressions/clicks for sweaters, siblings, valentine, maternity collection pages"
+}
