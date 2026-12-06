@@ -192,3 +192,9 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
 - Second photo of the same colour, outdoors in winter: 6 generated (`uploads/<h>/ai/second/second_<TOK>.png`); my check passes all 6, now with Calidad. On PASS each goes in as photo 2; heroes and variant links stay untouched.
 - Plus-size charts on a 375px phone: all 24 list every plus row. The 5th column, Hollow to Floor, is cut at the right edge (a 426px table in a 326px scroll box, with no swipe hint). This is the theme size-guide component, not listing data, so I didn't change it and reported it to the CEO. Receipt: `receipts/maternity-2026-12-06/plus-size-chart-mobile.json`.
 - SEO changed the guide's feather robe line to "blush pink or white" in EN plus 20 locales. I read the EN body back: no burgundy remains.
+- Related products (bottom PDP row) set on all 31 active maternity products via `shopify--discovery--product_recommendation.related_products`. All were empty before. Admin readback 31/31.
+  - Valentine 13: 3 in-stock red, burgundy or pink gowns, each a different silhouette from the gown and from each other (rotated to spread exposure), then 2 best sellers by 90-day orders (dotted, tiered; deep-V when the gown is one of those).
+  - Other gowns: 3 of a similar silhouette.
+  - Feather robe left out as a target until its colour check clears.
+  - Live mobile read on dotted and pleated: list first and in order. Receipt: `receipts/maternity-2026-12-06/related-products.json`.
+- Shade notes (CEO): rename nothing. If Calidad finds a wrong photo, replace the photo only.
