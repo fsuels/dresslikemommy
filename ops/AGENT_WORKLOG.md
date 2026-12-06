@@ -58166,3 +58166,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 ## 2026-12-06T06:01Z - Family Matching part 26: maker-crop close-ups live (family-matching expert, Opus)
 
 - After Calidad's PASS, replaced 12 generated close-ups with crops cut from maker photos already held: jingle-bells, bluebell-meadow, doodle, little-heart, navy-raglan, nordic-half-zip, red-heart, santa-and-friends, scribble-heart, sky-blue-stripe, smiley-heart and vintage-argyle. Each sits at the same position with the same English alt and its 20 translations (20/20 read back). The old generated crops were deleted between 05:59:01Z and 06:01:12Z. Covers, the rest of the order and variant links are unchanged. Receipt: .
+
+## 2026-12-06T06:05Z - Family Matching part 27: source-queue correction (family-matching expert, Opus)
+
+- Checked my 13-listing source queue against the new private source index. 9 listings already have a source reference on file (4 with a maker named), so my earlier "no offer on record" was wrong for them; only 4 have no source anywhere. Corrected `ops/category-team/state/family-matching-source-check-2026-12-06.md`. Lesson: search the private index and the listing files before writing "no source on record".
