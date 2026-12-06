@@ -1,0 +1,92 @@
+{
+ "locale": "cs",
+ "date": "2026-12-06",
+ "writer": "Experto Couples (CEO claim: body native read, own couples listings)",
+ "field": "body_html (outside tables)",
+ "bodies": 6,
+ "fixes": 7,
+ "guards": "tables byte-identical, digits identical, banned words absent; checked before write",
+ "readback_ok": 6,
+ "live_check": "live /cs 2/2",
+ "before_copies": "private, not in repo",
+ "items": [
+  {
+   "handle": "red-diamond-knit-couples-sweaters",
+   "fixes": [
+    {
+     "old": "viskózy (50%), polyesteru (28%) a nylonu (22%)",
+     "new": "viskózy (50 %), polyesteru (28 %) a nylonu (22 %)",
+     "why": "Czech % spacing",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "navy-raglan-couples-sweatshirts",
+   "fixes": [
+    {
+     "old": "65% bavlny a 35% polyesteru",
+     "new": "65 % bavlny a 35 % polyesteru",
+     "why": "Czech % spacing",
+     "n": 1
+    },
+    {
+     "old": "snadný sladěný vzhled",
+     "new": "jednoduchý sladěný vzhled",
+     "why": "\"snadný\" means easy, not simple",
+     "n": 2
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "nordic-yoke-couples-sweaters",
+   "fixes": [
+    {
+     "old": "snadný sladěný vzhled",
+     "new": "jednoduchý sladěný vzhled",
+     "why": "\"snadný\" means easy, not simple",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "red-heart-couples-sweaters",
+   "fixes": [
+    {
+     "old": "snadný sladěný vzhled",
+     "new": "jednoduchý sladěný vzhled",
+     "why": "\"snadný\" means easy, not simple",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "nordic-half-zip-couples-sweaters",
+   "fixes": [
+    {
+     "old": "snadný sladěný vzhled",
+     "new": "jednoduchý sladěný vzhled",
+     "why": "\"snadný\" means easy, not simple",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  },
+  {
+   "handle": "vintage-argyle-couples-sweaters",
+   "fixes": [
+    {
+     "old": "snadný sladěný vzhled",
+     "new": "jednoduchý sladěný vzhled",
+     "why": "\"snadný\" means easy, not simple",
+     "n": 1
+    }
+   ],
+   "readback": "ok"
+  }
+ ]
+}
