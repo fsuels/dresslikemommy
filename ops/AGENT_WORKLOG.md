@@ -58421,6 +58421,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T23:02Z maternity (Experto Maternity, Opus): Maternity gowns da: applied Siblings body findings, 2 fixes on 2 gowns, 23:02-23:02Z; readback 2/2, live checked, tables/digits/alts unchanged.
 - 2026-12-06T23:03Z maternity (Experto Maternity, Opus): Maternity gowns de: applied Siblings body findings, 3 fixes on 2 gowns, 23:02-23:03Z; readback 2/2, live checked, tables/digits/alts unchanged.
 - 2026-12-06T23:03Z maternity (Experto Maternity, Opus): Maternity gowns pt-BR: applied Siblings body findings, 1 fixes on 1 gowns, 23:03-23:03Z; readback 1/1, tables/digits/alts unchanged.
+- 2026-12-06T23:07Z maternity (Experto Maternity, Opus): closed claim «Maternity gowns: apply Siblings 13-locale body findings» (DONE, 84 fixes on 52 bodies).
   - Mommy & Me search descriptions: the 7 flagged plus 3 more in my claim (green-botanical, pink-blue-tulle, french-halter). pastel-watercolor was rewritten to 149 characters.
   - Maternity: titles on 2 listings, search pairs on 3, bodies on 4 (tables identical). Merchant was told first.
   - 19/19 admin readback; 5 pages checked live, no bare «i lager» left in the visible text.
