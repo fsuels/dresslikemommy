@@ -57872,3 +57872,8 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - Teddy-bear, nordic-hearts and red-truck: the maker chart read for 9-12 year sizes is added to the private 1688 queue.
   - Description claims audit of the 21 English bodies, no changes: no stock, shipping, review or bestseller claims. Two fabric claims are not backed by files, both on Family Matching listings. sky-blue-stripe's page says 54/46 cotton-polyester but its file says 80/20 cotton-spandex. doodle-christmas-tree's page says 61/39 with no source in the repo. Receipt: `ops/category-team/receipts/siblings-description-claims-audit-2026-12-06.json`.
   - Rollback: re-set each before value from the related-products receipt (empty means delete the metafield).
+
+## 2026-12-06T00:30Z - Family Matching night queue, part 2: translations and product_type (family-matching expert, Opus)
+- 454 outdated body/meta-description translations on 24 target listings: updated by Codex, checked offline (same tags, same numbers), registered, cache seeded. Readback: 0 outdated except frozen meta titles.
+- product_type translations re-registered on 36 family listings (720), fixing the outdated state left by the type cleanup.
+- Evidence: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/README.md`.

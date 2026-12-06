@@ -19,3 +19,8 @@ CEO night queue (owner: keep working): (1) the 30 family listings with most cart
 - New photos: `productDeleteMedia` on the ids in `media_changes.json`. The previous first photos are unchanged until a PASS.
 - Hat links: `productVariantDetachMedia`.
 - Translations: the previous (outdated) values are in the scratch job files and can be re-registered.
+
+## Part 2 results (2026-12-06 UTC)
+- **Translations:** 24 listings, 454 body_html/meta_description translations updated by ChatGPT-app Codex. Every one passed the offline check (same HTML tags and attributes, same numbers as the English). The 21 that first kept a stale size-count sentence were redone and passed. All are registered, and the shared cache is seeded (281 new keys). Readback on the 30 listings: 0 outdated body_html or meta_description; 220 outdated meta_title remain, by design (translated meta titles are frozen on live listings).
+- **product_type:** the 2026-12-05 type cleanup had left product_type outdated on 36 family listings (Siblings expert flagged nordic-yoke). 720 translations were re-registered: Sweaters reuse the store's current translation; Tops and Sets use `product_type_translations_tops_sets.json`.
+- **Not done:** floral dresses-and-shorts close-ups (Codex could not reproduce the exact tee print); happy-faces per-colour photos (need maker colour references).
