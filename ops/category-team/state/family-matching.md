@@ -35,6 +35,7 @@ claude: 2026-12-06T14:45Z (part 36: State/Next refreshed; 洋泰 HOLD checks que
 > Header (State, Next, Requests, Vendors to watch) restored 2026-12-06T13:40Z from the version before commit 35fa46d (part 10), which had cut the file to log lines only. State/Next date from 2026-12-06 ~04:50Z; the log below is current.
 
 ## Log
+- 2026-12-06T23:43Z Family: 5 ar rows (nordic-half-zip title; together-heart title; pure-joy-heart title/meta_title/meta_description) - design names kept in English, كنزات for sweaters. Readback OK.
 - 2026-12-06T23:42Z Family: santa-and-friends fi title -> joulucollegepaidat; 4 fi guides' link text/alt to the new live title; family-christmas-photo-outfits-2026 fi/nl meta_title trimmed to base <=46. Readback OK; Merchant AFTER sent.
 - 2026-12-06T23:40Z Family: 7 ar product title/meta_title rows سترات->كنزات (jingle-bells, santa-hat-reindeer, santa-tree-topper, red-heart) and family-christmas-photo-outfits-2026 ro/el meta_title trims written; Admin readback OK. Rollback in ~/.config/dresslikemommy/rollback.
 - 2026-12-06T23:5xZ Family: fi/ro guide fixes batches 1-5 written under SEO's claim with its measure filter: 300 rows, 87 fields, 54 guide-locale writes, Admin readback all match/outdated:false, live spot checks pass. 66 rows held (truth-only, superseded, length, adds-link). Rollback in ~/.config/dresslikemommy/rollback.

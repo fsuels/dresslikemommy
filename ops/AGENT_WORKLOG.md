@@ -58703,3 +58703,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T23:40Z Family: 7 ar product title/meta_title rows سترات->كنزات (jingle-bells, santa-hat-reindeer, santa-tree-topper, red-heart) and family-christmas-photo-outfits-2026 ro/el meta_title trims written; Admin readback OK. Rollback in ~/.config/dresslikemommy/rollback.
 
 - 2026-12-06T23:42Z Family: santa-and-friends fi title -> joulucollegepaidat; 4 fi guides' link text/alt to the new live title; family-christmas-photo-outfits-2026 fi/nl meta_title trimmed to base <=46. Readback OK; Merchant AFTER sent.
+
+- 2026-12-06T23:43Z Family: 5 ar rows (nordic-half-zip title; together-heart title; pure-joy-heart title/meta_title/meta_description) - design names kept in English, كنزات for sweaters. Readback OK.
