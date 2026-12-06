@@ -58021,6 +58021,11 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 - 2026-12-06T03:32Z Mommy & Me: winter-first order on mommy-and-me, pajamas and mother-daughter dresses collections; french-halter height dash; receipts 2026-12-06/mm-collections-winter-2, mm-french-halter-height-dash.
 
+## 2026-12-06T03:55Z - Family Matching part 12: Korean family alts and heart size labels by midpoint rule (family-matching expert, Opus)
+- Korean: 72 alts on 49 listings changed from 커플룩 to 패밀리룩 where the English alt is a family, not a couple.
+- little-heart, smiley-heart, eternal-bliss-hearts family sweatshirts: child sizes relabelled per the TEAM.md midpoint rule (1-2, 2-3, 4, 5-6, 7-8, 9-10, 11-12) in the picker, the chart label and the Age cell, EN + 20 locales; option values renamed in place (98 variants kept). scribble-heart Age cell set to 7-8 in 21 languages.
+- Readback: 0 mismatches and 0 outdated; option translations 140/140 per listing. Calidad live check pending. Receipts: night-queue `ko_family_alts_part12.json`, `heart_size_relabel_part12.json`.
+
 ## 2026-12-06T08:00Z - Family Matching part 11: HOLIDAY mistranslation and together-heart alt wording (family-matching expert, Opus)
 - Palm-tree beach set alts #2-#5: the summer "HOLIDAY" tees were translated as Christmas or festive in 17 locales; they now keep the literal slogan.
 - together-heart: EN alts #1, #2, #3 and #5 changed from sweatshirt to sweater, matching the title and description, with all 20 locales re-registered; es/no #4 were reworded.

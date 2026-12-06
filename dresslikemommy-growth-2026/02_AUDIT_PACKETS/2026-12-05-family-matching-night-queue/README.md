@@ -174,3 +174,9 @@ Before-states and rollback: `media_changes_part5.json`.
 - **together-heart:** EN alts #1, #2, #3 and #5 now say "sweaters", matching the title, the description and the flat lays. All 20 locales use each language's sweater word, and es/no #4 were reworded.
 - Readback: every changed locale matches, 0 outdated; live /es checked on both pages.
 - Receipt: `alt_fixes_part11.json`.
+
+## Part 12 (2026-12-06T03:55Z)
+
+- **Korean family alts:** 72 Korean alts on 49 listings said 커플룩 (couple look) where the English alt shows a family; they now say 패밀리룩. One particle was also fixed (스웨터를). Receipt: `ko_family_alts_part12.json`.
+- **Heart sweatshirt size labels (CEO midpoint rule, TEAM.md):** little-heart, smiley-heart and eternal-bliss-hearts were relabelled 2→1-2, 3→2-3, 5→5-6, 6-7→7-8, 8→9-10 and 9-10→11-12; 4 is unchanged. The change covers the picker, the chart label cell and the Age cell in EN and all 20 locales; heights are kept, and the value ids and 98 variants are unchanged. scribble-heart: the 120–130 row is Child 7-8 Years, with Age 7-8 in all 21 languages.
+- Readback: label and Age match the height row in 21 languages on all 4 listings; 0 body translations outdated; option translations 140/140 on each. Calidad has been asked for the live check. Receipt: `heart_size_relabel_part12.json`.
