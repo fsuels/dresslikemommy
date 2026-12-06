@@ -1,5 +1,9 @@
 # Agent Coordination Registry
 
+## Maternity robe gown: robe wording in el/fr/it/nl/sv body (Experto Maternity) — 2026-12-06
+
+Status: ACTIVE. CEO decision «robe» (2026-12-06) on off-shoulder-sheer-tiered-ruffle-maternity-robe-gown: 10 translated body_html rows from Siblings file rows 0-9 that called the open sheer tulle gown a cape, with Maternity wording: el ρόμπα, fr robe peignoir, it vestaglia, nl open tulen jurk, sv öppen tyllklänning (no house-robe words). Cape words stay only on the feather robe gown and real cape gowns. Titles not in scope. Guards: tables byte-identical, digits unchanged, no alts/media, readback, Merchant before and after, one language per commit, receipt to Calidad. Receipts: ops/category-team/receipts/maternity-2026-12-06/rb10-body-<locale>.json.
+
 ## Maternity gowns: apply Siblings 13-locale body findings (Experto Maternity) — 2026-12-06
 
 Status: DONE (84 body fixes on 52 gown bodies: ru 24 a9676c0, el 7 dade9ed, fi 4 5b1c245, it 4 dbad9f6, no 3 619a07e, fr 3 f5f78a0, cs 2 6ac83f8, da 2 de5fea4, de 2 6c68286, pt-BR 1 4081177; readback 52/52, live 5/5; 10 robe-gown rows dropped to keep the house cape word, 2 cowl rows dropped).. Owner apply of Experto Siblings' read-only file siblings-maternity-13-locales-findings-2026-12-07.json on the 31 active maternity gowns, translated body_html only, locales es/de/fr/it/pt-BR/nl/ru/el/cs/sv/da/no/fi (pl/ro excluded until the 12-20 read). 84 of 96 rows; dropped 10 rows that replace the house cape word on the sheer robe gown with house-robe words (peignoir/vestaglia/ochtendjas/morgonrock/ρόμπα) and 2 no rows that lose the cowl neckline. Guards: tables byte-identical, digits and size tokens unchanged, no alts/media, fail closed, readback, live check, Merchant before and after, one language per commit, samples to Calidad. Receipts: ops/category-team/receipts/maternity-2026-12-06/sm96-body-<locale>.json.
