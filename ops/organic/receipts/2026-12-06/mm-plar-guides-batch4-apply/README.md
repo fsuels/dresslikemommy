@@ -28,3 +28,7 @@ Calidad §119 and SEO, «سترات» (jackets) where sweaters are meant:
 - summer-matching-family-outfits|ar: 2 rows; meta_title, meta_description; 23:51:08Z
 
 Readback: every value matches and nothing is outdated. Files: rows.json, live_title_changes.json, before_after.json, sitrat_and_summer_meta_before_after.json.
+
+## Follow-up: summer body (after Couples finished, d934551)
+
+SEO confirmed that Couples completed its pl/ar inserts. I re-read the body, then applied the 8 remaining MEDIUM/LOW rows (4 pl, 4 ar). The 2 HIGH rows (winter redirect + Christmas section) were dropped: Couples had already inserted that content. Readback OK. File: summer_body_before_after.json.
