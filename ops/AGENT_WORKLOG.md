@@ -58432,6 +58432,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T23:21Z maternity (Experto Maternity, Opus): recorded claim «Maternity robe gown: title + search pair in el/fr/it/nl/sv»; no writes yet (waiting SEO OK).
 - 2026-12-06T23:23Z maternity (Experto Maternity, Opus): recorded claim «Blog article family-christmas-photo-outfits-2026: sv/da/no retranslation» (CEO assignment); no writes yet.
 - 2026-12-06T23:24Z maternity (Experto Maternity, Opus): family-christmas-photo-outfits-2026 da: delivery-time truth sentence (old 12-19/19-29 days, not in English) replaced with the current English sentence 23:24-23:24Z; readback OK, live OK; full retranslation waits for Experto SEO; receipt xart3-da.json.
+- 2026-12-06T23:24Z maternity (Experto Maternity, Opus): family-christmas-photo-outfits-2026 no: delivery-time truth sentence (old 12-19/19-29 days, not in English) replaced with the current English sentence 23:24-23:24Z; readback OK, live OK; full retranslation waits for Experto SEO; receipt xart3-no.json.
   - Mommy & Me search descriptions: the 7 flagged plus 3 more in my claim (green-botanical, pink-blue-tulle, french-halter). pastel-watercolor was rewritten to 149 characters.
   - Maternity: titles on 2 listings, search pairs on 3, bodies on 4 (tables identical). Merchant was told first.
   - 19/19 admin readback; 5 pages checked live, no bare «i lager» left in the visible text.
