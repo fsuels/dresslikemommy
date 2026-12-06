@@ -124,3 +124,12 @@ Offer pages re-read 2026-12-05/06. Prices are the adult maximum per piece shown 
 | 东莞市森大服饰 (senda) | Navy cable / navy pearl gingham | 48 h | 75 | Fall 2026 | unchanged |
 | 东莞市森大服饰 (senda) | Pom-pom star (family ACTIVE, couples DRAFT) | DELISTED | - | - | see incident below |
 Incident 2026-12-06, senda, pom-pom star: the maker's offer page returns 404 on two loads; the whole senda catalog (4 pages, 39 red designs viewed) has no relisted star design. Cause: supplier delisted the design (not a cancellation, no customer order affected as of the read). Action taken: CEO set pom-pom-star-family-matching-sweaters to 0 stock; the couples draft stays DRAFT. Counts as a supply-continuity incident, not maker-caused under rule 5 (no order failed). senda stays GOOD. Rule for experts: re-read every senda source offer before a seasonal push; senda removes designs.
+
+## Daily check 2026-12-06 14:10Z (CEO, read-only Admin; orders created since 2026-11-26; no order numbers)
+
+- 41 paid orders in the window: 22 fulfilled, 19 open, 0 cancelled, 0 refunded.
+- Fulfilled, hours from order to fulfilment: 34, 47, 48, 50, 58, 60, 64, 67, 70, 85, 88, 93, 93, 99, 99, 106, 109, 117, 123, 129, 134 (median about 88 h). At or under 48 h: 3 of 22.
+- Open more than 72 h (10): nordic-heart-reindeer family sweaters 236 h and 136 h; green-stripe dad and son swim trunks 216 h; tiered-ruffle maternity gown 168 h (made to order, 10-day rule); smiley-heart family sweatshirts 145 h; cream-heart mommy-and-me cardigans 127 h; pleated-ruffle maternity gown 99 h (made to order); paisley + green tropical-leaf swim trunks 88 h; jingle-bells-santa family sweaters 77 h; plaid-reindeer family pajamas 73 h.
+- Open under 72 h (9): 1 h to 59 h, normal.
+- By listing, fulfilled since the last cut: nordic-yoke family 5 (48, 60, 64, 99 h and one more), cream-heart cardigans 2 (106, 134 h), rainbow-hearts pajamas 2 (70, 123 h), red-cable-crew and red-striped-cuff daddy-and-me 1 each (67, 47 h), christmas-reindeer family 1 (50 h), sky-blue-stripe 1 (34 h), together-heart 1 (129 h).
+- Limit of this check: the maker side (purchase placed, maker dispatch) lives in BuckyDrop, which is signed out in the side browser, so the cause of each open order is not known here. No status changes proposed from this read alone; nordic-heart-reindeer stays at 0 stock (set 2026-12-06 06:16Z).
