@@ -234,3 +234,4 @@ ja Family knit body read: 26 bodies, 74 fixes (family-story calque, sweatshirt h
 ko Family knit body read: 28 bodies, 77 fixes (family-story calque, 커플룩→패밀리룩 on family bodies, sweatshirt not knit, '맞춤' read as custom-made on cable sweaters, brush-heart/nordic-half-zip machine text, argyle/yoke 패턴 not 프린트) at 20:44Z
 Family knit body native read (ru el ar hi he ja ko, 30 Family knits/sweatshirts) DONE 2026-12-06 20:45Z: 502 fixes, 7 commits; claim closed in AGENT_COORDINATION.
 2026-12-06 20:47Z es «combinen» restored on 5 couples sweaters (red-heart, nordic-half-zip, vintage-argyle, red-cable-crew, red-striped-cuff); readback 5/5, live 5/5. «Jerséis» request: couples red-heart es pair already «Suéteres»; batch 46's red-heart is Family's red-heart-family-matching-sweaters (still «Jerséis»), left to its owner.
+2026-12-06 claim: Double Heart couples sweatshirt DRAFT build (CEO go on reuse #1); builder ops/scripts/create-dhcs-double-heart-couples-sweatshirts.py.
