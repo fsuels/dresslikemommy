@@ -39,5 +39,22 @@
   "scope": "Northern winter only: Dec 1 to Feb 29 and not AU/NZ (dlm-southern-summer). Swap is Liquid-only; reverts itself on Mar 1. Summer collections untouched, published and indexable; header menu untouched.",
   "daddy_link_revert": "Not date-gated. When Daddy & Me reports flannel shirts listed, delete the 'Daddy & Me shirts holds only short-sleeve shirts' block in sections/curated-product-grid.liquid.",
   "rollback": "git revert <release commit> then ceo_worktree sync-theme --apply",
-  "remeasure": "2026-12-20: home tile clicks are not tracked separately; read sessions landing on /collections/sweaters and /collections/fall-winter from the home (Shopify referrer) and home sessions-to-cart."
+  "remeasure": "2026-12-20: home tile clicks are not tracked separately; read sessions landing on /collections/sweaters and /collections/fall-winter from the home (Shopify referrer) and home sessions-to-cart.",
+  "slot_4_family_sets": {
+    "added": "2026-12-06 (CEO)",
+    "before": {
+      "title": "Matching Family Sets",
+      "title_and_button_href": "/collections/family-sets",
+      "button": "See all family sets",
+      "intro_en": "Start with coordinated sets for vacations, photo days, birthdays and mommy and me pajama days.",
+      "note": "section settings in templates/index.json unchanged; their Shopify content translations untouched"
+    },
+    "after": {
+      "href": "/collections/family-sweaters (handle confirmed, 87 products)",
+      "title_key": "sections.home_category_copy.winter_sets_title",
+      "intro_key": "winter_sets_intro",
+      "button_key": "winter_sets_button"
+    },
+    "scope": "same northern-winter gate (Dec 1-Feb 29, not AU/NZ), only when the section's button link is /collections/family-sets; reverts itself Mar 1"
+  }
 }

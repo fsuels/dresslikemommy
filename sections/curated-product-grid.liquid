@@ -27,16 +27,31 @@
   # Northern winter (Dec 1 to Feb 29, not Australia/New Zealand): the vacation and swimsuit
   # sentence becomes a winter sentence (sweaters, sweatshirts, Valentine). Ends by itself on Mar 1.
   assign curated_today_md = 'now' | date: '%m%d' | plus: 0
+  assign curated_north_winter = false
   if southern != 'true'
     if curated_today_md >= 1201 or curated_today_md <= 229
-      assign curated_first_paragraph = curated_footer_body | split: '</p>' | first
-      if curated_first_paragraph contains 'vacation-outfits'
-        assign curated_winter_sweaters_url = routes.collections_url | append: '/sweaters'
-        assign curated_winter_sweatshirts_url = routes.collections_url | append: '/matching-family-sweatshirts'
-        assign curated_winter_valentine_url = routes.collections_url | append: '/valentines-day-matching-outfits-1'
-        assign curated_winter_paragraph = 'sections.home_category_copy.footer_winter_html' | t: sweaters_url: curated_winter_sweaters_url, sweatshirts_url: curated_winter_sweatshirts_url, valentine_url: curated_winter_valentine_url
-        assign curated_footer_body = curated_footer_body | replace_first: curated_first_paragraph, curated_winter_paragraph
-      endif
+      assign curated_north_winter = true
+    endif
+  endif
+  # The home "Matching Family Sets" block points at a collection of summer sets: in the same
+  # northern winter window it leads to the family sweaters collection with honest labels.
+  assign curated_title = section.settings.title
+  assign curated_intro = section.settings.intro
+  assign curated_button_label = section.settings.button_label
+  if curated_north_winter and section.settings.button_link == '/collections/family-sets'
+    assign curated_button_url = routes.collections_url | append: '/family-sweaters'
+    assign curated_title = 'sections.home_category_copy.winter_sets_title' | t
+    assign curated_intro = 'sections.home_category_copy.winter_sets_intro' | t | prepend: '<p>' | append: '</p>'
+    assign curated_button_label = 'sections.home_category_copy.winter_sets_button' | t
+  endif
+  if curated_north_winter
+    assign curated_first_paragraph = curated_footer_body | split: '</p>' | first
+    if curated_first_paragraph contains 'vacation-outfits'
+      assign curated_winter_sweaters_url = routes.collections_url | append: '/sweaters'
+      assign curated_winter_sweatshirts_url = routes.collections_url | append: '/matching-family-sweatshirts'
+      assign curated_winter_valentine_url = routes.collections_url | append: '/valentines-day-matching-outfits-1'
+      assign curated_winter_paragraph = 'sections.home_category_copy.footer_winter_html' | t: sweaters_url: curated_winter_sweaters_url, sweatshirts_url: curated_winter_sweatshirts_url, valentine_url: curated_winter_valentine_url
+      assign curated_footer_body = curated_footer_body | replace_first: curated_first_paragraph, curated_winter_paragraph
     endif
   endif
   # Daddy & Me shirts holds only short-sleeve shirts: until flannel shirts are listed, the
@@ -174,25 +189,25 @@
       id="{{ section_anchor_id }}"
     {% endif %}
     data-analytics-list-id="curated-product-grid-{{ section.id }}"
-    data-analytics-list-name="{{ section.settings.title | escape }}"
+    data-analytics-list-name="{{ curated_title | escape }}"
   >
     <div class="page-width section-{{ section.id }}-padding">
       <div class="curated-product-grid__header">
         <div class="curated-product-grid__heading-group">
-          {%- if section.settings.title != blank -%}
+          {%- if curated_title != blank -%}
             <h2 class="curated-product-grid__heading inline-richtext {{ section.settings.heading_size }}">
               {%- if section.settings.button_link != blank -%}
                 <a href="{{ curated_button_url | escape }}" class="curated-product-grid__title-link">
-                  {{ section.settings.title }}
+                  {{ curated_title }}
                 </a>
               {%- else -%}
-                {{ section.settings.title }}
+                {{ curated_title }}
               {%- endif -%}
             </h2>
           {%- endif -%}
-          {%- if section.settings.intro != blank -%}
+          {%- if curated_intro != blank -%}
             <div class="curated-product-grid__intro rte">
-              {{ section.settings.intro }}
+              {{ curated_intro }}
             </div>
           {%- endif -%}
           {%- if section.settings.show_supporting_note and section.settings.supporting_note != blank -%}
@@ -202,7 +217,7 @@
           {%- endif -%}
         </div>
 
-        {%- if section.settings.button_label != blank -%}
+        {%- if curated_button_label != blank -%}
           <a
             class="button button--secondary"
             {% if section.settings.button_link != blank %}
@@ -211,7 +226,7 @@
               role="link" aria-disabled="true"
             {% endif %}
           >
-            {{ section.settings.button_label | escape }}
+            {{ curated_button_label | escape }}
           </a>
         {%- endif -%}
       </div>
