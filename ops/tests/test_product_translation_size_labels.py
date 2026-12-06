@@ -108,6 +108,22 @@ def main() -> None:
     assert "Mamá S" in chart_restored
     assert "DLM localized size-chart fallback" in chart_restored
 
+    # A translated table id must not produce a second, appended chart.
+    for translated_id in ('<table id="tabella-dimensioni">', '<table id = "サイズチャート">', "<table>"):
+        renamed = translated_html.replace('<table id="size-chart">', translated_id)
+        kept = ensure_product_html_size_chart_coverage(source_html, renamed, "es", girl_context)
+        assert kept.count("<table") == 1
+        assert '<table id="size-chart">' in kept
+        assert "DLM localized size-chart fallback" not in kept
+        assert "Niña 5 años" in kept
+        assert ensure_product_html_size_chart_coverage(source_html, kept, "es", girl_context) == kept
+
+    # Two charts already present for a one-chart source: nothing more is added.
+    doubled = ensure_product_html_size_chart_coverage(
+        source_html, translated_html.replace('id="size-chart"', 'id="x"') * 2, "es", girl_context
+    )
+    assert doubled.count("<table") == 2
+
     product = RecentProduct(
         product_gid="gid://shopify/Product/1",
         product_id="1",

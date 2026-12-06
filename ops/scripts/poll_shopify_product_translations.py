@@ -1612,6 +1612,27 @@ def has_size_chart_table(html: str) -> bool:
 TABLE_ID_ATTR_RE = re.compile(r"\bid=[\"']([^\"']+)[\"']", flags=re.I)
 
 
+ANY_TABLE_OPEN_RE = re.compile(r"<table\b[^>]*>", flags=re.I)
+
+
+def restore_size_chart_table_tags(source_html: str, translated_html: str) -> str:
+    """Machine translation sometimes translates the table id ("tabella-dimensioni"), so the chart is no longer
+    recognised and a second copy gets appended. When both bodies hold the same number of tables, put the source
+    opening tag back on each translated size-chart table."""
+    if not source_html or not translated_html:
+        return translated_html
+    source_tags = ANY_TABLE_OPEN_RE.findall(source_html)
+    if not source_tags or len(source_tags) != len(ANY_TABLE_OPEN_RE.findall(translated_html)):
+        return translated_html
+    remaining = iter(source_tags)
+
+    def swap(match: re.Match[str]) -> str:
+        source_tag = next(remaining)
+        return source_tag if "size-chart" in source_tag.lower() else match.group(0)
+
+    return ANY_TABLE_OPEN_RE.sub(swap, translated_html)
+
+
 def size_chart_table_key(table_html: str, fallback_index: int) -> str:
     open_tag = (table_html or "").split(">", 1)[0]
     id_match = TABLE_ID_ATTR_RE.search(open_tag)
@@ -1692,6 +1713,7 @@ def rebuild_product_html_size_chart_tables_from_source(
     if not source_html or not translated_html or not has_size_chart_table(source_html):
         return translated_html
 
+    translated_html = restore_size_chart_table_tags(source_html, translated_html)
     localized_source_html = repair_product_html_translation(
         source_html,
         source_html,
@@ -1728,6 +1750,9 @@ def ensure_product_html_size_chart_coverage(
         ensure_size_chart=False,
     )
     if has_complete_size_chart_table_coverage(source_html, repaired):
+        return repaired
+    # Never append a second chart when the translation already holds as many tables as the source.
+    if len(ANY_TABLE_OPEN_RE.findall(repaired)) >= len(ANY_TABLE_OPEN_RE.findall(source_html)):
         return repaired
 
     source_fragment = extract_missing_source_size_chart_fragment(source_html, repaired) or extract_source_size_chart_fragment(source_html)
@@ -1766,7 +1791,7 @@ def repair_product_html_translation(
 
     repaired = repair_product_html_size_labels(
         source_html,
-        translated_html,
+        restore_size_chart_table_tags(source_html, translated_html),
         locale,
         product_context=product_context,
     )
