@@ -57,3 +57,15 @@ Scope: ACTIVE products in the collections daddy-and-me, daddy-me, daddy-me-t-shi
 
 ## Recommendation
 The 2 tee + onesie sets (Top Dad, Big Trouble) sold on 2026-12-05/06 and have no registered source: find their maker first (order history in BuckyDrop or an image search at the next 1688 turn, at most 5 listings per turn per TEAM.md). Next the green-stripe swim trunks (9 units), then the summer shirts and swim sets before spring. Unsold no-source listings: verify in R-order at later turns; archive only after a failed search, never one that sold in 60 days without the CEO.
+
+## Repo rescue (2026-12-06, before spending 1688 pages; CEO order)
+Read-only search of the old Shopify exports (2026-04-28 variant export with tags, IMPORT_READY export, March product exports, translation exports), audit packets, ops files, store image file names and git history. Source ids went only to the private source index. Pairing by Shopify product id on the same export row, never by SKU.
+| listing | found | shop name | confidence | evidence (no ids) |
+|---|---|---|---|---|
+| big-trouble tee + onesie | yes (2 offers: dad piece and baby piece) | not stated | high | offer links stored as product tags in the 2026-04-28 variant export, on the same Shopify product id as the live listing; confirm by photo at the next 1688 turn |
+| top-dad tee + onesie | yes (1 offer) | not stated | high for the link, unknown which piece it covers | same: product tag on the same product id; only one link, so the other piece is unsourced. Note: this listing shares an old SKU prefix with big-trouble, so the SKU proves nothing |
+| green-stripe swim trunks (9 u.) | no | - | - | no tag, no listing file; SKUs start with 13-digit numbers that look like 1688 SKU ids (SKU only = not evidence) |
+| green-tropical-leaf swim shorts | no | - | - | same as green-stripe (same day, same SKU style) |
+| classic paisley swim trunks | no | - | - | same SKU style (2024 listing); no tag |
+| 6 tropical/floral/hawaiian cotton shirts (created 2026-03-03) | no | - | - | no tag, no SKU, store-made images only (no 1688 image names); first repo trace is 2026-05 audits |
+Result: 2 found (high), 0 weak, 9 not found. Next 1688 turn (4 offer pages, CEO order): open the 2 big-trouble offers to confirm by photo (2 pages), then image-search the green-stripe swim trunks hero (best seller of the rest), then one tropical shirt hero; top-dad only if Calidad has not pulled it.
