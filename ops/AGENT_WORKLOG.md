@@ -57905,3 +57905,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - Each gets a generated head-to-shoes family photo on a snowy path at #2 (same family and colour split as the hero) and a print close-up cropped from its own flat lay at #3. The hero and variant links are unchanged (readback). 200 alt translations registered. On mobile, jingle-bells shows the new photo at 2/7.
   - Receipt: `ops/category-team/receipts/family-christmas-photo-depth-2026-12-06.json`.
   - Spanish size labels: Daddy & Me's scan found 29 neutral "Child" sizes shown as "Niño … Años" on teddy-bear, red-truck, nordic-hearts, pumpkin-patch and cozy-fleece. I registered the store standard "Infantil N años" (readback 29/29; the /es storefront shows "Infantil 2 años …"). Receipt: `ops/category-team/receipts/siblings-es-neutral-size-labels-2026-12-06.json`.
+
+- 2026-12-06T02:24Z Mommy & Me: height-based child size labels on 3 dresses (closeout PASS), hero variant links on 3 listings, winter-first mommy-and-me collection order, chart-fix approval packet ops/category-team/state/mommy-chart-fixes-approval-2026-12-06.md.
