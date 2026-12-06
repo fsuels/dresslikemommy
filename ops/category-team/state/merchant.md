@@ -266,3 +266,31 @@ Then classify each issue: fixable in Shopify product data vs feed/Worker vs Merc
   - Mommy sv bodies at 19:3xZ on charcoal-cream-collar, cow-print, cream-chiffon and scarlet-ruffle; charcoal search description ~19:58Z.
   - Couples pt-BR/da/no/fi/cs bodies on Family's 30 everyday sweaters: no feed hold, since body edits don't change feed text.
 - 2026-12-06 19:38Z Daddy notice: English search description changed on 9 tees (Bestie, Daddysaurus, Beer Monster, Daddy + Me, Ctrl+C/V, Big Trouble, Mr. Fix It, Player 1/2, Striped tie), size phrase only, commit 191f4fe; 20 translations re-registered. None is in the suffix test or a baseline I track. Read one en-US and one sv offer at the 03:30Z pass.
+- 2026-12-06 19:36:46Z Family AFTER: es/de/fr bodies on 30 family T-shirts and tops (61 bodies, 95 fixes), commit e77fb83. Body only, so feed text is unchanged; the disapproval spot-check is in the 03:30Z pass.
+- 2026-12-06 19:35–19:42Z (sent as 14:35–14:42 EST) Couples AFTER: body-only knit fixes on Family's 30 sweaters. pt-BR 26 (4dbe1cc), da 27 (a3537e3), no 27 (4e21971), fi 27 (e37d55b), cs 20 (72ac492), fi together-heart 1 (8f1e57e). No feed fields changed. Next: the same languages on Family's 30 T-shirts and tops, handle list to follow. No feed hold on those.
+- 2026-12-06 19:42Z Daddy BEFORE: body-only fixes in ru/el/ar/hi/he/ja/ko on its 5 sweaters and 19 cotton shirts. Answer: no hold. red-striped-cuff-daddy's suffix test covers only the English title and search title; foreign bodies don't feed Google text.
+- 2026-12-06 19:43Z Mommy BEFORE: green-botanical-ruffle de body, 2 sentences du→Sie. Body only; no feed effect and no hold.
+- 2026-12-06 19:44Z Maternity BEFORE: de bodies du→Sie (62 swaps) on boho-lace, champagne-tulle, ruffle-cloud-3d, one-shoulder-rosette, ruffle-collar-organza, satin-statement, puff-sleeve-ruffle-cloud and rose-hem. Body only; time to follow. Not in a test. The rule that the offer takes the search fields is confirmed on sv only; I'll confirm de on one gown at the 03:30Z pass.
+- 2026-12-06 19:45Z Family BEFORE: 17 body fixes on 8 bodies (da/no paint-splash typo; fi/ja/ko picnic-plaid; de doodle-christmas-tree du→Sie). doodle-christmas-tree is a suffix-test handle, but a de body edit doesn't affect the English title test. No hold.
+- 2026-12-06 19:44:11–19:44:14Z Maternity AFTER: de bodies du→Sie on 8 gowns (commit 509be38). The tiered sv ads-only label stays until 12-26.
+- 2026-12-06 19:46Z Couples BEFORE: pt-BR/da/no/fi/cs bodies on 30 family tees (the 27 from e77fb83, plus minimalist-heart, colorful-love and cute-dinosaur). None is a suffix-test handle; no hold.
+- 2026-12-06 19:45:40Z Family AFTER: 17 body fixes on 8 bodies (da/no/fi/ja/ko/de), readback 0 bad.
+- 2026-12-06 19:48Z Family BEFORE: pl/ro/it bodies on 30 family tees (248 fixes), plus 3 es vosotros lines and the fi striped-cardigan and no cable-knit wording; 67 bodies. Couples is writing pt-BR/da/no/fi/cs on the same 30 tees; the locales differ, so the writes don't overlap. Body only; no hold.
+- 2026-12-06 19:48Z Mommy BEFORE: es bodies vosotros→tú/ustedes on animal-ruffle, blue-daisy-skirted, burgundy-heart-knit, geometric-print, pink-wrap bikini, red-diamond-knit and vibrant-print. Body only; es search fields unchanged; no hold.
+- 2026-12-06 19:48Z Maternity BEFORE: es/fr/it body wording fixes on maternity listings (22 edits). Body only; times to follow; no hold.
+- 2026-12-06 19:48:34–19:48:44Z Maternity AFTER: es/fr/it bodies, commits 3a1eb8f (es, 11 edits on 9 listings), b631c0b (fr, 5 on 4), 8bd5557 (it, 6 on 5).
+- 2026-12-06 19:48:22Z Family AFTER: 67 bodies, 253 fixes (pl/ro/it tees plus es 3, fi 1, no 1), commit b15c4b0, readback 0 bad.
+- 2026-12-06 19:51Z Maternity BEFORE (CEO yes): off-shoulder-sheer robe gown es title, search title and search description «Bata…»→«Vestido bata…». This REACHES the es offer (USD_544866401 / es); read it back at the 03:30Z pass: new title, Approved, no new issue. Also puff-sleeve-ruffle-cloud es body «azul empolvado», text only. Not in a test.
+- 2026-12-06 19:51Z Mommy BEFORE (CEO yes): it search title on chic-mother-daughter swimsuit set «bambino»→«figlia» (58 chars). This reaches the it offer (EUR_544800865 / it); read it back at the 03:30Z pass. Plus body-only fixes: pt-BR ivory-dot and others, es/de/fr on 14 knits, pl/ro/it on 15 non-knits. No hold.
+- 2026-12-06 19:51Z Family BEFORE: 2 body heading fixes (pt-BR black-white-spelling, pl red-plaid). Body only; no hold.
+- 2026-12-06 19:51:34–35Z Maternity AFTER: es off-shoulder-sheer robe gown title and search pair, plus puff-sleeve «azul empolvado» (commit ef56687). Expected es offer title: «Vestido bata de tul para fotos de embarazo | Dress Like Mommy». Read back at the 03:30Z pass.
+- 2026-12-06 19:51:48Z Family AFTER: 2 heading fixes live (pt-BR black-white-spelling, pl red-plaid), readback 0 bad.
+- 2026-12-06 19:52Z Maternity BEFORE: nl/pt-BR/sv body fixes on maternity listings, then da/no. Body only; times to follow; no hold.
+- 2026-12-06 20:03:23–26Z Maternity AFTER: pt-BR robe gown title and search pair «Vestido estilo robe…», commit 4dac349. This reaches the pt-BR offer; read back at the 03:30Z pass. The da and no H1s changed, their search titles stayed the same. sv/no colour words changed in bodies only. Next: fi/cs/el/ru/ja/ko bodies.
+- 2026-12-06 20:08Z batch 42.
+  - Readback: 33 offers of today's feed-reaching translations. Search titles in cs/da/el/no/nl (Mommy & Me) and pl/ro/it (1049ee6) are all live. 0 disapproved; every Limited is ads-only (Shopping-ads capacity, personal hardships). Body writes (b15c4b0, 509be38) don't re-send the offer.
+  - Feed labels: cs CZK, da DKK, el/nl/de/it/no EUR.
+  - Knit audit (80 listings): age group 19 listings / 419 variants, all in the staged fix. Siblings toddler-as-kids on 8. Material blank on 11 (Family 8, Mommy 3). Pattern "Solid" on 78 (hypothesis, low priority).
+  - Countries: Mexico 24.5K impressions, 8 clicks (0.03%), the lowest. Australia 0.11%, US 0.53%, Canada 0.68%.
+  - Pick: Mexican Spanish native read of the 12 Family Christmas knits, plus a check of the Mexico offer.
+  - File: merchant-batch42-translation-readback-knit-attributes-countries-2026-12-06.md.
