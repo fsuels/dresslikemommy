@@ -410,3 +410,4 @@ Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (
 
 - 2026-12-07 he blog step (1) done: 104 rows / 55 writes / 37 articles (Couples batches 2-7 + sweep), all read back; 4 insert pages live-checked 200. Receipt ops/organic/receipts/2026-12-07/daddy-he-blog-apply/. Open: retranslations wait for SEO written release; batch 8 needs CEO scope; row 154 duplicate skipped.
 - 2026-12-07 he blog step 2: Couples batch 8 (12 rows/5 writes), 3 full he retranslations (15 fields; SEO written release), alt «מסטלים» fix, «Sky Sky Stripe» fix; word scan of 127 articles: 0 misuses left. Receipt ops/organic/receipts/2026-12-07/daddy-he-blog-apply-2/. Open: navy-gingham-bow he product title (Mommy owner).
+- 2026-12-07 Calidad §113 PASS on 31acbac; fixed its 2 older he tag gaps (mommy christmas guide link, 3 maternity captions); appended to receipt daddy-he-blog-apply-2.

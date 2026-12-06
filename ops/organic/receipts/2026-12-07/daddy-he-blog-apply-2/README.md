@@ -45,3 +45,9 @@ The first column is Calidad's baseline. Step 1 (the receipt `daddy-he-blog-apply
 
 - **navy-gingham-bow-mommy-and-me-cardigans:** the live he product title puts the check pattern on the ruffle. The English is "Navy Gingham Bow … Ruffle-Trim Knit".
 - The guide's link text equals that title, so this is a product-title fix for the owner.
+
+## Addendum: Calidad §113 tag gaps (older, fixed after the PASS of 31acbac)
+
+- **mommy-and-me-christmas-outfits-guide:** the English links «family Christmas sweaters guide»; the he sentence had no link. The same link is now on «המדריך שלנו לסוודרי חג המולד למשפחה».
+- **maternity-christmas-family-photo-outfits:** the 3 picks had no captions. Each caption is now the live he product title, the same text as the image `alt` (these titles have no dash, so there is no short form).
+- Both bodies now have the same tag sequence as the English. Both were read back, and both pages return 200 live.
