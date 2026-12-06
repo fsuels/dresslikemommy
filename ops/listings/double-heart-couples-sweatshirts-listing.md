@@ -123,7 +123,7 @@ Our record of the offer (read 2026-11-26): small red EMBROIDERED double heart on
 
 | Re-read result | What changes |
 |---|---|
-| Heart is embroidered (record says so) | EN body «Print:» line: «A small double heart sits on the left chest» → «A small embroidered double heart sits on the left chest»; same sentence in 20 locales (body only); add tag «Embroidered». Title, SEO, alts, images: no change. |
+| Heart is embroidered (record says so) | Run `python3 ops/scripts/apply-dhcs-embroidered.py` (dry run), then `--apply`. Rows: `ops/listings/double-heart-couples-sweatshirts-embroidered-rows.json`. EN «A small double heart» → «A small embroidered double heart» (label «Print:» kept, as on red-heart couples); 20 locales get the word for embroidered and the house label for embroidered motifs copied from red-heart couples (e.g. de Muster, es Motivo); tag «Embroidered». Title, SEO, alts, images: no change. Dry run 2026-12-07: 21/21 bodies, every find unique. |
 | Heart is printed | No change. |
 | Fleece SKU still offered with a fleece inside | No change; fulfilment orders the FLEECE SKU only (the spring-autumn SKU is thinner and cheaper; never substitute). |
 | Fleece SKU gone or not fleece inside | Remove «fleece-lined» from: EN body first line and «Print:» line, SEO description, and the same three places in 20 locales; ko meta wording (Calidad §79) goes with it. Price floor drops (unit cost falls), so recheck. |
