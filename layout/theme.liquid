@@ -244,6 +244,11 @@
       assign collection_eu_title = collection_eu_title | strip
       if collection_eu_title != blank
         assign resolved_page_title = collection_eu_title
+        if collection.handle == 'couples'
+          unless resolved_page_title contains shop.name
+            assign resolved_page_title = resolved_page_title | append: ' | ' | append: shop.name
+          endunless
+        endif
         assign append_shop_name_to_title = false
       endif
     endif
