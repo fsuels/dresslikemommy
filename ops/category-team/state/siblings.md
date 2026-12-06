@@ -132,3 +132,19 @@ Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/wint
 - 2026-12-06 PM3 (CEO yes): siblings collection reordered (Valentine/winter siblings first, teddy-bear #5, top family sellers #6-7, nordic-heart-reindeer sold out at 19/24). Top-12 stock checked just before; admin and live readback match. Receipt siblings-collection-order-2026-12-06.json. Family Matching told. Search title/description proposals for the 8 active listings (en/es/de/fr) in the CEO notes folder, not written.
 - 2026-12-06 PM4 (CEO yes): search title + description rewritten on burgundy-heart, red-diamond, cable-knit, navy-raglan, pumpkin (en together; es/de/fr approved text; 17 locales translated from the new English); admin 0 outdated, live en/es/de/fr match. Christmas 3 untouched until 2026-12-20. Re-measure 2027-01-03. Receipt siblings-seo-titles-2026-12-06.json.
 - 2026-12-06 PM5 (CEO health check): nordic-heart-reindeer (0 stock) moved from 19 to 24/24 in siblings-matching-outfits; others unchanged; admin + live readback. Receipt updated.
+
+## Assortment gaps for January-February (CEO, 2026-12-06; Google autocomplete read 2026-12-06)
+Rules for all three: kids 90/100-140 cm or wider in a unisex or boy+girl cut of the same design, no sleepwear wording or 家居服/睡衣 cut, no brand, licensed character, logo or big lettering, release 2026, 48 h, MOQ 1, photo per colour. Skip if the same design is already a Family or Siblings listing.
+1. Plain matching sweatshirt (first pick). Solid-colour kids crewneck or hoodie in many colours (red, pink and cream for Valentine; navy, gray, sage for spring), sold one per child.
+   - Google: en "matching sibling sweatshirts", "matching sibling hoodies", "brother and sister matching hoodies"; es "sudaderas a juego hermanos"; de "geschwister pullover partnerlook"; fr "sweat frere et soeur", "pull assorti frere et soeur".
+   - 1688: 儿童纯色卫衣 圆领 男童女童 2026 ; 儿童 纯色 连帽卫衣 兄妹装 2026春
+   - Why first: the widest search family in all four languages, light (low freight), sells from January through spring, and the red/pink colours also cover Valentine's Day.
+2. Valentine brother/sister top. Kids crewneck sweatshirt or long-sleeve tee with a heart print only (no words), red/pink/white; lighter than the two Valentine knits already live.
+   - Google: en "matching sibling valentine outfits", "brother and sister valentine shirts", "brother and sister valentine's day pictures"; es "conjunto para hermano y hermana", "ropa san valentin niños"; de "geschwister partnerlook junge mädchen", "valentinstag outfit kinder"; fr "tenue frere et soeur assorti", "tenue saint valentin enfant".
+   - 1688: 兄妹装 情人节 爱心 卫衣 儿童 2026 ; 儿童 爱心印花 长袖T恤 兄妹装 春
+   - Timing: must be live by early January (orders by about 2027-01-25 for delivery before February 14).
+3. Early-spring set. Cotton two-piece daywear (striped long-sleeve top plus trousers, or a light knit cardigan) for spring photos; boy and girl version of the same print.
+   - Google: en "sibling matching spring outfits", "sibling spring picture outfits"; es "ropa hermanos iguales niño y niña"; de "geschwister outfit junge mädchen"; fr "vetement frere et soeur assorti".
+   - 1688: 兄妹装 春季 2026 新款 纯棉 套装 外出服 ; 儿童 条纹 长袖T恤 兄妹装 2026春
+   - Watch: two-piece cotton sets are often pajama cuts; take only street wear (外出服), never 家居服.
+Notes: no Spanish, German or French autocomplete exists for "Valentine + siblings" or "spring + siblings" (empty), so those languages ride on the general sibling phrases. These searches run after the TURN plan's maker pages (腾云鸽 list + 3 new makers), only if pages remain.
