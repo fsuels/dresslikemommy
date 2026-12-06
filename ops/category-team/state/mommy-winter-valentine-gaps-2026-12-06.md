@@ -26,3 +26,9 @@
 - Sleepwear: hold.
 - Fleece sweatshirts: Family and Siblings already cover them.
 - Anything from a maker under 5 years or without a 48 h promise.
+
+## CEO decision (2026-12-06 evening)
+- Items 1 (依曼 red or pink long-sleeve dress) and 2 (依曼 or 涟可 winter knit dress) are approved, in that order.
+- Item 3 (senda pink knit) is **cut**: senda is WATCH and no new senda listing gets activated.
+- That page goes to a second 依曼/涟可 option, or to one new maker that passes the strict gate.
+- **SEO brief (same day):** the mommy-and-me dresses collection has only 2 winter dresses out of 37. Add corduroy and plaid/tartan without a Christmas print, plus dress + cardigan sets, to the search terms. Send the handles to SEO once they're live.

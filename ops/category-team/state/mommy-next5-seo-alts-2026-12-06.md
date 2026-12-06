@@ -50,3 +50,43 @@
   - Argyle photos show mom in GRAY and daughter in NAVY with red diamonds. The old alts said "matching Argyle sweaters", which hid that.
   - 140 translations (7 × 20). One stale pt-BR translation was forced; it is live on /pt/.
 - **For the CEO (English, not touched):** the elegant-beige English SEO description says "Kids 2 to 14 years". The size options run Child 1-2 to 11-12 Years, so the English is wrong.
+
+## elegant-beige English size fix (CEO yes, 2026-12-06 evening)
+- The English search description said "Kids 2 to 14 years"; it now says "Kids 1 to 12 years". The title is unchanged and was re-sent together with the description.
+- All 20 translations were re-registered against the new digest: 17 changed 2–14 → 1–12, and es/de/fr were already 1-12.
+- Readback: 20/20, 0 outdated. Live check on en, es, it, ja and he.
+- Receipt: `ops/organic/receipts/2026-12-06/mm-next5c-seo-alts/beige-en-size-fix.json`.
+
+## Round 3: the next 5 (applied 2026-12-06 evening, same format)
+
+| Listing | Impressions 28d | Clicks |
+|---|---|---|
+| burgundy-ruffle | 31 (ko 21) | 7 |
+| sunshine-yellow maxi | 27 (el 25) | 2 |
+| navy-gingham-bow | 24 | 6 |
+| golden-daisy set | 23 (es 21) | 4 |
+| pastel-watercolor | 22 | 5 |
+
+- **Search pairs:** es/de/fr 15/15 in admin, live 5/5. Fixed on the way: es "Vestidos Maxi para Mamá y Bebé" on the yellow mother-daughter maxi.
+- **Golden-daisy pairs** now name the pieces (mustard halter top, ivory eyelet pants), say they are sold separately, and give the real sizes (Child 1-2 to 9-10, Mother S-L).
+- **English alts:** 9 rewritten from the photos (burgundy #2–#4, golden-daisy #1–#6); readback 9/9.
+  - Golden-daisy's old alts said "floral pants"; the pants are ivory eyelet.
+- **Alt translations:** 180 (9 × 20); result in the receipt folder.
+- **Left as is:** the sunshine-yellow, navy-gingham-bow and pastel-watercolor alts already describe their photos.
+- **12-26 list addition:** navy-gingham-bow #2 and #6 have pastel Easter-egg props. They come after the winter cover, so they stay until after the Merchant image test.
+- **English not touched:** golden-daisy's English search description says only "Kids and mom sizes". That is vague, not wrong.
+- Re-measure on 2026-12-27.
+- **Alt translations result:** 180/180. 179 went in the first run; 1 Finnish alt was rejected as too long, then shortened and applied. 0 user errors, 0 readback mismatches.
+
+## Batch-18 length fixes (CEO, from Calidad) + same check on my own pairs
+- **Rule:** es/de/fr search titles ≤65 characters including " | Dress Like Mommy", descriptions ≤155. Translations only, English untouched. Each title and description re-sent together.
+- **Batch-18 list:** 23 pairs.
+  - Swimsuits rainbow-trim, animal-ruffle, tropical-zip, ring-accent and geometric-print, plus the sunflower maxi: titles were 71–108, now 56–65.
+  - Ring-accent descriptions: "2T to 12T" → "2 to 12 years", matching the size options.
+  - Charcoal de/fr and powder-blue es/fr shortened.
+  - Cream-heart de description 158 → 155.
+  - Readback 23/23.
+- **Same check on all 19 Mommy & Me listings I wrote pairs for today:** 16 more over the limit, mostly my own rounds 2–3. All fixed; readback 16/16. Re-scan: 0 titles >65, 0 descriptions >155, 0 outdated.
+- **Polka-dot (WATCH 66):** es/de/fr are already 52–59. The 66 is the English title, which stays untouched.
+- **Receipts:** `mm-next5c-seo-alts/batch18-length-fix.json` and `today-pairs-length-fix.json`.
+- **Lesson:** check the 65/155 lengths before applying any pair. Round 3 went live with 71–74 titles before this check.

@@ -273,3 +273,5 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
   - black-and-white-stripe photo #5 has a pastel Easter backdrop in a winter gallery. Decide whether to move it to the end.
   - Variant-photo relinks stay frozen until then.
 - 12-27: re-measure the SEO pairs (4 from the first batch plus these 10).
+- 2026-12-06 evening: elegant-beige English "Kids 2 to 14" → "1 to 12" with 20/20 translations current. Batch-18 title lengths fixed (39 pairs, all ≤65/155). Round 3 of the next-5 SEO pairs and alts is done (burgundy-ruffle, sunshine-yellow, navy-gingham-bow, golden-daisy, pastel-watercolor). CEO cut senda from the gap list. 12-26 list: + navy-gingham-bow Easter-egg photos #2/#6.
+- **Reactivation note (Calidad):** chic-one-shoulder-striped-ruffle-swimsuit (ARCHIVED) mixes Japanese size labels. Unify them before any reactivation.
