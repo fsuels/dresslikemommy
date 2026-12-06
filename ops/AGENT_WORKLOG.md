@@ -58565,3 +58565,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 - double-heart-couples-sweatshirts (DRAFT) ko body + meta_description: «기모 안감» (lining) → «안쪽이 부드러운 기모 처리된» / «안쪽 기모» per the CEO fleece rule; readback OK, not outdated. Seed updated. Receipt: ops/category-team/state/receipts-couples/dhcs-ko-fleece-calidad79-2026-12-06.json. DRAFT, so no feed change.
 - READ-ONLY for owners (nothing written on their listings): Family third set hi/es/ja/ko 206 findings sent to Family; Maternity 31 active gowns hi/ja/ko/ar/he 2 fixes plus 3 colour-line-vs-variant conflicts sent to Maternity. Files in the CEO notes folder.
+
+- 2026-12-06 22:20Z Family part 115: applied 342 wrong-word fixes in 132 translated body_html (29 listings, 17 locales) after CEO go; slogans kept English, hi markup attributes restored to EN, ru ivory-stripe-cargo fabric nit (Calidad §77); 5 held stay held; parity bad 0; readback clean; rollback in ~/.config/dresslikemommy/rollback.
