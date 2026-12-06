@@ -1,5 +1,9 @@
 # Agent Coordination Registry
 
+## Blog article family-christmas-photo-outfits-2026: sv/da/no retranslation (Experto Maternity) — 2026-12-06
+
+Status: ACTIVE. CEO assignment (2026-12-06). **Scope:** only blog article family-christmas-photo-outfits-2026 (blog news), only locales sv, da, no; fields body_html, summary_html, meta_title, meta_description. Title, English, every other locale, theme and products untouched. **Order:** da and no first, the delivery-time truth sentence (old 12-19 / 19-29 days, not in the English) at once; full retranslation to the current English after Experto SEO answers; then sv. If Experto SEO is writing or measuring a locale, only the truth sentence there. Experto SEO told before the first write. **Guards:** tags, links (locale prefix) and image tags identical to the English; digits = English; no pajamas; write only if value and digest still match the earlier read; readback; live check; before/after receipt to Experto Calidad. Receipts: ops/category-team/receipts/maternity-2026-12-06/xart3-<locale>.json. Yields at once on the CEO TURN de 1688.
+
 ## Hebrew blog-article translations (Experto Daddy & Me) — 2026-12-07
 
 Status: ACTIVE. CEO assignment (2026-12-07).
