@@ -1,0 +1,6 @@
+- 2026-12-05T22:30Z five leads for the next mommy-and-me 1688 turn, from 90-day numbers (landing sessions / cart sessions / orders):
+  1. Button-up knit cardigan for mother and girl with a small all-over heart print (Cream Heart cardigan is the category's best seller: 76/8/6). Look for a 2026 twin in red or pink hearts on cream for Valentine, MOQ 1, 48 h.
+  2. Red or burgundy cardigan for mother and girl with a lace or ruffle collar or cuff (Burgundy Ruffle 50/4/2, Red Cable cardigan 51/5/0, Red Lace Bow 55/2/0). Red knits with a soft feminine trim draw carts; prefer plain knit, no emblem.
+  3. Snug-fit long-sleeve cotton button-up pajamas for mother and child with a small print (Autumn Woodland Bunny 3 orders, Rainbow Hearts 3, Confetti Dots 2). Valentine hearts or spring florals, children's sizes snug-fit only (no loose sleepwear).
+  4. Puff-sleeve polka-dot midi dress for mother and girl, released in 2026, in pink or white (Polka Dot 61/5/0 is the most-carted dress; Ivory Dot 22/1/2). This is for the spring Easter and Mother's Day window; list early so it can index before March.
+  5. Breton or colour-stripe pullover knit for mother and child (Black and White Stripe 48/4/1). Spring-weight cotton blend, crew neck, plain stripe, no logo.

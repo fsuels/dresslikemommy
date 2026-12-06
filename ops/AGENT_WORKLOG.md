@@ -57852,3 +57852,4 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
   - Unit 4, Valentine: all 7 listings that truthfully fit (red, pink or hearts) are already tagged and in the Valentine collection. nordic-hearts is a Christmas design, so it is not tagged. Handles sent to SEO, and the pajama hold was added to the shared guide notes.
   - Unit 5: the next 1688 turn queue is in the private notes (heart image search, sweatsuits/joggers, hoodies).
   - Rollback: reorder the collection back to before_order in the receipt.
+- 2026-12-06T00:30Z mommy-and-me (Claude): night unit 4 (202 translations) plus the CEO and Calidad queue: red diamond fabric field corrected to the stated viscose blend; Knit-knit alts; puppy variant photos; red-resort small image removed; size labels on 2 dresses (closeout PASS); fabric field on 22 listings; first photo reordered on 6; supplier notes removed from 60 translations. Receipts ops/organic/receipts/2026-12-05/mm-*.
