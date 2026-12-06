@@ -79,3 +79,27 @@ Every change below was read back in Admin. Before-states are in `media_changes_p
   - Live readback over every family listing in 20 locales: 0 outdated body_html, meta_description or product_type. 34 listings keep meta_title outdated by rule (frozen on live listings).
   - Cache seeds are saved in the job folders. They were not merged, because another expert's poller was running.
 - **Colour truth for the CEO:** colorful-i-love sells "Yellow", but its 15 Yellow variants show the red photo. The only extra colour photo is pink, and the listing sells no Pink. Recommendation: make Yellow unpurchasable until a maker read.
+
+## Part 5 (2026-12-06T03:10Z)
+
+1. **Together-heart:** the winter hero (Calidad PASS) is now the first photo, linked only to the 14 Red variants.
+2. **Batch 4, 11 listings,** applied per Calidad's link plan:
+   - all variants linked on denim, heart-patch, cat-parade and blue-plaid-reindeer pajamas;
+   - White only on brushstroke, happy-flower, beautiful-rainbow and colorful-love;
+   - tropical-palm-floral, seaside-blue-plaid and battery were moved first with their old links kept.
+   - Readback: featured photo correct on all 12; 0 variants without a photo.
+3. **colorful-i-love:** the 15 Yellow variants are set from 100 to 0 available (CEO order).
+   - Readback: none for sale; the other 60 are unchanged; the default variant stays White.
+   - Restore: set them back to 100.
+4. **Hero fix:** the colorful-i-love hero had a neck blotch. The same photo was retouched and upscaled to 1404x2496, then uploaded last; the failed copy was deleted. It is first only after Calidad PASS (then Blue variants only).
+5. **matching-family-sweatshirts:** good-luck-smile moved from manual position 20 to 24, so 3 active cards now sit between it and moon-and-star.
+6. **Pom-pom-star (source delisted, paused):** moved last in 6 manual collections where it was in the first 24:
+   - daddy-and-me, daddy-me, family-sweaters, christmas-sweaters, christmas-tops, thanksgiving.
+   - popular-family-matching is sorted newest first, so it was not moved there.
+   - SEO's receipt `ops/organic/receipts/2026-12-06/pom-pom-star-removal.json` covers the guide picks.
+   - The maker incident is written in `ops/sourcing/VENDOR_TRACK_RECORD.md`, and the replacement search is first on the 1688 list.
+7. **No write needed:**
+   - The Couples cross-links on red-heart, vintage-argyle and nordic-half-zip family already put the couples version first.
+   - The brush-heart DE meta title is already single and current.
+
+Before-states and rollback: `media_changes_part5.json`.

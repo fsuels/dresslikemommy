@@ -57915,3 +57915,16 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Supplier notes removed from 18 translations. 23 listings' outdated descriptions and meta descriptions refreshed (469 translations). Readback: 0 outdated on family listings except frozen meta_title.
 - Merchant: Cotton set on 16 listings; unsupported fabric cleared on 2; navy-raglan size attribute set; 2 images under 500 px removed. Labels fixed: rainbow "Mother L"; Italian Baby sizes.
 - Evidence: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/README.md` (Part 4), `media_changes_part4.json`.
+
+## 2026-12-06T03:10Z - Family Matching night queue, part 5: heroes applied, Yellow pause, pom-pom-star demotion (family-matching expert, Opus)
+- Applied after Calidad PASS:
+  - together-heart winter hero first, 14 Red linked;
+  - 11 batch-4 heroes per the link plan.
+  - Readback: featured photo correct on all 12; 0 variants without a photo.
+- colorful-i-love: 15 Yellow variants at 0 available (CEO). Readback: 0/15 for sale, the other 60 unchanged, default White. Its hero was retouched (neck blotch) and uploaded last; it waits for Calidad.
+- good-luck-smile is 3 active cards past moon-and-star in matching-family-sweatshirts.
+- pom-pom-star:
+  - moved last in 6 manual collections;
+  - senda incident written in VENDOR_TRACK_RECORD; the replacement search is first on the family 1688 list.
+- Read only, no write needed: the Couples cross-links and the brush-heart DE meta title were already correct.
+- Evidence: `dresslikemommy-growth-2026/02_AUDIT_PACKETS/2026-12-05-family-matching-night-queue/README.md` (Part 5), `media_changes_part5.json`.
