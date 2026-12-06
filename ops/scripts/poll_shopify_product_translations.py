@@ -1220,8 +1220,14 @@ def infer_product_context(product: RecentProduct | None, snapshots: list[Resourc
         if has(token)
     )
 
+    # CEO 2026-12-06: a "father and child" listing is neutral even when it is sold as daddy and me.
+    neutral = any(has(t) for t in ("father and child", "dad and child", "daddy and child", "father child",
+                                   "father and baby", "dad and baby", "daddy and baby", "parent and child"))
+    explicit = any(has(t) for t in ("son", "boy", "daughter", "girl"))
     child_role = "child"
-    if girl_score and not boy_score:
+    if neutral and not explicit:
+        pass
+    elif girl_score and not boy_score:
         child_role = "girl"
     elif boy_score and not girl_score:
         child_role = "boy"
