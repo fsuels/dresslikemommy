@@ -95,7 +95,8 @@ Calidad's reading was that these visitors are looking for photoshoot ideas and n
   - **Pleated-ruffle:** Spanish white gender-reveal queries, plus Christmas image queries ("gravidkjole jul").
   - Web clicks are small on all three (6, 10 and 3), so most Google visits likely come from Images and Shopping.
 
-### 5. Delivery estimate on the first phone screen (my pick: yes, first)
+### 5. WITHDRAWN 2026-12-06: delivery estimate on the first phone screen
+Withdrawn under Frank's rule of 2026-12-06 (commit db3d81d, ops/category-team/TEAM.md). Nobody adds, moves or repeats shipping or delivery lines on the product page without his yes. He removed exactly that repetition. Do not bring it back. Kept below as a record only.
 - **Test page:** pleated-ruffle (most visits; it already has full sizes and colours, so delivery is the only unanswered question). If it works, extend to every maternity gown.
 - **Change:** show the "Estimated delivery: …" line directly under the price, in the first screen. Today it sits at 1.13 screens. This changes the buy area (theme), so it is Frank's call.
 - **Measure:** carts per session on maternity product pages, 14 days before against 14 days after. The volumes are small (36 sessions in 30 days), so treat the result as a direction, not proof.
@@ -108,7 +109,7 @@ Calidad's reading was that these visitors are looking for photoshoot ideas and n
 - **Measure:** the same 14-day carts per session.
 
 ### Held, not run
-White as the first colour on pleated-ruffle. It is my lane and reversible, and the Spanish white and gender-reveal searches now support it. It would still run on the same page as #5 and mix the two results. If Frank says no to #5, or #5 runs on another gown, White first becomes pleated-ruffle's test.
+White as the first colour on pleated-ruffle. It is my lane and reversible, and the Spanish white and gender-reveal searches now support it. #5 is withdrawn, so this is now pleated-ruffle's only test. It is a colour reorder, not a product-page template change. It still waits for the CEO's yes, because new listings come first.
 
 ## Not proposed
 Titles, prices and the make-time sentence. The make-time sentence stays gated until Frank answers the separate make-time file.
