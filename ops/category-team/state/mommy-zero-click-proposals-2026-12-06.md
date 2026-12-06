@@ -18,9 +18,9 @@ Five are summer pieces shown in November–December: sunflower maxi, watercolor-
 | sunflower | Sunflower Mommy and Me Maxi Dresses — Sleeveless Sunflower Print | No change. Summer item. |
 | white-lace | White Lace Mommy and Me Dresses — Cami Dress | No change. Summer item. |
 | watercolor-stripe | Watercolor Stripe Mommy and Me Maxi Dresses — Sleeveless Floral Maxi | No change. Summer item. |
-| red-gingham set | Red Gingham Mommy and Me Separates - Top or Pants | **Change:** "Separates" is unclear. Proposed: "Red Gingham Mommy and Me Pants and Peplum Top" (45). It names both pieces the photo shows. |
+| red-gingham set | Red Gingham Mommy and Me Separates - Top or Pants | **With Frank (English titles are his decision; do not change):** "Separates" is unclear. Proposed: "Red Gingham Mommy and Me Pants and Peplum Top" (45). It names both pieces the photo shows. |
 
 ## Knitwear (the type that converts)
 - Lowest knit click rate: red-lace-bow, 0.65%. After 12-26, a first-photo test: the hero shot with both sweaters fully in frame, chosen from the existing photos. Calidad picks.
-- Thumbnail test after 12-26 (pajama hold until then): peach-sweetheart pajamas, 0.11%.
+- peach-sweetheart pajamas (0.11%): noted only. Pajama hold: nothing until Frank decides, even after 12-26.
 - More knit listings are the largest lever: the next 1688 turn is knitwear first (plan file).

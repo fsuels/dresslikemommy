@@ -20,7 +20,7 @@ Product: `matching-star-knit-sweater-dress-cozy-cream-family-outfit-for-mom-and-
 | No logos or lettering | **FAIL** | The black star has letters knitted across it (they read like «OIDA»). Visible in the flat lay and the hero. |
 | Thumbnail rule (CEO batch 36) | weak | Cream garment in a cream room: low contrast at thumbnail size. The fourth photo has an Easter egg backdrop. 4 images, not about 7. |
 | Size labels | PASS | Child 2-3 … 8-9 Years, Mother S–2XL. The size-chart gates run in the closeout. |
-| Title rule (CEO batch 36) | proposal | Today: "Mommy and Me Matching Sweater Dresses – Cream Star Knit". Proposed: "Cream Star Knit Sweater Dresses – Mommy and Me" (colour + knit + garment first). English is owner-gated, so it is not changed. |
+| Title | PASS (house form) | "Mommy and Me Matching Sweater Dresses – Cream Star Knit" has colour and knit. No English proposal: colour-first is only a hypothesis (CEO correction after Merchant batch 37). |
 
 ## Recommendation
 Do not activate. It fails three hard gates: unknown maker, 2024 design, and lettering on the star. Landed cost cannot be proven. Keep it DRAFT, or archive it.

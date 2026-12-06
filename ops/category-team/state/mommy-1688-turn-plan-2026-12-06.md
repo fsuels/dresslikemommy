@@ -7,7 +7,8 @@ Starts only on the CEO's «TURN de 1688». Chrome test profile / in-app pane, on
 1. **Mother-daughter knit sweaters and cardigans first.** Fine-gauge (细针), light parcel (≤ 400 g per child piece). Non-Christmas winter, or Valentine red or pink.
    - Makers: GOOD makers, or makers that pass the strict gate. **No 四喜 at all this turn, not even as a DRAFT** (CEO, 2026-12-06: UNPROVEN and already over its probation listings). If a page is left, use it on a second strict-gate knit maker.
    - Prefer solid colours, or a simple stripe, plaid or cable named by its colour; character prints click at only 0.02–0.13% (Merchant batch 36).
-   - A new listing's title starts with colour + knit + garment ("Navy Cable Cardigans …"). Its first image contrasts with the scene at thumbnail size. Aim for about 7 images.
+   - Title: keep the house form (the matching phrase first is fine), with the colour and the knit in it. Colour-first is only a hypothesis (CEO correction, Merchant batch 37: category-first 2.69% vs colour-first 2.33%; the difference came from product type).
+   - First image: contrasts with the scene at thumbnail size. Aim for about 7 images.
    - Searches, Copilot pre-screen first, filter Guangdong + 48 h:
      - `母女装 针织开衫 粉色` (mother-daughter knit cardigan, pink);
      - `亲子装 母女 细针织毛衣` (parent-child fine-knit sweater).
