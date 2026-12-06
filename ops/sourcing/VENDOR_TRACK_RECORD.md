@@ -133,3 +133,9 @@ Incident 2026-12-06, senda, pom-pom star: the maker's offer page returns 404 on 
 - Open under 72 h (9): 1 h to 59 h, normal.
 - By listing, fulfilled since the last cut: nordic-yoke family 5 (48, 60, 64, 99 h and one more), cream-heart cardigans 2 (106, 134 h), rainbow-hearts pajamas 2 (70, 123 h), red-cable-crew and red-striped-cuff daddy-and-me 1 each (67, 47 h), christmas-reindeer family 1 (50 h), sky-blue-stripe 1 (34 h), together-heart 1 (129 h).
 - Limit of this check: the maker side (purchase placed, maker dispatch) lives in BuckyDrop, which is signed out in the side browser, so the cause of each open order is not known here. No status changes proposed from this read alone; nordic-heart-reindeer stays at 0 stock (set 2026-12-06 06:16Z).
+
+## Update 2026-12-06 ~16:45Z (Experto Daddy & Me, 1688 turn in the side pane; shop names only)
+- 湖州托马拓制衣厂: shop gone (company search 2026-11-26 found no shop; its only known offer is 404). Status stays GOOD (history) but there is nothing to read; treat as unavailable.
+- 广州衣林服饰实力工厂: not findable by company search on 2026-12-06; the search returns only 衣林商贸(广州) (Avoid list, a different company). Treat as unavailable until its shop page is found another way.
+- 绍兴市越城区涟可服装厂: newest list read; 2026 dad shirt + heart shirt + romper set promises 15 days (fails 48 h). No change of status.
+- New lead, never used: 合肥 wild wolf charm garment (Hefei, Anhui): 13 years, five-star, 48 h shipping, 24 h/48 h pickup 100%, quality 99.9%. UNPROVEN (2026-12-06). Not built: waits for Frank's yes on maker photos. Fits Daddy & Me, Family and Couples.
