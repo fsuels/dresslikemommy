@@ -44,5 +44,18 @@ class ArHeaderCellTests(unittest.TestCase):
         self.assertEqual(P.repair_ar_table_header_row(EN_TRUNKS, short), short)
 
 
+    def test_garment_length_header_is_length(self):
+        en = EN_TRUNKS.replace("Length (cm / in)", "Garment Length (cm / in)")
+        out = P.repair_ar_table_header_row(en, AR_TRUNKS)
+        self.assertIn("<th>طول القطعة (سم / إنش)</th>", out)
+
+    def test_spaced_table_id_is_matched(self):
+        en = '<div><table id="size-chart">' + EN_TRUNKS[len("<table>"):] + "</div>"
+        ar = '<div><table id = "size-chart">' + AR_TRUNKS[len("<table>"):] + "</div>"
+        self.assertEqual(len(P.SIZE_CHART_TABLE_RE.findall(ar)), 1)
+        out = P.repair_product_html_size_labels(en, ar, "ar")
+        self.assertIn("طول القطعة", out)
+        self.assertIn("المقاس", out)
+
 if __name__ == "__main__":
     unittest.main()

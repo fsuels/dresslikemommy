@@ -336,7 +336,7 @@ SIZE_ROLE_RE = re.compile(r"^(Baby|Child|Girl|Boy|Mother|Father|Adult)\s+(.+)$",
 AGE_SUFFIX_RE = re.compile(r"^(\d+(?:\s*[-–]\s*\d+)?)\s+Years?$", flags=re.I)
 MONTH_SUFFIX_RE = re.compile(r"^(\d+(?:\s*[-–]\s*\d+)?)\s+Months?$", flags=re.I)
 SIZE_CHART_TABLE_RE = re.compile(
-    r"(<table\b(?=[^>]*(?:id=[\"'][^\"']*size-chart|class=[\"'][^\"']*size-chart))[^>]*>)(.*?)(</table>)",
+    r"(<table\b(?=[^>]*(?:id\s*=\s*[\"'][^\"']*size-chart|class\s*=\s*[\"'][^\"']*size-chart))[^>]*>)(.*?)(</table>)",
     flags=re.I | re.S,
 )
 HEADING_RE = re.compile(r"<h[1-6]\b[^>]*>.*?</h[1-6]>", flags=re.I | re.S)
@@ -1453,7 +1453,7 @@ def repair_common_product_html_labels(translated_html: str, locale: str) -> str:
 # word the PDP size helper matches (HEIGHT_LABEL_TOKENS), so a garment-LENGTH column must not use
 # it, and the first column must read «المقاس», not «الحجم» ("volume"). Only the label word changes;
 # the cell's unit suffix stays as translated. Other locales are untouched.
-AR_HEADER_LENGTH_SOURCE_RE = re.compile(r"^length\b", flags=re.I)
+AR_HEADER_LENGTH_SOURCE_RE = re.compile(r"^(?:garment\s+)?length\b", flags=re.I)
 TABLE_HEADER_CELL_RE = re.compile(r"(<t[hd]\b[^>]*>)(.*?)(</t[hd]>)", flags=re.I | re.S)
 
 
