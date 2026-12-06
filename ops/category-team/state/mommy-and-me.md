@@ -197,3 +197,9 @@ Search phrases (1688, test profile, side browser):
 3. 亲子装 母女 毛衣 欧美 跨境 冬 (mother-daughter sweater, Western cross-border style, winter)
 - 2026-12-06T04:22Z Photo queue closed by Calidad. Alt translations complete for all Mommy & Me images (0 gaps). Next: 1688 turn (ring-accent, navy-orange charts, then winter knits).
 - 2026-12-06T04:39Z Valentine: argyle added (#20). Proposals P1 polar / P2 willow-mist await CEO. Alt gaps sent to owners (939e620).
+
+## 1688 turn list (CEO order 2026-12-06T05:02Z; turn comes after Family's; max 3 searches)
+Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; no follow/mark; no supplier URLs or offer IDs in the repo.
+1. ring-accent-mommy-and-me-swimsuits (no search; known offer key on file): read the maker size chart. Settle whether the picker's 3-4 is the maker's 3-4 or 5-6. Copy the chart numbers (height, weight, bust, waist, hips) for every picker size. Then: the step 1B chart addendum, and un-pause Child 3-4.
+2. navy-orange-floral-mommy-and-me-dresses (no search; known offer key on file): read the maker chart. Get the missing Child 6-7 row, and re-check each child row's age against its height. Then: the step 3B addendum, and un-pause Child 6-7.
+3. Winter knit gap. Searches 1-3 are the three phrases in "Winter gap: next 1688 turn" above. Full maker gate: ≥5 years, 48 h ≥97%, ships ≤48 h, current-year design, landed ≤50%, net ≥35%; no senda. Finalists: build a DRAFT with "Valentine's Day" where it fits, then Calidad.
