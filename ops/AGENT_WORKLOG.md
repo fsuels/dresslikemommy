@@ -57821,3 +57821,15 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 ## 2026-12-06T01:40Z - Siblings: collection manual order; small-hearts knit fails supplier gate (siblings expert, Opus)
 - siblings-matching-outfits changed from CREATED_DESC to MANUAL. Order: Nordic Yoke, Red Diamond, Navy Raglan, Teddy Bear, Cozy Fleece, Christmas Reindeer, Cable Knit, ... Red Diamond now sits away from the red cable knit. Before-state and rollback: ops/category-team/receipts/siblings-collection-order-2026-12-06.json.
 - Small-hearts knit (Guangdong, 6 y): the release attribute passes per the CEO ruling. The store credit page shows 48h fulfillment of 95.71% against the rule's 97% minimum (pickup 95.64%, service 4.5, 0% returns and disputes). Gate FAIL, so it was not built; it needs an owner exception.
+
+## 2026-12-06T02:20Z - Siblings: burgundy heart siblings DRAFT to Calidad; alt translations; mobile read; age-band handles for SEO (siblings expert, Opus)
+- Unit 1 (Valentine for siblings): built DRAFT burgundy-heart-knit-siblings-matching-sweaters at the CEO's request.
+  - Same 四喜 offer and child SKUs as the Mommy and Me listing; 7 kids sizes at 52.99/62.99; landed 47.3% at the declared 580 g.
+  - Tags dlm-design-repeat and Valentine's Day at build. 4 Codex photos; hero linked 7/7.
+  - Closeout passed; translations 0 missing and 0 outdated; mapping 0 unmatched. Packet: ops/listings/burgundy-heart-knit-siblings-matching-sweaters-activation-packet.json. Sent to Calidad.
+- Unit 2 (top-10 siblings listings, mobile, en/de/es):
+  - Translation audit: my listings 0 issues; 187 variants mapped, 0 unmatched.
+  - The de Teddy Bear and es Red Diamond pages read correctly (localized size labels, chart and copy).
+  - Gap found: the photo alts on 5 newer siblings listings (red diamond, navy raglan, cable knit, cozy fleece, pumpkin patch) had no translations. 33 alts were translated into 20 languages (ChatGPT-app Codex; es aligned to "jersey") and registered. Readback: es 33/33 current. The 4 burgundy alts were also done.
+  - Nordic Yoke (family listing): product_type translation outdated in 20 locales; reported to Family Matching.
+- Unit 3: ordered handles per age band (toddler / preschool / school age / big kids / teens) from Admin size readback, in the shared notes file siblings-by-age-guide-handles-2026-12-06.md for SEO.
