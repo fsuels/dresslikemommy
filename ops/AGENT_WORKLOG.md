@@ -58021,6 +58021,11 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 
 - 2026-12-06T03:32Z Mommy & Me: winter-first order on mommy-and-me, pajamas and mother-daughter dresses collections; french-halter height dash; receipts 2026-12-06/mm-collections-winter-2, mm-french-halter-height-dash.
 
+## 2026-12-06T03:57Z - Family Matching part 13: nordic-half-zip 7-8 relabel; red-plaid sizes held for CEO (family-matching expert, Opus)
+- nordic-half-zip-family-matching-sweaters: the "Child 6-7 Years" size (120–130 cm) is now "Child 7-8 Years". The change covers the picker (value renamed in place), the SKU (KID67Y→KID78Y), the chart label and the Age cell, in EN and 20 locales. 0 outdated; 16 variants kept.
+- red-plaid-family-matching-tops: no change. The 86-95 and 96-105 rows both map to 2-3, so the proposal (1-2, 2-3, 3-4, 4-5, 5-6, 7-8, 9-10, 11-12) went to the CEO. The adult sizes (no M, Father XL sold out) are queued for the 1688 offer read.
+- Receipt: night-queue `halfzip_relabel_part13.json`. Calidad live check pending.
+
 ## 2026-12-06T03:55Z - Family Matching part 12: Korean family alts and heart size labels by midpoint rule (family-matching expert, Opus)
 - Korean: 72 alts on 49 listings changed from 커플룩 to 패밀리룩 where the English alt is a family, not a couple.
 - little-heart, smiley-heart, eternal-bliss-hearts family sweatshirts: child sizes relabelled per the TEAM.md midpoint rule (1-2, 2-3, 4, 5-6, 7-8, 9-10, 11-12) in the picker, the chart label and the Age cell, EN + 20 locales; option values renamed in place (98 variants kept). scribble-heart Age cell set to 7-8 in 21 languages.

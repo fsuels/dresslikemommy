@@ -180,3 +180,8 @@ Before-states and rollback: `media_changes_part5.json`.
 - **Korean family alts:** 72 Korean alts on 49 listings said 커플룩 (couple look) where the English alt shows a family; they now say 패밀리룩. One particle was also fixed (스웨터를). Receipt: `ko_family_alts_part12.json`.
 - **Heart sweatshirt size labels (CEO midpoint rule, TEAM.md):** little-heart, smiley-heart and eternal-bliss-hearts were relabelled 2→1-2, 3→2-3, 5→5-6, 6-7→7-8, 8→9-10 and 9-10→11-12; 4 is unchanged. The change covers the picker, the chart label cell and the Age cell in EN and all 20 locales; heights are kept, and the value ids and 98 variants are unchanged. scribble-heart: the 120–130 row is Child 7-8 Years, with Age 7-8 in all 21 languages.
 - Readback: label and Age match the height row in 21 languages on all 4 listings; 0 body translations outdated; option translations 140/140 on each. Calidad has been asked for the live check. Receipt: `heart_size_relabel_part12.json`.
+
+## Part 13
+
+- **nordic-half-zip:** the "Child 6-7 Years" size (120–130 cm) is now "Child 7-8 Years". The change covers the picker, the SKU (KID78Y), the chart label and the Age cell, in EN and all 20 locales. Each locale keeps its own wording; 0 translations are outdated; 16 variants are kept. Receipt: `halfzip_relabel_part13.json`.
+- **red-plaid tops:** on hold with the CEO. Two child rows come out as 2-3 under the midpoint rule; the proposal is 1-2, 2-3, 3-4, 4-5, 5-6, 7-8, 9-10, 11-12. The adult sizes (no M, Father XL sold out) wait for the next 1688 read.
