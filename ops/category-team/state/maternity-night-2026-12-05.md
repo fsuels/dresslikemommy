@@ -14,7 +14,7 @@
    - Check it is the same satin feather robe. Our photos show one wide cuff band plus feather down the whole front edge.
    - Make per-colour photos that match the maker's, and send them to Calidad.
    - After Calidad's PASS, restore stock from `receipts/maternity-2026-12-06/feather-robe-pause-before.json`.
-   - Then move the robe back up in /collections/maternity, and release Pin 34 from HOLD.
+   - Then move the robe back up in /collections/maternity, release Pin 34 from HOLD, and tell SEO to re-add the robe to the Valentine guide (unlinked 2026-12-06 for sheer-tulle-ruffle-collar).
 2. **Sharp source photos for the missing #3 close-ups.** Read the offer-page detail images (larger than our saved 741–1600 px refs) for:
    - ivory-floral-lace set;
    - floral-tulle-cape (a photo without the watermark);
