@@ -275,3 +275,9 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
 - 12-27: re-measure the SEO pairs (4 from the first batch plus these 10).
 - 2026-12-06 evening: elegant-beige English "Kids 2 to 14" → "1 to 12" with 20/20 translations current. Batch-18 title lengths fixed (39 pairs, all ≤65/155). Round 3 of the next-5 SEO pairs and alts is done (burgundy-ruffle, sunshine-yellow, navy-gingham-bow, golden-daisy, pastel-watercolor). CEO cut senda from the gap list. 12-26 list: + navy-gingham-bow Easter-egg photos #2/#6.
 - **Reactivation note (Calidad):** chic-one-shoulder-striped-ruffle-swimsuit (ARCHIVED) mixes Japanese size labels. Unify them before any reactivation.
+- 2026-12-06 evening: round 4 SEO pairs and alts done (heart-button, ruffle-hem, navy-pearl-gingham, flower-accent, pink-blue-tulle), length-checked before writing. red-gingham pants chart restored in 14 languages (Calidad FAIL).
+- Sold-out rows from Siblings (pom-pom-star and red-plaid in sweaters / new-women-outfits): NOT moved.
+  - new-women-outfits is "Family Matching Outfits", owned by the family-matching collection lane (AGENT_COORDINATION).
+  - sweaters ("Coats & Sweaters") is ordered by Family and the CEO autopilot (family-matching.md 11-26/11-27).
+  - Both listings are family listings; this went back to the CEO.
+- The CEO's private BuckyDrop match list for the 11 sellers without a source is in ~/.config/dresslikemommy/ (md + html with photos, variants and SKUs). Not in the repo.

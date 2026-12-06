@@ -90,3 +90,28 @@
 - **Polka-dot (WATCH 66):** es/de/fr are already 52–59. The 66 is the English title, which stays untouched.
 - **Receipts:** `mm-next5c-seo-alts/batch18-length-fix.json` and `today-pairs-length-fix.json`.
 - **Lesson:** check the 65/155 lengths before applying any pair. Round 3 went live with 71–74 titles before this check.
+
+## Round 4: the next 5 (2026-12-06 evening), length-checked BEFORE applying
+- Pre-check: title ≤65 and description ≤155. It caught one French title at 66 before anything was written.
+
+| Listing | Impressions 28d | Clicks |
+|---|---|---|
+| heart-button cardigan + dress set | 21 (de 20) | 2 |
+| ruffle-hem dresses | 16 | 5 |
+| navy-pearl-gingham | 15 | 6 |
+| flower-accent swimsuits | 14 | 4 |
+| pink-blue-tulle skirts | 14 | 6 |
+
+- matching-family-striped-cardigans (16) is a Family listing, so it is skipped.
+- **Search pairs:** 15/15 in admin, 0 outdated, all within limits.
+  - Fixed: the machine titles "Tulle Maman et moi Jupes", "Faldas Tul Mamá y yo" and "Tüll Mama-Tochter Röcke"; flower-accent fr at 74.
+  - The heart-button descriptions now carry the sizes (baby 6-12 months to mom 3XL).
+- **English alts:** navy-pearl-gingham #2–#4 rewritten from the photos (they were generic "out together / laid out / at home"). Readback 3/3. 60 translations, 0 rejected, 0 mismatches.
+- Re-measure on 2026-12-27.
+
+## red-gingham size chart (Calidad FAIL since 11-26, fixed 2026-12-06)
+- **Problem:** the pants table was hidden in 14 languages (ar da el fi he hi ja ko nl no pl pt-BR ru sv). The comment "DLM localized size-chart fallback" between the two tables made the theme's duplicate-table fix merge them.
+- **Fix:** removed only that comment from those 14 body translations; nothing else changed. Readback 14/14, 0 outdated.
+- **Live ja (rendered):** both tables show, the set chart and the pants chart.
+- **Left for later (cosmetic):** the second heading still reads "サイズ表 - Pants", with "Pants" in English.
+- Receipt: `mm-size-chart-row-order/red-gingham-comment-fix.json`.
