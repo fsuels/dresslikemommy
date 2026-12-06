@@ -8,7 +8,10 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 ## 2026-12-18 (1 units)
 - Daddy & Me red-striped-cuff meta description — re-read 2026-12-18 to 2026-12-26
 
-## 2026-12-20 (37 units)
+## 2026-12-20 (40 units)
+- Maternity es search descriptions "blanco"/"marfil" on 5 gowns (pleated-ruffle, dotted, deep-v, tiered-ruffle, ruffle-slit …-maternity-gown; Maternity, live 2026-12-06, titles unchanged) — Re-measure 2026-12-20: es queries containing blanco or marfil on these 5 listings, clicks and CTR vs the 28 days before 2026-12-06
+- Maternity pl/ro search pairs, listings 1-20 (Maternity, commits 5499756 + f8de75d, live 2026-12-06) — Re-measure 2026-12-20: GSC clicks, impressions, position on /pl/products/… and /ro/products/… of the 20 maternity listings vs the 28 days before 2026-12-06 (Merchant site-wide 28d before: pl 13 clicks, ro 10)
+- Maternity pl/ro search pairs, listings 21-30 (separate group, live 2026-12-06) — Re-measure 2026-12-20: same read for listings 21-30, reported apart from 1-20
 - best-sellers in-stock rule — Re-measure 2026-12-20: best-sellers sessions-to-cart vs 28 days before
 - Europe winter/Valentine collection copy — Re-measure 2026-12-20 (GSC impressions/position per page per country) and 2027-01-10 (clicks into these pages after Christmas)
 - Merchant SEO-title test — Re-measure 2026-12-20 with Merchant
@@ -62,7 +65,9 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 - Valentine internal links — re-measure 2026-12-27 views and GSC impressions for the collection
 - UK "matching family outfits" -> winter hub — Re-measure 2026-12-27 and 2027-01-10: GSC country=GBR, query "matching family outfits", landing page split (target: /collections/matching-outfits or the winter
 
-## 2027-01-03 (13 units)
+## 2027-01-03 (15 units)
+- es/de/fr guides 22-26 native read — Re-measure 2027-01-03 (28d): main-URL clicks, CTR, impressions per locale vs the 2026-12-06 baseline
+- pl/ro search pairs, next 5 collections and guides — Re-measure 2027-01-03 (28d): pl/ro clicks, CTR, impressions on the 6 changed pages
 - es/de/fr guides 17-21 native read — Re-measure 2027-01-03 (28d): main-URL clicks, CTR, impressions per locale vs the 2026-12-06 baseline
 - pl/ro guide search pairs — Re-measure 2027-01-03 (28d): pl/ro clicks, CTR, impressions on the 4 guides vs the 2026-12-06 baseline
 - es/de/fr guides 12-16 native read — Re-measure 2027-01-03 (28d): main-URL clicks, CTR, impressions per locale vs the 2026-12-06 baseline
@@ -109,7 +114,8 @@ Generated from the 2026-12-06 sections of organic-remeasure.md (that file keeps 
 - Matching-outfits winter unit — Re-measure 2027-01-03 and 2027-01-17: collection impressions/position for both queries (US), and the homepage/summer-guide share
 - Winter guide January refresh — Re-measure 2027-01-03 and 2027-01-17: clicks/CTR on the 4 winter queries, page position
 
-## 2027-01-31 (1 units)
+## 2027-01-31 (2 units)
+- Swim landing release (en intro mother-daughter + UK mum/swimwear, he title/description + family intro line, ro title) — Re-measure 2027-01-31 and 2027-03-31: /collections/swimsuits US and UK impressions/position for mother-daughter swim queries; /he/collections/swimsuits position for בגדי ים תואמים למשפחה (Israel)
 - CANDIDATE (CEO hold, decide on this date): English search title of /collections/swimsuits -> "Mommy and Me Swimsuits – Mother Daughter Matching Swimsuits" (57), description unchanged; decide from the 01-31 read of the swim release (US/UK mother-daughter swim queries)
 
 ## 2027-04-01 (1 units)
