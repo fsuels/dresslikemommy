@@ -188,3 +188,10 @@ Keep merchants with service 4.0+, 5+ years, Guangdong, low return rate; then rea
 - 2026-12-06T03:32Z: Sweep 8 collections: mommy-and-me = 13 knits, then navy-sprig (dress+cardigan), black-bow, lavender, blue-watercolor, then sleepwear from Admin #18 (fleece/long-sleeve first), sundresses below; pajamas = fleece puppy, long-sleeve, button-up, then short-sleeve (vintage-cottage #13); mother-daughter dresses = heart-button, black-bow first, navy-sprig #8. Order only, no promotion. Live mobile readback matches (first 3 links on every collection page are header links, not grid). french-halter Mother rows Height = '—' in EN + 20 locales (audits PASS).
 - 2026-12-06T03:43Z: Top-15 by 28-day sessions audited (receipt mm-top15-audit): picker = chart on all 14 active; related lists ACTIVE, no sleepwear; grapevine (#1, ARCHIVED) already redirects to /collections/pajamas; polka-dot preselected colour Pink -> White to match the cream hero. Photo-order proposals and new-pair-image needs sent to Calidad; swirl-print AI hero candidate (uploads/swirl-print-mommy-and-me-swimsuits/ai/hero-candidate.png) awaiting Calidad. Winter knit gap: 0 GOOD-maker knit offers qualify (only knit maker senda is WATCH and 64 h median > 48 h; others UNPROVEN/WATCH) -> no drafts built, CEO waiver needed. Pins 61 62 63 64 65 66  READY_FOR_OWNER.
 - 2026-12-06T03:46Z Photo reorder x5 and swirl-print hero live (Calidad-passed). Next: winter pair images (cream-heart, navy-gingham-bow, b/w stripe) to Calidad.
+
+## Winter gap: next 1688 turn (CEO order 2026-12-06T03:50Z)
+First item after the two chart reads (ring-accent 3-4 vs 5-6, navy-orange 6-7). Full maker gate: ≥5 years, 48 h ≥97%, ships ≤48 h, current-year design; landed ≤50%, net ≥35%. No senda (WATCH).
+Search phrases (1688, test profile, side browser):
+1. 亲子装 母女 针织开衫 冬季 2026新款 (mother-daughter knit cardigan, winter, 2026 new)
+2. 母女装 爱心 毛衣 红色 情人节 (mother-daughter heart sweater, red, Valentine's)
+3. 亲子装 母女 毛衣 欧美 跨境 冬 (mother-daughter sweater, Western cross-border style, winter)
