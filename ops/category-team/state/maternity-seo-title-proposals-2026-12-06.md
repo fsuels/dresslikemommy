@@ -243,3 +243,27 @@ Measure each change 21 days later, against the same 28-day impressions, clicks a
 - **Readback:** 0 outdated, 0 missing on all 5; live en/es/de/fr read. English unchanged.
 - **Alts:** es/de/fr image alts checked on all 31 maternity listings: 0 missing, 0 outdated, 0 left in English, so no change.
 - **Receipt:** ops/category-team/receipts/maternity-2026-12-06/seo-es-de-fr-batch3.json (before values for rollback). Re-measure 2026-12-27 to 2027-01-03.
+
+## Batch 4: APPLIED 2026-12-06 (Search Console ranks 9–16 from Experto SEO, es/de/fr only)
+- **Picked by** Search Console web impressions, 28 days. Bloom and ruffled from ranks 9–16 were already done in batch 3, so the next 5 not done were: cream set (137), chocolate set (127), sheer-collar (114), organza (112), ruffle-slit (91).
+- **Change:** es/de/fr search title and description together, searched phrase first, using SEO's Spanish queries ("sesión de fotos de embarazo", "vestidos para fotos de embarazada"). Sheer-collar says "also white" (Spanish white gender-reveal searches). Organza lists its real sizes (US 4, 8, 12 and 16). Ruffle-slit es/de/fr now say 7 colours including fuchsia; before they said 6.
+- **English ruffle-slit:** its search description still says "6 colors". This is the same truth fix as deep-V (proposal #3 in the top-10 proposals file). Not changed: it needs the CEO's yes.
+- **Receipt:** ops/category-team/receipts/maternity-2026-12-06/seo-es-de-fr-batch4.json
+
+## Batch 5: APPLIED 2026-12-06 (next 5 gowns by Google sessions, es/de/fr only)
+- **Picked by** Google-referred Shopify sessions, 90 days, on gowns not yet done: lavender-halter (15), floral-cape (13), sheer robe gown (9 English + 3 Spanish), tie-waist (9), ruffle-cloud-3d (6). Feather robe and ruffle-trim stay out (CEO).
+- **Change:** es/de/fr title and description together, the same format. Two fixes along the way:
+  - The French robe gown said "robe de chambre" (house robe). It is now "robe-cape".
+  - Lavender now gives US sizes next to S–L.
+- **Receipt:** ops/category-team/receipts/maternity-2026-12-06/seo-es-de-fr-batch5.json
+
+## deep-V English search description: APPLIED 2026-12-06 (CEO truth fix)
+- "6 colors" → "7 colors". The title was sent unchanged in the same request. The on-page description is untouched and still waits for Frank.
+- 17 locale descriptions also said 6. In each one only the number changed, and all 20 were re-registered on the new digest.
+- **Receipt:** ops/category-team/receipts/maternity-2026-12-06/seo-deep-v-color-count-fix.json
+
+**Readback for batches 4, 5 and deep-V:**
+- Admin: 0 outdated and 0 missing across 11 listings × 20 locales.
+- Live: es/de/fr read on all 10, and deep-V read in it/ja/de.
+- A cache-buster query string on a /es, /de or /fr URL redirects to English. Read localized pages without one.
+- Re-measure 2026-12-27 to 2027-01-03.
