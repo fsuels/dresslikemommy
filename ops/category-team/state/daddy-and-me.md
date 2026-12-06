@@ -154,3 +154,58 @@ Date: Sunday 2027-06-20 (US/UK/CA; other markets differ, e.g. DE 2027-05-06, ES/
 - 2026-12-06 Alt gaps (CEO, Mommy & Me table): 29 untranslated/stale alts on my listings (incl. the 5 legacy shirts) translated in 20 languages with translate_image_alts_patient.py --force: 579 written + 1 already current, 0 user errors, 0 readback mismatches; independent es/de/ja readback 87/87 current; neutral child wording (es papá y niño). Receipt daddy-alt-gaps/.
 - 2026-12-06 Bestie Heart depth (Calidad PASS): baby-only placed #3 (…41783634853985, native 792 px) and father-only #4 (…41783634886753); Easter studio photo moved last (#7); order now cover, close-up, baby, father, sleeping baby, baby lifted, Easter. Cover unchanged, 14/14 sizes on the cover, 0 without photo; 2 alts in 20 languages (40/40 read back). Receipt daddy-bestie-depth/.
 - 2026-12-06 CEO batch: (1) striped-tie stale alt = nl, Shopify value already current (outdated=false, same text); only the local digest state was stale, fixed in ~/.config state; Mommy's rescan should show 0 of my rows. (2) Reuse from GOOD makers, re-run against VENDOR_TRACK_RECORD: build nothing. GOOD = smr, 佐雅, 依曼, 衣林, 必橙, 托马拓, 涟可; none maps to a live family/couples listing with men's sizes except smr Christmas pajamas (owner rule: no new designs from smr's 7-day promise; would arrive after Christmas). Red Heart = senda by inference (WATCH), argyle/red diamond/navy raglan = 四喜 (UNPROVEN), brush-heart/double-heart/doodle-tree = maker not recorded. (3) Related lists on top 10 by sessions: all now 6 ACTIVE in-stock items, Daddy & Me first (05:27:17Z, 10/10 admin readback; red-cable storefront shows the 6 in order). Knits: the other own knits first; red-cable and charcoal keep their same-design Mommy & Me sweater at #6 (was #1). Shirts/swim: own in-stock dad-son items, one family-matching shirt dropped from the men's-boys rose list. Receipt daddy-related-six/.
+- 2026-12-06 CEO batch: (1) source check table below (48 ACTIVE: 7 with a maker, 5 senda WATCH + 2 四喜 UNPROVEN, 41 unknown; only navy cable and the 四喜 knits re-read in 30 days); 1688 list re-ordered: block A re-reads live sources first (senda knits, then unknown-maker summer listings by sessions). (2) Top 10 by 28-day sessions, audits through run_with_throttle_retry.py: translation completeness 220 "missing" = Google feed metafields mm-google-shopping gender/age_group/custom_label (feed codes male/adult/Summer, must stay English; no fix; audit should skip that namespace); size-chart mapping 1 gap = he chart on the white/navy palm shirt said "ילד בן שנה" vs picker "ילד 1 שנה", father rows in English, "coat length" header: fixed in the he body (before/after receipt), re-audit 0 unmatched. (3) Pins 80-85 drafted (DRAFT, publishing waits for Frank): red cable snowy cover, red diamond winter walk, Bestie Heart cover, burgundy/red-striped/navy coastal walks; all father+child photos live on the listings and not used in earlier Pins. Receipt daddy-top10-audits/.
+
+## Source check table (2026-12-06, CEO; all 48 ACTIVE listings, sorted by 28-day sessions)
+Maker from the repo build specs/listing files; status from ops/sourcing/VENDOR_TRACK_RECORD.md. Shopify holds no source field (vendor is the store name on all 48), so legacy makers must be found at a 1688/BuckyDrop turn. No links or offer ids here.
+| Sessions 28d | Listing | Maker recorded | Maker status | Source last re-read | Listed |
+|---|---|---|---|---|---|
+| 39 | navy-cable-crew-daddy-and-me-sweaters | yes (senda) | WATCH | 2026-12-06 (Couples re-read: listed, 48 h, Fall 2026) | 2026-09-27 |
+| 30 | burgundy-trim-crew-daddy-and-me-sweaters | yes (senda) | WATCH | none since listing | 2026-09-28 |
+| 24 | charcoal-layered-daddy-and-me-sweaters | yes (senda) | WATCH | none since listing | 2026-09-27 |
+| 23 | red-cable-crew-daddy-and-me-sweaters | yes (senda) | WATCH | none since listing (Couples DRAFT also waits on it) | 2026-09-27 |
+| 16 | matching-dad-son-navy-tropical-cotton-shirts | no | unknown | never recorded | 2026-03-03 |
+| 15 | matching-dad-son-cotton-hawaiian-shirts-palm-print-men-kids | no | unknown | never recorded | 2026-03-03 |
+| 15 | red-striped-cuff-daddy-and-me-sweaters | yes (senda) | WATCH | none since listing (Couples DRAFT also waits on it) | 2026-09-27 |
+| 14 | matching-dad-and-son-green-stripe-swim-trunks-beach-shorts | no | unknown | never recorded | 2026-03-23 |
+| 12 | men-s-boys-matching-hawaiian-shirt-tropical-leaf-rose-print-cotton-short-sleeve | no | unknown | never recorded | 2026-03-03 |
+| 12 | matching-father-son-hawaiian-shirts-100-cotton-tropical-print | no | unknown | never recorded | 2026-03-03 |
+| 11 | father-and-son-matching-swim-trunks-tropical-floral-print-family-swimwear | no | unknown | never recorded | 2024-02-09 |
+| 11 | matching-men-s-boys-cotton-floral-button-down-shirts-green-daisy-print | no | unknown | never recorded | 2026-03-03 |
+| 10 | matching-dad-son-tropical-cotton-button-up-shirts-set-navy-leaf-print-short-sleeve | no | unknown | never recorded | 2026-03-02 |
+| 10 | men-s-kids-matching-tropical-floral-cotton-shirt-short-sleeve-button-up-white-holiday-resort-print-dad-son | no | unknown | never recorded | 2026-03-03 |
+| 10 | navy-floral-cotton-short-sleeve-button-down-shirt-for-men-boys | no | unknown | never recorded | 2026-03-03 |
+| 9 | father-baby-player-1-and-player-2-matching-t-shirt-onesie-set-perfect-gamer-dad-gift | no | unknown | never recorded | 2024-10-30 |
+| 9 | matching-men-s-and-boys-100-cotton-floral-short-sleeve-button-up-shirt-navy-multi | no | unknown | never recorded | 2026-03-03 |
+| 9 | father-son-matching-cotton-tropical-shirts-black-white-palm-print | no | unknown | never recorded | 2026-03-03 |
+| 9 | matching-dad-and-son-pink-orange-chevron-swim-trunks | no | unknown | never recorded | 2026-03-23 |
+| 8 | matching-dad-son-tropical-cotton-shirt-short-sleeve | no | unknown | never recorded | 2026-03-03 |
+| 7 | father-and-son-matching-swim-trunks-bold-cow-print-family-beachwear | no | unknown | never recorded | 2024-02-09 |
+| 7 | father-and-baby-matching-pizza-slice-t-shirts-whole-pizza-slice-set | no | unknown | never recorded | 2024-10-31 |
+| 7 | daddy-baby-bestie-heart-matching-t-shirt-onesie-set-adorable-father-and-child-outfit | no | unknown | never recorded | 2024-10-31 |
+| 7 | men-s-boys-cotton-hawaiian-shirt-tropical-leaf-print-short-sleeve-button-up-green-black | no | unknown | never recorded | 2026-03-02 |
+| 7 | men-s-boys-matching-tropical-floral-shirt-100-cotton-short-sleeve | no | unknown | never recorded | 2026-03-03 |
+| 7 | green-tropical-leaf-daddy-and-me-matching-swim-shorts-for-pool-days | no | unknown | never recorded | 2026-03-23 |
+| 6 | father-and-son-matching-swim-trunks-tropical-paradise-red-and-green-print | no | unknown | never recorded | 2024-02-09 |
+| 6 | father-baby-matching-big-trouble-and-little-trouble-t-shirt-onesie-set-playful-family-outfit | no | unknown | never recorded | 2024-10-30 |
+| 6 | father-and-baby-matching-ctrl-c-ctrl-v-t-shirt-set-copy-and-paste-duo | no | unknown | never recorded | 2024-10-31 |
+| 6 | men-kids-matching-tropical-leaf-print-cotton-short-sleeve-shirt-cream-green | no | unknown | never recorded | 2026-03-03 |
+| 6 | men-s-short-sleeve-cotton-button-up-shirt-gray-paisley-print | no | unknown | never recorded | 2026-03-03 |
+| 6 | men-s-cotton-floral-short-sleeve-button-up-shirt-navy-blue | no | unknown | never recorded | 2026-03-03 |
+| 5 | daddy-me-matching-family-t-shirt-set-heartfelt-father-child-bond-outfit | no | unknown | never recorded | 2024-10-31 |
+| 5 | daddy-me-beer-monster-milk-monster-matching-t-shirt-set | no | unknown | never recorded | 2024-10-31 |
+| 5 | matching-father-son-tropical-floral-shirt-100-cotton-short-sleeve-button-up-teal-green | no | unknown | never recorded | 2026-03-03 |
+| 5 | men-s-boys-matching-tropical-floral-cotton-short-sleeve-button-down-shirt | no | unknown | never recorded | 2026-03-03 |
+| 5 | men-s-kids-matching-hawaiian-shirt-blue-tropical-cotton-short-sleeve-button-up | no | unknown | never recorded | 2026-03-03 |
+| 4 | father-and-son-matching-swim-trunks-classic-paisley-pattern-in-blue-and-yellow | no | unknown | never recorded | 2024-02-09 |
+| 4 | tropical-flair-father-and-son-matching-swim-trunks-flamingo-and-foliage-print | no | unknown | never recorded | 2024-02-09 |
+| 4 | father-child-matching-striped-tie-t-shirt-set-dad-and-baby-toddler-outfits | no | unknown | never recorded | 2024-10-31 |
+| 4 | matching-dad-son-tropical-cotton-button-up-shirts-teal-palm-print | no | unknown | never recorded | 2026-03-02 |
+| 4 | daddy-and-me-matching-floral-shirts-black-rose-print-short-sleeve-button-up-set | no | unknown | never recorded | 2026-03-03 |
+| 4 | matching-dad-son-palm-print-cotton-button-up-shirt-pink-black | no | unknown | never recorded | 2026-03-03 |
+| 4 | matching-dad-and-son-pink-black-color-block-swim-shorts | no | unknown | never recorded | 2026-03-23 |
+| 3 | father-baby-mr-fix-it-mr-broke-it-matching-t-shirt-onesie-set-perfect-gift-for-handy-dads | no | unknown | never recorded | 2024-10-30 |
+| 3 | daddy-baby-matching-daddysaurus-and-babysaurus-t-shirt-set-fun-dinosaur-dad-and-baby-outfit | no | unknown | never recorded | 2024-10-31 |
+| 0 | red-diamond-knit-daddy-and-me-sweaters | yes (四喜) | UNPROVEN | 2026-12-05 (offer read at build) | 2026-12-05 |
+| 0 | navy-raglan-daddy-and-me-sweatshirts | yes (四喜) | UNPROVEN | 2026-12-05 (offer read at build) | 2026-12-06 |
+Totals: 7 with a recorded maker (5 senda WATCH, 2 四喜 UNPROVEN), 41 unknown (tees, shirts, swim). Only navy cable and the two 四喜 knits have a source read in the last 30 days.

@@ -637,3 +637,51 @@ One block per Pin: destination, image, title, description, board, status. See OF
 - Description: Navy Fair Isle Christmas sweaters with red trucks carrying trees, green trees and white snowflakes, made to match for a brother and sister. Kids' sizes 2 to 7-8 Years. Check the delivery estimate on the product page before ordering for Christmas.
 - Board: OWNER_PICK (suggest a Christmas family outfits board)
 - Status: READY_FOR_OWNER
+
+## Pin 80: red-cable-crew-daddy-and-me-sweaters — DRAFT (queued 2026-12-06T05:33Z, daddy-and-me expert, winter walk; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/red-cable-crew-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-winter-red-cable-snow (product ACTIVE by Admin readback 2026-12-06; all variants available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/winter-cover.png?v=1796531488 (father and son standing together on a snowy park path in matching red cable-knit crewneck sweaters with cream trim, the son's arm around his dad; the listing's cover photo since 2026-12-06, Calidad PASS; vertical)
+- Title: Father and Son Matching Red Cable Knit Sweaters for a Snowy Winter Walk
+- Description: Matching red cable-knit crewneck sweaters with cream trim at the neck, cuffs and hem, for a father and son on a snowy winter walk. Child sizes from 6-12 months to 13-14 years, father sizes S to 4XL. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a daddy and me winter board)
+- Status: DRAFT
+
+## Pin 81: red-diamond-knit-daddy-and-me-sweaters — DRAFT (queued 2026-12-06T05:33Z, daddy-and-me expert, Valentine walk; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/red-diamond-knit-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-valentine-red-diamond-walk (product ACTIVE by Admin readback 2026-12-06; all variants available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image3_883ea878-554e-4f65-a360-a338c7c0fe11.png?v=1796506758 (father and son walking hand in hand on a tree-lined winter path in matching red knit sweaters with a band of white diamonds; gallery photo 2 already live on the listing; vertical)
+- Title: Father and Son Matching Red Diamond Knit Sweaters for Valentine's Day
+- Description: Matching red crewneck knit sweaters with a band of white diamonds across the chest, for a father and son on a Valentine's Day walk. Child sizes 1-2 to 11-12 years, father sizes M to XL. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a daddy and me Valentine's Day board)
+- Status: DRAFT
+
+## Pin 82: daddy-baby-bestie-heart-matching-t-shirt-onesie-set-adorable-father-and-child-outfit — DRAFT (queued 2026-12-06T05:33Z, daddy-and-me expert, Valentine baby; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/daddy-baby-bestie-heart-matching-t-shirt-onesie-set-adorable-father-and-child-outfit?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-valentine-bestie-heart (product ACTIVE by Admin readback 2026-12-06; all variants available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/daddy-baby-bestie-heart-matching-t-shirt-onesie-set-adorable-father-and-child-outfit-gallery-1200.png?v=1796528968 (father holding his baby in a living room, both in white outfits with a big red heart and the word "bestie."; the listing's cover photo since 2026-12-06, Calidad PASS; vertical)
+- Title: Dad and Baby Matching Bestie Red Heart Outfits for Valentine's Day
+- Description: A white t-shirt for dad and a matching onesie or t-shirt for the little one, both printed with a big red heart and the word "bestie.", for a first Valentine's Day photo together. Baby sizes from 6-9 months to Child 10-12 years, father sizes M to 2XL. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a daddy and me Valentine's Day board)
+- Status: DRAFT
+
+## Pin 83: burgundy-trim-crew-daddy-and-me-sweaters — DRAFT (queued 2026-12-06T05:33Z, daddy-and-me expert, Valentine walk; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/burgundy-trim-crew-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-valentine-burgundy-trim-walk (product ACTIVE by Admin readback 2026-12-06; all variants available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image3_61319b32-73cf-4036-88d0-8c7a269f3c20.png?v=1790565315 (father and son walking hand in hand on a sandy coastal path in matching burgundy knit sweaters with thin cream trim; gallery photo 2 already live on the listing, no Christmas scene; vertical)
+- Title: Father and Son Matching Burgundy Knit Sweaters for a Valentine's Day Walk
+- Description: Matching burgundy crewneck knit sweaters with thin cream trim for a father and son, a deep red for Valentine's Day and winter weekends. Child sizes from 6-12 months to 13-14 years, father sizes S to 4XL. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a daddy and me Valentine's Day board)
+- Status: DRAFT
+
+## Pin 84: red-striped-cuff-daddy-and-me-sweaters — DRAFT (queued 2026-12-06T05:33Z, daddy-and-me expert, Valentine walk; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/red-striped-cuff-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-valentine-red-striped-walk (product ACTIVE by Admin readback 2026-12-06; all variants available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image3_0a22433b-077a-47ba-a518-42aa5a5b4598.png?v=1790556336 (father and son walking hand in hand on a seaside boardwalk in matching red crewneck knit sweaters with cream striped cuffs and hem; gallery photo 2 already live on the listing; vertical)
+- Title: Father and Son Matching Red Knit Sweaters with Striped Cuffs
+- Description: Matching red crewneck knit sweaters with thin cream stripes at the cuffs and hem, for a father and son. A simple red for Valentine's Day photos. Child sizes from 6-12 months to 13-14 years, father sizes S to 4XL. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a daddy and me Valentine's Day board)
+- Status: DRAFT
+
+## Pin 85: navy-cable-crew-daddy-and-me-sweaters — DRAFT (queued 2026-12-06T05:33Z, daddy-and-me expert, winter walk; publishing waits for Frank)
+- Destination: https://www.dresslikemommy.com/products/navy-cable-crew-daddy-and-me-sweaters?utm_source=pinterest&utm_medium=organic&utm_campaign=daddy-and-me-winter-navy-cable-walk (product ACTIVE by Admin readback 2026-12-06; all variants available)
+- Image: https://cdn.shopify.com/s/files/1/1557/1635/files/image3_7497f073-26cb-4d43-8cda-6c0357e5b630.png?v=1790557925 (father and son walking hand in hand on a coastal path in matching navy cable-knit crewneck sweaters; gallery photo 2 already live on the listing; vertical)
+- Title: Father and Son Matching Navy Cable Knit Sweaters for Weekend Walks
+- Description: Matching navy cable-knit crewneck sweaters for a father and son, a classic winter knit for weekend walks and family photos. Child sizes from 6-12 months to 13-14 years, father sizes S to 4XL. Delivery time depends on your country; the product page shows the estimate.
+- Board: OWNER_PICK (suggest a daddy and me winter board)
+- Status: DRAFT
