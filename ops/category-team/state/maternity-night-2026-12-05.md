@@ -24,7 +24,7 @@
    - off-shoulder sheer tiered robe (Burgundy). Calidad FAIL: the stand and spring are visible, the bodice top is cut and the crop is soft at 500 px. Need a model or close-up photo without the stand.
    Save only the files. Crops go to Calidad first.
 3. **Back photo and closure on our live Fanke gowns.** Read lining (里料/内衬), stretch (弹力), closure and any back photo for the 6 top sellers. This unblocks back views and the description gaps.
-4. **Extra maker colours** for the single-colour gowns: ruffled tulle, strapless mermaid, tiered sweetheart, bloom fishtail, cloud-sleeve. Only if the maker photographs each colour.
+4. **Extra maker colours:** first check for a maker photo of deep-V in Rose red (玫红); if found, swap it in for deep-V's weakest colour (100-variant cap). Then the single-colour gowns: ruffled tulle, strapless mermaid, tiered sweetheart, bloom fishtail, cloud-sleeve. Only if the maker photographs each colour.
 5. **New listings:** the "Next 1688 turn list" below, steps 1–5. Order: followed-suppliers feed, Fanke newest (red or burgundy long-sleeve tulle or satin), 东莞泳顺制衣, then AlphaShop nursing maxi.
 6. **Open search,** only if steps 1–5 of that list give nothing.
 
@@ -318,3 +318,52 @@ Gate for every offer: release attribute 2026, pickup >= 95%, store >= 5 years, d
 - **organza v2 (Calidad PASS):** applied at #3. Hero unchanged, 4 variant links unchanged, alt in 20 languages (20/20), live on EN, /fr and /ko. Receipt: `receipts/maternity-2026-12-06/closeup-organza-v2.json`.
 - **Valentine guide:** SEO was told to swap the feather robe for sheer-tulle-ruffle-collar; the other 11 links match.
 - **Plus-size guide:** SEO swapped one-shoulder for rose-hem in 21 languages.
+
+## CEO batch (a)-(d), 2026-12-06
+### (d) Valentine collection (`valentines-day-matching-outfits-1`)
+- **Gowns:** all 12 live gowns in red, pink or burgundy are already in it, plus the feather robe. None is missing: ruffled-tulle is Nude Blush, which is not a Valentine colour.
+- **Applied:** reordered only the 13 maternity slots (positions 41-47 and 56-61). Red-first gowns come first (tiered-ruffle, dotted, deep-V, puff-sleeve), then fuchsia and burgundy, then the pinks. The feather robe is last. Readback matches; every other product is unchanged.
+- **Proposal for the collection owner:** the maternity block starts at position 41, which is page 2 on a phone. My pick: move tiered-ruffle and dotted into the top 24.
+
+### (c) Related lists, top 10 by sessions
+- **Before:** all 10 had 5 maternity items, every one ACTIVE and in stock in every variant, none sold out, no sleepwear. The theme filled slot 6 itself, mostly with the 15-day puff-sleeve gown.
+- **Applied:** set a deliberate 6th from the same style family. Readback 10/10, and the live pages show the lists.
+
+### (a) Dotted tulle vs ruffled tulle (best converter), phone 375 px
+| | dotted (4.3% carts) | ruffled tulle (14.8%) |
+|---|---|---|
+| Price | $107.99, at y 850 (just below the first screen) | $140.99, at y 850 |
+| Colour picker | 6 colours, about 440 px tall | none (1 colour) |
+| Size picker | y 1457, 13 sizes, US 2 preselected | y 997, 13 sizes, US 2 preselected |
+| Add button | y 2155 = 2.65 screens | y 1695 = 2.09 screens |
+| Size guide link | y 2741, below the button | y 2262, below the button |
+| Delivery date | next to the price (Jan 4-11) | same |
+
+- **What differs:**
+  - Dotted has six colour swatches, which push the add button down by about half a screen.
+  - Otherwise the layout, delivery line, size run and US 2 preselect are the same.
+  - Dotted is $33 cheaper, so price is not the reason.
+- **Red-first photo:** it went live on 2026-12-05, so Merchant's window (Nov 8 – Dec 5) mostly shows the old dusty blue first photo. Re-measure after 14 days.
+- **Mine to fix:** photo order, alts (translated in 20 languages) and related list are all already right. No photo change; the red first photo needs its 14 days to be read.
+- **Theme proposals (not mine), my pick first:**
+  1. Bump-sizing line under "2. CHOOSE SIZE", and move the "Size guide & fit" link next to the size picker.
+  2. No preselected size: show "Select size", so nobody adds US 2 by default.
+  3. Smaller colour swatches, to bring the button up on gowns with several colours.
+
+### (b) Maker colours on file that we do not sell
+Source: `ops/sourcing/state/skus/` and the recipes. The maker charges the same price for the extra colour as for the colours we sell, so landed % is the same as the live colours. Maker CNY ÷ 7.11 ÷ sale price gives about 31–35% before shipping.
+
+| Gown | Variants now | Extra maker colours | Can add? |
+|---|---|---|---|
+| tiered-ruffle | 91 (7×13) | Rose red, Champagne, Sky blue, Lavender, Navy, White, Olive and 14 more | only by swapping out a colour (100-variant cap) |
+| deep-V | 91 | Rose red, Purple, Light blue, Royal blue, Green, Silver gray, Orange, Light green | swap only |
+| ruffle-slit | 91 | Black, White, Navy, Lavender, Sky blue, Royal blue and more | swap only |
+| dotted | 78 | Ivory (象牙白) | +1 fits, but we already sell White |
+| sheer burgundy robe | 65 | Yellow | fits, not a Valentine colour |
+| feather robe | 78 | Red, Magenta (紫红), Coral, Sky blue and 8 more | paused; colour photos must be fixed first |
+
+- **Problem:** none of these extra colours has its own maker photo on file. The owner rule needs a photo for every colour, so nothing can be built without a 1688 read.
+- **My pick:** Rose red on deep-V, swapping out its weakest colour, but only after the 1688 turn confirms a maker photo of that exact gown in rose red.
+- **Not proposed:** dotted Ivory (too close to White) and the robe's Yellow (no demand signal).
+- Added to the 1688 plan, step 4.
+- Receipt: `ops/category-team/receipts/maternity-2026-12-06/ceo-batch-abcd.json`.
