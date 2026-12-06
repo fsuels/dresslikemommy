@@ -2,6 +2,23 @@
 
 
 
+## PROB-2026-12-06-GITHUB-SYNC-DROPS-LOCALE-JSON
+
+Status: OPEN_WORKAROUND_IN_USE. Priority P1 (a release reads "done" while translated search titles are not live). Owner: Experto SEO (workaround); root cause unowned. Related: PROB-2026-09-24-GITHUB-THEME-SYNC-STALL-AND-SYNC-BACK-REVERT; guard added in 97e8008 (`ceo_worktree.py sync-locales`).
+
+Symptom: a push to `main` that changes `locales/*.json` does not reach live MAIN `133290917985`, while the same push's snippet files are applied by `sync-theme --apply`.
+- 2026-12-06 cda7af3 (matching-winter): es/de/fr `sections.collection_seo.meta_titles/meta_descriptions.mommy_and_me` still differed 2.5 min after push; `sync-locales --apply` pushed 2 keys x 3 files (backup receipts/2026-12-06/theme-locale-before-20261206T165053Z).
+- 2026-12-06 9d559bf (Swedish daddy-me): `locales/sv.json` `meta_titles/meta_descriptions.daddy_me` still differed ~1.5 min after push; `sync-locales --apply` pushed 2 keys (backup theme-locale-before-20261206T171515Z).
+- Earlier: 97e8008 records a locale commit not applied for 11+ minutes.
+
+Not the cause (checked 2026-12-06): Shopify's "Update from Shopify" exports after both pushes (c878858, 49db386, 2be16dd and others) changed no files, so the sync did not overwrite main; the locale change simply never arrived on live. File size is not a clear cause either (sv.json 88 KB, es/de/fr 92-95 KB).
+
+Root cause: UNCONFIRMED. Leading hypothesis: the GitHub integration imports locale JSON with a long or indefinite delay (or skips it), unlike code files. Not yet separated from plain sync lag, because every release today applied the drift within ~3 minutes instead of waiting. Falsifier: on the next locale release, poll `sync-locales` (read-only) every 2 minutes for 15 minutes before applying; if the keys arrive on their own, it is lag, not a drop.
+
+Workaround (in use): after every theme release that touches `locales/`, run `ceo_worktree.py sync-locales` (read-only); if the only differing keys are the ones in your commit, run `--apply` (backs up the live files first), then re-run read-only until "locales in sync". Commit the backup folder with the release receipts.
+
+Fixed criteria: 3 consecutive locale releases reach live with no `--apply` within 5 minutes, or `ceo_worktree.py commit` runs the read-only locale check itself and blocks "release done" until it says in sync.
+
 ## PROB-2026-12-06-FAMILY-SOURCE-OFFERS-DELISTED
 
 Status: OPEN, contained (2026-12-06). Owner: Experto Family Matching.
