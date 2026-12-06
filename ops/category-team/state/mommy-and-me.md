@@ -221,3 +221,4 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
   - orange-print swimsuit (29 sessions): SEO title already holds its GSC query "mommy and me swimsuits".
   - willow-mist (21), navy-gingham-bow (20), red-cable-cardigan (20), blue-gingham-collar (20): no SEO title is empty.
   - All 5: title and meta translations current in 20 languages; every image has an English alt; alt translations 480/480 current; every size is for sale.
+- 2026-12-06T06:41Z green-botanical #3 alt fix (Calidad note, CEO yes, alt text only): photo checked first, and the bottom inset does show the drawstring waist. English is now "…detail insets of the tie neck and drawstring waist", readback OK. 20 languages rewritten with --force: 20 planned, 0 rejected, 0 errors, 0 mismatches; independent readback 20/20 current. Receipts in ops/organic/receipts/2026-12-06/mm-green-botanical-alt/.
