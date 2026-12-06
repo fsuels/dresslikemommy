@@ -105,12 +105,35 @@ def is_sparse(path: Path) -> bool:
     return run(["git", "config", "--get", "core.sparseCheckout"], path, check=False).stdout.strip() == "true"
 
 
+def prune_stale(max_age=45 * 60) -> None:
+    """Remove leftover worktrees that hold nothing: clean, nothing ahead of origin/main, untouched for 45 min.
+
+    A full worktree is about 9.6 GB; on 2026-12-05 leftovers filled the disk twice and blocked commits.
+    """
+    for path in sorted(ROOT.iterdir()) if ROOT.exists() else []:
+        if not (path.is_dir() and (path / ".git").exists()):
+            continue
+        try:
+            if time.time() - path.stat().st_mtime < max_age:
+                continue
+            if run(["git", "status", "--porcelain", "--untracked-files=all"], path, check=False).stdout.strip():
+                continue
+            ahead = run(["git", "rev-list", "--count", "origin/main..HEAD"], path, check=False)
+            if ahead.returncode != 0 or ahead.stdout.strip() != "0":
+                continue
+            run(["git", "worktree", "remove", "--force", str(path)], REPO, check=False)
+        except Exception:
+            continue
+    run(["git", "worktree", "prune"], REPO, check=False)
+
+
 def cmd_start(args) -> int:
     path = tree(args.name)
     if path.exists():
         raise SystemExit(f"{path} already exists; run finish --name {args.name} first")
     ROOT.mkdir(parents=True, exist_ok=True)
     fetch_main(REPO)
+    prune_stale()
     sparse = getattr(args, "sparse", False)
     started = time.time()
     run(["git", "worktree", "add", "-q", "--detach", *(["--no-checkout"] if sparse else []), str(path), "origin/main"], REPO)
