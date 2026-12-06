@@ -38,6 +38,14 @@ Unknown or oldest re-read first. "Re-read" = the date someone last opened the so
 | burgundy-heart-knit-siblings-matching-sweaters | yes (四喜, shared with mommy-and-me) | UNPROVEN | 2026-12-05 (mommy-and-me build) |
 None of the 9 has sold in the last 90 days (ShopifyQL, 2026-12-06), so no maker here has a track record yet.
 
+## Reusable approved offers for new non-Christmas siblings listings (2026-12-06; shop names only, ids in private notes)
+Each offer already passed the supplier + offer gates for a live listing. A kids-only siblings listing reuses the same offer, sizes and photos; re-read stock, release year and 48 h promise on the day.
+1. 东莞市森大服饰 (senda; 57 units, 0 incidents, the only maker here with a track record): Nordic Yoke family knit, the store's top seller, has kids sizes; a siblings-only Nordic Yoke (winter, no Christmas motif) is the strongest reuse. Its NEW 2026-11 knits promise 7 d (fail 48 h), so only the existing offer qualifies.
+2. 东莞市四喜服饰 (UNPROVEN, 12 y, 48 h pickup 100%): already behind siblings navy-raglan, red-diamond, burgundy-heart. Next reuse = another colour pair of its raglan series (grey/red, green/cream); needs one offer-page read.
+3. 东莞市牧绒服饰 (UNPROVEN, 14 y, pickup 97.98%): siblings cable-knit; its kids knit catalogue may hold a second texture (bobble/argyle); read its shop list on the turn.
+4. 北京红旺博凯商贸 (WATCH, owner 48 h exception): smiley-heart / little-heart / together-heart family pieces with kids sizes; Valentine-fitting, but WATCH: only with the CEO's yes.
+Not reusable: 合肥野狼魅力 (scribble-heart, UNPROVEN, median 83 h); 腾云鸽 (Christmas motifs only); 台州 梦婕 (sleepwear hold); delisted pom-pom-star and red-plaid sources.
+
 ## Valentine siblings facts for SEO (Admin readback 2026-12-06; theme role main)
 All three are ACTIVE and kids-only. Each is one unisex design: the same sweater is sold per child, so a brother and a sister wear the same item (there are no separate boy and girl versions). Prices are the lowest variant price. No stock, shipping-speed, review or bestseller claims.
 | listing | child sizes | colours | boy + girl | photos with two children (position: scene) |
@@ -145,6 +153,7 @@ Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/wint
 - 2026-12-06 PM12 (CEO ask): es/de/fr translation polish on 6 active siblings listings (pumpkin, cozy-fleece, cable-knit, navy-raglan, red-diamond, burgundy-heart): decimal commas, German Sie, 4 literal phrases, pumpkin es/de/fr + burgundy es titles. 18/18 read back, 0 outdated; receipts/siblings-translation-polish-2026-12-06.json. Christmas trio read and left (SEO freeze to 12-20).
 - 2026-12-06 PM13 (CEO ask): sold-out re-read 18/18 rows last, 0 pending. it/nl/pt-BR translation polish on the same 6 listings (decimal comma, pumpkin titles, pt-BR 'Dia dos Namorados' -> São Valentim, 2 wording fixes): 18/18 read back, 0 outdated; receipts/siblings-translation-polish-it-nl-ptbr-2026-12-06.json. Christmas trio nl/pt-BR say 'pruning trees' for tree trimming (+ nl altitude for height): NOT applied (freeze; write refused), CEO decision asked. Replacement brief for pom-pom-star/red-plaid: siblings-pompom-plaid-replacement-brief-2026-12-06.md.
 - 2026-12-06 PM14 (CEO ask): sv/da polish on the 6 non-frozen listings (decimal comma, pumpkin titles, sv flätstickade, sv rombmönster, cozy-fleece search description '2T' -> '2' sent with its title): 12/12 read back, 0 outdated; receipts/siblings-translation-polish-sv-da-2026-12-06.json. CEO: Christmas-trio sentence waits for 12-20 (DATED TASK below); never retry that write before then.
+- 2026-12-06 PM15 (CEO ask): photo alt texts on the 6 non-frozen listings: 43 photos x 20 languages read; 0 generic ('Title in Colour') alts, 0 missing, 0 over 140 characters, 0 identical to English -> 0 changed (all already describe the photo). Reusable approved-offer list added under '## Reusable approved offers'.
 
 ## Assortment gaps for January-February (CEO, 2026-12-06; Google autocomplete read 2026-12-06)
 Rules for all three: kids 90/100-140 cm or wider in a unisex or boy+girl cut of the same design, no sleepwear wording or 家居服/睡衣 cut, no brand, licensed character, logo or big lettering, release 2026, 48 h, MOQ 1, photo per colour. Skip if the same design is already a Family or Siblings listing.
