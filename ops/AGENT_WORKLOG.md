@@ -58092,3 +58092,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - Pins 48-53: re-checked on the live storefront, postable as written (lines added in PIN_QUEUE.md).
 - 1688 queue rewritten in turn order: unbranded heart sweatsuit set first; scribble translations wait for Mommy & Me's Codex script (no Google path, it shows a CAPTCHA).
 - 2026-12-06T04:35Z Mommy & Me: store-wide image-alt gap breakdown (171 images / 3401 pairs; Family 83 images translated from older English alts, not stale) in ops/category-team/state/alt-translation-gaps-2026-12-06.md; new shared ops/scripts/translate_image_alts_patient.py (longer throttle backoff, tool unchanged; read-only queue tested).
+
+## 2026-12-06T08:00Z - Siblings: next-TURN search plan, navy-raglan season gap (siblings expert, Opus)
+- Next 1688 TURN is written as 3 keyword searches (heart sweatsuit set, siblings hoodies without hood drawstrings, Valentine heart knit) with shared reject rules: brand/licence, prints, no sleepwear, the CEO's probation gate for new makers, the standing gates. In ops/category-team/state/siblings.md.
+- Phone read of navy-raglan-siblings against burgundy-heart: picker, chart and close-up OK; hero and #2 are autumn photos. Calidad agreed on one generated snowy head-to-shoes photo; #2 now, hero only on the CEO's yes.

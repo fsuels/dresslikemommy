@@ -24,9 +24,20 @@ Rules:
 - End with `sourcing_rotation.py result --role siblings --found N` and delete the lock.
 
 Queue, in order (rewritten 2026-12-06 07:40Z on the CEO's order; offer ids only in the private notes):
-1. Unbranded heart sweatshirt + jogger set for brother and sister (replaces the Love You set; first search of the next TURN). Words like 儿童 爱心 刺绣 卫衣套装 加绒 2026 冬; no brand words. Reject any offer whose brand attribute or photos show a third-party or foreign brand, or whose company says it is a brand's partner. First check whether a maker already GOOD sells one: GOOD today is smr only (pajamas); senda is WATCH. A new maker starts UNPROVEN, so a find can only be a DRAFT until it is GOOD.
-2. Siblings hoodies, Winter 2026 / Valentine's 2027, same design for brother and sister.
-3. A second Valentine's search for heart knits or sweatshirts for brother and sister. The little-hearts image search found only girls' styles or makers that fail the gates.
+Next TURN = 3 searches, in this order, one keyword search each (no image search unless a search returns 0):
+1. Heart sweatsuit set (replaces the Love You set). Search: `兄妹装 爱心 卫衣套装 加绒 2026`. If it returns 0 usable: `儿童 爱心刺绣 卫衣 卫裤 两件套 加绒`.
+   Keep only: a two-piece top + joggers sold as one set; heart or plain embroidery only; unisex for a boy and a girl; sizes covering at least 100-140 cm.
+2. Siblings hoodies, Winter 2026 / Valentine's 2027, one design for brother and sister. Search: `兄妹装 连帽卫衣 冬季 2026新款 加绒`.
+   Extra reject: any hood drawstring or neck cord (children's upper outerwear 2T-12 must have none, US CPSC); zip pullers with long cords.
+3. Valentine heart knit or sweatshirt for brother and sister. Search: `儿童 爱心 针织毛衣 2026秋冬 新款 男女童`.
+   Extra reject: girls-only cuts (cropped, puff sleeve, lace collar); a red-only design that duplicates burgundy-heart or red-diamond.
+Reject rules for all three (read on the offer page before a shop page):
+- Brand: the 品牌 attribute is a third-party or foreign brand, the photos carry another brand's watermark or label, 是否IP授权 = 是, or the company calls itself a brand's partner or licensee. Accept only 品牌 无 / own brand with 有可授权的自有品牌 = 是.
+- Prints: no cartoon or licensed characters, no words other than plain generic ones (e.g. "love"), no Chinese New Year characters, no school-uniform crests.
+- Not sleepwear: reject 睡衣 / 家居服 / 居家服 wording or pajama-style sets (owner's children's sleepwear hold).
+- Probation gate for a new maker (CEO 2026-12-06): shop 5+ years on 1688, 48 h pickup 97% or more, own brand or unbranded. Then the standing gates: MOQ 1, deliveryLimit 2 (48 h), release autumn/winter 2026 or 2027, landed cost 50% or less, net 35% or more, a photo for every colour; Guangdong preferred.
+- A new maker gets ONE active probation listing; it turns GOOD after 3 of our orders shipped within 48 h with no incident. The scribble maker's slot is the live family scribble listing.
+Stop at any login, slider or CAPTCHA and report.
 4. When senda returns to GOOD: the offer behind nordic-yoke-family, kids sizes only (CEO noted it as the pick).
 5. Together-heart fabric: needs the source offer id from Family Matching or the owner (the listing was built from owner images).
 Closed: the mini turn (sweatsuit brand + chart, scribble weight + sizes) is done; teddy-bear 9-12 years = no (maker sells 100-140 cm). Scribble colour stock is read by Couples on its turn and shared with me.
@@ -50,3 +61,4 @@ Gates for any build: MOQ 1, Guangdong, dispatch within 48 h, release autumn/wint
 - 2026-12-06: 3-page mini TURN, no searches, no login or slider; `result --found 0`. Sweatsuit: maker chart size N = height N-10..N, so the labels moved down one band (2-3 to 11-12); 6-row chart applied; fabric is polyester-cotton fleece; brand finding to the CEO. Scribble: 350 g, 100% cotton, 7 sizes 100-160 confirmed; re-priced 28.99/38.99.
 - 2026-12-06: CEO holds the sweatsuit (owner brand call) and keeps scribble DRAFT until its maker is GOOD. Related lists: burgundy-heart 3→6, navy-raglan 5→6, pumpkin-patch 0→6, scribble DRAFT 0→6 (receipt 06b). Alt scan: 62 photos from the last 72 h on 19 collection listings x 20 locales, 0 missing/outdated/English. Valentine order planned (receipt valentine-plan). GOOD-maker family offers with a kids run: none today (senda WATCH since 12-05; smr = pajamas, on hold).
 - 2026-12-06: Valentine order applied 04:31:59Z (receipt 06f-valentine, readback 23/23, phone read 21 cards in order); Merchant told. Phone read of burgundy and red-diamond against smiley-heart (the best-converting family heart sweatshirt, 11 sessions / 2 carts in 30 days): season, full-length shot, close-up and picker all OK; the only gap was a photo of each child alone, and Calidad said no (no measured gap). Pins 48-53 re-checked live: postable as written. 1688 queue rewritten in turn order.
+- 2026-12-06: navy-raglan phone read against burgundy: picker, chart, close-up OK; hero and #2 are autumn (gap). Calidad: generate one snowy head-to-shoes photo; #2 needs no yes, the hero position waits for the CEO. 3 searches with phrases and reject rules written for the next TURN. 16 DRAFT alts (sweatsuit 7, scribble 9) not translated: they wait until activation (sweatsuit on hold).
