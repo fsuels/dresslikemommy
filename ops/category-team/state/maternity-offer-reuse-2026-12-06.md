@@ -89,8 +89,27 @@ The other 24 listings sell every colour their maker data shows. Most of these ma
 ## Red/pink make-time line, es/de/fr against English (2026-12-06)
 - **Checked:** 14 listings with a red, pink, rose, fuchsia, blush or burgundy colour, × es/de/fr.
 - **Result:** every one gives the same make time as English, so 0 changes:
-  - 7 days on 9 listings
+  - 7 days on 7 listings (corrected 2026-12-06: I first wrote 9; the total is 7 + 3 + 1 + 3 = 14)
   - 10 days on 3 (dotted, organza, feather)
   - 5 days on 1 (sheer collar)
   - "about 15 days, 27–31 days to delivery" on 3 (cloud-ruffle, rose-hem, one-shoulder)
 - **Not touched:** nothing added to the product page.
+
+## Native read of the page text in sv/da/no, top 10 listings (2026-12-06, CEO)
+- **Read:** 30 page texts (10 listings × sv, da, no), compared with the English.
+- **Fixed 5 errors.** Every size table stayed byte-identical: the table SHA-256 values match before and after.
+  - **White-lace set,** sv/da/no: the top was described as "high neck, bare shoulders" (off-shoulder), which contradicts the halter. Now "halterneck-topp" / "halterneck-top" / "grimetopp", in line with the other languages.
+  - **Deep-V,** no: "Velg den største størrelsen" meant the largest of all sizes. Now "den større", the larger of the two.
+  - **Ivory pleated dress,** sv: the typo "pliseringen" is now "plisseringen".
+- **Left as is:** the rest reads naturally. Colour lists stay as in English (the "Red" add waits for Frank). Capitalised colour names inside some lists are left alone, a style point only.
+- **Size-chart audit** with `check_size_chart_tables.py` (10 listings × sv/da/no): 0 findings, 0 outdated. The script notes Swedish "Byst" where its glossary says "Bröst". "Byst" is the correct word for a women's bust, and the tables were not touched.
+- **Checks:** readback OK on all 5, live on /sv, /da and /no.
+- **Receipts:** receipts/maternity-2026-12-06/body-sv-da-no-native-read-fixes.json and size-chart-audit-top10-sv-da-no.json
+
+## Where the 15-day gowns sit for Valentine's Day (read 2026-12-06, no change)
+- **Positions:** /collections/maternity (manual sort, 31 active) has cloud-ruffle at 10, rose-hem at 11 and one-shoulder cape at 12. The 9 red/pink gowns made in 5–10 days fill positions 1–9.
+- **Timing:** these three say "allow about 27–31 days". For delivery by Feb 14 that means ordering by about Jan 14; a late-January order would not arrive in time.
+
+## Fanke recognition list for the next 1688 turn (2026-12-06)
+- **Prepared:** a list of our 24 Fanke listings, each with its offer id, the colours we sell and the visual trait to recognise it. It is in the private sourcing folder only, because it holds ids.
+- **Method:** the shop list page exposes every card's offer id through the page data, so matching is by exact id. The trait is the fallback for relisted offers.
