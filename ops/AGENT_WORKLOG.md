@@ -58429,6 +58429,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T23:16Z maternity (Experto Maternity, Opus): robe gown nl body: 2 cape->robe rows (CEO robe decision, Maternity wording) applied 23:16-23:16Z, readback 1/1, live OK; receipt rb10-body-nl.json.
 - 2026-12-06T23:16Z maternity (Experto Maternity, Opus): robe gown sv body: 2 cape->robe rows (CEO robe decision, Maternity wording) applied 23:16-23:16Z, readback 1/1, live OK; receipt rb10-body-sv.json.
 - 2026-12-06T23:17Z maternity (Experto Maternity, Opus): closed claim «Maternity robe gown: robe wording in el/fr/it/nl/sv body» (DONE, 10 rows on 5 bodies).
+- 2026-12-06T23:21Z maternity (Experto Maternity, Opus): recorded claim «Maternity robe gown: title + search pair in el/fr/it/nl/sv»; no writes yet (waiting SEO OK).
   - Mommy & Me search descriptions: the 7 flagged plus 3 more in my claim (green-botanical, pink-blue-tulle, french-halter). pastel-watercolor was rewritten to 149 characters.
   - Maternity: titles on 2 listings, search pairs on 3, bodies on 4 (tables identical). Merchant was told first.
   - 19/19 admin readback; 5 pages checked live, no bare «i lager» left in the visible text.

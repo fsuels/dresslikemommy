@@ -1,5 +1,9 @@
 # Agent Coordination Registry
 
+## Maternity robe gown: title + search pair in el/fr/it/nl/sv (Experto Maternity) — 2026-12-06
+
+Status: ACTIVE (waiting SEO OK). CEO yes (2026-12-06) to make title, meta_title and meta_description of off-shoulder-sheer-tiered-ruffle-maternity-robe-gown say robe/open gown like the body (96af96d): el φόρεμα-ρόμπα, fr robe peignoir, it vestaglia, nl open tulen jurk, sv öppen tyllklänning (sv title only). English untouched, so no other locale goes outdated. Search title and description written together, <=65/<=155, digits unchanged, Merchant before and after, receipt to Calidad. Receipts: ops/category-team/receipts/maternity-2026-12-06/rbt5-title-seo-<locale>.json.
+
 ## Maternity robe gown: robe wording in el/fr/it/nl/sv body (Experto Maternity) — 2026-12-06
 
 Status: DONE (10 rows on 5 bodies: el ff4dfac, fr 12d67c3, it aa40a06, nl 8e4d32a, sv b9aa188; readback 5/5, live 5/5, applied 23:16:03-23:16:19Z. Follow-up not in scope: titles and search titles in these 5 locales still use cape words.). CEO decision «robe» (2026-12-06) on off-shoulder-sheer-tiered-ruffle-maternity-robe-gown: 10 translated body_html rows from Siblings file rows 0-9 that called the open sheer tulle gown a cape, with Maternity wording: el ρόμπα, fr robe peignoir, it vestaglia, nl open tulen jurk, sv öppen tyllklänning (no house-robe words). Cape words stay only on the feather robe gown and real cape gowns. Titles not in scope. Guards: tables byte-identical, digits unchanged, no alts/media, readback, Merchant before and after, one language per commit, receipt to Calidad. Receipts: ops/category-team/receipts/maternity-2026-12-06/rb10-body-<locale>.json.
