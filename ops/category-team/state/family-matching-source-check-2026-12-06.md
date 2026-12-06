@@ -25,3 +25,10 @@ Recommendation:
 - The next 1688 turns then spend their page reads on those 8 offers in this order: one read each. Check that it is live, the 48 h dispatch, and stock on the best-selling sizes.
 - Record each offer only in the private file.
 - A 404 means stock to 0 the same day, through the CEO, as with red-plaid.
+
+## Added 2026-12-06 (Calidad sweep 14, CEO): five summer listings with no source on record. They are also blocked from close-ups: every photo is in the generated 941x1672 format, so there is no real photo to crop.
+| 9 | elegant-matching-family-outfits-light-blue-halter-dresses-casual-t-shirt-set-for-summer | 24 / 0 | unknown | No. No offer on record. | Compare-at about 2.7x the price; needs a maker photo |
+| 10 | vibrant-rainbow-family-matching-outfits-striped-t-shirts-and-yellow-overalls-set-for-family-outings | 22 / 0 | unknown | No. No offer on record. | Option rename proposal; chart heights missing |
+| 11 | bluebell-meadow-family-matching-set | 17 / 1 | unknown | No. No offer on record. | Photo #3 is a different size (1400x1750), possibly a maker photo |
+| 12 | sunlit-floral-family-matching-set | 18 / 1 | unknown | No. No offer on record. | Generated back view removed 2026-12-06 |
+| 13 | tropical-floral-family-matching-shirt-and-dress-outfit-set | 16 / 2 | unknown | No. No offer on record. | Size-step gaps; Girl 1-2 dress length |
