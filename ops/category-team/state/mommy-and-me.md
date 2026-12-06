@@ -423,3 +423,4 @@ Chrome test profile / side browser only; stop at any login, slider or CAPTCHA; n
 - 2026-12-06 tie-shoulder ko title fixed to «엄마와 아이» after Calidad §93; re-audit clean.
 - 2026-12-06 22:55Z ranks 1-20 title/search alignment: 41 fields, 12 listings (hi/ko calque, red-cable it/da/no child, white-crochet nl), readback 41/41; el white-rosette size letter M 22:52Z. Receipt mm-title-align-top20.
 - 2026-12-06 22:57Z el white-rosette size line role word → «Μητέρα» (button). ru blush-garden size line already matches buttons (no change). Read-only notes: mommy-valentine-winter-gaps-for-seo, mommy-top10-visits-low-sales (notes folder).
+- 2026-12-06 23:07Z length/suffix sweep: 87 listings × 20 locales, 1 listing fixed (chic swimsuit, 10 meta_title), readback 10/10; receipt mm-meta-length-suffix.
