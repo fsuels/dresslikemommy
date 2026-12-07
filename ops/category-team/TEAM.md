@@ -53,9 +53,31 @@ Owner: every category expert does its own 1688 search, always looking for new th
 - **It is a routine and it runs by itself (owner, 2026-12-04: "tienen que tener siempre ese trabajo como rutina", "que funcione automaticamente, sin perder tokens").** `python3 ops/scripts/sourcing_rotation.py next` answers in one line and costs no tokens: `BUSY` (someone is on 1688), `WAIT` (paused, or every role is resting) or `TURN <role>`. On every 10-minute tick the CEO runs it; only on `TURN` does it wake that expert (at most 10 lines) and run `sent --role`. The expert ends its turn with `result --role <id> --found <offers that passed>` and deletes the lock. The script leaves 30 quiet minutes after every turn (six turns in one hour on 2026-12-05 brought the slider back). Daily target (owner, 2026-12-04): 2 new listings per category per day. A role stops for the day when it has its 2, or after one turn that finds nothing; after 3 empty days in a row it is tried only every third day. Inside a turn the cheap steps come first (vendor watch list, then the Copilot pre-screen); full qualification, photos and the listing build are spent only on an offer that already passed the pre-screen, and a turn ends at once when the pre-screen shows nothing new. A login or slider on 1688: `pause --why ...` plus one line in `state/_OWNER.md`; `pause` with no reason resumes.
 - **A turn that finds nothing is a valid result**: one dated line in the state file with what was searched, so the next turn searches something else.
 
-## Model floor (owner, 2026-12-05)
+## Model routing (owner, 2026-12-07; replaces "Model floor" of 2026-12-05)
 
-Owner: "No quiero que nunca se trabaje con algo menor en inteligencia a opus 5.5". Every expert session, subagent, workflow agent and scheduled routine of this project runs on Opus 5.5 or higher. Never Sonnet or Haiku. Pass `model: "opus"` on every subagent call; the CEO checks each session's model before assigning work.
+Owner, 2026-12-07: "no quiero usar modelos como Fable para cosas que Opus 5.5 pueda hacer bien… Fable debe usarse donde su inteligencia la podamos aprovechar al máximo para hacer más dinero rápido". The floor stays: never Sonnet or Haiku in this project.
+
+- **Opus 5.5 is the default for everything**: every expert session, subagent (`model: "opus"`), routine, and the CEO session's own coordination (reading reports, routing work, sending 1688 turns, approving truth fixes, commits, heartbeat ticks, answers to Frank about status).
+- **Fable 5.2 only for a short, bounded decision where a better answer is worth money**, asked as one question with the evidence file attached and closed in one turn:
+  1. why real traffic does not buy (cart/checkout leaks, price and offer diagnosis) and what to change first;
+  2. assortment and pricing strategy (what to source next, the January price review packet for Frank, which listings to retire);
+  3. the weekly strategy and prompt/rule review (one rule per week);
+  4. a hard bug or a contradiction two Opus attempts could not close;
+  5. the independent adversarial check of a material, irreversible or money decision.
+- **Never Fable for**: translations, guide/link inserts, receipts, QA sampling, feed reads, routing peer messages, heartbeats, commits, or any loop.
+- **How**: the CEO session runs on Opus 5.5. When a Fable case appears, the CEO writes the question and evidence to a note and tells Frank in one line ("esto merece Fable: …"); Frank switches the model for that one turn, or the CEO spawns one Fable subagent if Frank has said yes for that case. Then back to Opus.
+
+## Token discipline (owner, 2026-12-07)
+
+The 2026-12-06 day spent the monthly limit mostly on coordination, not on listings. Rules that fix it:
+
+1. **No peer chatter through the CEO.** An expert finishes its whole batch, writes the detail to its notes/state file, and sends the CEO ONE message per batch (≤120 words). No message per sub-step, no "received" replies, no confirmations of confirmations.
+2. **Calidad sends one digest per hour of work**, FAILs first; a PASS needs no message to the CEO.
+3. **Expert-to-expert handoffs go direct** (owner of the surface is in `state/_OWNER.md`); the CEO is copied only when a decision is needed.
+4. **The CEO answers Frank only when something changes for him**: a decision he must make, a sale-moving result, or a failure. Not one line per expert report.
+5. **Work order is money first** (Token rule 6): new listings and new vendors that pass the gates, then listings with real traffic and no sales, then free traffic. Translation polish of zero-traffic pages is last and never fills idle time.
+6. **Heartbeat is OFF (owner, 2026-12-07) until Frank turns it on.** When it returns: on Opus, at most every 60 minutes, and a tick that finds nothing to do costs one line and no tool calls beyond the two rotation commands.
+7. **Idle is allowed.** "Never done for the day" means the money queue is never empty, not that every session must be busy; an expert with no money-moving unit stays idle.
 
 ## Daily organic growth units (owner, 2026-12-04)
 
@@ -96,7 +118,7 @@ Codex only: `team.json`, `checkpoints/`, `receipts/` and `runtime.py` are the ea
 
 ## Autopilot and heartbeat
 
-Owner, 2026-11-25: never stop, never wait to be told, a heartbeat every 10 minutes, and no long conversations (a long session re-reads itself on every step and wastes tokens).
+Owner, 2026-11-25: never stop, never wait to be told, a heartbeat every 10 minutes, and no long conversations (a long session re-reads itself on every step and wastes tokens). **PAUSED by the owner on 2026-12-07: no heartbeat, routine or automatic loop runs until Frank says to resume; see "Token discipline".**
 
 - **Routine heartbeat.** Scheduled routine `dlm-ceo-autopilot` (Claude app, every 10 minutes, cheaper model, a fresh session each run so context stays small). It checks `state/CEO_LOCK` first: a UTC timestamp less than 45 minutes old means a run is working and the new one stops at once, almost free. Otherwise it takes the first valid item of the queue in `state/ceo.md`, ships it with a live readback, logs it, refills the queue from data and writes a short Spanish entry at the top of `state/RESUMEN_FRANK.md`.
 - **Interactive CEO session.** One session titled "CEO Dress Like Mommy" does what the routine cannot: giving the 1688 sourcing turns to the category experts, image batches, reviews of new listings, and keeping the queue fed with high-value items. It keeps itself going with a 10-minute loop of its own and holds no lock except the sourcing lock.

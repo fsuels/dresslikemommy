@@ -58783,3 +58783,8 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - red-lace-bow: Mommy's new titles used as link text in 5 guides x ru/pt-BR/hi/el/ja/ko (29 rows, 0 old titles left). Pajama gift guide (hold) and measured Valentine guide not touched.
 - D2: CEO kept /collections/daddy-me canonical; GSC baseline recorded (daddy-and-me 1 click/18 impr, only ?page=2); redirect plan dated 2027-01-02.
 - Collection copy seo-coll3 uploaded to preview theme 158206558305 only; release waits on Calidad PASS.
+
+## 2026-12-07T21:30Z - CEO: model routing + token discipline; all automation paused (CEO, Fable)
+
+- Owner 2026-12-07: stop every automatic loop and wait; use Fable only where it earns money, Opus 5.5 for the rest. Heartbeat cron deleted, 9 expert sessions stopped (open, all on claude-opus-5-5), no scheduled tasks in the app.
+- ops/category-team/TEAM.md: "Model floor" replaced by "Model routing" (Opus default, five Fable cases) and new "Token discipline" (one message per batch, Calidad hourly digest, heartbeat off, idle allowed). CEO_TICK.md model note aligned.
