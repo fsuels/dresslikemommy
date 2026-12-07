@@ -58683,6 +58683,17 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06 23:12Z Family: part 128 live — 153 translated title/meta_title/meta_description fixes on the top-46 (18 locales; suffix restored on reindeer-string-lights + jingle-bells, ko «커플» removed from whole-family products, nl bijpassende, machine wording on fresh-blue-plaid/tropical/argyle). SEO held 9 (nordic-yoke control, EU measure 3, pl jingle-bells). Readback 153/153, 0 outdated.
 - 2026-12-06T23:04Z Experto SEO: (1) no/ja guide batch 4 (CEO standing go; measure check: only es/de/fr re-measures touch these): holiday-lights, father-and-son-button-up, new-years-day, cold-weather-outings, christmas-concert, maternity-christmas-family-photo. Opus native reads no 136 + ja 83 fixes (no 'lysbilder'/'lystur'/'flytende kjole' meaning errors, leveringstid; ja お届け予定日の目安, 初日/ラップ ambiguities), verify ERRORS none, readback exact, live 12/12, 0 unprefixed; no/ja now 24 guides. (2) Couples gap C (CEO order): matching-couples-christmas-pajamas-and-sweaters (no measure) gets one paragraph after the couples-collection paragraph linking the 4 ACTIVE winter couples knits (nordic-yoke, nordic-half-zip, vintage-argyle, red-cable-crew; all variants sellable), EN + 20 locales (pt-BR /pt prefix), tag parity exact, 0 pajama words added, readback exact, live en/de/pt/ja/sv 4/4. Gap A (matching-outfits-for-couples-guide) held: in the 12-05 product-links measure (EN+20, read 12-19). (3) Calidad nits: no daddy guide title+meta 'pappa og meg' -> 'pappa og barn'; nl fathers-day meta_title -> 'Bijpassende vaderdag-outfits voor papa en kind' (46). Receipts ops/organic/receipts/2026-12-06/noja-guides4-native-read/, couples-xmas-knits-links/, and-me-calque-fix.json.
 
+## 2026-12-07T00:10Z - Couples: guide-lag batch 4 applied in nl/da/el/ru (37 Siblings inserts) + couples Christmas guide 24 native fixes (couples expert, Opus)
+
+- Source: CEO order, SEO OK (no exclusions). Text from Experto Siblings' batch 4: 30 bodies, body_html only. he went to Daddy.
+- Guards: same as batch 2, plus a fresh read of each live body right before its write. 96 product link texts were set to the full live title, including links wrapped in `<strong>`.
+- Readback: 30/30 bodies equal the sent value, outdated false. Live: 30/30 pages show the new text.
+- Couples guides read for meaning in nl/da/el/ru (4 native Opus readers): 0 HIGH, 84 MED/LOW. Findings are in the CEO notes folder.
+  - Per SEO: the 2 guides measured to 2027-02-21 have nothing to apply (truth fixes only).
+  - The winter sweatshirts guide is held to 2027-01-06 (SEO native reads).
+  - The couples Christmas guide got 24 fixes (nl 6, da 8, el 7, ru 3). Pajama sentences are untouched. Readback and live 4/4.
+- Receipt: `ops/category-team/state/receipts-couples/guide-lag-inserts-nl-da-el-ru-2026-12-07.json`.
+
 ## 2026-12-07T03:40Z - Couples: guide-lag batch 2 applied in ar/ko/pl/ro/fi (59 Siblings inserts) (couples expert, Opus)
 
 - Source: CEO order, SEO claim and per-guide rules. Text from Experto Siblings' batch 2: blocks the English gained today, 10 guides, body_html only, 46 writes. ko went first in each guide.
