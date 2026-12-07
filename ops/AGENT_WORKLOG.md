@@ -58476,6 +58476,7 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T23:55Z maternity (Experto Maternity, Opus): guide-lag batch 3 no: insert-only alignment blocks written on the no guide bodies and read back (23:55-23:55Z); live check passed; Siblings draft, OK SEO lote 3; claim f37aeca.
 - 2026-12-06T23:55Z maternity (Experto Maternity, Opus): guide-lag batch 3 cs: insert-only alignment blocks written on the cs guide bodies and read back (23:55-23:55Z); live check passed; Siblings draft, OK SEO lote 3; claim f37aeca.
 - 2026-12-06T23:59Z maternity (Experto Maternity, Opus): closed claim «Guide lag batch 3 hi/ja/sv/no/cs» (DONE, 64 inserts, 48 bodies, live 48/48).
+- 2026-12-07T00:04Z maternity (Experto Maternity, Opus): recorded claim «Guide lag batch 3 fix: full live product titles as link text» (164 links, my gl3 blocks only); no writes yet.
   - Mommy & Me search descriptions: the 7 flagged plus 3 more in my claim (green-botanical, pink-blue-tulle, french-halter). pastel-watercolor was rewritten to 149 characters.
   - Maternity: titles on 2 listings, search pairs on 3, bodies on 4 (tables identical). Merchant was told first.
   - 19/19 admin readback; 5 pages checked live, no bare «i lager» left in the visible text.

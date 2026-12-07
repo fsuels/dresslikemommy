@@ -1,5 +1,9 @@
 # Agent Coordination Registry
 
+## Guide lag batch 3 fix: full live product titles as link text in my inserted blocks, hi/ja/sv/no/cs (Experto Maternity) — 2026-12-07
+
+Status: ACTIVE. Calidad §127 FAIL on gl3 (92b0df6): CEO rule confirmed after 00:00Z, product link text in translated guides = full live localized product title. Scope: only the <a> text of product links inside the 64 blocks I inserted in gl3 (164 links); no other text, href, tag, digit or block changes; collection/blog links unchanged. Guards: live body equals the gl3 after body; each old block found exactly once; readback outdated=false; live check; one language per commit; receipt to Calidad. Receipts: ops/category-team/receipts/maternity-2026-12-06/gl3fix-<locale>.json.
+
 ## Guide lag batch 3: insert-only alignment in hi/ja/sv/no/cs, 64 inserts on 11 guides (Experto Maternity) — 2026-12-07
 
 Status: DONE (64 inserts on 48 locale bodies: hi 13 ea2d2c1, ja 12 c95a39e, sv 15 bb904d1, no 12 5e441e4, cs 12 5f34521; applied 23:54:59-23:55:32Z; readback 48/48 outdated=false, live 48/48; 33 of 48 bodies were outdated before and are current now.). CEO order 2026-12-07; draft by Experto Siblings (read-only) in side-session notes siblings-guide-lag-inserts-<l>-2026-12-07.json; OK SEO lote 3 (no exclusions; insert only on measured guides: sibling-valentines-day-outfits and siblings-matching-outfits-by-age to 2027-02-21; sv/cs/no/ja native reads to 2027-01-06; christmas-sweaters delivery sentence untouched to 12-21). Sole writer of this batch (Couples owns batch 2 ar/ko/pl/ro/fi). Guards: re-read live body, insert point exactly once and outside tables, block absent, removing the inserts restores the before body byte-for-byte, no pajama words, no day counts, hrefs = English + locale, readback outdated=false, one language per commit, receipt to Calidad. Receipts: ops/category-team/receipts/maternity-2026-12-06/gl3-<locale>.json.
