@@ -58774,3 +58774,12 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T23:5xZ Family part 143: 4 fi/ro guide meta_titles trimmed to base <=46 (Calidad §120); readback OK.
 
 - 2026-12-06T23:52Z Family part 144: fi sweaters-guide-2026 /fi refund link; ro christmas-shirts sweatshirt word fixed in 4 fields (11 rows). Readback OK.
+
+## 2026-12-07T00:10Z - SEO: ko/pt-BR batch 2, Family gift-guide links, cs sweaters picks, red-lace-bow link text; D2 decided (Experto SEO, Opus)
+
+- ko/pt-BR native-shopper read batch 2 (6 Christmas family guides): ko 120 + pt-BR 80 fixes, digest-guarded, readback 12/12; the 12-19/19-29 delivery sentence untouched (dated action 2026-12-21).
+- Family's link-gap list: 4 winter guides got one EN paragraph each with 11 ACTIVE product links (pom-pom-star excluded), then 80 translations inserted after the translated anchor block (ko christmas-shirts by block index).
+- cs matching-family-christmas-sweaters-guide-2026: EN intro picks block added; extra cs-only section removed (Calidad §129).
+- red-lace-bow: Mommy's new titles used as link text in 5 guides x ru/pt-BR/hi/el/ja/ko (29 rows, 0 old titles left). Pajama gift guide (hold) and measured Valentine guide not touched.
+- D2: CEO kept /collections/daddy-me canonical; GSC baseline recorded (daddy-and-me 1 click/18 impr, only ?page=2); redirect plan dated 2027-01-02.
+- Collection copy seo-coll3 uploaded to preview theme 158206558305 only; release waits on Calidad PASS.
