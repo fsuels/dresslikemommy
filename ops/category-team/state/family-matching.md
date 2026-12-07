@@ -35,6 +35,7 @@ claude: 2026-12-06T23:45Z (part 140: TURN order refreshed: seaside, tropical-pal
 > Header (State, Next, Requests, Vendors to watch) restored 2026-12-06T13:40Z from the version before commit 35fa46d (part 10), which had cut the file to log lines only. State/Next date from 2026-12-06 ~04:50Z; the log below is current.
 
 ## Log
+- 2026-12-06T23:52Z Family part 144: fi sweaters-guide-2026 /fi refund link; ro christmas-shirts sweatshirt word fixed in 4 fields (11 rows). Readback OK.
 - 2026-12-06T23:5xZ Family part 143: 4 fi/ro guide meta_titles trimmed to base <=46 (Calidad §120); readback OK.
 - 2026-12-06T23:50Z Family part 142: Calidad §119 1-char FAIL fixed, couples guide fi meta_description 156->150; readback OK.
 - 2026-12-06T23:46Z Family part 141: 7 length-held fi/ro guide search fields written after SEO clear; readback OK.

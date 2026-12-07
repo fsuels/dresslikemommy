@@ -58755,3 +58755,5 @@ Recurring mistake for the hourly job: do not write an "Owner exception" evidence
 - 2026-12-06T23:50Z Family part 142: Calidad §119 1-char FAIL fixed, couples guide fi meta_description 156->150; readback OK.
 
 - 2026-12-06T23:5xZ Family part 143: 4 fi/ro guide meta_titles trimmed to base <=46 (Calidad §120); readback OK.
+
+- 2026-12-06T23:52Z Family part 144: fi sweaters-guide-2026 /fi refund link; ro christmas-shirts sweatshirt word fixed in 4 fields (11 rows). Readback OK.
