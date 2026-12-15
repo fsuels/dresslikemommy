@@ -7,10 +7,6 @@
 {{ 'quantity-popover.css' | asset_url | stylesheet_tag }}
 
 {% render 'collection-breadcrumbs', collection: collection %}
-{%- case collection.handle -%}
-  {%- when 'family-sets', 'matching-family-vacation-outfits', 'matching-outfits', 'family-matching-outfits', 'matching-hawaiian-outfits' -%}
-    {% render 'dlm-set-finder', collection: collection %}
-{%- endcase -%}
 
 {% assign collection_empty_recovery_target_url = blank %}
 {% if collection.all_products_count == 0 %}
