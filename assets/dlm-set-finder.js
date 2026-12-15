@@ -3,6 +3,22 @@
 (function () {
   'use strict';
 
+  // The four current layouts use a single size axis with 13+ choices. Prefer
+  // all labels (including unavailable sizes) when identifying that axis.
+  function normalize(rows, axes, legacyPieces) {
+    const counts = axes.split(',').map(Number);
+    if (counts.length < 2 || counts.length > 3) return [];
+    const sizes = counts.map((n, i) => Math.max(n || 0, new Set(rows.map(row => row[i])).size));
+    const sizeAt = sizes.findIndex(n => n >= 8);
+    if (sizeAt < 0 || sizes.filter(n => n >= 8).length !== 1) return [];
+    if (sizeAt === 0 && counts.length !== 2) return [];
+    return rows.map(row => {
+      const piece = sizeAt ? row[0] : (legacyPieces ? row[1] : '');
+      const shade = sizeAt ? (counts.length === 3 ? row[3 - sizeAt] : '') : (legacyPieces ? '' : row[1]);
+      return [row[sizeAt], piece, shade, ...row.slice(3)];
+    });
+  }
+
   function stylesFor(products) {
     const styles = [];
     for (const product of products) {
@@ -39,7 +55,7 @@
     return results;
   }
 
-  if (typeof module !== 'undefined' && module.exports) module.exports = { stylesFor, matches };
+  if (typeof module !== 'undefined' && module.exports) module.exports = { normalize, stylesFor, matches };
   if (typeof document === 'undefined') return;
 
   const finder = document.getElementById('family-size-finder');
@@ -206,7 +222,7 @@
         for (const a of catalog.content.querySelectorAll('a')) {
           products.push({
             href: a.getAttribute('href'), title: a.textContent, image: a.dataset.image,
-            variants: JSON.parse(a.dataset.variants)
+            variants: normalize(JSON.parse(a.dataset.variants), a.dataset.axes, a.hasAttribute('data-legacy-pieces'))
           });
         }
         url = catalog.dataset.next ? new URL(catalog.dataset.next, url) : null;

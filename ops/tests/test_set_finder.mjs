@@ -75,3 +75,13 @@ test('catalog pages are requested on demand and unavailable options are excluded
   assert.match(read('assets/dlm-set-finder.js'), /finder.addEventListener\('toggle'/);
   assert.doesNotMatch(read('assets/dlm-set-finder.js'), /cart\/add|checkout|innerHTML/);
 });
+
+test('the live collection option layouts resolve without English option names', () => {
+  const row = (a, b, c) => [[a, b, c, 2699, 111]];
+  assert.deepEqual(finder.normalize(row('Shirt', 'Father S', null), '2,16'), row('Father S','Shirt',''));
+  assert.deepEqual(finder.normalize(row('Mother M', 'Blue', null), '20,1'), row('Mother M','','Blue'));
+  assert.deepEqual(finder.normalize(row('Vest', 'Red', 'Mother M'), '2,2,17'), row('Mother M','Vest','Red'));
+  assert.deepEqual(finder.normalize(row('Dress', 'Child 2', 'Pink'), '2,15,2'), row('Child 2','Dress','Pink'));
+  assert.deepEqual(finder.normalize(row('Child 2', 'Short', null), '24,3', true), row('Child 2','Short',''));
+  assert.deepEqual(finder.normalize(row('Unclear', 'One', null), '2,2'), []);
+});
