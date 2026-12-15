@@ -33,7 +33,7 @@ function windowEdition(mmdd) {
 
 const mmdd = (iso) => Number(iso.slice(5, 7)) * 100 + Number(iso.slice(8, 10));
 
-test('window selection at every boundary', () => {
+test('annual window selection before any one-time overrides', () => {
   const cases = {
     '2026-11-26': '',
     '2026-12-02': '', // Christmas copy until the end of Dec 2
@@ -58,6 +58,44 @@ test('window selection at every boundary', () => {
   }
   // A date that did not parse (mmdd 0) must not select a window.
   assert.equal(windowEdition(0), '');
+});
+
+test('the early Valentine collection runs once across New Year and preserves AU and NZ summer', () => {
+  const gate = read('snippets/early-valentines-collection.liquid');
+  assert.match(gate, /assign early_ymd = 'now' \| date: '%Y%m%d' \| plus: 0/);
+  assert.match(gate, /if request\.design_mode and preview_date\.size == 10\s+assign early_ymd = preview_date \| date: '%Y%m%d' \| plus: 0/);
+  // Read the actual Liquid bounds, exclusions and minimum size, like the MMDD test above.
+  const [, start, end] = gate.match(/if early_ymd >= (\d+) and early_ymd <= (\d+)/);
+  const [, first, second, min] = gate.match(
+    /if localization\.country\.iso_code != '(\w+)' and localization\.country\.iso_code != '(\w+)' and collections\[season_handle\]\.products_count >= (\d+)\s+echo season_handle/
+  );
+  const active = (ymd, country = 'US', count = 2) =>
+    ymd >= Number(start) && ymd <= Number(end) && ![first, second].includes(country) && count >= Number(min);
+  for (const ymd of [20261215, 20261225, 20261226, 20261231, 20270101, 20270110]) {
+    assert.equal(active(ymd), true, String(ymd));
+    for (const country of ['AU', 'NZ']) assert.equal(active(ymd, country), false, country + ymd);
+  }
+  for (const ymd of [20260110, 20261214, 20270111, 20271215, 20280110]) {
+    assert.equal(active(ymd), false, String(ymd));
+  }
+  assert.equal(active(20261215, 'DE', 1), false);
+  assert.equal(active(20261215, 'DE', 2), true);
+  assert.equal(windowEdition(mmdd('2027-01-11')), 'valentines');
+});
+
+test('the hero, spotlight and collection navigation share the early Valentine collection', () => {
+  const spotlight = read('sections/seasonal-collection.liquid');
+  const nav = read('snippets/collection-breadcrumbs.liquid');
+  assert.match(read('snippets/early-valentines-collection.liquid'), /assign season_handle = 'valentines-day-matching-outfits-1'/);
+  for (const source of [bannerSource, spotlight, nav]) assert.match(source, /render 'early-valentines-collection'/);
+  assert.match(bannerSource, /if hero_early_valentines != blank\s+assign hero_copy_edition = 'valentines'/);
+  assert.match(bannerSource, /elsif hero_early_valentines != blank\s+assign hero_slide_collection = hero_early_valentines/);
+  assert.match(bannerSource, /or hero_early_valentines != blank\s+assign hero_show_product_photos = true/);
+  assert.match(bannerSource, /if hero_early_valentines != blank\s+assign slide_alt = christmas_product\.title/);
+  assert.match(bannerSource, /if collections\['family-sets'\]\.products_count > 0\s+assign hero_tertiary_button_link = '\/collections\/family-sets'/);
+  assert.match(bannerSource, /assign hero_tertiary_button_label = 'storefront\.mega_menu\.vacation' \| t/);
+  assert.match(spotlight, /if seasonal_handle == blank -%}\s+{%- capture seasonal_handle -%}{%- render 'christmas-season-collection'/);
+  assert.match(nav, /if early_valentines != blank or season_mmdd >= 111 and season_mmdd <= 214\s*%}\s*{% assign season_pill_handle = 'valentines-day-matching-outfits-1'/);
 });
 
 const LANGS = ['es', 'fr', 'de', 'it', 'nl', 'pt', 'da', 'sv', 'no', 'pl', 'cs', 'ja', 'ko', 'ru', 'ar', 'he', 'hi', 'el', 'ro', 'fi'];
@@ -151,7 +189,7 @@ test('the Christmas copy is untouched and the banner wires the windows safely', 
   assert.doesNotMatch(bannerSource, /edition: hero_seasonal_copy, key: '(?:eyebrow|heading|subheading|cta_[a-z]+|link_[a-z]+)'/);
 });
 
-test('the date value is numeric month * 100 + day and the art is neutral after Dec 25', () => {
+test('the annual calendar uses numeric month * 100 + day for the winter and New Year windows', () => {
   assert.match(bannerSource, /assign hero_today_month = 'now' \| date: '%m' \| plus: 0\n\s+assign hero_today_day = 'now' \| date: '%d' \| plus: 0\n\s+assign hero_today_mmdd = hero_today_month \| times: 100 \| plus: hero_today_day/);
   assert.doesNotMatch(bannerSource, /date: '%m%d'/);
   assert.match(bannerSource, /hero_copy_edition == 'christmas' or hero_copy_edition == 'winter_photos'/);

@@ -1,0 +1,17 @@
+{%- comment -%}
+  One-time Christmas handoff for the homepage and collection navigation. Leave
+  the annual calendar and AU/NZ summer in place. The hero can preview a date
+  in the theme editor. Only feature a collection that can fill the spotlight.
+{%- endcomment -%}
+{%- liquid
+  assign early_ymd = 'now' | date: '%Y%m%d' | plus: 0
+  if request.design_mode and preview_date.size == 10
+    assign early_ymd = preview_date | date: '%Y%m%d' | plus: 0
+  endif
+  if early_ymd >= 20261215 and early_ymd <= 20270110
+    assign season_handle = 'valentines-day-matching-outfits-1'
+    if localization.country.iso_code != 'AU' and localization.country.iso_code != 'NZ' and collections[season_handle].products_count >= 2
+      echo season_handle
+    endif
+  endif
+-%}

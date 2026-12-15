@@ -5,6 +5,8 @@
   ("Estimated delivery: Thu, Oct 8 – Mon, Oct 12"); the day window is the no-JS fallback.
   Optional `product`: a made-to-order product (custom.made_to_order_days) gets its
   production days added to the window (snippets/made-to-order-window.liquid).
+  Optional `extra_days`: the cart's longest production time overrides the page
+  product, including when the cart contains only standard items (zero days).
   Country-aware (snippets/dlm-transit-map.liquid): every country with carrier evidence, the United States
   included, shows (transit min + 5) to (transit max + 5) days, i.e. never earlier than maximum handling
   plus maximum transit; every other country shows one neutral line with no dates and no numbers.
@@ -32,7 +34,7 @@
     assign dec_window = dec_window | replace_first: '12-16', dec_new
     assign dec_show = true
   endif
-  assign dec_mto_days = product.metafields.custom.made_to_order_days.value | default: 0
+  assign dec_mto_days = extra_days | default: product.metafields.custom.made_to_order_days.value | default: 0
   if dec_mto_days > 0
     capture dec_window
       render 'made-to-order-window', window: dec_window, extra: dec_mto_days

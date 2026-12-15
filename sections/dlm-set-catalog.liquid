@@ -1,0 +1,72 @@
+{%- comment -%}
+  Loaded only when a shopper opens the finder. A separate request keeps the
+  main grid's paging, sorting and filters independent. All prices are presentment
+  subunits and all labels are the current market's actual variant options.
+{%- endcomment -%}
+{%- assign sets = collections['family-sets'] -%}
+{%- paginate sets.products by 100 -%}
+  <template data-set-catalog data-next="{{ paginate.next.url | escape }}" data-currency="{{ cart.currency.iso_code | escape }}">
+    {%- for item in sets.products -%}
+      {%- unless item.available and item.featured_image != blank -%}{%- continue -%}{%- endunless -%}
+      {%- capture visible -%}{% render 'collection-grid-product-visible', product: item, collection: sets, collection_handle: 'family-sets' %}{%- endcapture -%}
+      {%- unless visible == 'true' -%}{%- continue -%}{%- endunless -%}
+      {%- liquid
+        # This collection has Type/Size, Size/Color, Type/Color/Size and Type/Size/Color.
+        # Match by structure, never by translated words. Skip unfamiliar layouts.
+        assign size_at = -1
+        assign piece_at = -1
+        assign shade_at = -1
+        for axis in item.options_with_values
+          if axis.values.size >= 8
+            if size_at != -1
+              assign size_at = -1
+              break
+            endif
+            assign size_at = forloop.index0
+          endif
+        endfor
+        if size_at == -1
+          continue
+        elsif size_at == 0 and item.options.size == 2
+          assign shade_at = 1
+          if item.handle == 'vibrant-rainbow-family-matching-outfits-striped-t-shirts-and-yellow-overalls-set-for-family-outings'
+            # This older listing uses its second option for the garment.
+            assign piece_at = 1
+            assign shade_at = -1
+          endif
+        elsif size_at == 1 or size_at == 2
+          assign piece_at = 0
+          if item.options.size == 3
+            assign shade_at = 3 | minus: size_at
+          endif
+        else
+          continue
+        endif
+      -%}
+      {%- capture variants -%}
+        [
+          {%- assign first_available = true -%}
+          {%- assign last_shade = nil -%}
+          {%- for choice in item.variants -%}
+            {%- unless choice.available -%}{%- continue -%}{%- endunless -%}
+            {%- unless first_available -%},{%- endunless -%}
+            {%- assign first_available = false -%}
+            [{{ choice.options[size_at] | json }},{% if piece_at >= 0 %}{{ choice.options[piece_at] | json }}{% else %}""{% endif %},{% if shade_at >= 0 %}{{ choice.options[shade_at] | json }}{% else %}""{% endif %},{{ choice.price | json }},{{ choice.id | json }},
+            {%- if choice.inventory_management != blank and choice.inventory_policy == 'deny' -%}
+              {{- choice.inventory_quantity | at_most: 20 | json -}}
+            {%- else -%}null{%- endif -%},
+            {%- if shade_at >= 0 and choice.options[shade_at] != last_shade and choice.image != blank -%}
+              {{- choice.image | image_url: width: 300 | json -}}
+              {%- assign last_shade = choice.options[shade_at] -%}
+            {%- else -%}null{%- endif -%}]
+          {%- endfor -%}
+        ]
+      {%- endcapture -%}
+      <a href="{{ item.url | escape }}" data-image="{{ item.featured_image | image_url: width: 300 | escape }}" data-variants="{{ variants | strip | escape }}">{{ item.title | escape }}</a>
+    {%- endfor -%}
+  </template>
+{%- endpaginate -%}
+
+{% schema %}
+{"name": "Family set data", "settings": []}
+{% endschema %}

@@ -927,6 +927,12 @@
   if seo_lang == 'en' and collection_handle == 'sweaters'
     assign xmas_kind = ''
   endif
+  capture early_hearts
+    render 'early-valentines-collection'
+  endcapture
+  if early_hearts != blank
+    assign xmas_season = false
+  endif
   if xmas_season and xmas_kind != '' and generated_hero_summary != blank
     assign xmas_lang = seo_lang
     if xmas_lang == 'nb'
@@ -1029,7 +1035,7 @@
           when 'nl'
             assign val_str = "Al aan Valentijnsdag gedacht? Bekijk onze {link}.|bijpassende Valentijnsoutfits"
           when 'pt'
-            assign val_str = "Pensando no Dia dos Namorados? Veja nossos {link}.|looks combinando para o Dia dos Namorados"
+            assign val_str = "Pensando no Dia de São Valentim? Veja nossos {link}.|looks combinando para o Dia de São Valentim"
           when 'da'
             assign val_str = "Planlægger du valentinsdag? Se vores {link}.|matchende valentinsoutfits"
           when 'sv'
@@ -1098,6 +1104,33 @@
     if winter_md >= 1226 or winter_md <= 228
       assign effective_meta_title = 'Family Matching Sweaters: Winter Knits for Mom, Dad & Kids'
       assign generated_meta_description = 'Family matching sweaters for mom, dad and kids: cable knits, Fair Isle, Nordic and heart designs, cardigans and sweatshirts, sized per person.'
+    endif
+  endif
+
+  # Give shoppers looking for dress and shirt sets a distinct result from the cruise collection.
+  if collection_handle == 'family-sets' and request.page_type == 'collection'
+    assign set_meta = ''
+    case seo_lang
+      when 'en'
+        assign set_meta = 'Matching Family Dresses and Shirts|Matching Family Dresses and Shirts by Size|Find matching dresses and shirts for family photos and vacations. Choose a size for each person to compare prints and see the total before discounts.'
+      when 'es'
+        assign set_meta = 'Vestidos y camisas a juego para toda la familia|Vestidos y camisas a juego en tallas para toda la familia|Elige una talla por persona para ver vestidos y camisas a juego. Compara estampados para fotos y vacaciones y consulta el total antes de descuentos.'
+      when 'it'
+        assign set_meta = 'Abiti e camicie coordinati per la famiglia|Abiti e camicie per la famiglia in taglie coordinate|Scegli una taglia per ogni persona e trova abiti e camicie con la stessa fantasia per foto e vacanze. Confronta i totali prima degli sconti.'
+      when 'ro'
+        assign set_meta = 'Rochii și cămăși asortate pentru familie|Rochii și cămăși asortate pentru familie după mărime|Alege o mărime pentru fiecare persoană și găsește rochii și cămăși asortate pentru fotografii și vacanțe. Compară totalurile înainte de reduceri.'
+      when 'fr'
+        assign set_meta = 'Robes et chemises assorties pour toute la famille|Robes et chemises assorties par taille pour la famille|Choisissez une taille par personne pour trouver des robes et chemises du même motif. Comparez les tenues de vacances et les prix avant remises.'
+      when 'de'
+        assign set_meta = 'Passende Kleider und Hemden für die ganze Familie|Kleider und Hemden im Familienlook nach Größe|Wählt für jede Person eine Größe aus. Findet Kleider und Hemden im gleichen Muster für Urlaub und Familienfotos und vergleicht die Preise vor Rabatt.'
+    endcase
+    if set_meta != blank
+      assign set_fields = set_meta | split: '|'
+      assign effective_display_title = set_fields[0]
+      assign effective_meta_title = set_fields[1]
+      assign generated_meta_description = set_fields[2]
+      assign generated_hero_summary = '<p>' | append: generated_meta_description | append: '</p>'
+      assign force_theme_seo = true
     endif
   endif
 

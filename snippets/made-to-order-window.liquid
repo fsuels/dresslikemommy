@@ -21,7 +21,8 @@
         assign mto_new_lo = mto_lo | plus: mto_extra
         assign mto_new_hi = mto_hi | plus: mto_extra
         assign mto_new_head = mto_new_lo | append: '-' | append: mto_new_hi
-        assign mto_window = mto_window | replace_first: mto_head, mto_new_head
+        assign mto_range = mto_lo | append: '-' | append: mto_hi
+        assign mto_window = mto_window | replace_first: mto_range, mto_new_head
       endif
     endif
   endif

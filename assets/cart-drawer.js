@@ -9,6 +9,9 @@ class CartDrawer extends HTMLElement {
 
   setHeaderCartIconAccessibility() {
     const cartLink = document.querySelector('#cart-icon-bubble');
+    // The full cart updates its own form and totals. Keep the native cart link
+    // there so the header cannot open a second form with stale quantities.
+    if (!cartLink || document.getElementById('main-cart-items')) return;
     cartLink.setAttribute('role', 'button');
     cartLink.setAttribute('aria-haspopup', 'dialog');
     cartLink.addEventListener('click', (event) => {

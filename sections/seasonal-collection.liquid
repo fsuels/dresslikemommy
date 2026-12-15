@@ -2,7 +2,10 @@
   Seasonal homepage spotlight. Renders only while the season snippet returns a
   collection (in-season window and storefront products present); outputs nothing otherwise.
 {%- endcomment -%}
-{%- capture seasonal_handle -%}{%- render 'christmas-season-collection' -%}{%- endcapture -%}
+{%- capture seasonal_handle -%}{%- render 'early-valentines-collection' -%}{%- endcapture -%}
+{%- if seasonal_handle == blank -%}
+  {%- capture seasonal_handle -%}{%- render 'christmas-season-collection' -%}{%- endcapture -%}
+{%- endif -%}
 {%- capture southern -%}{%- render 'dlm-southern-summer' -%}{%- endcapture -%}
 {%- assign southern = southern | strip -%}
 {%- liquid

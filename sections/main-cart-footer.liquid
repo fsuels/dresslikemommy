@@ -147,15 +147,39 @@
             <div class="cart-page__discount-form">
               <div class="cart-page__discount-input-wrap">
                 <input type="text" class="cart-page__discount-input field__input" placeholder="{{ 'sections.cart.discount_placeholder' | t }}" aria-label="{{ 'sections.cart.discount_placeholder' | t }}" id="CartPage-Discount" autocomplete="off">
-                <button type="button" class="cart-page__discount-apply button button--secondary" data-label="{{ 'sections.cart.discount_apply' | t }}" data-applied="{{ 'sections.cart.discount_applied' | t }}" data-invalid="{{ 'sections.cart.discount_invalid' | t }}" onclick="
-                  var code = document.getElementById('CartPage-Discount').value.trim();
+                <button type="button" class="cart-page__discount-apply button button--secondary"
+                  data-label="{{ 'sections.cart.discount_apply' | t | escape }}"
+                  data-applied="{{ 'sections.cart.discount_applied' | t | escape }}"
+                  data-invalid="{{ 'sections.cart.discount_invalid' | t | escape }}"
+                  data-error="{{ 'sections.cart.cart_error' | t | escape }}"
+                  data-root="{{ routes.root_url | escape }}"
+                  onclick="
+                  var input = document.getElementById('CartPage-Discount');
+                  var code = input.value.trim();
                   if(!code) return;
                   var btn = this;
+                  var root = btn.dataset.root.replace(/\/+$/, '');
+                  var existing = btn.closest('.cart-page__discount').querySelector('.cart-page__discount-error');
+                  if(existing) existing.remove();
+                  input.style.borderColor = '';
+                  function showError(message) {
+                    var err = document.createElement('p');
+                    err.className = 'cart-page__discount-error';
+                    err.setAttribute('role', 'alert');
+                    err.textContent = message;
+                    btn.parentNode.after(err);
+                  }
                   btn.disabled = true;
                   btn.textContent = '...';
-                  fetch('/discount/' + encodeURIComponent(code))
-                    .then(function() { return fetch('/cart.js'); })
-                    .then(function(r) { return r.json(); })
+                  fetch(root + '/discount/' + encodeURIComponent(code))
+                    .then(function(r) {
+                      if(!r.ok) throw new Error();
+                      return fetch(root + '/cart.js');
+                    })
+                    .then(function(r) {
+                      if(!r.ok) throw new Error();
+                      return r.json();
+                    })
                     .then(function(cart) {
                       btn.disabled = false;
                       btn.textContent = btn.dataset.label;
@@ -167,18 +191,15 @@
                         wrap.querySelector('span').textContent = btn.dataset.applied.replace('[code]', code);
                         location.reload();
                       } else {
-                        var input = document.getElementById('CartPage-Discount');
                         input.style.borderColor = '#c62828';
-                        var existing = btn.parentNode.parentNode.querySelector('.cart-page__discount-error');
-                        if(!existing) {
-                          var err = document.createElement('p');
-                          err.className = 'cart-page__discount-error';
-                          err.textContent = btn.dataset.invalid;
-                          btn.parentNode.after(err);
-                        }
+                        showError(btn.dataset.invalid);
                       }
                     })
-                    .catch(function() { btn.disabled = false; btn.textContent = btn.dataset.label; });
+                    .catch(function() {
+                      btn.disabled = false;
+                      btn.textContent = btn.dataset.label;
+                      showError(btn.dataset.error);
+                    });
                 ">{{ 'sections.cart.discount_apply' | t }}</button>
               </div>
             </div>
@@ -228,7 +249,6 @@
                   <span>{{ 'sections.cart.shipping_label' | t }}</span>
                   <span class="cart-page__shipping-free">{{ 'sections.cart.shipping_free' | t }}</span>
                 </div>
-                <p class="cart-page__shipping-note">{% render 'delivery-estimate-copy' %}</p>
                 {%- liquid
                   assign cob_cart = false
                   assign cob_cart_extra = 0
@@ -242,6 +262,7 @@
                     endif
                   endfor
                 -%}
+                <p class="cart-page__shipping-note">{% render 'delivery-estimate-copy', extra_days: cob_cart_extra %}</p>
                 {% render 'christmas-order-by', is_christmas: cob_cart, extra_days: cob_cart_extra, any_product: true %}
                 <div class="cart-page__country-checker">
                   {% render 'shipping-country-checker-trigger', context: 'cart' %}

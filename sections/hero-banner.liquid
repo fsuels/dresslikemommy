@@ -7,12 +7,13 @@
   # christmas edition: its copy, CTA links and product slides. Selecting "Christmas
   # edition" in the theme editor shows it on any date (QA preview / manual override).
   #
-  # The Christmas product photos show through Dec 25; from Dec 26 to Aug 31 the sky-only slide
-  # replaces them. Copy and links change on the dates in snippets/hero-season-window.liquid (Dec 3 winter family
-  # photos, Dec 26 New Year, Jan 11 Valentine's Day). Christmas copy runs until the end of
-  # Dec 2. In the theme editor only, "Preview date" shows another day.
+  # Normally Christmas product photos run through Dec 25, then a sky-only slide through Aug 31.
+  # The annual copy calendar is in snippets/hero-season-window.liquid. Where available,
+  # the early Valentine's collection replaces both photos and copy Dec 15, 2026–Jan 10, 2027.
+  # In the theme editor only, "Preview date" shows another day.
   assign hero_seasonal_copy = section.settings.seasonal_copy | default: 'none'
   assign hero_copy_edition = hero_seasonal_copy
+  assign hero_early_valentines = ''
   if hero_seasonal_copy == 'halloween_winter'
     # Numeric month * 100 + day (never a zero-padded string): Jan 1 = 101, Dec 3 = 1203.
     assign hero_today_month = 'now' | date: '%m' | plus: 0
@@ -31,13 +32,18 @@
         render 'hero-season-window', mmdd: hero_today_mmdd
       endcapture
       assign hero_window_edition = hero_window_edition | strip
-      if hero_window_edition != blank
+      capture hero_early_valentines
+        render 'early-valentines-collection', preview_date: hero_preview_date
+      endcapture
+      if hero_early_valentines != blank
+        assign hero_copy_edition = 'valentines'
+      elsif hero_window_edition != blank
         assign hero_copy_edition = hero_window_edition
       endif
     endif
   endif
 
-  # Christmas slides: the first 3 available products of christmas-pajamas with a featured
+  # Product slides: the first 3 available products of the selected collection with a featured
   # image, shown as arched photos over the snowy winter sky (no Halloween art). The same
   # selection loop runs again where the slides render. With no such product, one
   # sky-only slide renders instead.
@@ -64,13 +70,15 @@
   if hero_southern == 'true'
     assign hero_slide_collection = 'family-sets'
     assign hero_slide_picks = ',sunshine-daisy-family-matching-set,skyfade-family-matching-set,tropical-meadow-family-matching-set,'
+  elsif hero_early_valentines != blank
+    assign hero_slide_collection = hero_early_valentines
   endif
-  # Christmas product photos only through Dec 25 (and on the manual Christmas edition); later windows get the sky-only slide.
-  assign hero_show_christmas_photos = false
-  if hero_copy_edition == 'christmas' or hero_copy_edition == 'winter_photos' or hero_southern == 'true'
-    assign hero_show_christmas_photos = true
+  # Use the same product selection for the preload and the rendered slides.
+  assign hero_show_product_photos = false
+  if hero_copy_edition == 'christmas' or hero_copy_edition == 'winter_photos' or hero_southern == 'true' or hero_early_valentines != blank
+    assign hero_show_product_photos = true
   endif
-  if hero_seasonal_copy == 'christmas' and hero_show_christmas_photos
+  if hero_seasonal_copy == 'christmas' and hero_show_product_photos
     for christmas_product in collections[hero_slide_collection].products
       assign hero_pick_token = ',' | append: christmas_product.handle | append: ','
       if hero_slide_picks != blank
@@ -1098,6 +1106,12 @@
     assign hero_button_link_first_char = '/'
     assign hero_secondary_button_link = '/collections/mother-daughter-matching-dresses'
     assign hero_tertiary_button_link = '/collections/swimsuits'
+  elsif hero_early_valentines != blank
+    if collections['family-sets'].products_count > 0
+      assign hero_tertiary_button_link = '/collections/family-sets'
+    elsif collections['matching-family-vacation-outfits'].products_count > 0
+      assign hero_tertiary_button_link = '/collections/matching-family-vacation-outfits'
+    endif
   endif
   assign hero_button_path_prefix = hero_button_link | slice: 0, 13
   assign hero_secondary_button_path_prefix = hero_secondary_button_link | slice: 0, 13
@@ -1173,6 +1187,8 @@
   endif
   if hero_southern == 'true'
     assign hero_tertiary_button_label = 'storefront.mega_menu.swimsuits' | t
+  elsif hero_early_valentines != blank
+    assign hero_tertiary_button_label = 'storefront.mega_menu.vacation' | t
   endif
 
   assign hero_heading_tag = 'h2'
@@ -1273,7 +1289,9 @@
           endif
           assign christmas_image = christmas_product.featured_image
           assign slide_alt = christmas_image.alt | strip
-          if hero_southern == 'true'
+          if hero_early_valentines != blank
+            assign slide_alt = christmas_product.title | strip_html | default: slide_alt
+          elsif hero_southern == 'true'
             # The Christmas alt texts do not describe these photos.
             assign slide_alt = slide_alt | default: christmas_product.title
           elsif hero_language_code != 'en' or slide_alt == blank

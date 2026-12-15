@@ -200,6 +200,7 @@
 {% comment %}
   One seasonal occasion pill right after "All" (same numeric month*100+day pattern as the hero:
   Jan 1 = 101, Dec 3 = 1203). Christmas Oct 16 - Dec 25, Valentine's Day Jan 11 - Feb 14, else none.
+  The one-time Dec 2026–Jan 2027 early Valentine's window follows the homepage.
   It shows only when its collection has products (the pill loop skips empty targets).
 {% endcomment %}
 {% assign season_month = 'now' | date: '%m' | plus: 0 %}
@@ -207,12 +208,14 @@
 {% assign season_mmdd = season_month | times: 100 | plus: season_day %}
 {% assign season_pill_handle = '' %}
 {% assign season_pill = '' %}
-{% if season_mmdd >= 1016 and season_mmdd <= 1225 %}
+{% capture early_valentines %}{% render 'early-valentines-collection' %}{% endcapture %}
+{% if early_valentines != blank or season_mmdd >= 111 and season_mmdd <= 214 %}
+  {% assign season_pill_handle = 'valentines-day-matching-outfits-1' %}
+  {% assign pill_lang = request.locale.iso_code | split: '-' | first %}
+  {% capture season_pill %}{{ season_pill_handle }}::{% render 'hero-seasonal-copy', edition: 'valentines', key: 'eyebrow', lang: pill_lang %}|||{% endcapture %}
+{% elsif season_mmdd >= 1016 and season_mmdd <= 1225 %}
   {% assign season_pill_handle = 'matching-family-christmas-outfits' %}
   {% capture season_pill %}{{ season_pill_handle }}::{{ 'storefront.mega_menu.christmas_short' | t }}|||{% endcapture %}
-{% elsif season_mmdd >= 111 and season_mmdd <= 214 %}
-  {% assign season_pill_handle = 'valentines-day-matching-outfits-1' %}
-  {% capture season_pill %}{{ season_pill_handle }}::{{ 'storefront.mega_menu.valentines_short' | t }}|||{% endcapture %}
 {% endif %}
 {% assign season_pill = season_pill | strip %}
 
