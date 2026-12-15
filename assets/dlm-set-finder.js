@@ -107,7 +107,9 @@
         for (const item of items) {
           body.append(element('span', [item.size, item.piece].filter(Boolean).join(' · ')));
         }
-        body.append(element('b', money.format(total / 100)), element('small', labels.total), element('u', labels.link));
+        body.append(element('b', money.format(total / 100)), element('small', labels.total));
+        if (style.delivery) body.append(element('small', style.delivery));
+        body.append(element('u', labels.link));
         link.append(photo, body);
         results.append(link);
       }
@@ -145,7 +147,7 @@
       add.hidden = people.length >= 20;
       found = matches(styles, people);
       results.replaceChildren();
-      status.textContent = add.disabled ? '' : (found.length ? '✓ ' + found.length : labels.empty);
+      status.textContent = add.disabled ? '' : (found.length ? labels.styles + ' (' + found.length + ')' : labels.empty);
       showNext();
     }
 
@@ -221,7 +223,7 @@
         currency = catalog.dataset.currency;
         for (const a of catalog.content.querySelectorAll('a')) {
           products.push({
-            href: a.getAttribute('href'), title: a.textContent, image: a.dataset.image,
+            href: a.getAttribute('href'), title: a.textContent, image: a.dataset.image, delivery: a.dataset.delivery,
             variants: normalize(JSON.parse(a.dataset.variants), a.dataset.axes, a.hasAttribute('data-legacy-pieces'))
           });
         }

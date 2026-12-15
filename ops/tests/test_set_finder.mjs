@@ -85,3 +85,10 @@ test('the live collection option layouts resolve without English option names', 
   assert.deepEqual(finder.normalize(row('Child 2', 'Short', null), '24,3', true), row('Child 2','Short',''));
   assert.deepEqual(finder.normalize(row('Unclear', 'One', null), '2,2'), []);
 });
+
+test('the estimated delivery uses the same country and product lead time as the product page', () => {
+  const source = read('sections/dlm-set-catalog.liquid');
+  assert.match(source, /render 'delivery-estimate-copy', product: product/);
+  assert.match(source, /data-delivery="{{ localization.country.name \| escape }}/);
+  assert.match(read('assets/dlm-set-finder.js'), /element\('small', style.delivery\)/);
+});

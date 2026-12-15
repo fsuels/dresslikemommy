@@ -30,7 +30,8 @@
             {%- endfor -%}
           ]
         {%- endcapture -%}
-        <a href="{{ product.url | escape }}" data-image="{{ product.featured_image | image_url: width: 300 | escape }}"
+        {%- capture estimate -%}{% render 'delivery-estimate-copy', product: product %}{%- endcapture -%}
+        <a href="{{ product.url | escape }}" data-delivery="{{ localization.country.name | escape }} · {{ estimate | strip_html | strip | escape }}" data-image="{{ product.featured_image | image_url: width: 300 | escape }}"
           data-axes="{% for axis in product.options_with_values %}{{ axis.values | size }}{% unless forloop.last %},{% endunless %}{% endfor %}"
           {% if product.handle == 'vibrant-rainbow-family-matching-outfits-striped-t-shirts-and-yellow-overalls-set-for-family-outings' %}data-legacy-pieces{% endif %}
           data-variants="{{ variants | strip | escape }}">{{ product.title | escape }}</a>
